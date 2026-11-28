@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-27T17:50:47Z",
+ "fetched_at": "2026-11-28T17:53:27Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "created_at": "2026-01-14T16:31:28.000Z",
@@ -21,6 +21,200 @@
   "verified": false
  },
  "pages": [
+  {
+   "includes": {
+    "media": [
+     {
+      "height": 2000,
+      "media_key": "3_2126494937692721152",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYLT4RHXUAAvmUR.jpg",
+      "width": 1600
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2126673197370425377",
+    "oldest_id": "2126490477394309546",
+    "result_count": 3
+   },
+   "data": [
+    {
+     "created_at": "2026-11-28T13:42:56.000Z",
+     "edit_history_tweet_ids": [
+      "2126673197370425377"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 82,
+        "id": "10228272",
+        "start": 74,
+        "username": "YouTube"
+       }
+      ],
+      "urls": [
+       {
+        "description": "Bronson Reed – Battle Tested (Entrance Theme)Find all your favori...",
+        "display_url": "youtu.be/9jXurc3-4n0?is…",
+        "end": 69,
+        "expanded_url": "https://youtu.be/9jXurc3-4n0?is=FnS_vjv7xd14IWGC",
+        "images": [
+         {
+          "height": 720,
+          "url": "https://pbs.twimg.com/news_img/2126508739117391872/VSq_Q13T?format=jpg&name=orig",
+          "width": 1280
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2126508739117391872/VSq_Q13T?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 46,
+        "status": 200,
+        "title": "Bronson Reed – Battle Tested (Entrance Theme)",
+        "unwound_url": "https://www.youtube.com/watch?is=FnS_vjv7xd14IWGC&v=9jXurc3-4n0&feature=youtu.be",
+        "url": "https://t.co/FZ9GsLrAOh"
+       }
+      ]
+     },
+     "id": "2126673197370425377",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 230,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+     },
+     "text": "Bronson Reed – Battle Tested (Entrance Theme) https://t.co/FZ9GsLrAOh via @YouTube",
+     "url": "https://x.com/i/status/2126673197370425377"
+    },
+    {
+     "attachments": {
+      "media_keys": [
+       "3_2126494937692721152"
+      ]
+     },
+     "created_at": "2026-11-28T01:54:38.000Z",
+     "edit_history_tweet_ids": [
+      "2126494947713134771"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 15,
+        "start": 0,
+        "tag": "RIPBronsonReed"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/5viff2xWUL",
+        "end": 61,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2126494947713134771/photo/1",
+        "media_key": "3_2126494937692721152",
+        "start": 38,
+        "url": "https://t.co/5viff2xWUL"
+       }
+      ]
+     },
+     "id": "2126494947713134771",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 30,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "#RIPBronsonReed  rest in peace, buddy https://t.co/5viff2xWUL",
+     "url": "https://x.com/i/status/2126494947713134771"
+    },
+    {
+     "created_at": "2026-11-28T01:36:52.000Z",
+     "edit_history_tweet_ids": [
+      "2126490477394309546"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 4,
+        "start": 0,
+        "tag": "ZXN"
+       },
+       {
+        "end": 11,
+        "start": 5,
+        "tag": "xlive"
+       },
+       {
+        "end": 27,
+        "start": 12,
+        "tag": "wearethepeople"
+       },
+       {
+        "end": 37,
+        "start": 28,
+        "tag": "bluehand"
+       },
+       {
+        "end": 43,
+        "start": 39,
+        "tag": "PON"
+       },
+       {
+        "end": 60,
+        "start": 44,
+        "tag": "tellmeyourstory"
+       },
+       {
+        "end": 70,
+        "start": 61,
+        "tag": "Smackown"
+       }
+      ],
+      "urls": [
+       {
+        "description": "#ZXN #xlive #wearethepeople #bluehand #PON #tellmeyourstory #Smackown",
+        "display_url": "x.com/i/broadcasts/2…",
+        "end": 94,
+        "expanded_url": "https://x.com/i/broadcasts/2aWPKXvaXOJVpE",
+        "images": [
+         {
+          "height": 1080,
+          "url": "https://pbs.twimg.com/news_img/2126490520276848640/t3bUmg9m?format=jpg&name=orig",
+          "width": 1920
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2126490520276848640/t3bUmg9m?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 71,
+        "status": 200,
+        "title": "ZXN “ we are bluehand ” AND patriot one network",
+        "unwound_url": "https://x.com/i/broadcasts/2aWPKXvaXOJVpE",
+        "url": "https://t.co/cBHznq7mks"
+       }
+      ]
+     },
+     "id": "2126490477394309546",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 104,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+     },
+     "text": "#ZXN #xlive #wearethepeople #bluehand  #PON #tellmeyourstory #Smackown https://t.co/cBHznq7mks",
+     "url": "https://x.com/i/status/2126490477394309546"
+    }
+   ]
+  },
   {
    "includes": {
     "media": [
