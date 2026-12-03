@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-03T20:07:23Z",
+  "fetched_at": "2026-12-03T22:03:08Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-03T17:07:23Z",
+    "start_time": "2026-12-03T19:03:08Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,49 +25,95 @@
   },
   "data": [
     {
-      "author_id": "2959662729",
-      "created_at": "2026-12-03T19:58:24.000Z",
+      "author_id": "24179879",
+      "created_at": "2026-12-03T20:19:54.000Z",
       "edit_history_tweet_ids": [
-        "2128579623680188707"
+        "2128585037385732214",
+        "2128585186631717266"
       ],
       "entities": {
         "urls": [
           {
-            "description": "Benavidez vs. Cieslak FINAL PRESS CONFERENCE LIVESTREAM",
+            "description": "Ja’Marr Chase Press Conference - December 3",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 79,
-            "expanded_url": "https://x.com/i/broadcasts/2vyarJKnZoQpZZ",
+            "end": 67,
+            "expanded_url": "https://x.com/i/broadcasts/2JQaqZZRAraWap",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128585079798530048/myJjtBt1?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128585079798530048/myJjtBt1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 44,
+            "status": 200,
+            "title": "Cincinnati Bengals",
+            "unwound_url": "https://x.com/i/broadcasts/2JQaqZZRAraWap",
+            "url": "https://t.co/eeCCHG4QOe"
+          }
+        ]
+      },
+      "id": "2128585037385732214",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7018,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Ja’Marr Chase Press Conference - December 3 https://t.co/eeCCHG4QOe",
+      "url": "https://x.com/Bengals/status/2128585037385732214"
+    },
+    {
+      "author_id": "23642374",
+      "created_at": "2026-12-03T20:16:20.000Z",
+      "edit_history_tweet_ids": [
+        "2128584139041615963"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Seahawks Press Conference - December 3, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 68,
+            "expanded_url": "https://x.com/i/broadcasts/2rJBAlLragVnJb",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128579627543035906/vLgCT_g2?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128584181534048256/n3NmZVbd?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128579627543035906/vLgCT_g2?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128584181534048256/n3NmZVbd?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 56,
+            "start": 45,
             "status": 200,
-            "title": "Premier Boxing Champions",
-            "unwound_url": "https://x.com/i/broadcasts/2vyarJKnZoQpZZ",
-            "url": "https://t.co/4eDs3bM15Y"
+            "title": "Seattle Seahawks",
+            "unwound_url": "https://x.com/i/broadcasts/2rJBAlLragVnJb",
+            "url": "https://t.co/SJ4EXfsHGQ"
           }
         ]
       },
-      "id": "2128579623680188707",
+      "id": "2128584139041615963",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 482,
-        "like_count": 2,
+        "bookmark_count": 4,
+        "impression_count": 10662,
+        "like_count": 79,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 1,
+        "retweet_count": 5
       },
-      "text": "Benavidez vs. Cieslak FINAL PRESS CONFERENCE LIVESTREAM https://t.co/4eDs3bM15Y",
-      "url": "https://x.com/premierboxing/status/2128579623680188707"
+      "text": "Seahawks Press Conference - December 3, 2026 https://t.co/SJ4EXfsHGQ",
+      "url": "https://x.com/Seahawks/status/2128584139041615963"
     },
     {
       "author_id": "737964408354287616",
@@ -104,158 +150,195 @@
       },
       "id": "2128580013566070819",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1846,
-        "like_count": 2,
+        "bookmark_count": 1,
+        "impression_count": 5506,
+        "like_count": 23,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 5
       },
       "text": "David Benavidez vs. Michal Cieslak Press Conference Livestream https://t.co/eu4poRlc1p",
       "url": "https://x.com/DAZNBoxing/status/2128580013566070819"
     },
     {
-      "author_id": "174669685",
-      "created_at": "2026-12-03T18:21:26.000Z",
+      "author_id": "2959662729",
+      "created_at": "2026-12-03T19:58:24.000Z",
       "edit_history_tweet_ids": [
-        "2128555222876512660"
+        "2128579623680188707"
       ],
       "entities": {
-        "mentions": [
-          {
-            "end": 40,
-            "id": "3171712086",
-            "start": 28,
-            "username": "RahulGandhi"
-          }
-        ],
         "urls": [
           {
-            "description": "LIVE: Special Press Conference | Indira Bhawan, New Delhi",
+            "description": "Benavidez vs. Cieslak FINAL PRESS CONFERENCE LIVESTREAM",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 94,
-            "expanded_url": "https://x.com/i/broadcasts/2LPlWEeWYQOWqP",
+            "end": 79,
+            "expanded_url": "https://x.com/i/broadcasts/2vyarJKnZoQpZZ",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128460855251759104/0cXIy5E3?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128579627543035906/vLgCT_g2?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128460855251759104/0cXIy5E3?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128579627543035906/vLgCT_g2?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 71,
+            "start": 56,
             "status": 200,
-            "title": "Rahul Gandhi",
-            "unwound_url": "https://x.com/i/broadcasts/2LPlWEeWYQOWqP",
-            "url": "https://t.co/YrLs7SMJtu"
+            "title": "Premier Boxing Champions",
+            "unwound_url": "https://x.com/i/broadcasts/2vyarJKnZoQpZZ",
+            "url": "https://t.co/4eDs3bM15Y"
           }
         ]
       },
-      "id": "2128555222876512660",
+      "id": "2128579623680188707",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 8,
+        "impression_count": 1318,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "Benavidez vs. Cieslak FINAL PRESS CONFERENCE LIVESTREAM https://t.co/4eDs3bM15Y",
+      "url": "https://x.com/premierboxing/status/2128579623680188707"
+    },
+    {
+      "author_id": "38425596",
+      "created_at": "2026-12-03T20:12:19.000Z",
+      "edit_history_tweet_ids": [
+        "2128583129325539742"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 159,
+            "expanded_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 136,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
+            "url": "https://t.co/7tL04Py6K4"
+          }
+        ]
+      },
+      "id": "2128583129325539742",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Special Press Conference of @RahulGandhi \n\n📍Indira Bhawan, New Delhi \n https://t.co/YrLs7SMJtu",
-      "url": "https://x.com/prashantINCJh/status/2128555222876512660"
+      "text": "LIVE. HISTORIC WIN FOR AMERICA: President Donald J. Trump signs the Bipartisan American Affordability and Jobs Act of 2026 INTO LAW. 🇺🇸 https://t.co/7tL04Py6K4",
+      "url": "https://x.com/AsenjoX/status/2128583129325539742"
     },
     {
-      "author_id": "15782399",
-      "created_at": "2026-12-03T17:15:09.000Z",
+      "author_id": "1891158182279458816",
+      "created_at": "2026-12-03T20:33:05.000Z",
       "edit_history_tweet_ids": [
-        "2128538540560494819"
+        "2128588354782412812"
       ],
       "entities": {
         "urls": [
           {
-            "description": "Press Conference: IJ Joins New Jersey Family’s Fight to Save Their Home From Eminent Domain",
+            "description": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 115,
-            "expanded_url": "https://x.com/i/broadcasts/2LPlJBEPRPBpvq",
+            "end": 153,
+            "expanded_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128538583178809345/HpoO1hTT?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128538583178809345/HpoO1hTT?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 92,
+            "start": 130,
             "status": 200,
-            "title": "Institute for Justice",
-            "unwound_url": "https://x.com/i/broadcasts/2LPlJBEPRPBpvq",
-            "url": "https://t.co/Vcca8kALOL"
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
+            "url": "https://t.co/mvhQ5GCMYg"
           }
         ]
       },
-      "id": "2128538540560494819",
+      "id": "2128588354782412812",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 713,
-        "like_count": 18,
-        "quote_count": 1,
-        "reply_count": 2,
-        "retweet_count": 5
+        "impression_count": 8,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "Press Conference: IJ Joins New Jersey Family’s Fight to Save Their Home From Eminent Domain https://t.co/Vcca8kALOL",
-      "url": "https://x.com/IJ/status/2128538540560494819"
+      "text": "HISTORIC WIN FOR AMERICA: President Donald J. Trump signs the Bipartisan American Affordability and Jobs Act of 2026 INTO LAW. 🇺🇸 https://t.co/mvhQ5GCMYg",
+      "url": "https://x.com/EricTrump_HQ/status/2128588354782412812"
     },
     {
-      "author_id": "6742412",
-      "created_at": "2026-12-03T18:06:38.000Z",
+      "author_id": "1217198127591186437",
+      "created_at": "2026-12-03T21:00:06.000Z",
       "edit_history_tweet_ids": [
-        "2128551499118620747"
+        "2128595153300435273"
       ],
       "entities": {
         "urls": [
           {
-            "description": "Asked why Republicans never changed the filibuster, Senate Majority Leader John Thune said, \"We didn't have the votes.\" Democrats run the Senate in 31 days. 103 Trump nominees are waiting. Robert McNeily is on The Jenny Beth Show right now.",
+            "description": "Did the Senate hearing expose Jensen Huang? Debate with Batya Ungar-Sargon and Steve Yates",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 264,
-            "expanded_url": "https://x.com/i/broadcasts/2gqLPgbZMggyPp",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2AMlonKqzmQXjz",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128551541745344512/MMjdqKHa?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128595195801243648/0mrKhfgv?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128551541745344512/MMjdqKHa?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128595195801243648/0mrKhfgv?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 241,
+            "start": 91,
             "status": 200,
-            "title": "Jenny Beth Martin",
-            "unwound_url": "https://x.com/i/broadcasts/2gqLPgbZMggyPp",
-            "url": "https://t.co/vzhSkROQFS"
+            "title": "NewsNation",
+            "unwound_url": "https://x.com/i/broadcasts/2AMlonKqzmQXjz",
+            "url": "https://t.co/sCubtnJaY6"
           }
         ]
       },
-      "id": "2128551499118620747",
+      "id": "2128595153300435273",
       "public_metrics": {
-        "bookmark_count": 4,
-        "impression_count": 11942,
-        "like_count": 134,
+        "bookmark_count": 1,
+        "impression_count": 2029,
+        "like_count": 1,
         "quote_count": 0,
-        "reply_count": 9,
-        "retweet_count": 12
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "Asked why Republicans never changed the filibuster, Senate Majority Leader John Thune said, \"We didn't have the votes.\" Democrats run the Senate in 31 days. 103 Trump nominees are waiting. Robert McNeily is on The Jenny Beth Show right now. https://t.co/vzhSkROQFS",
-      "url": "https://x.com/jennybethm/status/2128551499118620747"
+      "text": "Did the Senate hearing expose Jensen Huang? Debate with Batya Ungar-Sargon and Steve Yates https://t.co/sCubtnJaY6",
+      "url": "https://x.com/NewsNation/status/2128595153300435273"
     },
     {
       "author_id": "22455409",
@@ -281,8 +364,8 @@
       "id": "2128574415638052883",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 116,
-        "like_count": 1,
+        "impression_count": 307,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
@@ -291,49 +374,148 @@
       "url": "https://x.com/bulllaw/status/2128574415638052883"
     },
     {
-      "author_id": "1476449188770729984",
-      "created_at": "2026-12-03T19:02:42.000Z",
+      "author_id": "1097708164043010053",
+      "created_at": "2026-12-03T20:11:20.000Z",
       "edit_history_tweet_ids": [
-        "2128565607415075311"
+        "2128582878678122800"
       ],
       "entities": {
         "urls": [
           {
-            "description": "Breaking News | NewsForce One",
+            "description": "515. Senate Questions NVIDIA's Accounting; Trump Says SEC Will Require SI",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 53,
-            "expanded_url": "https://x.com/i/broadcasts/2gqLAWRkkPQlay",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2VNXvdlemXqkWk",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128565649941151744/KxPM67Q8?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128582921384521728/vySmaBMI?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128565649941151744/KxPM67Q8?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128582921384521728/vySmaBMI?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 30,
+            "start": 74,
             "status": 200,
-            "title": "NewsForce",
-            "unwound_url": "https://x.com/i/broadcasts/2gqLAWRkkPQlay",
-            "url": "https://t.co/tWKEAGa2En"
+            "title": "The Accounting Podcast",
+            "unwound_url": "https://x.com/i/broadcasts/2VNXvdlemXqkWk",
+            "url": "https://t.co/kkdV9ifNwS"
           }
         ]
       },
-      "id": "2128565607415075311",
+      "id": "2128582878678122800",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 5491,
-        "like_count": 5,
-        "quote_count": 4,
+        "impression_count": 45,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "515. Senate Questions NVIDIA's Accounting; Trump Says SEC Will Require SI https://t.co/kkdV9ifNwS",
+      "url": "https://x.com/AcctPod/status/2128582878678122800"
+    },
+    {
+      "author_id": "16232940",
+      "created_at": "2026-12-03T21:07:26.000Z",
+      "edit_history_tweet_ids": [
+        "2128595936825823424",
+        "2128596998911844588"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 185,
+            "id": "821095705724866560",
+            "start": 175,
+            "username": "TheTNStar"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Live December 03",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 210,
+            "expanded_url": "https://x.com/i/broadcasts/2WXpQmbmAyQbeL",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128595979314049024/gPryyM4z?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128595979314049024/gPryyM4z?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 187,
+            "status": 200,
+            "title": "Michael Patrick Leahy",
+            "unwound_url": "https://x.com/i/broadcasts/2WXpQmbmAyQbeL",
+            "url": "https://t.co/c9FPqYptOY"
+          }
+        ]
+      },
+      "id": "2128596998911844588",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 306,
+        "like_count": 2,
+        "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "Breaking News | NewsForce One https://t.co/tWKEAGa2En",
-      "url": "https://x.com/Newsforce/status/2128565607415075311"
+      "text": "Tune in now to The Michael Patrick Leahy Show - your AMERICA FIRST news talk!\n- Watch LIVE here on X \n- Listen on Spotify \n- Listen on WENO AM760 in Nashville \n- Read more at @TheTNStar  https://t.co/c9FPqYptOY",
+      "url": "https://x.com/michaelpleahy/status/2128596998911844588"
+    },
+    {
+      "author_id": "18986695",
+      "created_at": "2026-12-03T21:15:11.000Z",
+      "edit_history_tweet_ids": [
+        "2128598950055715118"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Breaking News: Jensen Huang Testifies On Capitol Hill",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2kEKQrzBazvWnW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128594893228380160/nKDoSVPM?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128594893228380160/nKDoSVPM?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "Scott Jennings",
+            "unwound_url": "https://x.com/i/broadcasts/2kEKQrzBazvWnW",
+            "url": "https://t.co/F9lWomId07"
+          }
+        ]
+      },
+      "id": "2128598950055715118",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 12222,
+        "like_count": 37,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 3
+      },
+      "text": "Breaking News: Jensen Huang Testifies On Capitol Hill https://t.co/F9lWomId07",
+      "url": "https://x.com/ScottJenningsKY/status/2128598950055715118"
     },
     {
       "author_id": "15698349",
@@ -371,7 +553,7 @@
       "id": "2128575970428788996",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 5,
+        "impression_count": 6,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -379,141 +561,6 @@
       },
       "text": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law\n\nhttps://t.co/5L6WdKlzdh",
       "url": "https://x.com/Wandafay/status/2128575970428788996"
-    },
-    {
-      "author_id": "1585667220591345674",
-      "created_at": "2026-12-03T18:54:23.000Z",
-      "edit_history_tweet_ids": [
-        "2128563514679701617"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Badlands Coverage: President Trump Delivers Remarks from the Department of the Interior",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 111,
-            "expanded_url": "https://x.com/i/broadcasts/2aWMzOkMKPjXpE",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128563557100875776/pv1oVh8W?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128563557100875776/pv1oVh8W?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 88,
-            "status": 200,
-            "title": "Badlands Media",
-            "unwound_url": "https://x.com/i/broadcasts/2aWMzOkMKPjXpE",
-            "url": "https://t.co/YmR53h7lcZ"
-          }
-        ]
-      },
-      "id": "2128563514679701617",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 478,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Badlands Coverage: President Trump Delivers Remarks from the Department of the Interior https://t.co/YmR53h7lcZ",
-      "url": "https://x.com/BadlandsMedia_/status/2128563514679701617"
-    },
-    {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-03T19:30:45.000Z",
-      "edit_history_tweet_ids": [
-        "2128572665594015935"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Donald Trump Speaks at U.S. Department of the Interior in Washington, D.C.",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 108,
-            "expanded_url": "https://x.com/i/broadcasts/2JQaqorKMyBZqk",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2128572708052983808/XKiuGh7-?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128572708052983808/XKiuGh7-?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 85,
-            "status": 200,
-            "title": "MEAWW News",
-            "unwound_url": "https://x.com/i/broadcasts/2JQaqorKMyBZqk",
-            "url": "https://t.co/iY7c8uqxDK"
-          }
-        ]
-      },
-      "id": "2128572665594015935",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 12,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Donald Trump Speaks at U.S. Department of the Interior in Washington, D.C. https://t.co/iY7c8uqxDK",
-      "url": "https://x.com/meawwcom/status/2128572665594015935"
-    },
-    {
-      "author_id": "38425596",
-      "created_at": "2026-12-03T18:52:28.000Z",
-      "edit_history_tweet_ids": [
-        "2128563031320015151"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Delivers Remarks, Dec. 3, 2026",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 79,
-            "expanded_url": "https://x.com/i/broadcasts/2WXpQVojLpyBvp",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128562949992140800/vO1Wcb8b?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128562949992140800/vO1Wcb8b?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 56,
-            "status": 200,
-            "title": "The White House",
-            "unwound_url": "https://x.com/i/broadcasts/2WXpQVojLpyBvp",
-            "url": "https://t.co/jPzsKSVzNq"
-          }
-        ]
-      },
-      "id": "2128563031320015151",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 136,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: 🇺🇸 President Trump Delivers Remarks, Dec. 3, 2026 https://t.co/jPzsKSVzNq",
-      "url": "https://x.com/AsenjoX/status/2128563031320015151"
     },
     {
       "author_id": "2029725690371903488",
@@ -551,7 +598,7 @@
       "id": "2128566918370218081",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 63,
+        "impression_count": 67,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
@@ -559,51 +606,6 @@
       },
       "text": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law\n🇺🇲👇👀\nhttps://t.co/jFj3KBjn4I",
       "url": "https://x.com/asaonofriend/status/2128566918370218081"
-    },
-    {
-      "author_id": "1900375238548086788",
-      "created_at": "2026-12-03T18:07:07.000Z",
-      "edit_history_tweet_ids": [
-        "2128551619310576048"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "🇺🇸 President Donald Trump Signs Bill and Delivers Remarks at Interior Department [LIVE]",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 111,
-            "expanded_url": "https://x.com/i/broadcasts/2VNXobaNzzrzdz",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128551661891145728/EnYNyUex?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128551661891145728/EnYNyUex?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 88,
-            "status": 200,
-            "title": "MAGNO NEWS LIVE",
-            "unwound_url": "https://x.com/i/broadcasts/2VNXobaNzzrzdz",
-            "url": "https://t.co/G9XvxcKENc"
-          }
-        ]
-      },
-      "id": "2128551619310576048",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 667,
-        "like_count": 18,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 6
-      },
-      "text": "🇺🇸 President Donald Trump Signs Bill and Delivers Remarks at Interior Department [LIVE] https://t.co/G9XvxcKENc",
-      "url": "https://x.com/magnonewslive/status/2128551619310576048"
     },
     {
       "author_id": "61011257",
@@ -641,7 +643,7 @@
       "id": "2128569638388646365",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 29,
+        "impression_count": 33,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -651,49 +653,49 @@
       "url": "https://x.com/realjamesrossi/status/2128569638388646365"
     },
     {
-      "author_id": "42548887",
-      "created_at": "2026-12-03T19:31:13.000Z",
+      "author_id": "1053941908722991105",
+      "created_at": "2026-12-03T19:30:45.000Z",
       "edit_history_tweet_ids": [
-        "2128572785488208117"
+        "2128572665594015935"
       ],
       "entities": {
         "urls": [
           {
-            "description": "LIVE: President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
+            "description": "President Donald Trump Speaks at U.S. Department of the Interior in Washington, D.C.",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 111,
-            "expanded_url": "https://x.com/i/broadcasts/2WXpQZAJJoMVQW",
+            "end": 108,
+            "expanded_url": "https://x.com/i/broadcasts/2JQaqorKMyBZqk",
             "images": [
               {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128572828433678336/DQHKJPVm?format=jpg&name=orig",
-                "width": 1920
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128572708052983808/XKiuGh7-?format=jpg&name=orig",
+                "width": 1280
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128572828433678336/DQHKJPVm?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128572708052983808/XKiuGh7-?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 88,
+            "start": 85,
             "status": 200,
-            "title": "Diya TV",
-            "unwound_url": "https://x.com/i/broadcasts/2WXpQZAJJoMVQW",
-            "url": "https://t.co/qU1VcHkAEq"
+            "title": "MEAWW News",
+            "unwound_url": "https://x.com/i/broadcasts/2JQaqorKMyBZqk",
+            "url": "https://t.co/iY7c8uqxDK"
           }
         ]
       },
-      "id": "2128572785488208117",
+      "id": "2128572665594015935",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 35,
+        "impression_count": 15,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: President Trump Signs the Bipartisan American Affordability and Jobs Act into Law https://t.co/qU1VcHkAEq",
-      "url": "https://x.com/DiyaTV/status/2128572785488208117"
+      "text": "President Donald Trump Speaks at U.S. Department of the Interior in Washington, D.C. https://t.co/iY7c8uqxDK",
+      "url": "https://x.com/meawwcom/status/2128572665594015935"
     },
     {
       "author_id": "940430173517811714",
@@ -731,104 +733,14 @@
       "id": "2128573444245926160",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 678,
-        "like_count": 3,
+        "impression_count": 992,
+        "like_count": 13,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 1,
+        "retweet_count": 7
       },
       "text": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law https://t.co/xMtXQzRWOg",
       "url": "https://x.com/intheMatrixxx/status/2128573444245926160"
-    },
-    {
-      "author_id": "1879644163769335808",
-      "created_at": "2026-12-03T18:56:08.000Z",
-      "edit_history_tweet_ids": [
-        "2128563954527924289"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 105,
-            "expanded_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 82,
-            "status": 200,
-            "title": "The White House",
-            "unwound_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
-            "url": "https://t.co/Lbm8XFEPxP"
-          }
-        ]
-      },
-      "id": "2128563954527924289",
-      "public_metrics": {
-        "bookmark_count": 49,
-        "impression_count": 85459,
-        "like_count": 862,
-        "quote_count": 13,
-        "reply_count": 86,
-        "retweet_count": 217
-      },
-      "text": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law https://t.co/Lbm8XFEPxP",
-      "url": "https://x.com/WhiteHouse/status/2128563954527924289"
-    },
-    {
-      "author_id": "259971673",
-      "created_at": "2026-12-03T19:14:23.000Z",
-      "edit_history_tweet_ids": [
-        "2128568548830384301"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 105,
-            "expanded_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 82,
-            "status": 200,
-            "title": "The White House",
-            "unwound_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
-            "url": "https://t.co/uDI76rxgzL"
-          }
-        ]
-      },
-      "id": "2128568548830384301",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 30,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law\nhttps://t.co/uDI76rxgzL",
-      "url": "https://x.com/XFREEDOMSPEECH/status/2128568548830384301"
     },
     {
       "author_id": "951102264",
@@ -866,7 +778,7 @@
       "id": "2128572664755233125",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 37,
+        "impression_count": 57,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -876,17 +788,62 @@
       "url": "https://x.com/GoMcGillMedia/status/2128572664755233125"
     },
     {
-      "author_id": "1445790373381480455",
-      "created_at": "2026-12-03T19:39:10.000Z",
+      "author_id": "42548887",
+      "created_at": "2026-12-03T19:31:13.000Z",
       "edit_history_tweet_ids": [
-        "2128574783805915280"
+        "2128572785488208117"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2WXpQZAJJoMVQW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128572828433678336/DQHKJPVm?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128572828433678336/DQHKJPVm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 88,
+            "status": 200,
+            "title": "Diya TV",
+            "unwound_url": "https://x.com/i/broadcasts/2WXpQZAJJoMVQW",
+            "url": "https://t.co/qU1VcHkAEq"
+          }
+        ]
+      },
+      "id": "2128572785488208117",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 40,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: President Trump Signs the Bipartisan American Affordability and Jobs Act into Law https://t.co/qU1VcHkAEq",
+      "url": "https://x.com/DiyaTV/status/2128572785488208117"
+    },
+    {
+      "author_id": "259971673",
+      "created_at": "2026-12-03T19:14:23.000Z",
+      "edit_history_tweet_ids": [
+        "2128568548830384301"
       ],
       "entities": {
         "urls": [
           {
             "description": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 113,
+            "end": 105,
             "expanded_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
             "images": [
               {
@@ -900,70 +857,25 @@
                 "width": 150
               }
             ],
-            "start": 90,
+            "start": 82,
             "status": 200,
             "title": "The White House",
             "unwound_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
-            "url": "https://t.co/O24YMN7cww"
+            "url": "https://t.co/uDI76rxgzL"
           }
         ]
       },
-      "id": "2128574783805915280",
+      "id": "2128568548830384301",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 120,
+        "impression_count": 125,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
-      "text": "WATCH: President Trump signs the bipartisan American Affordability and Jobs Act into law. https://t.co/O24YMN7cww",
-      "url": "https://x.com/WatchSalemNews/status/2128574783805915280"
-    },
-    {
-      "author_id": "4041824789",
-      "created_at": "2026-12-03T18:01:13.000Z",
-      "edit_history_tweet_ids": [
-        "2128550137265836429"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "LIVE: President Trump Participates in Bill Signing at Department of the Interior - 12/03/26",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 115,
-            "expanded_url": "https://x.com/i/broadcasts/2gqLPqgeNYWqbQ",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128550220887695360/QQ0EbqKX?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128550220887695360/QQ0EbqKX?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 92,
-            "status": 200,
-            "title": "RSBN 🇺🇸",
-            "unwound_url": "https://x.com/i/broadcasts/2gqLPqgeNYWqbQ",
-            "url": "https://t.co/2nzEGnMY4a"
-          }
-        ]
-      },
-      "id": "2128550137265836429",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 5390,
-        "like_count": 40,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 15
-      },
-      "text": "LIVE: President Trump Participates in Bill Signing at Department of the Interior - 12/03/26 https://t.co/2nzEGnMY4a",
-      "url": "https://x.com/RSBNetwork/status/2128550137265836429"
+      "text": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law\nhttps://t.co/uDI76rxgzL",
+      "url": "https://x.com/XFREEDOMSPEECH/status/2128568548830384301"
     },
     {
       "author_id": "1398376668192985091",
@@ -1001,14 +913,59 @@
       "id": "2128580114128777465",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1145,
-        "like_count": 8,
+        "impression_count": 5083,
+        "like_count": 41,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 5
+        "reply_count": 1,
+        "retweet_count": 11
       },
       "text": "Trump backs Hegseth, tells FAKE NEWS he is “VERY HAPPY” with the War Secretary | FLV Radio https://t.co/MHQ0Eefdnk",
       "url": "https://x.com/FLVoiceNews/status/2128580114128777465"
+    },
+    {
+      "author_id": "1445790373381480455",
+      "created_at": "2026-12-03T19:39:10.000Z",
+      "edit_history_tweet_ids": [
+        "2128574783805915280"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Signs the Bipartisan American Affordability and Jobs Act into Law",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 113,
+            "expanded_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128563956428005377/_8gOwuwh?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 90,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2ybWvrRzoEVXop",
+            "url": "https://t.co/O24YMN7cww"
+          }
+        ]
+      },
+      "id": "2128574783805915280",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 206,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "WATCH: President Trump signs the bipartisan American Affordability and Jobs Act into law. https://t.co/O24YMN7cww",
+      "url": "https://x.com/WatchSalemNews/status/2128574783805915280"
     },
     {
       "author_id": "1947248894674644992",
@@ -1054,7 +1011,7 @@
       "id": "2128575351898931249",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 6,
+        "impression_count": 11,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -1153,7 +1110,7 @@
       "id": "2128568179211354302",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1,
+        "impression_count": 3,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -1198,164 +1155,161 @@
       "id": "2128569799298961607",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 223,
+        "impression_count": 287,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "President Donald Trump participates in a bill signing ceremony at the U.S. Department of the Interior at 2:15 p.m. ET on Dec. 3. https://t.co/Sn7n9zje2V",
+      "url": "https://x.com/NTDNews/status/2128569799298961607"
+    },
+    {
+      "author_id": "1731447196455989248",
+      "created_at": "2026-12-03T21:58:49.000Z",
+      "edit_history_tweet_ids": [
+        "2128609927472005522"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 136,
+            "start": 131,
+            "tag": "2Way"
+          },
+          {
+            "end": 143,
+            "start": 137,
+            "tag": "Trump"
+          },
+          {
+            "end": 154,
+            "start": 144,
+            "tag": "Democrats"
+          },
+          {
+            "end": 161,
+            "start": 155,
+            "tag": "Huang"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 13,
+            "id": "184136149",
+            "start": 0,
+            "username": "MarkHalperin"
+          },
+          {
+            "end": 42,
+            "id": "248469208",
+            "start": 27,
+            "username": "ambermarieduke"
+          },
+          {
+            "end": 54,
+            "id": "1000918870096572417",
+            "start": 47,
+            "username": "MSIV12"
+          }
+        ],
+        "urls": [
+          {
+            "description": "2WAY TONIGHT | Mark Halperin on Trump’s Second Term, the Democrats and the Latest Political News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 185,
+            "expanded_url": "https://x.com/i/broadcasts/2lgKvMqylWARLy",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128609970161647616/60OzJ95C?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128609970161647616/60OzJ95C?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 162,
+            "status": 200,
+            "title": "2WAY",
+            "unwound_url": "https://x.com/i/broadcasts/2lgKvMqylWARLy",
+            "url": "https://t.co/CajVsyoZFL"
+          }
+        ]
+      },
+      "id": "2128609927472005522",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 356,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "President Donald Trump participates in a bill signing ceremony at the U.S. Department of the Interior at 2:15 p.m. ET on Dec. 3. https://t.co/Sn7n9zje2V",
-      "url": "https://x.com/NTDNews/status/2128569799298961607"
+      "text": "@MarkHalperin is joined by @ambermarieduke and @MSIV12 to talk the latest political news &amp; today’s hearing with Jensen Huang.  #2Way #Trump #Democrats #Huang https://t.co/CajVsyoZFL",
+      "url": "https://x.com/2waytvapp/status/2128609927472005522"
     }
   ],
   "users": [
     {
-      "id": "2959662729",
-      "name": "Premier Boxing Champions",
+      "id": "24179879",
+      "name": "Cincinnati Bengals",
       "public_metrics": {
-        "followers_count": 267678,
-        "following_count": 1160,
-        "like_count": 13655,
-        "listed_count": 1100,
-        "media_count": 19754,
-        "tweet_count": 31429
+        "followers_count": 1645774,
+        "following_count": 188,
+        "like_count": 3265,
+        "listed_count": 7289,
+        "media_count": 22881,
+        "tweet_count": 43645
       },
-      "username": "premierboxing",
+      "username": "Bengals",
       "verified": true,
-      "verified_type": "blue"
+      "verified_type": "business"
+    },
+    {
+      "id": "23642374",
+      "name": "Seattle Seahawks",
+      "public_metrics": {
+        "followers_count": 2421975,
+        "following_count": 1021,
+        "like_count": 25241,
+        "listed_count": 10026,
+        "media_count": 36173,
+        "tweet_count": 104644
+      },
+      "username": "Seahawks",
+      "verified": true,
+      "verified_type": "business"
     },
     {
       "id": "737964408354287616",
       "name": "DAZN Boxing",
       "public_metrics": {
-        "followers_count": 875992,
+        "followers_count": 875998,
         "following_count": 1080,
         "like_count": 19509,
         "listed_count": 1852,
-        "media_count": 57167,
-        "tweet_count": 76225
+        "media_count": 57177,
+        "tweet_count": 76235
       },
       "username": "DAZNBoxing",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "174669685",
-      "name": "Prashant Kumar",
+      "id": "2959662729",
+      "name": "Premier Boxing Champions",
       "public_metrics": {
-        "followers_count": 711,
-        "following_count": 669,
-        "like_count": 15485,
-        "listed_count": 1,
-        "media_count": 742,
-        "tweet_count": 5080
+        "followers_count": 267680,
+        "following_count": 1160,
+        "like_count": 13655,
+        "listed_count": 1100,
+        "media_count": 19775,
+        "tweet_count": 31451
       },
-      "username": "prashantINCJh",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "15782399",
-      "name": "Institute for Justice",
-      "public_metrics": {
-        "followers_count": 58197,
-        "following_count": 9415,
-        "like_count": 5498,
-        "listed_count": 1352,
-        "media_count": 1828,
-        "tweet_count": 13406
-      },
-      "username": "IJ",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "6742412",
-      "name": "Jenny Beth Martin",
-      "public_metrics": {
-        "followers_count": 110282,
-        "following_count": 12085,
-        "like_count": 18495,
-        "listed_count": 971,
-        "media_count": 2539,
-        "tweet_count": 31601
-      },
-      "username": "jennybethm",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "22455409",
-      "name": "Eric Deters",
-      "public_metrics": {
-        "followers_count": 27816,
-        "following_count": 3791,
-        "like_count": 7432,
-        "listed_count": 58,
-        "media_count": 23746,
-        "tweet_count": 71062
-      },
-      "username": "bulllaw",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1476449188770729984",
-      "name": "NewsForce",
-      "public_metrics": {
-        "followers_count": 665536,
-        "following_count": 1937,
-        "like_count": 10338,
-        "listed_count": 1073,
-        "media_count": 107494,
-        "tweet_count": 136502
-      },
-      "username": "Newsforce",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "15698349",
-      "name": "Wandafay",
-      "public_metrics": {
-        "followers_count": 9296,
-        "following_count": 10440,
-        "like_count": 4263,
-        "listed_count": 194,
-        "media_count": 13113,
-        "tweet_count": 435868
-      },
-      "username": "Wandafay",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1585667220591345674",
-      "name": "Badlands Media",
-      "public_metrics": {
-        "followers_count": 47489,
-        "following_count": 49,
-        "like_count": 3309,
-        "listed_count": 136,
-        "media_count": 3622,
-        "tweet_count": 31004
-      },
-      "username": "BadlandsMedia_",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1053941908722991105",
-      "name": "MEAWW News",
-      "public_metrics": {
-        "followers_count": 261,
-        "following_count": 38,
-        "like_count": 13,
-        "listed_count": 1,
-        "media_count": 5947,
-        "tweet_count": 6545
-      },
-      "username": "meawwcom",
+      "username": "premierboxing",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1365,12 +1319,117 @@
       "public_metrics": {
         "followers_count": 1214,
         "following_count": 892,
-        "like_count": 135722,
+        "like_count": 135736,
         "listed_count": 6,
         "media_count": 4384,
-        "tweet_count": 38445
+        "tweet_count": 38455
       },
       "username": "AsenjoX",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1891158182279458816",
+      "name": "TheEricTrumpUSA.",
+      "public_metrics": {
+        "followers_count": 6,
+        "following_count": 82,
+        "like_count": 90,
+        "listed_count": 0,
+        "media_count": 23,
+        "tweet_count": 97
+      },
+      "username": "EricTrump_HQ",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1217198127591186437",
+      "name": "NewsNation",
+      "public_metrics": {
+        "followers_count": 319463,
+        "following_count": 247,
+        "like_count": 628,
+        "listed_count": 1473,
+        "media_count": 42064,
+        "tweet_count": 125816
+      },
+      "username": "NewsNation",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "22455409",
+      "name": "Eric Deters",
+      "public_metrics": {
+        "followers_count": 27818,
+        "following_count": 3791,
+        "like_count": 7432,
+        "listed_count": 58,
+        "media_count": 23747,
+        "tweet_count": 71063
+      },
+      "username": "bulllaw",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1097708164043010053",
+      "name": "The Accounting Podcast",
+      "public_metrics": {
+        "followers_count": 4461,
+        "following_count": 5,
+        "like_count": 1118,
+        "listed_count": 55,
+        "media_count": 1426,
+        "tweet_count": 3055
+      },
+      "username": "AcctPod",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "16232940",
+      "name": "Michael Patrick Leahy",
+      "public_metrics": {
+        "followers_count": 36548,
+        "following_count": 13732,
+        "like_count": 53,
+        "listed_count": 463,
+        "media_count": 206,
+        "tweet_count": 14454
+      },
+      "username": "michaelpleahy",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "18986695",
+      "name": "Scott Jennings",
+      "public_metrics": {
+        "followers_count": 969280,
+        "following_count": 7409,
+        "like_count": 9689,
+        "listed_count": 3294,
+        "media_count": 2897,
+        "tweet_count": 9244
+      },
+      "username": "ScottJenningsKY",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "15698349",
+      "name": "Wandafay",
+      "public_metrics": {
+        "followers_count": 9297,
+        "following_count": 10440,
+        "like_count": 4263,
+        "listed_count": 194,
+        "media_count": 13114,
+        "tweet_count": 435877
+      },
+      "username": "Wandafay",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1390,32 +1449,62 @@
       "verified_type": "blue"
     },
     {
-      "id": "1900375238548086788",
-      "name": "MAGNO NEWS LIVE",
+      "id": "61011257",
+      "name": "James Rossi 🇺🇸",
       "public_metrics": {
-        "followers_count": 2699,
-        "following_count": 278,
-        "like_count": 29,
-        "listed_count": 16,
-        "media_count": 47,
-        "tweet_count": 2311
+        "followers_count": 5610,
+        "following_count": 7336,
+        "like_count": 226643,
+        "listed_count": 11,
+        "media_count": 9260,
+        "tweet_count": 298446
       },
-      "username": "magnonewslive",
+      "username": "realjamesrossi",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "61011257",
-      "name": "James Rossi 🇺🇸",
+      "id": "1053941908722991105",
+      "name": "MEAWW News",
       "public_metrics": {
-        "followers_count": 5611,
-        "following_count": 7336,
-        "like_count": 226608,
-        "listed_count": 11,
-        "media_count": 9260,
-        "tweet_count": 298409
+        "followers_count": 261,
+        "following_count": 38,
+        "like_count": 13,
+        "listed_count": 1,
+        "media_count": 5956,
+        "tweet_count": 6554
       },
-      "username": "realjamesrossi",
+      "username": "meawwcom",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "940430173517811714",
+      "name": "Jeffrey Pedersen",
+      "public_metrics": {
+        "followers_count": 182221,
+        "following_count": 42547,
+        "like_count": 343735,
+        "listed_count": 696,
+        "media_count": 52708,
+        "tweet_count": 148392
+      },
+      "username": "intheMatrixxx",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "951102264",
+      "name": "McGill Media",
+      "public_metrics": {
+        "followers_count": 19928,
+        "following_count": 556,
+        "like_count": 20567,
+        "listed_count": 324,
+        "media_count": 28418,
+        "tweet_count": 77458
+      },
+      "username": "GoMcGillMedia",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1435,36 +1524,6 @@
       "verified_type": "blue"
     },
     {
-      "id": "940430173517811714",
-      "name": "Jeffrey Pedersen",
-      "public_metrics": {
-        "followers_count": 182219,
-        "following_count": 42547,
-        "like_count": 343727,
-        "listed_count": 696,
-        "media_count": 52708,
-        "tweet_count": 148389
-      },
-      "username": "intheMatrixxx",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1879644163769335808",
-      "name": "The White House",
-      "public_metrics": {
-        "followers_count": 5360850,
-        "following_count": 5,
-        "like_count": 273,
-        "listed_count": 9574,
-        "media_count": 7592,
-        "tweet_count": 21101
-      },
-      "username": "WhiteHouse",
-      "verified": true,
-      "verified_type": "government"
-    },
-    {
       "id": "259971673",
       "name": "🫡🇺🇸🇦🇷🇸🇻🌎🇧🇷🇺🇸🇮🇱🫡🇺🇸MAGATOMAHA🇮🇱🫡",
       "public_metrics": {
@@ -1480,17 +1539,17 @@
       "verified_type": "none"
     },
     {
-      "id": "951102264",
-      "name": "McGill Media",
+      "id": "1398376668192985091",
+      "name": "Florida’s Voice",
       "public_metrics": {
-        "followers_count": 19927,
-        "following_count": 556,
-        "like_count": 20567,
-        "listed_count": 324,
-        "media_count": 28410,
-        "tweet_count": 77447
+        "followers_count": 145202,
+        "following_count": 144,
+        "like_count": 2097,
+        "listed_count": 478,
+        "media_count": 13834,
+        "tweet_count": 54660
       },
-      "username": "GoMcGillMedia",
+      "username": "FLVoiceNews",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1502,40 +1561,10 @@
         "following_count": 396,
         "like_count": 673,
         "listed_count": 89,
-        "media_count": 15788,
-        "tweet_count": 24179
+        "media_count": 15792,
+        "tweet_count": 24187
       },
       "username": "WatchSalemNews",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "4041824789",
-      "name": "RSBN 🇺🇸",
-      "public_metrics": {
-        "followers_count": 1160411,
-        "following_count": 976,
-        "like_count": 12409,
-        "listed_count": 2967,
-        "media_count": 17460,
-        "tweet_count": 50654
-      },
-      "username": "RSBNetwork",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1398376668192985091",
-      "name": "Florida’s Voice",
-      "public_metrics": {
-        "followers_count": 145203,
-        "following_count": 144,
-        "like_count": 2097,
-        "listed_count": 478,
-        "media_count": 13828,
-        "tweet_count": 54651
-      },
-      "username": "FLVoiceNews",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1573,7 +1602,7 @@
       "id": "1060573081935249409",
       "name": "NTD News",
       "public_metrics": {
-        "followers_count": 89154,
+        "followers_count": 89153,
         "following_count": 33,
         "like_count": 31583,
         "listed_count": 717,
@@ -1583,6 +1612,21 @@
       "username": "NTDNews",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "1731447196455989248",
+      "name": "2WAY",
+      "public_metrics": {
+        "followers_count": 60531,
+        "following_count": 821,
+        "like_count": 1623,
+        "listed_count": 307,
+        "media_count": 2531,
+        "tweet_count": 5276
+      },
+      "username": "2waytvapp",
+      "verified": true,
+      "verified_type": "blue"
     }
   ]
 }
