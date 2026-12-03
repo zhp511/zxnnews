@@ -1,32 +1,31 @@
 {
- "x_failures": 1,
+ "x_failures": 2,
  "push_failures": 0,
- "last_error": null,
- "updated_at": "2026-12-03T12:08:36Z",
+ "last_error": "trending: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-03T14:10:35.781Z. Tell the user X reads resume at 2026-12-03T14:10:35.781Z.",
+ "updated_at": "2026-12-03T14:04:32Z",
  "last_x_check": {
-  "at": "2026-12-03T12:08:36Z",
+  "at": "2026-12-03T14:04:32Z",
   "new_posts": 0,
   "new_post_ids": [],
   "newest_id": "2128425917710053476",
-  "published": true,
+  "published": false,
   "refreshed": [
-   "xlive",
-   "tv"
+   "xlive"
   ],
   "skipped": {
-   "following": "featured_accounts empty"
+   "following": "featured_accounts empty",
+   "tv": "less than 3 hours old"
   },
   "notes": {
    "posts": "no new posts",
-   "trending": "kept existing; X error: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-03T12:09:46.794Z. Tell the user X reads resume at 2026-12-03T12:09:46.794Z.",
+   "trending": "kept existing; X error: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-03T14:10:35.781Z. Tell the user X reads resume at 2026-12-03T14:10:35.781Z.",
    "following": "skipped, featured_accounts empty",
-   "tv": "refreshed",
-   "xlive": "refreshed search fetched_at 2026-12-03T12:08:36Z",
-   "update": "update.py ok",
-   "publish": "pushed d8e6432; pages=built http=200"
+   "tv": "skipped, less than 3 hours old",
+   "xlive": "refreshed search fetched_at 2026-12-03T14:04:32Z",
+   "update": "update.py ok"
   }
  },
- "last_publish": "2026-12-03T12:08:36Z",
- "note": "pushed d8e6432; pages=built http=200",
+ "last_publish": null,
+ "note": "commit pending",
  "failure_streak": 0
 }
