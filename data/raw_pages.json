@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T16:06:33Z",
+ "fetched_at": "2026-12-03T17:29:15Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,97 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3567,
+   "followers_count": 3569,
    "following_count": 4329,
    "like_count": 3229,
    "listed_count": 2,
    "media_count": 897,
-   "tweet_count": 6429
+   "tweet_count": 6431
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2128530793085677679",
+     "created_at": "2026-12-03T16:44:21.000Z",
+     "display_text_range": [
+      0,
+      23
+     ],
+     "edit_history_tweet_ids": [
+      "2128530793085677679"
+     ],
+     "entities": {
+      "urls": [
+       {
+        "description": "Harvey Levin is publicly challenging the sender of a new purported Nancy Guthrie note, offering to forward real evidence to the FBI for the reward.",
+        "display_url": "foxnews.com/us/michael-rui…",
+        "end": 23,
+        "expanded_url": "https://www.foxnews.com/us/michael-ruiz-tmz-calls-out-nancy-guthrie-note-sender-new-claim-significant-information-abduction",
+        "images": [
+         {
+          "height": 512,
+          "url": "https://pbs.twimg.com/news_img/2128529881311121408/46ZA7vgR?format=jpg&name=orig",
+          "width": 1024
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2128529881311121408/46ZA7vgR?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 0,
+        "status": 200,
+        "title": "MICHAEL RUIZ: TMZ calls out Nancy Guthrie note sender's new claim of 'significant information' on abduction",
+        "unwound_url": "https://www.foxnews.com/us/michael-ruiz-tmz-calls-out-nancy-guthrie-note-sender-new-claim-significant-information-abduction",
+        "url": "https://t.co/mRPDuMyveJ"
+       }
+      ]
+     },
+     "id": "2128530793085677679",
+     "lang": "zxx",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 31,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "https://t.co/mRPDuMyveJ",
+     "url": "https://x.com/zxnbluehandus/status/2128530793085677679"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3569,
+       "following_count": 4329,
+       "like_count": 3229,
+       "listed_count": 2,
+       "media_count": 897,
+       "tweet_count": 6431
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2128530793085677679",
+    "oldest_id": "2128530793085677679",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {

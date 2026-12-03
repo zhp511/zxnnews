@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-03T16:06:33Z",
+  "fetched_at": "2026-12-03T17:29:15Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-03T13:06:33Z",
+    "start_time": "2026-12-03T14:28:37Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,58 +25,184 @@
   },
   "data": [
     {
-      "author_id": "376118814",
-      "created_at": "2026-12-03T13:29:56.000Z",
-      "edit_history_tweet_ids": [
-        "2128481864088535163"
-      ],
-      "id": "2128481864088535163",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1461,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "DUBOIS VS PARKER | PRESS CONFERENCE LIVE https://t.co/3AKKVugg6A",
-      "url": "https://x.com/Queensberry/status/2128481864088535163"
-    },
-    {
-      "author_id": "93950784",
-      "created_at": "2026-12-03T14:12:44.000Z",
-      "edit_history_tweet_ids": [
-        "2128492634532417853"
-      ],
-      "id": "2128492634532417853",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 709,
-        "like_count": 0,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "Airlines, Air Traffic Controllers &amp; Airports Hold Press Conference https://t.co/Q9UhO2Nsrz",
-      "url": "https://x.com/AirlinesDotOrg/status/2128492634532417853"
-    },
-    {
       "author_id": "1900375238548086788",
       "created_at": "2026-12-03T16:02:17.000Z",
       "edit_history_tweet_ids": [
         "2128520203088601134"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🚨 Department of Justice Holds Press Conference in Indianapolis, Indiana [LIVE]",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 102,
+            "expanded_url": "https://x.com/i/broadcasts/2EmRZeWAlZMQjX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128520245618880512/ThHiyBw-?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128520245618880512/ThHiyBw-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 79,
+            "status": 200,
+            "title": "MAGNO NEWS LIVE",
+            "unwound_url": "https://x.com/i/broadcasts/2EmRZeWAlZMQjX",
+            "url": "https://t.co/X34snzXw86"
+          }
+        ]
+      },
       "id": "2128520203088601134",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 18,
-        "like_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 296,
+        "like_count": 6,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 3
       },
       "text": "🚨 Department of Justice Holds Press Conference in Indianapolis, Indiana [LIVE] https://t.co/X34snzXw86",
       "url": "https://x.com/magnonewslive/status/2128520203088601134"
+    },
+    {
+      "author_id": "15782399",
+      "created_at": "2026-12-03T17:15:09.000Z",
+      "edit_history_tweet_ids": [
+        "2128538540560494819"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Press Conference: IJ Joins New Jersey Family’s Fight to Save Their Home From Eminent Domain",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 115,
+            "expanded_url": "https://x.com/i/broadcasts/2LPlJBEPRPBpvq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128538583178809345/HpoO1hTT?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128538583178809345/HpoO1hTT?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 92,
+            "status": 200,
+            "title": "Institute for Justice",
+            "unwound_url": "https://x.com/i/broadcasts/2LPlJBEPRPBpvq",
+            "url": "https://t.co/Vcca8kALOL"
+          }
+        ]
+      },
+      "id": "2128538540560494819",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 252,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "Press Conference: IJ Joins New Jersey Family’s Fight to Save Their Home From Eminent Domain https://t.co/Vcca8kALOL",
+      "url": "https://x.com/IJ/status/2128538540560494819"
+    },
+    {
+      "author_id": "19834403",
+      "created_at": "2026-12-03T16:41:52.000Z",
+      "edit_history_tweet_ids": [
+        "2128530168423563327"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Mayor Mamdani Holds Press Conference to Make a Film and Television Announcement",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 103,
+            "expanded_url": "https://x.com/i/broadcasts/2POpAqyZLopEJj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128530211104759809/lx_bLtmG?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128530211104759809/lx_bLtmG?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 80,
+            "status": 200,
+            "title": "Mayor Zohran Kwame Mamdani",
+            "unwound_url": "https://x.com/i/broadcasts/2POpAqyZLopEJj",
+            "url": "https://t.co/orD2BUMxgY"
+          }
+        ]
+      },
+      "id": "2128530168423563327",
+      "public_metrics": {
+        "bookmark_count": 25,
+        "impression_count": 22817,
+        "like_count": 611,
+        "quote_count": 12,
+        "reply_count": 43,
+        "retweet_count": 79
+      },
+      "text": "Mayor Mamdani Holds Press Conference to Make a Film and Television Announcement https://t.co/orD2BUMxgY",
+      "url": "https://x.com/NYCMayor/status/2128530168423563327"
+    },
+    {
+      "author_id": "19383279",
+      "created_at": "2026-12-03T17:05:24.000Z",
+      "edit_history_tweet_ids": [
+        "2128536086930469366"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Live Press Conference: 11:10 AM CT: Titans OC Brian Daboll, DC Gus Bradley, Assistant HC/STC John Fassel",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 128,
+            "expanded_url": "https://x.com/i/broadcasts/2aWMKgKbPKKpAP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128536088671129600/cAuFVijN?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128536088671129600/cAuFVijN?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 105,
+            "status": 200,
+            "title": "Tennessee Titans",
+            "unwound_url": "https://x.com/i/broadcasts/2aWMKgKbPKKpAP",
+            "url": "https://t.co/MHbse2H1W6"
+          }
+        ]
+      },
+      "id": "2128536086930469366",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2740,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 4
+      },
+      "text": "Live Press Conference: 11:10 AM CT: Titans OC Brian Daboll, DC Gus Bradley, Assistant HC/STC John Fassel https://t.co/MHbse2H1W6",
+      "url": "https://x.com/Titans/status/2128536086930469366"
     },
     {
       "author_id": "15647676",
@@ -84,35 +210,44 @@
       "edit_history_tweet_ids": [
         "2128502392039567438"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH: Sec. Mullin Holds Press Conference to Highlight Major CDL Arrest Milestone and Harms of Illegal Aliens on American Roadways",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 154,
+            "expanded_url": "https://x.com/i/broadcasts/2KoMjBXYljVQlZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128502434829946880/WLWXP_1C?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128502434829946880/WLWXP_1C?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 131,
+            "status": 200,
+            "title": "Homeland Security",
+            "unwound_url": "https://x.com/i/broadcasts/2KoMjBXYljVQlZ",
+            "url": "https://t.co/a7GnJGIsNk"
+          }
+        ]
+      },
       "id": "2128502392039567438",
       "public_metrics": {
-        "bookmark_count": 10,
-        "impression_count": 12625,
-        "like_count": 225,
-        "quote_count": 4,
-        "reply_count": 22,
-        "retweet_count": 69
+        "bookmark_count": 11,
+        "impression_count": 15292,
+        "like_count": 280,
+        "quote_count": 5,
+        "reply_count": 25,
+        "retweet_count": 82
       },
       "text": "WATCH: Sec. Mullin Holds Press Conference to Highlight Major CDL Arrest Milestone and Harms of Illegal Aliens on American Roadways https://t.co/a7GnJGIsNk",
       "url": "https://x.com/DHSgov/status/2128502392039567438"
-    },
-    {
-      "author_id": "300095885",
-      "created_at": "2026-12-03T14:20:28.000Z",
-      "edit_history_tweet_ids": [
-        "2128494581545042222"
-      ],
-      "id": "2128494581545042222",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 104,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Secret Services Expands White House Fencing https://t.co/ehp57PINiP",
-      "url": "https://x.com/Prepperradio/status/2128494581545042222"
     },
     {
       "author_id": "236487888",
@@ -120,53 +255,44 @@
       "edit_history_tweet_ids": [
         "2128519416165859802"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Another Crisis, And Again, The Worst Possible Person Is In The White House",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 98,
+            "expanded_url": "https://x.com/i/broadcasts/2QnpVqMPpnWNqA",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128519458725441536/ScoOANmT?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128519458725441536/ScoOANmT?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "Joe Walsh",
+            "unwound_url": "https://x.com/i/broadcasts/2QnpVqMPpnWNqA",
+            "url": "https://t.co/F8CLxdIUDQ"
+          }
+        ]
+      },
       "id": "2128519416165859802",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 626,
-        "like_count": 5,
+        "impression_count": 1671,
+        "like_count": 13,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 5,
+        "retweet_count": 4
       },
       "text": "Another Crisis, And Again, The Worst Possible Person Is In The White House https://t.co/F8CLxdIUDQ",
       "url": "https://x.com/WalshFreedom/status/2128519416165859802"
-    },
-    {
-      "author_id": "1731447196455989248",
-      "created_at": "2026-12-03T13:57:34.000Z",
-      "edit_history_tweet_ids": [
-        "2128488820769243229"
-      ],
-      "id": "2128488820769243229",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 3265,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E149 https://t.co/MyMk19mmxg",
-      "url": "https://x.com/2waytvapp/status/2128488820769243229"
-    },
-    {
-      "author_id": "1215781540073918465",
-      "created_at": "2026-12-03T13:57:34.000Z",
-      "edit_history_tweet_ids": [
-        "2128488820072980649"
-      ],
-      "id": "2128488820072980649",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 14,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E149 https://t.co/iWmgmA8psB",
-      "url": "https://x.com/Walkingduckprod/status/2128488820072980649"
     },
     {
       "author_id": "355989081",
@@ -174,35 +300,86 @@
       "edit_history_tweet_ids": [
         "2128507359152804035"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 107,
+            "start": 100,
+            "tag": "nvidia"
+          },
+          {
+            "end": 112,
+            "start": 108,
+            "tag": "usa"
+          },
+          {
+            "end": 119,
+            "start": 113,
+            "tag": "china"
+          },
+          {
+            "end": 132,
+            "start": 120,
+            "tag": "jensenhuang"
+          },
+          {
+            "end": 138,
+            "start": 133,
+            "tag": "news"
+          },
+          {
+            "end": 144,
+            "start": 139,
+            "tag": "live"
+          },
+          {
+            "end": 148,
+            "start": 145,
+            "tag": "us"
+          },
+          {
+            "end": 157,
+            "start": 149,
+            "tag": "america"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE HEARING: NVIDIA CEO Jensen Huang Faces Senate Grilling Over Alleged Spy Scandal I USA I China",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 181,
+            "expanded_url": "https://x.com/i/broadcasts/2WXpoEWPVqWKZp",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128507401850818560/wQifzF4Q?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128507401850818560/wQifzF4Q?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 158,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2WXpoEWPVqWKZp",
+            "url": "https://t.co/VVYVOPKjp4"
+          }
+        ]
+      },
       "id": "2128507359152804035",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 14055,
-        "like_count": 9,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+        "bookmark_count": 8,
+        "impression_count": 21127,
+        "like_count": 31,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 2
       },
       "text": "LIVE HEARING: NVIDIA CEO Jensen Huang Faces Senate Grilling Over Alleged Spy Scandal I USA I China\n\n#nvidia #usa #china #jensenhuang #news #live #us #america https://t.co/VVYVOPKjp4",
       "url": "https://x.com/ANI/status/2128507359152804035"
-    },
-    {
-      "author_id": "1572199491503022080",
-      "created_at": "2026-12-03T14:09:52.000Z",
-      "edit_history_tweet_ids": [
-        "2128491915070894142"
-      ],
-      "id": "2128491915070894142",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 10,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Breaking News🚨, Politics🙄, Internet Drama😡, &amp; Trending Clips😂 - Live🔴 https://t.co/yz6rMF07Pc",
-      "url": "https://x.com/colludiumwolf/status/2128491915070894142"
     },
     {
       "author_id": "17963831",
@@ -210,11 +387,38 @@
       "edit_history_tweet_ids": [
         "2128504684348379405"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Dave Anderson Morning News (D.A.M.N) 12.03.2026 | News • Culture • Politics • Roast • No B.S",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2LPlJLZYyRnNea",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128504726803091456/rHf7Y4m8?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128504726803091456/rHf7Y4m8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 93,
+            "status": 200,
+            "title": "Dave Anderson",
+            "unwound_url": "https://x.com/i/broadcasts/2LPlJLZYyRnNea",
+            "url": "https://t.co/58GhthT9UE"
+          }
+        ]
+      },
       "id": "2128504684348379405",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 54,
-        "like_count": 1,
+        "impression_count": 81,
+        "like_count": 3,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
@@ -228,10 +432,37 @@
       "edit_history_tweet_ids": [
         "2128515858104541391"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Live Now: NVIDIA CEO Jensen Huang To Testify In US Senate | Asia One News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2BlWvWZrbkJQQl",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128515900748042240/Lp97ub6K?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128515900748042240/Lp97ub6K?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 74,
+            "status": 200,
+            "title": "ASIA ONE NEWS",
+            "unwound_url": "https://x.com/i/broadcasts/2BlWvWZrbkJQQl",
+            "url": "https://t.co/PZeQrWZEgO"
+          }
+        ]
+      },
       "id": "2128515858104541391",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 57,
+        "impression_count": 100,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -241,33 +472,49 @@
       "url": "https://x.com/AsiaOne_News/status/2128515858104541391"
     },
     {
-      "author_id": "1520347034854825985",
-      "created_at": "2026-12-03T15:47:40.000Z",
-      "edit_history_tweet_ids": [
-        "2128516526604997008"
-      ],
-      "id": "2128516526604997008",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 71,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BREAKING:\nAs many countries are watching —Nvidia CEO Jensen Huang publicly testifies before Senate committee\n\nhttps://t.co/GpJLQls8q2",
-      "url": "https://x.com/x60mtalk/status/2128516526604997008"
-    },
-    {
       "author_id": "1497475160881786881",
       "created_at": "2026-12-03T15:33:23.000Z",
       "edit_history_tweet_ids": [
         "2128512932795572301"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 9,
+            "start": 0,
+            "tag": "BREAKING"
+          }
+        ],
+        "urls": [
+          {
+            "description": "WATCH LIVE: Nvidia CEO Jensen Huang publicly testifies before Senate committee",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 100,
+            "expanded_url": "https://x.com/i/broadcasts/2JQaYlWXgMkJLe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128504879350001664/JQZ7m6VE?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128504879350001664/JQZ7m6VE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 77,
+            "status": 200,
+            "title": "Fox News",
+            "unwound_url": "https://x.com/i/broadcasts/2JQaYlWXgMkJLe",
+            "url": "https://t.co/ZpSVlpdFUt"
+          }
+        ]
+      },
       "id": "2128512932795572301",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 123,
+        "impression_count": 150,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -277,40 +524,101 @@
       "url": "https://x.com/GlobalOSINTHQ/status/2128512932795572301"
     },
     {
+      "author_id": "1520347034854825985",
+      "created_at": "2026-12-03T15:47:40.000Z",
+      "edit_history_tweet_ids": [
+        "2128516526604997008"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: Nvidia CEO Jensen Huang publicly testifies before Senate committee",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 133,
+            "expanded_url": "https://x.com/i/broadcasts/2JQaYlWXgMkJLe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128504879350001664/JQZ7m6VE?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128504879350001664/JQZ7m6VE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 110,
+            "status": 200,
+            "title": "Fox News",
+            "unwound_url": "https://x.com/i/broadcasts/2JQaYlWXgMkJLe",
+            "url": "https://t.co/GpJLQls8q2"
+          }
+        ]
+      },
+      "id": "2128516526604997008",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 90,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "BREAKING:\nAs many countries are watching —Nvidia CEO Jensen Huang publicly testifies before Senate committee\n\nhttps://t.co/GpJLQls8q2",
+      "url": "https://x.com/x60mtalk/status/2128516526604997008"
+    },
+    {
       "author_id": "1200616796295847936",
       "created_at": "2026-12-03T15:17:00.000Z",
       "edit_history_tweet_ids": [
         "2128508807966052614"
       ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 36,
+            "start": 31,
+            "tag": "NVDA"
+          }
+        ],
+        "urls": [
+          {
+            "description": "NVIDIA CEO Jensen Huang TESTIFIES Before Senate Banking Committee! | WhaleWatch LIVE Watch Party",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 133,
+            "expanded_url": "https://x.com/i/broadcasts/2onylVrWroYeRA",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2128270522316189696/DQBGHxu-?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128270522316189696/DQBGHxu-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 110,
+            "status": 200,
+            "title": "unusual_whales",
+            "unwound_url": "https://x.com/i/broadcasts/2onylVrWroYeRA",
+            "url": "https://t.co/AIZ5Tv3hgo"
+          }
+        ]
+      },
       "id": "2128508807966052614",
       "public_metrics": {
-        "bookmark_count": 75,
-        "impression_count": 115334,
-        "like_count": 358,
-        "quote_count": 9,
-        "reply_count": 39,
-        "retweet_count": 69
+        "bookmark_count": 141,
+        "impression_count": 195062,
+        "like_count": 602,
+        "quote_count": 19,
+        "reply_count": 53,
+        "retweet_count": 97
       },
       "text": "BREAKING: Jensen Huang Nvidia, $NVDA, CEO is testifies before the Senate Banking Committee live.\n\nListen in: \nhttps://t.co/AIZ5Tv3hgo",
       "url": "https://x.com/unusual_whales/status/2128508807966052614"
-    },
-    {
-      "author_id": "1867253599761211392",
-      "created_at": "2026-12-03T13:19:18.000Z",
-      "edit_history_tweet_ids": [
-        "2128479188113834299"
-      ],
-      "id": "2128479188113834299",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 58,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "IT’S THIRSTDAY IN THE PIT!\n\n*SOLD OUT Fall Out Boy tickets AND Slipknot tickets!\n*Comedian Pat McGann joins us in studio at 8 AM!\n*BAD NEWS BEARS at 7:45 AM!\n*MUSE embraces AI in their instruments. We debate at 9 AM!\n\nCome hang with us! GET IN THE PIT! https://t.co/Z8D4TU1FYm",
-      "url": "https://x.com/MorningMosh/status/2128479188113834299"
     },
     {
       "author_id": "1074457475485712384",
@@ -318,14 +626,41 @@
       "edit_history_tweet_ids": [
         "2128508014923563455"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Jensen Huang testifies before Senate",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 130,
+            "expanded_url": "https://x.com/i/broadcasts/2XyeLbeQpmdmeX",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128508057650855936/ZYp1qA-4?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128508057650855936/ZYp1qA-4?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 107,
+            "status": 200,
+            "title": "Quiver Quantitative",
+            "unwound_url": "https://x.com/i/broadcasts/2XyeLbeQpmdmeX",
+            "url": "https://t.co/Bhovu9uvg5"
+          }
+        ]
+      },
       "id": "2128508014923563455",
       "public_metrics": {
-        "bookmark_count": 9,
-        "impression_count": 19225,
-        "like_count": 48,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 7
+        "bookmark_count": 14,
+        "impression_count": 26968,
+        "like_count": 66,
+        "quote_count": 3,
+        "reply_count": 4,
+        "retweet_count": 9
       },
       "text": "BREAKING: Nvidia CEO Jensen Huang is now testifying before the Senate Banking Committee.\n\nWatch live here: https://t.co/Bhovu9uvg5",
       "url": "https://x.com/QuiverQuant/status/2128508014923563455"
@@ -336,17 +671,111 @@
       "edit_history_tweet_ids": [
         "2128497999416336511"
       ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 15,
+            "start": 10,
+            "tag": "NVDA"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 187,
+            "id": "2093060761207648256",
+            "start": 173,
+            "username": "WhaleWatch_UW"
+          }
+        ],
+        "urls": [
+          {
+            "description": "NVIDIA CEO Jensen Huang TESTIFIES Before Senate Banking Committee! | WhaleWatch LIVE Watch Party",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 227,
+            "expanded_url": "https://x.com/i/broadcasts/2onylVrWroYeRA",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2128270522316189696/DQBGHxu-?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128270522316189696/DQBGHxu-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 204,
+            "status": 200,
+            "title": "unusual_whales",
+            "unwound_url": "https://x.com/i/broadcasts/2onylVrWroYeRA",
+            "url": "https://t.co/AIZ5Tv2JqQ"
+          }
+        ]
+      },
       "id": "2128497999416336511",
       "public_metrics": {
-        "bookmark_count": 17,
-        "impression_count": 84663,
-        "like_count": 121,
-        "quote_count": 4,
-        "reply_count": 19,
-        "retweet_count": 19
+        "bookmark_count": 19,
+        "impression_count": 102174,
+        "like_count": 138,
+        "quote_count": 7,
+        "reply_count": 23,
+        "retweet_count": 20
       },
       "text": "BREAKING: $NVDA CEO Jensen Huang testifies before the Senate Banking Committee in half an hour!\n\nWe'll be watching the whole hearing, and checking the markets throughout on @WhaleWatch_UW!\n\nCome join us:\nhttps://t.co/AIZ5Tv2JqQ",
       "url": "https://x.com/unusual_whales/status/2128497999416336511"
+    },
+    {
+      "author_id": "104872280",
+      "created_at": "2026-12-03T17:00:00.000Z",
+      "edit_history_tweet_ids": [
+        "2128534731071393865"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 88,
+            "start": 75,
+            "tag": "CitiNewsroom"
+          }
+        ],
+        "urls": [
+          {
+            "description": "🚨 Citi FM LIVE!!! | Eyewitness News - Breaking News From Ghana | 3-12-26 | #CitiNewsroom",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2EmRZnOzZnQZJy",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128534773484167168/M8F1UpHr?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128534773484167168/M8F1UpHr?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "CITI FM 97.3",
+            "unwound_url": "https://x.com/i/broadcasts/2EmRZnOzZnQZJy",
+            "url": "https://t.co/HGqwdoXK3q"
+          }
+        ]
+      },
+      "id": "2128534731071393865",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1061,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "🚨 Citi FM LIVE!!! | Eyewitness News - Breaking News From Ghana | 3-12-26 | #CitiNewsroom https://t.co/HGqwdoXK3q",
+      "url": "https://x.com/Citi973/status/2128534731071393865"
     },
     {
       "author_id": "1688207297980354561",
@@ -354,17 +783,89 @@
       "edit_history_tweet_ids": [
         "2128502128612134993"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "GRUMBLES FROM THE GREYBEARD! WHO IS ACTUALLY IN CONTROL? DEMONIC OLIGARCHS OR PRESIDENT TRUMP?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2vyanNBLLmlkWJ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128502171238866944/Y5-htEZJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128502171238866944/Y5-htEZJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "DuaneCates001",
+            "unwound_url": "https://x.com/i/broadcasts/2vyanNBLLmlkWJ",
+            "url": "https://t.co/ZkSPFa3hMs"
+          }
+        ]
+      },
       "id": "2128502128612134993",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 321,
-        "like_count": 9,
+        "bookmark_count": 1,
+        "impression_count": 902,
+        "like_count": 15,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 2
+        "retweet_count": 7
       },
       "text": "GRUMBLES FROM THE GREYBEARD! WHO IS ACTUALLY IN CONTROL? DEMONIC OLIGARCHS OR PRESIDENT TRUMP? https://t.co/ZkSPFa3hMs",
       "url": "https://x.com/THEDuaneCates/status/2128502128612134993"
+    },
+    {
+      "author_id": "1683937299468263424",
+      "created_at": "2026-12-03T16:06:59.000Z",
+      "edit_history_tweet_ids": [
+        "2128521389262962695"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Trump Launches Shadow War Against Iran",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 72,
+            "expanded_url": "https://x.com/i/broadcasts/2peyPjnyNmjBpo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128524555006119936/csTK1-gY?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128524555006119936/csTK1-gY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 49,
+            "status": 200,
+            "title": "Matt Tardio",
+            "unwound_url": "https://x.com/i/broadcasts/2peyPjnyNmjBpo",
+            "url": "https://t.co/XFV3RJCEnF"
+          }
+        ]
+      },
+      "id": "2128521389262962695",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1464,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5
+      },
+      "text": "BREAKING: Trump Launches Shadow War Against Iran https://t.co/XFV3RJCEnF",
+      "url": "https://x.com/angertab/status/2128521389262962695"
     },
     {
       "author_id": "37701835",
@@ -372,14 +873,41 @@
       "edit_history_tweet_ids": [
         "2128509168109711583"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Have Politics RUINED The Knicks???",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 58,
+            "expanded_url": "https://x.com/i/broadcasts/2gqLPklavoNYdv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128509210740592640/KqkvGpX7?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128509210740592640/KqkvGpX7?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 35,
+            "status": 200,
+            "title": "Brandon Tierney",
+            "unwound_url": "https://x.com/i/broadcasts/2gqLPklavoNYdv",
+            "url": "https://t.co/AS0x1kryUo"
+          }
+        ]
+      },
       "id": "2128509168109711583",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 1810,
-        "like_count": 7,
-        "quote_count": 1,
-        "reply_count": 6,
-        "retweet_count": 0
+        "impression_count": 3184,
+        "like_count": 11,
+        "quote_count": 2,
+        "reply_count": 11,
+        "retweet_count": 2
       },
       "text": "Have Politics RUINED The Knicks??? https://t.co/AS0x1kryUo",
       "url": "https://x.com/BrandonTierney/status/2128509168109711583"
@@ -390,10 +918,37 @@
       "edit_history_tweet_ids": [
         "2128504308119359905"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Cowboy State Politics Live: Dec 3 Season 7 Premier",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 74,
+            "expanded_url": "https://x.com/i/broadcasts/2qVRpeNgXNQdWE",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2128485940251287552/0q9tnG8J?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128485940251287552/0q9tnG8J?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 51,
+            "status": 200,
+            "title": "David Iverson",
+            "unwound_url": "https://x.com/i/broadcasts/2qVRpeNgXNQdWE",
+            "url": "https://t.co/Q9jNYiMYRv"
+          }
+        ]
+      },
       "id": "2128504308119359905",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 10,
+        "impression_count": 11,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -408,11 +963,38 @@
       "edit_history_tweet_ids": [
         "2128519961924567452"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Rogan QUITS POLITICS, Alpha Males, Spotify Wrapped, & maybe NVIDIA",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2OdEvygmpyPXnb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128520004429561857/C0IjP056?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128520004429561857/C0IjP056?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "SuperTalk 99.7 WTN",
+            "unwound_url": "https://x.com/i/broadcasts/2OdEvygmpyPXnb",
+            "url": "https://t.co/6bWN1DIIK9"
+          }
+        ]
+      },
       "id": "2128519961924567452",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 36,
-        "like_count": 0,
+        "impression_count": 115,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
@@ -421,96 +1003,225 @@
       "url": "https://x.com/997wtn/status/2128519961924567452"
     },
     {
-      "author_id": "1842411061586120704",
-      "created_at": "2026-12-03T14:09:14.000Z",
-      "edit_history_tweet_ids": [
-        "2128491754257092642"
-      ],
-      "id": "2128491754257092642",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 46,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Christians Should Keep Law — Prove Me Wrong (LIVE DEBATE) https://t.co/p4WVeYfpcb",
-      "url": "https://x.com/NazareneRemnant/status/2128491754257092642"
-    },
-    {
       "author_id": "85686777",
       "created_at": "2026-12-03T14:59:57.000Z",
       "edit_history_tweet_ids": [
         "2128504517276664215"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 LIVE: JENSEN HUANG SENATE HEARING",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 59,
+            "expanded_url": "https://x.com/i/broadcasts/2ZByVKJVgOMKAN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128504559756623872/y_G8Bm7q?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128504559756623872/y_G8Bm7q?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 36,
+            "status": 200,
+            "title": "Chinsanity",
+            "unwound_url": "https://x.com/i/broadcasts/2ZByVKJVgOMKAN",
+            "url": "https://t.co/OwSbc07UpH"
+          }
+        ]
+      },
       "id": "2128504517276664215",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 358,
-        "like_count": 8,
-        "quote_count": 2,
+        "impression_count": 1068,
+        "like_count": 13,
+        "quote_count": 5,
         "reply_count": 2,
-        "retweet_count": 0
+        "retweet_count": 1
       },
       "text": "🔴 LIVE: JENSEN HUANG SENATE HEARING https://t.co/OwSbc07UpH",
       "url": "https://x.com/chinsanity/status/2128504517276664215"
     },
     {
-      "author_id": "2860612258",
-      "created_at": "2026-12-03T15:34:13.000Z",
+      "author_id": "1800178795019730944",
+      "created_at": "2026-12-03T15:14:25.000Z",
       "edit_history_tweet_ids": [
-        "2128513140325302692"
+        "2128508159899676783"
       ],
-      "id": "2128513140325302692",
+      "entities": {
+        "urls": [
+          {
+            "description": "Katie Price Care Debate – Does Parenting Mean Sacrificing Your Life? | LIVE HOT TAKES",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 109,
+            "expanded_url": "https://x.com/i/broadcasts/2AMlaPEZBQKOnm",
+            "start": 86,
+            "status": 200,
+            "title": "Tall Milf Lady Kitty",
+            "unwound_url": "https://x.com/i/broadcasts/2AMlaPEZBQKOnm",
+            "url": "https://t.co/mybyjFRT2l"
+          }
+        ]
+      },
+      "id": "2128508159899676783",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 32,
+        "impression_count": 73,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Jensen at Senate Banking committee \n\n#Nvidia  https://t.co/zLxHXHSL1p",
-      "url": "https://x.com/nijineko33/status/2128513140325302692"
+      "text": "Katie Price Care Debate – Does Parenting Mean Sacrificing Your Life? | LIVE HOT TAKES https://t.co/mybyjFRT2l",
+      "url": "https://x.com/Milfladykitty/status/2128508159899676783"
+    },
+    {
+      "author_id": "1311506622821400581",
+      "created_at": "2026-12-03T15:11:12.000Z",
+      "edit_history_tweet_ids": [
+        "2128507347433558483"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: Nvidia CEO Jensen Huang publicly testifies before Senate committee",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 80,
+            "expanded_url": "https://x.com/i/broadcasts/2JQaYlWXgMkJLe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128504879350001664/JQZ7m6VE?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128504879350001664/JQZ7m6VE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 57,
+            "status": 200,
+            "title": "Fox News",
+            "unwound_url": "https://x.com/i/broadcasts/2JQaYlWXgMkJLe",
+            "url": "https://t.co/EFAIueYn8C"
+          }
+        ]
+      },
+      "id": "2128507347433558483",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1526,
+        "like_count": 7,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "LIVE: Jensen Huang testifies before the Senate Committee\nhttps://t.co/EFAIueYn8C",
+      "url": "https://x.com/TeslaHype/status/2128507347433558483"
+    },
+    {
+      "author_id": "381429945",
+      "created_at": "2026-12-03T16:19:24.000Z",
+      "edit_history_tweet_ids": [
+        "2128524510705938691"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "I Beg To Differ' Secondary School Debate Tournament Season 10, Thursday, 03/12/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 107,
+            "expanded_url": "https://x.com/i/broadcasts/2aWMKrvNOojrYk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128524553294929920/v56eLWEn?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128524553294929920/v56eLWEn?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 84,
+            "status": 200,
+            "title": "Nigeria Info FM 99.3",
+            "unwound_url": "https://x.com/i/broadcasts/2aWMKrvNOojrYk",
+            "url": "https://t.co/4cDuh6g7Ot"
+          }
+        ]
+      },
+      "id": "2128524510705938691",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1632,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "I Beg To Differ' Secondary School Debate Tournament Season 10, Thursday, 03/12/2026 https://t.co/4cDuh6g7Ot",
+      "url": "https://x.com/NigeriainfoFM/status/2128524510705938691"
+    },
+    {
+      "author_id": "3091150576",
+      "created_at": "2026-12-03T15:04:39.000Z",
+      "edit_history_tweet_ids": [
+        "2128505700909207805"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Nvidia CEO Jensen Huang testifies in the US Senate",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 81,
+            "expanded_url": "https://x.com/i/broadcasts/2BlWvLrVArYaJo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128505702616272896/zpF_gz-0?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128505702616272896/zpF_gz-0?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 58,
+            "status": 200,
+            "title": "TRT World",
+            "unwound_url": "https://x.com/i/broadcasts/2BlWvLrVArYaJo",
+            "url": "https://t.co/KOPib80DZv"
+          }
+        ]
+      },
+      "id": "2128505700909207805",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 2966,
+        "like_count": 2,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "LIVE: Nvidia CEO Jensen Huang testifies in the US Senate  https://t.co/KOPib80DZv",
+      "url": "https://x.com/trtworld/status/2128505700909207805"
     }
   ],
   "users": [
     {
-      "id": "376118814",
-      "name": "Queensberry Promotions",
-      "public_metrics": {
-        "followers_count": 297131,
-        "following_count": 131,
-        "like_count": 3825,
-        "listed_count": 763,
-        "media_count": 30535,
-        "tweet_count": 69750
-      },
-      "username": "Queensberry",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "93950784",
-      "name": "Airlines for America",
-      "public_metrics": {
-        "followers_count": 46063,
-        "following_count": 3455,
-        "like_count": 2088,
-        "listed_count": 762,
-        "media_count": 3734,
-        "tweet_count": 13052
-      },
-      "username": "AirlinesDotOrg",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "1900375238548086788",
       "name": "MAGNO NEWS LIVE",
       "public_metrics": {
-        "followers_count": 2699,
+        "followers_count": 2698,
         "following_count": 278,
         "like_count": 29,
         "listed_count": 16,
@@ -522,77 +1233,77 @@
       "verified_type": "blue"
     },
     {
+      "id": "15782399",
+      "name": "Institute for Justice",
+      "public_metrics": {
+        "followers_count": 58199,
+        "following_count": 9415,
+        "like_count": 5498,
+        "listed_count": 1353,
+        "media_count": 1827,
+        "tweet_count": 13404
+      },
+      "username": "IJ",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "19834403",
+      "name": "Mayor Zohran Kwame Mamdani",
+      "public_metrics": {
+        "followers_count": 2878588,
+        "following_count": 108,
+        "like_count": 1390,
+        "listed_count": 6765,
+        "media_count": 11987,
+        "tweet_count": 41463
+      },
+      "username": "NYCMayor",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "19383279",
+      "name": "Tennessee Titans",
+      "public_metrics": {
+        "followers_count": 1046225,
+        "following_count": 1873,
+        "like_count": 26493,
+        "listed_count": 6629,
+        "media_count": 30571,
+        "tweet_count": 68838
+      },
+      "username": "Titans",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
       "id": "15647676",
       "name": "Homeland Security",
       "public_metrics": {
-        "followers_count": 3018542,
+        "followers_count": 3018549,
         "following_count": 218,
-        "like_count": 3303,
+        "like_count": 3306,
         "listed_count": 14376,
         "media_count": 10867,
-        "tweet_count": 38282
+        "tweet_count": 38288
       },
       "username": "DHSgov",
       "verified": true,
       "verified_type": "government"
     },
     {
-      "id": "300095885",
-      "name": "Prepper Broadcasting Network",
-      "public_metrics": {
-        "followers_count": 16531,
-        "following_count": 4837,
-        "like_count": 4234,
-        "listed_count": 326,
-        "media_count": 6472,
-        "tweet_count": 75644
-      },
-      "username": "Prepperradio",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "236487888",
       "name": "Joe Walsh",
       "public_metrics": {
-        "followers_count": 495900,
-        "following_count": 24297,
+        "followers_count": 495906,
+        "following_count": 24296,
         "like_count": 14716,
         "listed_count": 4804,
         "media_count": 7569,
-        "tweet_count": 161517
+        "tweet_count": 161521
       },
       "username": "WalshFreedom",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1731447196455989248",
-      "name": "2WAY",
-      "public_metrics": {
-        "followers_count": 60530,
-        "following_count": 821,
-        "like_count": 1622,
-        "listed_count": 307,
-        "media_count": 2531,
-        "tweet_count": 5274
-      },
-      "username": "2waytvapp",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1215781540073918465",
-      "name": "Walking Duck",
-      "public_metrics": {
-        "followers_count": 500,
-        "following_count": 1657,
-        "like_count": 453,
-        "listed_count": 5,
-        "media_count": 646,
-        "tweet_count": 2054
-      },
-      "username": "Walkingduckprod",
       "verified": true,
       "verified_type": "blue"
     },
@@ -600,37 +1311,22 @@
       "id": "355989081",
       "name": "ANI",
       "public_metrics": {
-        "followers_count": 9486846,
+        "followers_count": 9486885,
         "following_count": 0,
         "like_count": 72,
-        "listed_count": 7883,
-        "media_count": 768002,
-        "tweet_count": 1204077
+        "listed_count": 7882,
+        "media_count": 768040,
+        "tweet_count": 1204121
       },
       "username": "ANI",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "1572199491503022080",
-      "name": "GamingWade",
-      "public_metrics": {
-        "followers_count": 163,
-        "following_count": 66,
-        "like_count": 514,
-        "listed_count": 0,
-        "media_count": 2362,
-        "tweet_count": 3475
-      },
-      "username": "colludiumwolf",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "17963831",
       "name": "Dave Anderson",
       "public_metrics": {
-        "followers_count": 8356,
+        "followers_count": 8358,
         "following_count": 7028,
         "like_count": 6535,
         "listed_count": 151,
@@ -645,12 +1341,12 @@
       "id": "1932180941084225536",
       "name": "ASIA ONE NEWS",
       "public_metrics": {
-        "followers_count": 21582,
+        "followers_count": 21584,
         "following_count": 0,
         "like_count": 69,
         "listed_count": 36,
-        "media_count": 34921,
-        "tweet_count": 35932
+        "media_count": 34930,
+        "tweet_count": 35941
       },
       "username": "AsiaOne_News",
       "verified": true,
@@ -661,21 +1357,6 @@
           "TR"
         ]
       }
-    },
-    {
-      "id": "1520347034854825985",
-      "name": "Prof S. Davis",
-      "public_metrics": {
-        "followers_count": 6708,
-        "following_count": 1170,
-        "like_count": 3017,
-        "listed_count": 3,
-        "media_count": 3030,
-        "tweet_count": 9102
-      },
-      "username": "x60mtalk",
-      "verified": true,
-      "verified_type": "blue"
     },
     {
       "id": "1497475160881786881",
@@ -693,32 +1374,32 @@
       "verified_type": "blue"
     },
     {
-      "id": "1200616796295847936",
-      "name": "unusual_whales",
+      "id": "1520347034854825985",
+      "name": "Prof S. Davis",
       "public_metrics": {
-        "followers_count": 5357429,
-        "following_count": 2382,
-        "like_count": 66666,
-        "listed_count": 24598,
-        "media_count": 31696,
-        "tweet_count": 165441
+        "followers_count": 6710,
+        "following_count": 1170,
+        "like_count": 3017,
+        "listed_count": 3,
+        "media_count": 3030,
+        "tweet_count": 9103
       },
-      "username": "unusual_whales",
+      "username": "x60mtalk",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1867253599761211392",
-      "name": "Morning Mosh Pit",
+      "id": "1200616796295847936",
+      "name": "unusual_whales",
       "public_metrics": {
-        "followers_count": 253,
-        "following_count": 28,
-        "like_count": 195,
-        "listed_count": 0,
-        "media_count": 518,
-        "tweet_count": 980
+        "followers_count": 5357500,
+        "following_count": 2382,
+        "like_count": 66666,
+        "listed_count": 24592,
+        "media_count": 31696,
+        "tweet_count": 165450
       },
-      "username": "MorningMosh",
+      "username": "unusual_whales",
       "verified": true,
       "verified_type": "blue"
     },
@@ -726,7 +1407,7 @@
       "id": "1074457475485712384",
       "name": "Quiver Quantitative",
       "public_metrics": {
-        "followers_count": 444667,
+        "followers_count": 444712,
         "following_count": 934,
         "like_count": 2225,
         "listed_count": 3247,
@@ -738,17 +1419,47 @@
       "verified_type": "blue"
     },
     {
+      "id": "104872280",
+      "name": "CITI FM 97.3",
+      "public_metrics": {
+        "followers_count": 1734109,
+        "following_count": 526,
+        "like_count": 2889,
+        "listed_count": 712,
+        "media_count": 181108,
+        "tweet_count": 579328
+      },
+      "username": "Citi973",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "1688207297980354561",
       "name": "DuaneCates001",
       "public_metrics": {
-        "followers_count": 22461,
+        "followers_count": 22462,
         "following_count": 1477,
-        "like_count": 212721,
+        "like_count": 212723,
         "listed_count": 80,
         "media_count": 20968,
-        "tweet_count": 256063
+        "tweet_count": 256064
       },
       "username": "THEDuaneCates",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1683937299468263424",
+      "name": "Matt Tardio",
+      "public_metrics": {
+        "followers_count": 117013,
+        "following_count": 825,
+        "like_count": 12235,
+        "listed_count": 245,
+        "media_count": 2504,
+        "tweet_count": 18309
+      },
+      "username": "angertab",
       "verified": true,
       "verified_type": "blue"
     },
@@ -756,12 +1467,12 @@
       "id": "37701835",
       "name": "Brandon Tierney",
       "public_metrics": {
-        "followers_count": 72933,
+        "followers_count": 72934,
         "following_count": 277,
         "like_count": 6529,
         "listed_count": 720,
         "media_count": 4671,
-        "tweet_count": 59278
+        "tweet_count": 59279
       },
       "username": "BrandonTierney",
       "verified": true,
@@ -771,7 +1482,7 @@
       "id": "993896381139116036",
       "name": "David Iverson",
       "public_metrics": {
-        "followers_count": 901,
+        "followers_count": 900,
         "following_count": 175,
         "like_count": 712,
         "listed_count": 12,
@@ -798,49 +1509,79 @@
       "verified_type": "blue"
     },
     {
-      "id": "1842411061586120704",
-      "name": "Nazarene Remnants",
-      "public_metrics": {
-        "followers_count": 91,
-        "following_count": 65,
-        "like_count": 229,
-        "listed_count": 1,
-        "media_count": 83,
-        "tweet_count": 530
-      },
-      "username": "NazareneRemnant",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "85686777",
       "name": "Chinsanity",
       "public_metrics": {
-        "followers_count": 11352,
-        "following_count": 2798,
-        "like_count": 120041,
+        "followers_count": 11351,
+        "following_count": 2799,
+        "like_count": 120052,
         "listed_count": 179,
         "media_count": 11739,
-        "tweet_count": 51306
+        "tweet_count": 51312
       },
       "username": "chinsanity",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2860612258",
-      "name": "Cad É 🇮🇪",
+      "id": "1800178795019730944",
+      "name": "Tall Milf Lady Kitty",
       "public_metrics": {
-        "followers_count": 3974,
-        "following_count": 2142,
-        "like_count": 18708,
-        "listed_count": 42,
-        "media_count": 27775,
-        "tweet_count": 62283
+        "followers_count": 7646,
+        "following_count": 551,
+        "like_count": 10670,
+        "listed_count": 20,
+        "media_count": 8826,
+        "tweet_count": 15998
       },
-      "username": "nijineko33",
+      "username": "Milfladykitty",
       "verified": true,
       "verified_type": "blue"
+    },
+    {
+      "id": "1311506622821400581",
+      "name": "Tesla Hype",
+      "public_metrics": {
+        "followers_count": 25961,
+        "following_count": 3692,
+        "like_count": 196981,
+        "listed_count": 216,
+        "media_count": 17368,
+        "tweet_count": 96366
+      },
+      "username": "TeslaHype",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "381429945",
+      "name": "Nigeria Info FM 99.3",
+      "public_metrics": {
+        "followers_count": 1189174,
+        "following_count": 630,
+        "like_count": 4526,
+        "listed_count": 754,
+        "media_count": 29213,
+        "tweet_count": 246939
+      },
+      "username": "NigeriainfoFM",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "3091150576",
+      "name": "TRT World",
+      "public_metrics": {
+        "followers_count": 708260,
+        "following_count": 26,
+        "like_count": 0,
+        "listed_count": 3068,
+        "media_count": 152403,
+        "tweet_count": 290203
+      },
+      "username": "trtworld",
+      "verified": true,
+      "verified_type": "business"
     }
   ]
 }
