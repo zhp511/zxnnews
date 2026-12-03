@@ -1,14 +1,14 @@
 {
  "x_failures": 2,
  "push_failures": 0,
- "last_error": "trending: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-03T14:10:35.781Z. Tell the user X reads resume at 2026-12-03T14:10:35.781Z.",
+ "last_error": null,
  "updated_at": "2026-12-03T14:04:32Z",
  "last_x_check": {
   "at": "2026-12-03T14:04:32Z",
   "new_posts": 0,
   "new_post_ids": [],
   "newest_id": "2128425917710053476",
-  "published": false,
+  "published": true,
   "refreshed": [
    "xlive"
   ],
@@ -22,10 +22,11 @@
    "following": "skipped, featured_accounts empty",
    "tv": "skipped, less than 3 hours old",
    "xlive": "refreshed search fetched_at 2026-12-03T14:04:32Z",
-   "update": "update.py ok"
+   "update": "update.py ok",
+   "publish": "pushed 7d880d3; pages=built http=200"
   }
  },
- "last_publish": null,
- "note": "commit pending",
+ "last_publish": "2026-12-03T14:04:32Z",
+ "note": "pushed 7d880d3; pages=built http=200",
  "failure_streak": 0
 }
