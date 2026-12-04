@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T02:00:07Z",
+ "fetched_at": "2026-12-04T14:06:56Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,101 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3577,
-   "following_count": 4335,
-   "like_count": 3244,
+   "followers_count": 3583,
+   "following_count": 4339,
+   "like_count": 3252,
    "listed_count": 2,
    "media_count": 897,
-   "tweet_count": 6454
+   "tweet_count": 6467
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2128850155978035419",
+     "created_at": "2026-12-04T13:53:23.000Z",
+     "edit_history_tweet_ids": [
+      "2128850155978035419"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 21,
+        "id": "2654861647",
+        "start": 13,
+        "username": "joe_Lnu"
+       }
+      ],
+      "urls": [
+       {
+        "description": "Joe Lnu's Space · Where live audio conversations happen",
+        "display_url": "x.com/i/spaces/1nQLB…",
+        "end": 82,
+        "expanded_url": "https://x.com/i/spaces/1nQLBAVpYANgrg",
+        "images": [
+         {
+          "height": 630,
+          "url": "https://pbs.twimg.com/news_img/2128793965675638784/OAW7ivpz?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2128793965675638784/OAW7ivpz?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 59,
+        "status": 200,
+        "title": "Scheduled: The Grand Jury After Party Ep 73 / X",
+        "unwound_url": "https://x.com/i/spaces/1nQLBAVpYANgrg",
+        "url": "https://t.co/Y0c2zah7Qp"
+       }
+      ]
+     },
+     "id": "2128850155978035419",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 17,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+     },
+     "text": "I’m going to @joe_Lnu’s upcoming Space. Will you join too? https://t.co/Y0c2zah7Qp",
+     "url": "https://x.com/zxnbluehandus/status/2128850155978035419"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3583,
+       "following_count": 4339,
+       "like_count": 3252,
+       "listed_count": 2,
+       "media_count": 897,
+       "tweet_count": 6467
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2128850155978035419",
+    "oldest_id": "2128850155978035419",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
