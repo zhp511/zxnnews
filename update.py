@@ -48,6 +48,13 @@ HOW TO REFRESH
    never removes the #featured-video section or assets/featured.js include; if the
    video is enabled and those are missing, it puts them back. Set enabled to false
    (or featured_video to null) to take the player down.
+   DAILY DIGEST: data/digests.json holds ZXN News Daily Digest entries.
+   This script never writes or deletes that file. It keeps the #daily-digest
+   section and the assets/digest.css and assets/digest.js includes in
+   index.html so the 2-hour refresh cannot drop them. Add a new digest by
+   appending an object to data/digests.json (see the _note in that file).
+   The homepage and digest.html read the file; set published to false to
+   leave a draft off the site.
 4. Reload index.html (served over http, e.g.  python3 -m http.server 8080).
 
 Nothing is invented: headlines come from the first line of each post (or, for link-only
@@ -231,6 +238,17 @@ XMAS_JS = '<script src="assets/christmas.js"></script>'
 HOLIDAY_JS = '<script src="assets/holiday.js"></script>'
 HOLIDAY_MOUNT = '<div id="holiday-banner" class="holiday-banner" hidden></div>'
 FEATURED_JS = '<script src="assets/featured.js"></script>'
+DIGEST_CSS = '<link rel="stylesheet" href="assets/digest.css">'
+DIGEST_JS = '<script src="assets/digest.js"></script>'
+DIGEST_MOUNT = (
+    '  <section id="daily-digest" class="daily-digest" aria-label="ZXN News Daily Digest">\n'
+    '    <h2 class="section-label">ZXN News Daily Digest</h2>\n'
+    '    <div id="daily-digest-root" class="digest-root" data-digest-view="home">\n'
+    '      <p class="digest-loading">Loading the ZXN News Daily Digest…</p>\n'
+    '    </div>\n'
+    '  </section>'
+)
+
 
 
 def holiday_banner_markup(config):
@@ -376,6 +394,49 @@ def ensure_featured_video(config):
     if html != orig:
         open(INDEX_HTML, "w", encoding="utf-8").write(html)
         print("  restored featured video markup in index.html")
+
+
+def ensure_daily_digest():
+    """Keep the Daily Digest section, stylesheet, and script in index.html.
+
+    Source text lives in data/digests.json and is never written by this script.
+    This only restores the homepage mount and asset includes if they are missing.
+    It never removes them, and it never overwrites digest article HTML already
+    in the page.
+    """
+    if not os.path.exists(INDEX_HTML):
+        return
+    html = open(INDEX_HTML, encoding="utf-8").read()
+    orig = html
+    if "assets/digest.css" not in html:
+        if "assets/christmas.css" in html:
+            html = html.replace('<link rel="stylesheet" href="assets/christmas.css">',
+                                DIGEST_CSS + "\n" + '<link rel="stylesheet" href="assets/christmas.css">', 1)
+        else:
+            html = html.replace("</head>", DIGEST_CSS + "\n</head>", 1)
+    if 'id="daily-digest"' not in html:
+        if 'id="featured-video"' in html:
+            m = re.search(r'(<section id="featured-video"[\s\S]*?</section>)', html)
+            if m:
+                html = html[:m.end()] + "\n" + DIGEST_MOUNT + html[m.end():]
+            else:
+                html = html.replace('<main id="top" class="wrap">', '<main id="top" class="wrap">\n' + DIGEST_MOUNT, 1)
+        elif 'id="live-now"' in html:
+            html = html.replace('<section id="live-now"', DIGEST_MOUNT + "\n  " + '<section id="live-now"', 1)
+        else:
+            html = html.replace('<main id="top" class="wrap">', '<main id="top" class="wrap">\n' + DIGEST_MOUNT, 1)
+    if 'href="#daily-digest"' not in html and 'href="digest.html"' not in html:
+        html = html.replace('<a href="#top-story">Top Story</a>',
+                            '<a href="#daily-digest">Daily Digest</a>\n      <a href="#top-story">Top Story</a>', 1)
+    if "assets/digest.js" not in html:
+        if "assets/christmas.js" in html:
+            html = html.replace('<script src="assets/christmas.js"></script>',
+                                DIGEST_JS + "\n" + '<script src="assets/christmas.js"></script>', 1)
+        else:
+            html = html.replace("</body>", DIGEST_JS + "\n</body>", 1)
+    if html != orig:
+        open(INDEX_HTML, "w", encoding="utf-8").write(html)
+        print("  restored Daily Digest markup in index.html")
 
 
 def build():
@@ -568,6 +629,7 @@ def build():
     ensure_christmas_includes(config)
     ensure_holiday_banner(config)
     ensure_featured_video(config)
+    ensure_daily_digest()
     for p in posts:
         if p["hidden"]:
             print(f"  hidden ({p['hidden_reason']}): {p['original_text'][:60]!r}")
