@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T14:06:56Z",
+ "fetched_at": "2026-12-04T16:08:54Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,78 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3583,
-   "following_count": 4339,
-   "like_count": 3252,
+   "followers_count": 3585,
+   "following_count": 4341,
+   "like_count": 3255,
    "listed_count": 2,
-   "media_count": 897,
-   "tweet_count": 6467
+   "media_count": 898,
+   "tweet_count": 6473
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "attachments": {
+      "media_keys": [
+       "3_2128854952206376960"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "created_at": "2026-12-04T14:12:28.000Z",
+     "edit_history_tweet_ids": [
+      "2128854956564271365"
+     ],
+     "id": "2128854956564271365",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 18,
+      "like_count": 2,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "#REDFriday https://t.co/3sBmkhbSIC",
+     "url": "https://x.com/zxnbluehandus/status/2128854956564271365"
+    }
+   ],
+   "includes": {
+    "media": [
+     {
+      "height": 941,
+      "media_key": "3_2128854952206376960",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYs2TMSXoAATBs9.jpg",
+      "width": 1672
+     }
+    ],
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3585,
+       "following_count": 4341,
+       "like_count": 3255,
+       "listed_count": 2,
+       "media_count": 898,
+       "tweet_count": 6473
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2128854956564271365",
+    "oldest_id": "2128854956564271365",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
