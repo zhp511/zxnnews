@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-04T06:04:32Z",
+  "fetched_at": "2026-12-04T08:00:47Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-04T03:04:32Z",
+    "start_time": "2026-12-04T05:00:47Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,94 +25,400 @@
   },
   "data": [
     {
-      "author_id": "1441664234874556417",
-      "created_at": "2026-12-04T03:31:58.000Z",
+      "author_id": "37034483",
+      "created_at": "2026-12-04T07:21:31.000Z",
       "edit_history_tweet_ids": [
-        "2128693770711605413"
+        "2128751536096624864",
+        "2128754040880373775",
+        "2128756104024998247"
       ],
       "entities": {
         "urls": [
           {
-            "description": "LIVE: Special Press Conference | Indira Bhawan, New Delhi",
+            "description": "Congress Press Conference Live",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 81,
-            "expanded_url": "https://x.com/i/broadcasts/2LPlWEeWYQOWqP",
+            "end": 54,
+            "expanded_url": "https://x.com/i/broadcasts/2rJBqXzaAZRjmN",
+            "start": 31,
+            "status": 200,
+            "title": "NDTV",
+            "unwound_url": "https://x.com/i/broadcasts/2rJBqXzaAZRjmN",
+            "url": "https://t.co/kbUBf5KUkh"
+          }
+        ]
+      },
+      "id": "2128751536096624864",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3876,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "Congress Press Conference Live https://t.co/kbUBf5KUkh",
+      "url": "https://x.com/ndtv/status/2128751536096624864"
+    },
+    {
+      "author_id": "959347911812239360",
+      "created_at": "2026-12-04T07:43:28.000Z",
+      "edit_history_tweet_ids": [
+        "2128757060175282409"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Press Conference। Raisen.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 55,
+            "expanded_url": "https://x.com/i/broadcasts/2aWMLPqMZBzzzr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128757061538439168/0EmzaOPE?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128757061538439168/0EmzaOPE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 32,
+            "status": 200,
+            "title": "Office of Shivraj",
+            "unwound_url": "https://x.com/i/broadcasts/2aWMLPqMZBzzzr",
+            "url": "https://t.co/n6psCioJ6k"
+          }
+        ]
+      },
+      "id": "2128757060175282409",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 964,
+        "like_count": 3,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "LIVE: Press Conference। Raisen. https://t.co/n6psCioJ6k",
+      "url": "https://x.com/OfficeofSSC/status/2128757060175282409"
+    },
+    {
+      "author_id": "398537661",
+      "created_at": "2026-12-04T07:44:42.000Z",
+      "edit_history_tweet_ids": [
+        "2128757373581795337"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "PRESS CONFERENCE | MATTERS OF NATIONAL IMPORTANCE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 73,
+            "expanded_url": "https://x.com/i/broadcasts/2MEWXNOoYlbVZK",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128460855251759104/0cXIy5E3?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128757416011452416/mg51TaAZ?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128460855251759104/0cXIy5E3?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128757416011452416/mg51TaAZ?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 58,
+            "start": 50,
             "status": 200,
-            "title": "Rahul Gandhi",
-            "unwound_url": "https://x.com/i/broadcasts/2LPlWEeWYQOWqP",
-            "url": "https://t.co/SXZ4HNPHcx"
+            "title": "Uganda Media Centre",
+            "unwound_url": "https://x.com/i/broadcasts/2MEWXNOoYlbVZK",
+            "url": "https://t.co/VQSDb2q0jZ"
           }
         ]
       },
-      "id": "2128693770711605413",
+      "id": "2128757373581795337",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 8,
+        "impression_count": 715,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "PRESS CONFERENCE | MATTERS OF NATIONAL IMPORTANCE https://t.co/VQSDb2q0jZ",
+      "url": "https://x.com/UgandaMediaCent/status/2128757373581795337"
+    },
+    {
+      "author_id": "355989081",
+      "created_at": "2026-12-04T06:30:38.000Z",
+      "edit_history_tweet_ids": [
+        "2128738732471914642"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Post-Monetary Policy Press Conference By RBI Governor Sanjay Malhotra",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 99,
+            "expanded_url": "https://x.com/i/broadcasts/2lgKypnLQmkYyo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128738780232458241/8MJHJa_9?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128738780232458241/8MJHJa_9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 76,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2lgKypnLQmkYyo",
+            "url": "https://t.co/RBZA65cjGH"
+          }
+        ]
+      },
+      "id": "2128738732471914642",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10752,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 4
+      },
+      "text": "LIVE: Post-Monetary Policy Press Conference By RBI Governor Sanjay Malhotra https://t.co/RBZA65cjGH",
+      "url": "https://x.com/ANI/status/2128738732471914642"
+    },
+    {
+      "author_id": "478432912",
+      "created_at": "2026-12-04T06:10:34.000Z",
+      "edit_history_tweet_ids": [
+        "2128733680936103959"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Post Monetary Policy Press Conference by Shri Sanjay Malhotra, Governor, RBI - December 4, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2kEKbeWlAXZOLN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128733723550257153/NCofADlb?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128733723550257153/NCofADlb?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "ReserveBankOfIndia",
+            "unwound_url": "https://x.com/i/broadcasts/2kEKbeWlAXZOLN",
+            "url": "https://t.co/AmoIJsakgd"
+          }
+        ]
+      },
+      "id": "2128733680936103959",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 13001,
+        "like_count": 38,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 8
+      },
+      "text": "Post Monetary Policy Press Conference by Shri Sanjay Malhotra, Governor, RBI - December 4, 2026 https://t.co/AmoIJsakgd",
+      "url": "https://x.com/RBI/status/2128733680936103959"
+    },
+    {
+      "author_id": "1295484138",
+      "created_at": "2026-12-04T07:45:51.000Z",
+      "edit_history_tweet_ids": [
+        "2128757661294272964"
+      ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 130,
+            "start": 124,
+            "tag": "qubic"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Qubic & Chill #296: Qubic Community Update, Jensen Huang Grilled By Senate (Fox News Is Hurt), Psyop Anime & More! $qubic",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 154,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpEpYqKbKVXj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128757703786795008/65R-V3Gm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128757703786795008/65R-V3Gm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 131,
+            "status": 200,
+            "title": "samson ‎ױ",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpEpYqKbKVXj",
+            "url": "https://t.co/di0zvpwwkK"
+          }
+        ]
+      },
+      "id": "2128757661294272964",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 65,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Qubic &amp; Chill #296: Qubic Community Update, Jensen Huang Grilled By Senate (Fox News Is Hurt), Psyop Anime &amp; More!  $qubic https://t.co/di0zvpwwkK",
+      "url": "https://x.com/samsonofLA/status/2128757661294272964"
+    },
+    {
+      "author_id": "355989081",
+      "created_at": "2026-12-04T07:20:37.000Z",
+      "edit_history_tweet_ids": [
+        "2128751313098064227"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING LIVE: Captain Amarinder Singh Rejoins Congress Party I Punjab Polls",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 100,
+            "expanded_url": "https://x.com/i/broadcasts/2brloapqnMRPlY",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128751355615698944/XHdD9Rti?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128751355615698944/XHdD9Rti?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 77,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2brloapqnMRPlY",
+            "url": "https://t.co/jhdbkUN9Gw"
+          }
+        ]
+      },
+      "id": "2128751313098064227",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 18284,
+        "like_count": 39,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 2
+      },
+      "text": "BREAKING LIVE: Captain Amarinder Singh Rejoins Congress Party I Punjab Polls https://t.co/jhdbkUN9Gw",
+      "url": "https://x.com/ANI/status/2128751313098064227"
+    },
+    {
+      "author_id": "37034483",
+      "created_at": "2026-12-04T07:39:40.000Z",
+      "edit_history_tweet_ids": [
+        "2128751536096624864",
+        "2128754040880373775",
+        "2128756104024998247"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 9,
+            "start": 0,
+            "tag": "BREAKING"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Congress Press Conference Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2rJBqXzaAZRjmN",
+            "start": 93,
+            "status": 200,
+            "title": "NDTV",
+            "unwound_url": "https://x.com/i/broadcasts/2rJBqXzaAZRjmN",
+            "url": "https://t.co/kbUBf5KUkh"
+          }
+        ]
+      },
+      "id": "2128756104024998247",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2701,
+        "like_count": 3,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "#BREAKING | Amarinder Singh Returns To Congress Ahead Of Punjab Polls, After 5 Years In BJP \nhttps://t.co/kbUBf5KUkh",
+      "url": "https://x.com/ndtv/status/2128756104024998247"
+    },
+    {
+      "author_id": "37034483",
+      "created_at": "2026-12-04T07:31:28.000Z",
+      "edit_history_tweet_ids": [
+        "2128751536096624864",
+        "2128754040880373775",
+        "2128756104024998247"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 9,
+            "start": 0,
+            "tag": "BREAKING"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Congress Press Conference Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2rJBqXzaAZRjmN",
+            "start": 93,
+            "status": 200,
+            "title": "NDTV",
+            "unwound_url": "https://x.com/i/broadcasts/2rJBqXzaAZRjmN",
+            "url": "https://t.co/kbUBf5KUkh"
+          }
+        ]
+      },
+      "id": "2128754040880373775",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2048,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: Special Press Conference | Indira Bhawan, New Delhi\nhttps://t.co/SXZ4HNPHcx",
-      "url": "https://x.com/AmirQureshi_IND/status/2128693770711605413"
-    },
-    {
-      "author_id": "1761697828655480832",
-      "created_at": "2026-12-04T03:04:55.000Z",
-      "edit_history_tweet_ids": [
-        "2128686961674301540"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "America Rising News - Lifting The Veil",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 62,
-            "expanded_url": "https://x.com/i/broadcasts/2MEWJEoQJkaeYO",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128687004213002241/fxIsT3a4?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128687004213002241/fxIsT3a4?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 39,
-            "status": 200,
-            "title": "America Rising Media",
-            "unwound_url": "https://x.com/i/broadcasts/2MEWJEoQJkaeYO",
-            "url": "https://t.co/KKyqS1Skbj"
-          }
-        ]
-      },
-      "id": "2128686961674301540",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 309,
-        "like_count": 10,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 6
-      },
-      "text": "America Rising News - Lifting The Veil https://t.co/KKyqS1Skbj",
-      "url": "https://x.com/_ARMedia/status/2128686961674301540"
+      "text": "#BREAKING | Amarinder Singh Returns To Congress Ahead Of Punjab Polls, After 4 Years In BJP \nhttps://t.co/kbUBf5KUkh",
+      "url": "https://x.com/ndtv/status/2128754040880373775"
     },
     {
       "author_id": "2029725690371903488",
@@ -150,7 +456,7 @@
       "id": "2128723543995396582",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 20,
+        "impression_count": 22,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
@@ -160,94 +466,139 @@
       "url": "https://x.com/asaonofriend/status/2128723543995396582"
     },
     {
-      "author_id": "3828690467",
-      "created_at": "2026-12-04T03:09:59.000Z",
+      "author_id": "2975906151",
+      "created_at": "2026-12-04T07:57:47.000Z",
       "edit_history_tweet_ids": [
-        "2128688236193030487"
+        "2128760663099183174"
       ],
       "entities": {
         "urls": [
           {
-            "description": "Black Identity and Conservative Politics: A Direct Conversation",
+            "description": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 87,
-            "expanded_url": "https://x.com/i/broadcasts/2QnpmlerRJYVdW",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2128688278748438528/aVEZYool?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128688278748438528/aVEZYool?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 64,
-            "status": 200,
-            "title": "cjshinesbright",
-            "unwound_url": "https://x.com/i/broadcasts/2QnpmlerRJYVdW",
-            "url": "https://t.co/uEQripPhYj"
-          }
-        ]
-      },
-      "id": "2128688236193030487",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 18,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Black Identity and Conservative Politics: A Direct Conversation https://t.co/uEQripPhYj",
-      "url": "https://x.com/CrystalNicholeJ/status/2128688236193030487"
-    },
-    {
-      "author_id": "1245226694400598023",
-      "created_at": "2026-12-04T04:30:00.000Z",
-      "edit_history_tweet_ids": [
-        "2128708375475105950"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "UMINGLE DEBATES LIVE: Israel, Politics, Religion & More — Come Challenge Me!",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 104,
-            "expanded_url": "https://x.com/i/broadcasts/2JQaljrJndBzOY",
+            "end": 115,
+            "expanded_url": "https://x.com/i/broadcasts/2jPKdLRAgVYJPj",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128708418055622656/nmuIh9tL?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128623041496088576/I3VJGWHY?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128708418055622656/nmuIh9tL?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128623041496088576/I3VJGWHY?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 81,
+            "start": 92,
             "status": 200,
-            "title": "Nick Matau",
-            "unwound_url": "https://x.com/i/broadcasts/2JQaljrJndBzOY",
-            "url": "https://t.co/1mOmogkFXt"
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2jPKdLRAgVYJPj",
+            "url": "https://t.co/a2CZlLXwGZ"
           }
         ]
       },
-      "id": "2128708375475105950",
+      "id": "2128760663099183174",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 809,
-        "like_count": 16,
+        "impression_count": 1,
+        "like_count": 1,
         "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 1
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "UMINGLE DEBATES LIVE: Israel, Politics, Religion &amp; More — Come Challenge Me! https://t.co/1mOmogkFXt",
-      "url": "https://x.com/nick_matau/status/2128708375475105950"
+      "text": "President Trump and the First Lady Participate in the 2026 National Christmas Tree Lighting https://t.co/a2CZlLXwGZ",
+      "url": "https://x.com/RNRFlorida/status/2128760663099183174"
+    },
+    {
+      "author_id": "1245226694400598023",
+      "created_at": "2026-12-04T07:06:41.000Z",
+      "edit_history_tweet_ids": [
+        "2128747803815944242"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "PART 2 UMINGLE DEBATES LIVE: Israel, Politics, Religion & More — Come Challenge Me!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2WXpEKOoJKLmyO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128747846346149888/IhIlGOGM?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128747846346149888/IhIlGOGM?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 88,
+            "status": 200,
+            "title": "Nick Matau",
+            "unwound_url": "https://x.com/i/broadcasts/2WXpEKOoJKLmyO",
+            "url": "https://t.co/NcpGJjwjgw"
+          }
+        ]
+      },
+      "id": "2128747803815944242",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 567,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "text": "PART 2 UMINGLE DEBATES LIVE: Israel, Politics, Religion &amp; More — Come Challenge Me! https://t.co/NcpGJjwjgw",
+      "url": "https://x.com/nick_matau/status/2128747803815944242"
+    },
+    {
+      "author_id": "381429945",
+      "created_at": "2026-12-04T07:06:28.000Z",
+      "edit_history_tweet_ids": [
+        "2128747748321120730"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Road To Election 2027 with Laja Adeoye, Friday, 04/12/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2NgrmlzjJRmyLB",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2128747790859677696/IZz8xMKC?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128747790859677696/IZz8xMKC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "Nigeria Info FM 99.3",
+            "unwound_url": "https://x.com/i/broadcasts/2NgrmlzjJRmyLB",
+            "url": "https://t.co/C621Ke6uX0"
+          }
+        ]
+      },
+      "id": "2128747748321120730",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1650,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Road To Election 2027 with Laja Adeoye, Friday, 04/12/2026 https://t.co/C621Ke6uX0",
+      "url": "https://x.com/NigeriainfoFM/status/2128747748321120730"
     },
     {
       "author_id": "1802854285547323393",
@@ -262,6 +613,18 @@
             "display_url": "x.com/i/broadcasts/2…",
             "end": 121,
             "expanded_url": "https://x.com/i/broadcasts/2nQLYKRBOKmABr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128721456192487424/Rg4bCDFL?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2128721456192487424/Rg4bCDFL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
             "start": 98,
             "status": 200,
             "title": "Dave Ibrahim",
@@ -273,7 +636,7 @@
       "id": "2128721413817471134",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 26,
+        "impression_count": 30,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -283,73 +646,254 @@
       "url": "https://x.com/RealDaveIbrahim/status/2128721413817471134"
     },
     {
-      "author_id": "935942321756966912",
-      "created_at": "2026-12-04T04:59:55.000Z",
+      "author_id": "245687754",
+      "created_at": "2026-12-04T07:24:58.000Z",
       "edit_history_tweet_ids": [
-        "2128715902430630064"
+        "2128752406364307857"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 154,
+            "start": 139,
+            "tag": "AmarinderSingh"
+          },
+          {
+            "end": 164,
+            "start": 155,
+            "tag": "Congress"
+          },
+          {
+            "end": 169,
+            "start": 165,
+            "tag": "PTI"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE STREAMING | Amarinder Singh joins Congress at AICC headquarters in New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 137,
+            "expanded_url": "https://x.com/i/broadcasts/2lgKyQmXlEyXKn",
+            "start": 114,
+            "status": 200,
+            "title": "Press Trust of India",
+            "unwound_url": "https://x.com/i/broadcasts/2lgKyQmXlEyXKn",
+            "url": "https://t.co/SbOSdYp0We"
+          }
+        ]
+      },
+      "id": "2128752406364307857",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1992,
+        "like_count": 13,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "LIVE STREAMING | Amarinder Singh joins Congress at AICC headquarters in New Delhi\n\nWatch LIVE proceedings.\n\nLINK: https://t.co/SbOSdYp0We\n\n#AmarinderSingh #Congress #PTI",
+      "url": "https://x.com/PTI_News/status/2128752406364307857"
+    },
+    {
+      "author_id": "150623438",
+      "created_at": "2026-12-04T07:23:54.000Z",
+      "edit_history_tweet_ids": [
+        "2128752136443883547"
       ],
       "entities": {
         "urls": [
           {
-            "description": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT",
-            "display_url": "x.com/i/broadcasts/1…",
-            "end": 60,
-            "expanded_url": "https://x.com/i/broadcasts/1nxeLMbEYzoJX",
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2kEKvqpnqebnNX",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128715944835063808/pXREo97f?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128752179062136832/3aJnDSjU?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128715944835063808/pXREo97f?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128752179062136832/3aJnDSjU?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 37,
+            "start": 101,
             "status": 200,
-            "title": "Real America's Voice (RAV)",
-            "unwound_url": "https://x.com/i/broadcasts/1nxeLMbEYzoJX",
-            "url": "https://t.co/pMAMDWWPg9"
+            "title": "Prabhasakshi",
+            "unwound_url": "https://x.com/i/broadcasts/2kEKvqpnqebnNX",
+            "url": "https://t.co/o5t5Rk9wmT"
           }
         ]
       },
-      "id": "2128715902430630064",
+      "id": "2128752136443883547",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 2921,
-        "like_count": 9,
+        "impression_count": 47,
+        "like_count": 0,
         "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 2
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT https://t.co/pMAMDWWPg9",
-      "url": "https://x.com/RealAmVoice/status/2128715902430630064"
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi https://t.co/o5t5Rk9wmT",
+      "url": "https://x.com/prabhasakshi/status/2128752136443883547"
     },
     {
-      "author_id": "1691380072517664769",
-      "created_at": "2026-12-04T05:20:17.000Z",
+      "author_id": "3181564026",
+      "created_at": "2026-12-04T07:57:09.000Z",
       "edit_history_tweet_ids": [
-        "2128720925407531097",
-        "2128721029543645336"
+        "2128760505389224026"
       ],
       "entities": {
         "urls": [
           {
-            "description": "LIVE NSC9 NEWS",
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 49,
-            "expanded_url": "https://x.com/i/broadcasts/2zkrzygWZPplpP",
-            "start": 26,
+            "end": 125,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "start": 102,
             "status": 200,
-            "title": "NSC9 News",
-            "unwound_url": "https://x.com/i/broadcasts/2zkrzygWZPplpP",
-            "url": "https://t.co/3KaQKGQGGj"
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "url": "https://t.co/xUBQpH4oLh"
           }
         ]
       },
-      "id": "2128721029543645336",
+      "id": "2128760505389224026",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi\n\nhttps://t.co/xUBQpH4oLh",
+      "url": "https://x.com/SandeepGuptaINC/status/2128760505389224026"
+    },
+    {
+      "author_id": "1153045459",
+      "created_at": "2026-12-04T07:20:12.000Z",
+      "edit_history_tweet_ids": [
+        "2128751207544172859"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "start": 101,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "url": "https://t.co/YncevPFF2E"
+          }
+        ]
+      },
+      "id": "2128751207544172859",
+      "public_metrics": {
+        "bookmark_count": 8,
+        "impression_count": 18340,
+        "like_count": 563,
+        "quote_count": 12,
+        "reply_count": 7,
+        "retweet_count": 169
+      },
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi https://t.co/YncevPFF2E",
+      "url": "https://x.com/INCIndia/status/2128751207544172859"
+    },
+    {
+      "author_id": "16293020",
+      "created_at": "2026-12-04T07:21:21.000Z",
+      "edit_history_tweet_ids": [
+        "2128751493893492773"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2LPlXrOQLdPojz",
+            "start": 101,
+            "status": 200,
+            "title": "Indian Youth Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2LPlXrOQLdPojz",
+            "url": "https://t.co/z64PMSyFVG"
+          }
+        ]
+      },
+      "id": "2128751493893492773",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2199,
+        "like_count": 35,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 6
+      },
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi https://t.co/z64PMSyFVG",
+      "url": "https://x.com/IYC/status/2128751493893492773"
+    },
+    {
+      "author_id": "2410755840",
+      "created_at": "2026-12-04T07:23:29.000Z",
+      "edit_history_tweet_ids": [
+        "2128752032697975213"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 134,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "start": 111,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "url": "https://t.co/QXfi680QQD"
+          }
+        ]
+      },
+      "id": "2128752032697975213",
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 18203,
+        "like_count": 1202,
+        "quote_count": 10,
+        "reply_count": 20,
+        "retweet_count": 261
+      },
+      "text": "LIVE: Former CM Punjab Captain Amarinder Singh ji joins the Indian National Congress at AICC Office, New Delhi https://t.co/QXfi680QQD",
+      "url": "https://x.com/SachinPilot/status/2128752032697975213"
+    },
+    {
+      "author_id": "1714955538",
+      "created_at": "2026-12-04T07:30:06.000Z",
+      "edit_history_tweet_ids": [
+        "2128753698264486050"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 126,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "start": 103,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "url": "https://t.co/u47SdW1is8"
+          }
+        ]
+      },
+      "id": "2128753698264486050",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 34,
@@ -358,836 +902,254 @@
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE NSC9 NEWS 04-12-2026 https://t.co/3KaQKGQGGj",
-      "url": "https://x.com/nsc9news/status/2128721029543645336"
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi\n\n https://t.co/u47SdW1is8",
+      "url": "https://x.com/INCPuducherry/status/2128753698264486050"
     },
     {
-      "author_id": "1339166129110065152",
-      "created_at": "2026-12-04T05:59:55.000Z",
+      "author_id": "2766671418",
+      "created_at": "2026-12-04T07:36:40.000Z",
       "edit_history_tweet_ids": [
-        "2128731001300066775"
+        "2128755349545238898"
       ],
       "entities": {
         "urls": [
           {
-            "description": "GB News",
-            "display_url": "x.com/i/broadcasts/1…",
-            "end": 31,
-            "expanded_url": "https://x.com/i/broadcasts/1zqKVdeweeLJB",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128731043687723008/a2Exp7Hd?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128731043687723008/a2Exp7Hd?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 8,
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "start": 101,
             "status": 200,
-            "title": "GB News",
-            "unwound_url": "https://x.com/i/broadcasts/1zqKVdeweeLJB",
-            "url": "https://t.co/pZvEAsFGlz"
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "url": "https://t.co/Gwg41tH6iZ"
           }
         ]
       },
-      "id": "2128731001300066775",
+      "id": "2128755349545238898",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1279,
-        "like_count": 1,
+        "impression_count": 240,
+        "like_count": 10,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 2
       },
-      "text": "GB News https://t.co/pZvEAsFGlz",
-      "url": "https://x.com/GBNEWS/status/2128731001300066775"
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi\nhttps://t.co/Gwg41tH6iZ",
+      "url": "https://x.com/INC_Andhra/status/2128755349545238898"
     },
     {
-      "author_id": "1060814021333581824",
-      "created_at": "2026-12-04T04:21:34.000Z",
+      "author_id": "1375137178762633217",
+      "created_at": "2026-12-04T07:22:00.000Z",
       "edit_history_tweet_ids": [
-        "2128706253597639099"
+        "2128751659182694676"
       ],
       "entities": {
         "urls": [
           {
-            "description": "The Heads Show | President Museveni on Jose Chameleone",
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 78,
-            "expanded_url": "https://x.com/i/broadcasts/2gqLWoLldrEEdv",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2AMlWPBQXaXQjO",
             "images": [
               {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128706296102719488/GyrkWbSH?format=jpg&name=orig",
-                "width": 1920
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2128751701725462528/qYoXw8KE?format=jpg&name=orig",
+                "width": 1280
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128706296102719488/GyrkWbSH?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128751701725462528/qYoXw8KE?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 55,
+            "start": 101,
             "status": 200,
-            "title": "Gugudde TV Uganda",
-            "unwound_url": "https://x.com/i/broadcasts/2gqLWoLldrEEdv",
-            "url": "https://t.co/jFboVw4W7q"
+            "title": "INC TV",
+            "unwound_url": "https://x.com/i/broadcasts/2AMlWPBQXaXQjO",
+            "url": "https://t.co/46r1kECbfg"
           }
         ]
       },
-      "id": "2128706253597639099",
+      "id": "2128751659182694676",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 69,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "The Heads Show | President Museveni on Jose Chameleone https://t.co/jFboVw4W7q",
-      "url": "https://x.com/guguddetvuganda/status/2128706253597639099"
-    },
-    {
-      "author_id": "1307797792736325639",
-      "created_at": "2026-12-04T04:46:08.000Z",
-      "edit_history_tweet_ids": [
-        "2128712434470859134"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "24/7 Poliscoop Live news",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 48,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrlvnBOdRkJB",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128712476946571264/-PAw3pGa?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128712476946571264/-PAw3pGa?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 25,
-            "status": 200,
-            "title": "Poliscoop Media",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrlvnBOdRkJB",
-            "url": "https://t.co/uko0mOCWAa"
-          }
-        ]
-      },
-      "id": "2128712434470859134",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 389,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "24/7 Poliscoop Live news https://t.co/uko0mOCWAa",
-      "url": "https://x.com/poliscoopmedia/status/2128712434470859134"
-    },
-    {
-      "author_id": "1541353538491764736",
-      "created_at": "2026-12-04T04:40:18.000Z",
-      "edit_history_tweet_ids": [
-        "2128710967101931731"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "LIVE X NEWS & Space 12/3",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 52,
-            "expanded_url": "https://x.com/i/broadcasts/2jPKBYpapebZOW",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128711009766346752/UBrfFmUz?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128711009766346752/UBrfFmUz?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 29,
-            "status": 200,
-            "title": "David",
-            "unwound_url": "https://x.com/i/broadcasts/2jPKBYpapebZOW",
-            "url": "https://t.co/H3zS0XgiE5"
-          }
-        ]
-      },
-      "id": "2128710967101931731",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 29,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE X NEWS &amp; Space 12/3 https://t.co/H3zS0XgiE5",
-      "url": "https://x.com/TruthDebates/status/2128710967101931731"
-    },
-    {
-      "author_id": "1438604288025153542",
-      "created_at": "2026-12-04T04:00:13.000Z",
-      "edit_history_tweet_ids": [
-        "2128700878337229095"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Rapid fire news #1258 ~STUFF & THINGS THURSDAY~",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 75,
-            "expanded_url": "https://x.com/i/broadcasts/2YRpnJpmXPbPvk",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128700888101392384/ywkXx9UV?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128700888101392384/ywkXx9UV?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 52,
-            "status": 200,
-            "title": "Average Joe Patriot 1776",
-            "unwound_url": "https://x.com/i/broadcasts/2YRpnJpmXPbPvk",
-            "url": "https://t.co/Z0hpBYgBsF"
-          }
-        ]
-      },
-      "id": "2128700878337229095",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 380,
-        "like_count": 9,
+        "impression_count": 678,
+        "like_count": 6,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 3
       },
-      "text": "Rapid fire news #1258 ~STUFF &amp; THINGS THURSDAY~\nhttps://t.co/Z0hpBYgBsF",
-      "url": "https://x.com/AJPArmy/status/2128700878337229095"
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi https://t.co/46r1kECbfg",
+      "url": "https://x.com/INC_Television/status/2128751659182694676"
     },
     {
-      "author_id": "1438604288025153542",
-      "created_at": "2026-12-04T04:00:05.000Z",
+      "author_id": "922120340032991232",
+      "created_at": "2026-12-04T07:30:15.000Z",
       "edit_history_tweet_ids": [
-        "2128700845369823320"
+        "2128753736470364307"
       ],
       "entities": {
         "urls": [
           {
-            "description": "Rapid fire news #1258 ~STUFF & THINGS THURSDAY~",
+            "description": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 75,
-            "expanded_url": "https://x.com/i/broadcasts/2YRpnJpmXPbPvk",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128700888101392384/ywkXx9UV?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128700888101392384/ywkXx9UV?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 52,
+            "end": 125,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "start": 102,
             "status": 200,
-            "title": "Average Joe Patriot 1776",
-            "unwound_url": "https://x.com/i/broadcasts/2YRpnJpmXPbPvk",
-            "url": "https://t.co/Z0hpBYg3D7"
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpEkbRNQEEvM",
+            "url": "https://t.co/1lF08dWG5A"
           }
         ]
       },
-      "id": "2128700845369823320",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 986,
-        "like_count": 25,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 17
-      },
-      "text": "Rapid fire news #1258 ~STUFF &amp; THINGS THURSDAY~ https://t.co/Z0hpBYg3D7",
-      "url": "https://x.com/AJPArmy/status/2128700845369823320"
-    },
-    {
-      "author_id": "1691380072517664769",
-      "created_at": "2026-12-04T05:19:52.000Z",
-      "edit_history_tweet_ids": [
-        "2128720925407531097",
-        "2128721029543645336"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "LIVE NSC9 NEWS",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 38,
-            "expanded_url": "https://x.com/i/broadcasts/2zkrzygWZPplpP",
-            "start": 15,
-            "status": 200,
-            "title": "NSC9 News",
-            "unwound_url": "https://x.com/i/broadcasts/2zkrzygWZPplpP",
-            "url": "https://t.co/3KaQKGQGGj"
-          }
-        ]
-      },
-      "id": "2128720925407531097",
+      "id": "2128753736470364307",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 12,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE NSC9 NEWS https://t.co/3KaQKGQGGj",
-      "url": "https://x.com/nsc9news/status/2128720925407531097"
-    },
-    {
-      "author_id": "1980270846297133056",
-      "created_at": "2026-12-04T06:01:36.000Z",
-      "edit_history_tweet_ids": [
-        "2128731424530555346"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "I would like to be president of palestine 🇵🇸🇵🇸",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 70,
-            "expanded_url": "https://x.com/i/broadcasts/2nQLYWdaMnVegj",
-            "start": 47,
-            "status": 200,
-            "title": "Josafe elfalal",
-            "unwound_url": "https://x.com/i/broadcasts/2nQLYWdaMnVegj",
-            "url": "https://t.co/gDV3OtnGxy"
-          }
-        ]
-      },
-      "id": "2128731424530555346",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "I would like to be president of palestine 🇵🇸🇵🇸 https://t.co/gDV3OtnGxy",
-      "url": "https://x.com/sef61043/status/2128731424530555346"
-    },
-    {
-      "author_id": "41716369",
-      "created_at": "2026-12-04T04:57:24.000Z",
-      "edit_history_tweet_ids": [
-        "2128715269908406300"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "TNA THURSDAY NIGHT IMPACT 12.3.26 REVIEW | TRIPLE THREAT REVOLVER RETURNS! | NEWS & MORE | TNI",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 122,
-            "expanded_url": "https://x.com/i/broadcasts/2XyeJBJQlEzKAB",
-            "images": [
-              {
-                "height": 675,
-                "url": "https://pbs.twimg.com/news_img/2128707710245900289/ekHiyCHr?format=jpg&name=orig",
-                "width": 1200
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128707710245900289/ekHiyCHr?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 99,
-            "status": 200,
-            "title": "William Gardner",
-            "unwound_url": "https://x.com/i/broadcasts/2XyeJBJQlEzKAB",
-            "url": "https://t.co/I1w1xvp5NM"
-          }
-        ]
-      },
-      "id": "2128715269908406300",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 123,
+        "impression_count": 353,
         "like_count": 4,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "TNA THURSDAY NIGHT IMPACT 12.3.26 REVIEW | TRIPLE THREAT REVOLVER RETURNS! | NEWS &amp; MORE | TNI https://t.co/I1w1xvp5NM",
-      "url": "https://x.com/williammgardner/status/2128715269908406300"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2026-12-04T03:26:06.000Z",
-      "edit_history_tweet_ids": [
-        "2128692291191853483"
-      ],
-      "entities": {
-        "hashtags": [
-          {
-            "end": 5,
-            "start": 0,
-            "tag": "LIVE"
-          },
-          {
-            "end": 60,
-            "start": 47,
-            "tag": "ITLivestream"
-          }
-        ],
-        "mentions": [
-          {
-            "end": 75,
-            "id": "1243960910437220352",
-            "start": 63,
-            "username": "Sriya_Kundu"
-          }
-        ],
-        "urls": [
-          {
-            "description": "#LIVE || Take a look at the top news headlines #ITLivestream | @Sriya_Kundu",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 100,
-            "expanded_url": "https://x.com/i/broadcasts/2zkrzZXAqzAArK",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128692333650821121/ohp14tzs?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128692333650821121/ohp14tzs?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 77,
-            "status": 200,
-            "title": "IndiaToday",
-            "unwound_url": "https://x.com/i/broadcasts/2zkrzZXAqzAArK",
-            "url": "https://t.co/EC7xE4pkpL"
-          }
-        ]
-      },
-      "id": "2128692291191853483",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1154,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "#LIVE || Take a look at the top news headlines #ITLivestream | @Sriya_Kundu  https://t.co/EC7xE4pkpL",
-      "url": "https://x.com/IndiaToday/status/2128692291191853483"
-    },
-    {
-      "author_id": "1912545487078789120",
-      "created_at": "2026-12-04T03:16:15.000Z",
-      "edit_history_tweet_ids": [
-        "2128689814161789138"
-      ],
-      "entities": {
-        "hashtags": [
-          {
-            "end": 153,
-            "start": 136,
-            "tag": "wrestlingpodcast"
-          },
-          {
-            "end": 159,
-            "start": 154,
-            "tag": "live"
-          }
-        ],
-        "urls": [
-          {
-            "description": "Main Event Mamas Live: Midnight Confessions — Dating With Kids Is Not a Disqualifier, Ospreay Gives Up the Gold, and Roman Reigns Falls at WarGames",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 134,
-            "expanded_url": "https://x.com/i/broadcasts/2VNXLepQqybjVY",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128689815755669504/XrJzk9gl?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128689815755669504/XrJzk9gl?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 111,
-            "status": 200,
-            "title": "Main Event Mamas Podcast",
-            "unwound_url": "https://x.com/i/broadcasts/2VNXLepQqybjVY",
-            "url": "https://t.co/H0vjXPPLDx"
-          }
-        ]
-      },
-      "id": "2128689814161789138",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 35,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "We're live and talking wrestling news and rumors! AEW Revolution on Wrestlemania weekend. Is this a good idea? https://t.co/H0vjXPPLDx  #wrestlingpodcast #live",
-      "url": "https://x.com/MainEventMamas/status/2128689814161789138"
+      "text": "LIVE: Eminent and prominent personality Joins the Indian National Congress at AICC Office, New Delhi\n\nhttps://t.co/1lF08dWG5A",
+      "url": "https://x.com/INCBihar/status/2128753736470364307"
     },
     {
-      "author_id": "1245247211052716032",
-      "created_at": "2026-12-04T03:14:02.000Z",
+      "author_id": "735790469947359235",
+      "created_at": "2026-12-04T06:37:03.000Z",
       "edit_history_tweet_ids": [
-        "2128689255144673428"
+        "2128740345886466354"
       ],
       "entities": {
         "urls": [
           {
-            "description": "BAMA Needs GOOD NEWS! Gayles Back in the 2027 Class?! / Alabama Crimson Tide LIVE CALL-IN Show 113",
+            "description": "How shameless can one be to preach democracy and attack those who disagree with you in the same breath? Well, thats Congress for you! Peak shameless behaviour.",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 122,
-            "expanded_url": "https://x.com/i/broadcasts/2YRpnEypYeXOod",
+            "end": 184,
+            "expanded_url": "https://x.com/i/broadcasts/2POpMvdXbVeZNj",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128689297796497408/G5BrYIB3?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2128740347207688192/63P28UDF?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128689297796497408/G5BrYIB3?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2128740347207688192/63P28UDF?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 99,
+            "start": 161,
             "status": 200,
-            "title": "Jackson Johnson",
-            "unwound_url": "https://x.com/i/broadcasts/2YRpnEypYeXOod",
-            "url": "https://t.co/wGqddg5ier"
+            "title": "N Ramchander Rao",
+            "unwound_url": "https://x.com/i/broadcasts/2POpMvdXbVeZNj",
+            "url": "https://t.co/yGyV9iPiqB"
           }
         ]
       },
-      "id": "2128689255144673428",
+      "id": "2128740345886466354",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 238,
-        "like_count": 5,
+        "impression_count": 604,
+        "like_count": 17,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 4
       },
-      "text": "BAMA Needs GOOD NEWS! Gayles Back in the 2027 Class?! / Alabama Crimson Tide LIVE CALL-IN Show 113 https://t.co/wGqddg5ier",
-      "url": "https://x.com/JacksonVOCFB/status/2128689255144673428"
-    },
-    {
-      "author_id": "2084262738835148801",
-      "created_at": "2026-12-04T03:30:26.000Z",
-      "edit_history_tweet_ids": [
-        "2128693383296086222"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Kelsey Mitchell is a victom / Caitlin Clark and Fever News",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 82,
-            "expanded_url": "https://x.com/i/broadcasts/2EmRWYgozqalbk",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2128693425914474496/DlH2mVON?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128693425914474496/DlH2mVON?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 59,
-            "status": 200,
-            "title": "Letstalkksports",
-            "unwound_url": "https://x.com/i/broadcasts/2EmRWYgozqalbk",
-            "url": "https://t.co/ewldYi2NMP"
-          }
-        ]
-      },
-      "id": "2128693383296086222",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 457,
-        "like_count": 6,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Kelsey Mitchell is a victom / Caitlin Clark and Fever News https://t.co/ewldYi2NMP",
-      "url": "https://x.com/letstalkksports/status/2128693383296086222"
-    },
-    {
-      "author_id": "1899414251653234688",
-      "created_at": "2026-12-04T04:24:56.000Z",
-      "edit_history_tweet_ids": [
-        "2128707099391840617"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "AINT NO CELEBRITY RUNNING BEHIND ME YOU GOING TO END UP ON THE NEWS FUCKING WITH ME",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 108,
-            "expanded_url": "https://x.com/i/broadcasts/2vyapXvYLBXnaB",
-            "images": [
-              {
-                "height": 1280,
-                "url": "https://pbs.twimg.com/news_img/2128707142874189825/zSqGUKnr?format=jpg&name=orig",
-                "width": 720
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128707142874189825/zSqGUKnr?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 85,
-            "status": 200,
-            "title": "ZAM FARMER BIG SUS",
-            "unwound_url": "https://x.com/i/broadcasts/2vyapXvYLBXnaB",
-            "url": "https://t.co/u90YR0jPCk"
-          }
-        ]
-      },
-      "id": "2128707099391840617",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "AINT NO CELEBRITY RUNNING BEHIND ME YOU GOING TO END UP ON THE NEWS FUCKING WITH ME  https://t.co/u90YR0jPCk",
-      "url": "https://x.com/IDONTFUCWITHU12/status/2128707099391840617"
-    },
-    {
-      "author_id": "1621510754",
-      "created_at": "2026-12-04T05:11:10.000Z",
-      "edit_history_tweet_ids": [
-        "2128718733103231057"
-      ],
-      "entities": {
-        "hashtags": [
-          {
-            "end": 21,
-            "start": 13,
-            "tag": "Raiders"
-          },
-          {
-            "end": 81,
-            "start": 68,
-            "tag": "RaiderNation"
-          }
-        ],
-        "urls": [
-          {
-            "description": "EP114🚨ATS🏴‍☠️#Raiders Bye Week, Playoffs?! Mock Draft, FA Wishlist, #RaiderNation NEWS & RUMORS‼️",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 125,
-            "expanded_url": "https://x.com/i/broadcasts/2onKAmKZMXLYPp",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128718775591563264/0sUnaey4?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128718775591563264/0sUnaey4?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 102,
-            "status": 200,
-            "title": "PharoahNFL",
-            "unwound_url": "https://x.com/i/broadcasts/2onKAmKZMXLYPp",
-            "url": "https://t.co/wC25dZQmQh"
-          }
-        ]
-      },
-      "id": "2128718733103231057",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 72,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "EP114🚨ATS🏴‍☠️#Raiders Bye Week, Playoffs?! Mock Draft, FA Wishlist, #RaiderNation NEWS &amp; RUMORS‼️ https://t.co/wC25dZQmQh",
-      "url": "https://x.com/pharoahnfl/status/2128718733103231057"
-    },
-    {
-      "author_id": "49365553",
-      "created_at": "2026-12-04T04:24:50.000Z",
-      "edit_history_tweet_ids": [
-        "2128707071935656429"
-      ],
-      "entities": {
-        "hashtags": [
-          {
-            "end": 109,
-            "start": 101,
-            "tag": "podcast"
-          },
-          {
-            "end": 114,
-            "start": 110,
-            "tag": "fyp"
-          }
-        ],
-        "urls": [
-          {
-            "description": "Hip-Hop News & Rap Debates: Let’s Talk Music! Episode 21 | KLASIC LIVE (TRENDING TOPIC THURSDAY) #podcast #fyp",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 138,
-            "expanded_url": "https://x.com/i/broadcasts/2zkrzbQXRmEMWE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2128707114470088704/APyFy8ac?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128707114470088704/APyFy8ac?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 115,
-            "status": 200,
-            "title": "KLASIC",
-            "unwound_url": "https://x.com/i/broadcasts/2zkrzbQXRmEMWE",
-            "url": "https://t.co/A2ROVNGXVQ"
-          }
-        ]
-      },
-      "id": "2128707071935656429",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 52,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Hip-Hop News &amp; Rap Debates: Let’s Talk Music! Episode 21 | KLASIC LIVE (TRENDING TOPIC THURSDAY) #podcast #fyp https://t.co/A2ROVNGXVQ",
-      "url": "https://x.com/KLASICS/status/2128707071935656429"
-    },
-    {
-      "author_id": "1707048293883056128",
-      "created_at": "2026-12-04T04:04:59.000Z",
-      "edit_history_tweet_ids": [
-        "2128702078797091075"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "COLLEGE BASKETBALL PICKS 12/4 | CBB PREDICTIONS | BEST BETS, NEWS & ANALYSIS| PUMP FAKE POD",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 120,
-            "expanded_url": "https://x.com/i/broadcasts/2kEKbydoKejokn",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2128702121335750656/itE0vNGz?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2128702121335750656/itE0vNGz?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 97,
-            "status": 200,
-            "title": "Pump Fake Pod",
-            "unwound_url": "https://x.com/i/broadcasts/2kEKbydoKejokn",
-            "url": "https://t.co/6OQ0krMLdP"
-          }
-        ]
-      },
-      "id": "2128702078797091075",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 449,
-        "like_count": 6,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 3
-      },
-      "text": "COLLEGE BASKETBALL PICKS 12/4 | CBB PREDICTIONS |  BEST BETS, NEWS &amp; ANALYSIS| PUMP FAKE POD https://t.co/6OQ0krMLdP",
-      "url": "https://x.com/PumpFakePod/status/2128702078797091075"
+      "text": "How shameless can one be to preach democracy and attack those who disagree with you in the same breath? Well, thats Congress for you!\n\nPeak shameless behaviour. https://t.co/yGyV9iPiqB",
+      "url": "https://x.com/N_RamchanderRao/status/2128740345886466354"
     }
   ],
   "users": [
     {
-      "id": "1441664234874556417",
-      "name": "Mohammad Amir Qureshi",
+      "id": "37034483",
+      "name": "NDTV",
       "public_metrics": {
-        "followers_count": 1677,
-        "following_count": 2096,
-        "like_count": 219984,
-        "listed_count": 0,
-        "media_count": 1896,
-        "tweet_count": 29336
+        "followers_count": 17324513,
+        "following_count": 19,
+        "like_count": 63,
+        "listed_count": 14709,
+        "media_count": 801767,
+        "tweet_count": 1598668
       },
-      "username": "AmirQureshi_IND",
-      "verified": false,
-      "verified_type": "none"
+      "username": "ndtv",
+      "verified": true,
+      "verified_type": "business"
     },
     {
-      "id": "1761697828655480832",
-      "name": "America Rising Media",
+      "id": "959347911812239360",
+      "name": "Office of Shivraj",
       "public_metrics": {
-        "followers_count": 1795,
-        "following_count": 237,
-        "like_count": 6412,
-        "listed_count": 4,
-        "media_count": 1412,
-        "tweet_count": 8455
+        "followers_count": 2026986,
+        "following_count": 179,
+        "like_count": 7761,
+        "listed_count": 248,
+        "media_count": 35064,
+        "tweet_count": 53013
       },
-      "username": "_ARMedia",
+      "username": "OfficeofSSC",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "398537661",
+      "name": "Uganda Media Centre",
+      "public_metrics": {
+        "followers_count": 618558,
+        "following_count": 185,
+        "like_count": 1341,
+        "listed_count": 465,
+        "media_count": 23377,
+        "tweet_count": 56989
+      },
+      "username": "UgandaMediaCent",
+      "verified": true,
+      "verified_type": "government"
+    },
+    {
+      "id": "355989081",
+      "name": "ANI",
+      "public_metrics": {
+        "followers_count": 9486970,
+        "following_count": 0,
+        "like_count": 72,
+        "listed_count": 7880,
+        "media_count": 768257,
+        "tweet_count": 1204415
+      },
+      "username": "ANI",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "478432912",
+      "name": "ReserveBankOfIndia",
+      "public_metrics": {
+        "followers_count": 2518068,
+        "following_count": 5,
+        "like_count": 51,
+        "listed_count": 2767,
+        "media_count": 801,
+        "tweet_count": 20442
+      },
+      "username": "RBI",
+      "verified": true,
+      "verified_type": "government"
+    },
+    {
+      "id": "1295484138",
+      "name": "samson ‎ױ",
+      "public_metrics": {
+        "followers_count": 2341,
+        "following_count": 3192,
+        "like_count": 38566,
+        "listed_count": 9,
+        "media_count": 3516,
+        "tweet_count": 24838
+      },
+      "username": "samsonofLA",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1199,40 +1161,55 @@
         "following_count": 373,
         "like_count": 266,
         "listed_count": 0,
-        "media_count": 597,
-        "tweet_count": 10503
+        "media_count": 599,
+        "tweet_count": 10510
       },
       "username": "asaonofriend",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "3828690467",
-      "name": "cjshinesbright",
+      "id": "2975906151",
+      "name": "RNR Florida",
       "public_metrics": {
-        "followers_count": 292,
-        "following_count": 258,
-        "like_count": 512,
-        "listed_count": 3,
-        "media_count": 147,
-        "tweet_count": 960
+        "followers_count": 10230,
+        "following_count": 9861,
+        "like_count": 16640,
+        "listed_count": 105,
+        "media_count": 6428,
+        "tweet_count": 152730
       },
-      "username": "CrystalNicholeJ",
-      "verified": true,
-      "verified_type": "blue"
+      "username": "RNRFlorida",
+      "verified": false,
+      "verified_type": "none"
     },
     {
       "id": "1245226694400598023",
       "name": "Nick Matau",
       "public_metrics": {
-        "followers_count": 57974,
+        "followers_count": 57980,
         "following_count": 389,
         "like_count": 5291,
         "listed_count": 332,
         "media_count": 4267,
-        "tweet_count": 13830
+        "tweet_count": 13831
       },
       "username": "nick_matau",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "381429945",
+      "name": "Nigeria Info FM 99.3",
+      "public_metrics": {
+        "followers_count": 1189170,
+        "following_count": 630,
+        "like_count": 4526,
+        "listed_count": 754,
+        "media_count": 29216,
+        "tweet_count": 246947
+      },
+      "username": "NigeriainfoFM",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1252,257 +1229,167 @@
       "verified_type": "blue"
     },
     {
-      "id": "935942321756966912",
-      "name": "Real America's Voice (RAV)",
+      "id": "245687754",
+      "name": "Press Trust of India",
       "public_metrics": {
-        "followers_count": 575829,
-        "following_count": 1928,
-        "like_count": 12244,
-        "listed_count": 1597,
-        "media_count": 88335,
-        "tweet_count": 140568
+        "followers_count": 4657331,
+        "following_count": 3,
+        "like_count": 1,
+        "listed_count": 6509,
+        "media_count": 386976,
+        "tweet_count": 589061
       },
-      "username": "RealAmVoice",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "1691380072517664769",
-      "name": "NSC9 News",
-      "public_metrics": {
-        "followers_count": 678,
-        "following_count": 4,
-        "like_count": 1562,
-        "listed_count": 0,
-        "media_count": 23823,
-        "tweet_count": 36639
-      },
-      "username": "nsc9news",
+      "username": "PTI_News",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1339166129110065152",
-      "name": "GB News",
+      "id": "150623438",
+      "name": "Prabhasakshi",
       "public_metrics": {
-        "followers_count": 993814,
-        "following_count": 49,
-        "like_count": 0,
-        "listed_count": 2731,
-        "media_count": 172539,
-        "tweet_count": 334296
+        "followers_count": 5577,
+        "following_count": 228,
+        "like_count": 472,
+        "listed_count": 39,
+        "media_count": 50448,
+        "tweet_count": 243198
       },
-      "username": "GBNEWS",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "1060814021333581824",
-      "name": "Gugudde TV Uganda",
-      "public_metrics": {
-        "followers_count": 3561,
-        "following_count": 286,
-        "like_count": 12377,
-        "listed_count": 4,
-        "media_count": 18523,
-        "tweet_count": 48132
-      },
-      "username": "guguddetvuganda",
+      "username": "prabhasakshi",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1307797792736325639",
-      "name": "Poliscoop Media",
+      "id": "3181564026",
+      "name": "𝐒𝐚𝐧𝐝𝐞𝐞𝐩 𝐆𝐮𝐩𝐭𝐚",
       "public_metrics": {
-        "followers_count": 11217,
-        "following_count": 106,
-        "like_count": 1397,
-        "listed_count": 8,
-        "media_count": 2273,
-        "tweet_count": 4802
-      },
-      "username": "poliscoopmedia",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1541353538491764736",
-      "name": "David",
-      "public_metrics": {
-        "followers_count": 4270,
-        "following_count": 74,
-        "like_count": 26005,
-        "listed_count": 38,
-        "media_count": 9831,
-        "tweet_count": 54866
-      },
-      "username": "TruthDebates",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1438604288025153542",
-      "name": "Average Joe Patriot 1776",
-      "public_metrics": {
-        "followers_count": 11729,
-        "following_count": 4762,
-        "like_count": 100828,
+        "followers_count": 4565,
+        "following_count": 327,
+        "like_count": 60282,
         "listed_count": 13,
-        "media_count": 4849,
-        "tweet_count": 59524
+        "media_count": 12114,
+        "tweet_count": 80436
       },
-      "username": "AJPArmy",
+      "username": "SandeepGuptaINC",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1980270846297133056",
-      "name": "Josafe elfalal",
+      "id": "1153045459",
+      "name": "Congress",
       "public_metrics": {
-        "followers_count": 701,
-        "following_count": 336,
-        "like_count": 14905,
-        "listed_count": 1,
-        "media_count": 278,
-        "tweet_count": 5398
+        "followers_count": 11592203,
+        "following_count": 525,
+        "like_count": 1246,
+        "listed_count": 4086,
+        "media_count": 121145,
+        "tweet_count": 185730
       },
-      "username": "sef61043",
+      "username": "INCIndia",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "41716369",
-      "name": "William Gardner",
+      "id": "16293020",
+      "name": "Indian Youth Congress",
       "public_metrics": {
-        "followers_count": 1336,
-        "following_count": 1796,
-        "like_count": 13436,
-        "listed_count": 7,
-        "media_count": 629,
-        "tweet_count": 1794
+        "followers_count": 1717957,
+        "following_count": 497,
+        "like_count": 11311,
+        "listed_count": 996,
+        "media_count": 92278,
+        "tweet_count": 159918
       },
-      "username": "williammgardner",
+      "username": "IYC",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "19897138",
-      "name": "IndiaToday",
+      "id": "2410755840",
+      "name": "Sachin Pilot",
       "public_metrics": {
-        "followers_count": 6279185,
+        "followers_count": 4991461,
+        "following_count": 93,
+        "like_count": 654,
+        "listed_count": 1336,
+        "media_count": 7776,
+        "tweet_count": 15949
+      },
+      "username": "SachinPilot",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1714955538",
+      "name": "INC PUDUCHERRY",
+      "public_metrics": {
+        "followers_count": 24160,
         "following_count": 79,
-        "like_count": 4431,
-        "listed_count": 7332,
-        "media_count": 591596,
-        "tweet_count": 1554465
+        "like_count": 29319,
+        "listed_count": 69,
+        "media_count": 12038,
+        "tweet_count": 49376
       },
-      "username": "IndiaToday",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1912545487078789120",
-      "name": "Main Event Mamas Podcast",
-      "public_metrics": {
-        "followers_count": 201,
-        "following_count": 375,
-        "like_count": 3462,
-        "listed_count": 1,
-        "media_count": 721,
-        "tweet_count": 1981
-      },
-      "username": "MainEventMamas",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1245247211052716032",
-      "name": "Jackson Johnson",
-      "public_metrics": {
-        "followers_count": 2164,
-        "following_count": 5798,
-        "like_count": 74136,
-        "listed_count": 2,
-        "media_count": 2291,
-        "tweet_count": 29311
-      },
-      "username": "JacksonVOCFB",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2084262738835148801",
-      "name": "Letstalkksports",
-      "public_metrics": {
-        "followers_count": 13407,
-        "following_count": 214,
-        "like_count": 5411,
-        "listed_count": 35,
-        "media_count": 2118,
-        "tweet_count": 11144
-      },
-      "username": "letstalkksports",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1899414251653234688",
-      "name": "ZAM FARMER BIG SUS",
-      "public_metrics": {
-        "followers_count": 124,
-        "following_count": 5264,
-        "like_count": 33462,
-        "listed_count": 0,
-        "media_count": 4977,
-        "tweet_count": 17717
-      },
-      "username": "IDONTFUCWITHU12",
+      "username": "INCPuducherry",
       "verified": false,
       "verified_type": "none"
     },
     {
-      "id": "1621510754",
-      "name": "PharoahNFL",
+      "id": "2766671418",
+      "name": "INC Andhra Pradesh",
       "public_metrics": {
-        "followers_count": 2573,
-        "following_count": 437,
-        "like_count": 40224,
-        "listed_count": 13,
-        "media_count": 1696,
-        "tweet_count": 20228
+        "followers_count": 40767,
+        "following_count": 278,
+        "like_count": 13087,
+        "listed_count": 103,
+        "media_count": 10780,
+        "tweet_count": 25994
       },
-      "username": "pharoahnfl",
+      "username": "INC_Andhra",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "49365553",
-      "name": "KLASIC",
+      "id": "1375137178762633217",
+      "name": "INC TV",
       "public_metrics": {
-        "followers_count": 81724,
-        "following_count": 31883,
-        "like_count": 2825,
-        "listed_count": 160,
-        "media_count": 1310,
-        "tweet_count": 20199
+        "followers_count": 134812,
+        "following_count": 130,
+        "like_count": 5736,
+        "listed_count": 84,
+        "media_count": 28356,
+        "tweet_count": 53394
       },
-      "username": "KLASICS",
+      "username": "INC_Television",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1707048293883056128",
-      "name": "Pump Fake Pod",
+      "id": "922120340032991232",
+      "name": "Bihar Congress",
       "public_metrics": {
-        "followers_count": 1060,
-        "following_count": 72,
-        "like_count": 1887,
-        "listed_count": 5,
-        "media_count": 397,
-        "tweet_count": 1761
+        "followers_count": 177232,
+        "following_count": 219,
+        "like_count": 45022,
+        "listed_count": 158,
+        "media_count": 48778,
+        "tweet_count": 72275
       },
-      "username": "PumpFakePod",
+      "username": "INCBihar",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "735790469947359235",
+      "name": "N Ramchander Rao",
+      "public_metrics": {
+        "followers_count": 63191,
+        "following_count": 218,
+        "like_count": 9659,
+        "listed_count": 71,
+        "media_count": 12752,
+        "tweet_count": 23080
+      },
+      "username": "N_RamchanderRao",
       "verified": true,
       "verified_type": "blue"
     }
