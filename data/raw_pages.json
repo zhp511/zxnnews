@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T08:09:45Z",
+ "fetched_at": "2026-12-05T14:08:29Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,101 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3589,
-   "following_count": 4355,
-   "like_count": 3272,
+   "followers_count": 3588,
+   "following_count": 4354,
+   "like_count": 3273,
    "listed_count": 2,
-   "media_count": 903,
-   "tweet_count": 6494
+   "media_count": 904,
+   "tweet_count": 6499
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2129198694071468409",
+     "created_at": "2026-12-05T12:58:21.000Z",
+     "edit_history_tweet_ids": [
+      "2129198694071468409"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 59,
+        "id": "10228272",
+        "start": 51,
+        "username": "YouTube"
+       }
+      ],
+      "urls": [
+       {
+        "description": "Provided to YouTube by DistroKidAmerica Will Never Bow · TexasRav...",
+        "display_url": "youtu.be/b3e1MjMPVxY?si…",
+        "end": 46,
+        "expanded_url": "https://youtu.be/b3e1MjMPVxY?si=0BEhY-cpfHbo290Z",
+        "images": [
+         {
+          "height": 720,
+          "url": "https://pbs.twimg.com/news_img/2129198759490056193/bi4V_pZ_?format=jpg&name=orig",
+          "width": 1280
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2129198759490056193/bi4V_pZ_?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 23,
+        "status": 200,
+        "title": "America Will Never Bow",
+        "unwound_url": "https://www.youtube.com/watch?si=0BEhY-cpfHbo290Z&v=b3e1MjMPVxY&feature=youtu.be",
+        "url": "https://t.co/Svyn25txJl"
+       }
+      ]
+     },
+     "id": "2129198694071468409",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 15,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "America Will Never Bow https://t.co/Svyn25txJl via @YouTube",
+     "url": "https://x.com/zxnbluehandus/status/2129198694071468409"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3588,
+       "following_count": 4354,
+       "like_count": 3273,
+       "listed_count": 2,
+       "media_count": 904,
+       "tweet_count": 6499
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2129198694071468409",
+    "oldest_id": "2129198694071468409",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {

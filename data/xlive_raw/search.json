@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-05T12:00:58Z",
+  "fetched_at": "2026-12-05T14:08:29Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-05T09:00:58Z",
+    "start_time": "2026-12-05T11:08:29Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,81 +25,82 @@
   },
   "data": [
     {
-      "author_id": "355989081",
-      "created_at": "2026-12-05T09:18:10.000Z",
+      "author_id": "292475065",
+      "created_at": "2026-12-05T13:59:49.000Z",
       "edit_history_tweet_ids": [
-        "2129143281858826315"
+        "2129214161020203431"
       ],
       "entities": {
-        "hashtags": [
-          {
-            "end": 105,
-            "start": 89,
-            "tag": "arjunrammeghwal"
-          },
-          {
-            "end": 123,
-            "start": 106,
-            "tag": "delimitationbill"
-          },
-          {
-            "end": 136,
-            "start": 124,
-            "tag": "rahulgandhi"
-          },
-          {
-            "end": 144,
-            "start": 137,
-            "tag": "pmmodi"
-          },
-          {
-            "end": 150,
-            "start": 145,
-            "tag": "news"
-          },
-          {
-            "end": 156,
-            "start": 151,
-            "tag": "live"
-          }
-        ],
         "urls": [
           {
-            "description": "LIVE: Arjun Ram Meghwal Holds Press Conference I Delimitation I Rahul Gandhi I PM Modi",
+            "description": "Gautam Gambhir's Bizzare Press Conference",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 180,
-            "expanded_url": "https://x.com/i/broadcasts/2aWMEgKdnZdYrK",
+            "end": 65,
+            "expanded_url": "https://x.com/i/broadcasts/2KoMJpKjevXWlk",
             "images": [
               {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129143324418424832/8oHGrzQg?format=jpg&name=orig",
-                "width": 1280
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2129214203449778177/amHXHH8u?format=jpg&name=orig",
+                "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129143324418424832/8oHGrzQg?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2129214203449778177/amHXHH8u?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 157,
+            "start": 42,
             "status": 200,
-            "title": "ANI",
-            "unwound_url": "https://x.com/i/broadcasts/2aWMEgKdnZdYrK",
-            "url": "https://t.co/DAKizyaAOA"
+            "title": "कुशल मेहरा",
+            "unwound_url": "https://x.com/i/broadcasts/2KoMJpKjevXWlk",
+            "url": "https://t.co/qZbqNKsLY4"
           }
         ]
       },
-      "id": "2129143281858826315",
+      "id": "2129214161020203431",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 636,
+        "like_count": 5,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Gautam Gambhir's Bizzare Press Conference https://t.co/qZbqNKsLY4",
+      "url": "https://x.com/kushal_mehra/status/2129214161020203431"
+    },
+    {
+      "author_id": "1019455962",
+      "created_at": "2026-12-05T13:36:10.000Z",
+      "edit_history_tweet_ids": [
+        "2129208208321556839"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "CM Balochistan and Interior Minister address the Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 89,
+            "expanded_url": "https://x.com/i/broadcasts/2BlWJZEmVzJLgq",
+            "start": 66,
+            "status": 200,
+            "title": "Pakistan TV",
+            "unwound_url": "https://x.com/i/broadcasts/2BlWJZEmVzJLgq",
+            "url": "https://t.co/ixDNcFxbd0"
+          }
+        ]
+      },
+      "id": "2129208208321556839",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 16532,
-        "like_count": 3,
+        "impression_count": 112,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: Arjun Ram Meghwal Holds Press Conference I Delimitation I Rahul Gandhi I PM Modi \n\n#arjunrammeghwal #delimitationbill #rahulgandhi #pmmodi #news #live https://t.co/DAKizyaAOA",
-      "url": "https://x.com/ANI/status/2129143281858826315"
+      "text": "CM Balochistan and Interior Minister address the Press Conference https://t.co/ixDNcFxbd0",
+      "url": "https://x.com/PakTVGlobal/status/2129208208321556839"
     },
     {
       "author_id": "239358904",
@@ -137,8 +138,8 @@
       "id": "2129171199074718201",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 869,
-        "like_count": 10,
+        "impression_count": 1358,
+        "like_count": 11,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
@@ -147,212 +148,49 @@
       "url": "https://x.com/HarrySymeou/status/2129171199074718201"
     },
     {
-      "author_id": "1716343326293778432",
-      "created_at": "2026-12-05T10:11:07.000Z",
+      "author_id": "2329010299",
+      "created_at": "2026-12-05T12:45:07.000Z",
       "edit_history_tweet_ids": [
-        "2129156161589178812",
-        "2129156606839632279"
+        "2129195360212127886"
       ],
       "entities": {
-        "hashtags": [
-          {
-            "end": 123,
-            "start": 113,
-            "tag": "Rajasthan"
-          },
-          {
-            "end": 138,
-            "start": 124,
-            "tag": "RajasthanNews"
-          },
-          {
-            "end": 157,
-            "start": 139,
-            "tag": "RajasthanWithB360"
-          },
-          {
-            "end": 169,
-            "start": 158,
-            "tag": "JaipurNews"
-          },
-          {
-            "end": 179,
-            "start": 170,
-            "tag": "Congress"
-          }
-        ],
-        "mentions": [
-          {
-            "end": 189,
-            "id": "1153045459",
-            "start": 180,
-            "username": "INCIndia"
-          },
-          {
-            "end": 203,
-            "id": "1667122507",
-            "start": 190,
-            "username": "INCRajasthan"
-          },
-          {
-            "end": 211,
-            "id": "60053513",
-            "start": 204,
-            "username": "kharge"
-          },
-          {
-            "end": 226,
-            "id": "4643150654",
-            "start": 212,
-            "username": "GovindDotasra"
-          },
-          {
-            "end": 241,
-            "id": "385926583",
-            "start": 227,
-            "username": "ashokgehlot51"
-          },
-          {
-            "end": 258,
-            "id": "810462255045349376",
-            "start": 242,
-            "username": "TikaRamJullyINC"
-          },
-          {
-            "end": 273,
-            "id": "804563251975462912",
-            "start": 259,
-            "username": "kcvenugopalmp"
-          }
-        ],
         "urls": [
           {
-            "description": "LIVE: Congress President Mallikarjun Kharge addresses the public in Jaipur, Rajasthan",
+            "description": "#LIVE | मंदिर-मंदिर मोदी का संदेश...दक्षिण में भगवा विस्तार की तैयारी?",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 111,
-            "expanded_url": "https://x.com/i/broadcasts/2evZXvjyKbvoqv",
+            "end": 268,
+            "expanded_url": "https://x.com/i/broadcasts/2EmRXNoeVlOMgJ",
             "images": [
               {
                 "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129156204664688640/G6i5mnXk?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2129191265728331776/pn3f_V5c?format=jpg&name=orig",
                 "width": 1280
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129156204664688640/G6i5mnXk?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2129191265728331776/pn3f_V5c?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 88,
+            "start": 245,
             "status": 200,
-            "title": "Bharat 360° News",
-            "unwound_url": "https://x.com/i/broadcasts/2evZXvjyKbvoqv",
-            "url": "https://t.co/npu1xiZCeo"
+            "title": "India TV",
+            "unwound_url": "https://x.com/i/broadcasts/2EmRXNoeVlOMgJ",
+            "url": "https://t.co/c54PRMpDtG"
           }
         ]
       },
-      "id": "2129156606839632279",
-      "note_tweet": {
-        "entities": {
-          "hashtags": [
-            {
-              "end": 123,
-              "start": 113,
-              "tag": "Rajasthan"
-            },
-            {
-              "end": 138,
-              "start": 124,
-              "tag": "RajasthanNews"
-            },
-            {
-              "end": 157,
-              "start": 139,
-              "tag": "RajasthanWithB360"
-            },
-            {
-              "end": 169,
-              "start": 158,
-              "tag": "JaipurNews"
-            },
-            {
-              "end": 179,
-              "start": 170,
-              "tag": "Congress"
-            }
-          ],
-          "mentions": [
-            {
-              "end": 189,
-              "id": "1153045459",
-              "start": 180,
-              "username": "INCIndia"
-            },
-            {
-              "end": 203,
-              "id": "1667122507",
-              "start": 190,
-              "username": "INCRajasthan"
-            },
-            {
-              "end": 211,
-              "id": "60053513",
-              "start": 204,
-              "username": "kharge"
-            },
-            {
-              "end": 226,
-              "id": "4643150654",
-              "start": 212,
-              "username": "GovindDotasra"
-            },
-            {
-              "end": 241,
-              "id": "385926583",
-              "start": 227,
-              "username": "ashokgehlot51"
-            },
-            {
-              "end": 258,
-              "id": "810462255045349376",
-              "start": 242,
-              "username": "TikaRamJullyINC"
-            },
-            {
-              "end": 273,
-              "id": "804563251975462912",
-              "start": 259,
-              "username": "kcvenugopalmp"
-            },
-            {
-              "end": 289,
-              "id": "1139588035278860288",
-              "start": 274,
-              "username": "Sukhjinder_INC"
-            }
-          ],
-          "urls": [
-            {
-              "display_url": "x.com/i/broadcasts/2…",
-              "end": 111,
-              "expanded_url": "https://x.com/i/broadcasts/2evZXvjyKbvoqv",
-              "start": 88,
-              "url": "https://t.co/QRXClr17Ln"
-            }
-          ]
-        },
-        "text": "LIVE: Congress President Mallikarjun Kharge addresses the public in Jaipur, Rajasthan \n\nhttps://t.co/QRXClr17Ln\n\n#Rajasthan #RajasthanNews #RajasthanWithB360 #JaipurNews #Congress @INCIndia @INCRajasthan @kharge @GovindDotasra @ashokgehlot51 @TikaRamJullyINC @kcvenugopalmp @Sukhjinder_INC"
-      },
+      "id": "2129195360212127886",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
-        "like_count": 0,
+        "impression_count": 540,
+        "like_count": 14,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 2,
+        "retweet_count": 2
       },
-      "text": "LIVE: Congress President Mallikarjun Kharge addresses the public in Jaipur, Rajasthan \n\nhttps://t.co/npu1xiZCeo\n\n#Rajasthan #RajasthanNews #RajasthanWithB360 #JaipurNews #Congress @INCIndia @INCRajasthan @kharge @GovindDotasra @ashokgehlot51 @TikaRamJullyINC @kcvenugopalmp",
-      "url": "https://x.com/bharat360degree/status/2129156606839632279"
+      "text": "Congress thrives on fear-mongering &amp; lies, while BJP remains committed to upholding the Constitution and working within its framework.\n\nFear and falsehoods is Congress’s politics, but constitutional commitment is the BJP’s guiding principle.https://t.co/c54PRMpDtG",
+      "url": "https://x.com/CharuPragya/status/2129195360212127886"
     },
     {
       "author_id": "900215263034998785",
@@ -398,1164 +236,959 @@
       "id": "2129181150560338007",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 93,
-        "like_count": 4,
+        "impression_count": 352,
+        "like_count": 30,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 11
       },
       "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n\n https://t.co/kmbJmfZQxd",
       "url": "https://x.com/kkc_india/status/2129181150560338007"
     },
     {
-      "author_id": "810462255045349376",
-      "created_at": "2026-12-05T11:03:39.000Z",
+      "author_id": "973080382991097857",
+      "created_at": "2026-12-05T13:29:40.000Z",
       "edit_history_tweet_ids": [
-        "2129169827126542458"
+        "2129206573201605108"
       ],
       "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
         "urls": [
           {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
+            "description": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 05-12-2026 | Evening News",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 106,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 83,
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2zkrJynBnOJzZX",
+            "start": 87,
             "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/wOsK5VXs78"
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2zkrJynBnOJzZX",
+            "url": "https://t.co/uC7snUgutE"
           }
         ]
       },
-      "id": "2129169827126542458",
+      "id": "2129206573201605108",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 402,
-        "like_count": 8,
+        "impression_count": 307,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 6
+        "retweet_count": 0
       },
-      "text": "LIVE: Congress President Shri @kharge ji addresses the public in Jaipur, Rajasthan\nhttps://t.co/wOsK5VXs78",
-      "url": "https://x.com/TikaRamJullyINC/status/2129169827126542458"
+      "text": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 05-12-2026 | Evening News https://t.co/uC7snUgutE",
+      "url": "https://x.com/DDNewsGujarati/status/2129206573201605108"
     },
     {
-      "author_id": "1334805645090934785",
-      "created_at": "2026-12-05T10:03:27.000Z",
+      "author_id": "2088531875618836480",
+      "created_at": "2026-12-05T12:12:35.000Z",
       "edit_history_tweet_ids": [
-        "2129154676243505246"
+        "2129187174830481831"
       ],
       "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
         "urls": [
           {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
+            "description": "WATCH: Join our live stream for the latest news, breaking updates, and expert analysis",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 104,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2VNXzzBkAzoALl",
             "images": [
               {
                 "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2129187045071355904/WGyEC__R?format=jpg&name=orig",
                 "width": 1280
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2129187045071355904/WGyEC__R?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 81,
+            "start": 88,
             "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/RHOf3KAKFe"
+            "title": "Live Streaming Press",
+            "unwound_url": "https://x.com/i/broadcasts/2VNXzzBkAzoALl",
+            "url": "https://t.co/SGzzqjRcBd"
           }
         ]
       },
-      "id": "2129154676243505246",
+      "id": "2129187174830481831",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 93,
+        "impression_count": 940,
         "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan  https://t.co/RHOf3KAKFe",
-      "url": "https://x.com/07Eldho/status/2129154676243505246"
-    },
-    {
-      "author_id": "1667122507",
-      "created_at": "2026-12-05T10:00:57.000Z",
-      "edit_history_tweet_ids": [
-        "2129154049815818667"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: कांग्रेस अध्यक्ष श्री मल्लिकार्जुन खड़गे जी ।। पंचायती राज जनप्रतिनिधि आभार सम्मेलन, जयपुर",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 105,
-            "expanded_url": "https://x.com/i/broadcasts/2mdLXyndrPyPVE",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2129151319688822784/rNSbQXb1?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151319688822784/rNSbQXb1?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 82,
-            "status": 200,
-            "title": "Govind Singh Dotasra",
-            "unwound_url": "https://x.com/i/broadcasts/2mdLXyndrPyPVE",
-            "url": "https://t.co/15sEFjVPUq"
-          }
-        ]
-      },
-      "id": "2129154049815818667",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1045,
-        "like_count": 29,
         "quote_count": 1,
-        "reply_count": 1,
-        "retweet_count": 17
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n\n https://t.co/15sEFjVPUq",
-      "url": "https://x.com/INCRajasthan/status/2129154049815818667"
-    },
-    {
-      "author_id": "60053513",
-      "created_at": "2026-12-05T10:48:03.000Z",
-      "edit_history_tweet_ids": [
-        "2129165899278204944"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 103,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 80,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/M4CDgAqWbE"
-          }
-        ]
-      },
-      "id": "2129165899278204944",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 5612,
-        "like_count": 219,
-        "quote_count": 0,
-        "reply_count": 7,
-        "retweet_count": 92
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan https://t.co/M4CDgAqWbE",
-      "url": "https://x.com/kharge/status/2129165899278204944"
-    },
-    {
-      "author_id": "1489269855992053760",
-      "created_at": "2026-12-05T10:18:34.000Z",
-      "edit_history_tweet_ids": [
-        "2129158482549207389"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 105,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 82,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/0HfGpOdlpx"
-          }
-        ]
-      },
-      "id": "2129158482549207389",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 159,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 1,
+        "reply_count": 0,
         "retweet_count": 2
       },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan.\n\nhttps://t.co/0HfGpOdlpx",
-      "url": "https://x.com/AbhiSiddIYC/status/2129158482549207389"
+      "text": "WATCH: Join our live stream for the latest news, breaking updates, and expert analysis\n\nhttps://t.co/SGzzqjRcBd",
+      "url": "https://x.com/LiveStreamprz/status/2129187174830481831"
     },
     {
-      "author_id": "1153045459",
-      "created_at": "2026-12-05T09:49:45.000Z",
+      "author_id": "2088531875618836480",
+      "created_at": "2026-12-05T12:12:04.000Z",
       "edit_history_tweet_ids": [
-        "2129151229452603793"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 103,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 80,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/u62JCG49XQ"
-          }
-        ]
-      },
-      "id": "2129151229452603793",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 17402,
-        "like_count": 419,
-        "quote_count": 14,
-        "reply_count": 5,
-        "retweet_count": 149
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan https://t.co/u62JCG49XQ",
-      "url": "https://x.com/INCIndia/status/2129151229452603793"
-    },
-    {
-      "author_id": "1716343326293778432",
-      "created_at": "2026-12-05T10:09:21.000Z",
-      "edit_history_tweet_ids": [
-        "2129156161589178812",
-        "2129156606839632279"
+        "2129187042777010506"
       ],
       "entities": {
         "urls": [
           {
-            "description": "LIVE: Congress President Mallikarjun Kharge addresses the public in Jaipur, Rajasthan",
+            "description": "WATCH: Join our live stream for the latest news, breaking updates, and expert analysis",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 109,
-            "expanded_url": "https://x.com/i/broadcasts/2evZXvjyKbvoqv",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2VNXzzBkAzoALl",
             "images": [
               {
                 "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129156204664688640/G6i5mnXk?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2129187045071355904/WGyEC__R?format=jpg&name=orig",
                 "width": 1280
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129156204664688640/G6i5mnXk?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2129187045071355904/WGyEC__R?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 86,
+            "start": 87,
             "status": 200,
-            "title": "Bharat 360° News",
-            "unwound_url": "https://x.com/i/broadcasts/2evZXvjyKbvoqv",
-            "url": "https://t.co/npu1xiZCeo"
+            "title": "Live Streaming Press",
+            "unwound_url": "https://x.com/i/broadcasts/2VNXzzBkAzoALl",
+            "url": "https://t.co/SGzzqjRcBd"
           }
         ]
       },
-      "id": "2129156161589178812",
+      "id": "2129187042777010506",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 9,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Congress President Mallikarjun Kharge addresses the public in Jaipur, Rajasthan https://t.co/npu1xiZCeo",
-      "url": "https://x.com/bharat360degree/status/2129156161589178812"
-    },
-    {
-      "author_id": "1734597537456365568",
-      "created_at": "2026-12-05T09:53:49.000Z",
-      "edit_history_tweet_ids": [
-        "2129152253189820927"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 103,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 80,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/JlUCMM7Tt6"
-          }
-        ]
-      },
-      "id": "2129152253189820927",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 9,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan https://t.co/JlUCMM7Tt6",
-      "url": "https://x.com/INCMinorityKL/status/2129152253189820927"
-    },
-    {
-      "author_id": "1119783552852406273",
-      "created_at": "2026-12-05T10:09:31.000Z",
-      "edit_history_tweet_ids": [
-        "2129156202097709076"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          },
-          {
-            "end": 94,
-            "id": "1667122507",
-            "start": 81,
-            "username": "INCRajasthan"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 119,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 96,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/K0tjYsP6VC"
-          }
-        ]
-      },
-      "id": "2129156202097709076",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 22,
+        "impression_count": 2053,
         "like_count": 5,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n\n@INCRajasthan  https://t.co/K0tjYsP6VC",
-      "url": "https://x.com/SevadalKER/status/2129156202097709076"
-    },
-    {
-      "author_id": "3080149050",
-      "created_at": "2026-12-05T09:50:34.000Z",
-      "edit_history_tweet_ids": [
-        "2129151434243637543"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 103,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 80,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/P4wWeueakS"
-          }
-        ]
-      },
-      "id": "2129151434243637543",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 241,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan https://t.co/P4wWeueakS",
-      "url": "https://x.com/AslamShaikh_MLA/status/2129151434243637543"
-    },
-    {
-      "author_id": "897790577344905216",
-      "created_at": "2026-12-05T10:20:17.000Z",
-      "edit_history_tweet_ids": [
-        "2129158911819387266"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 103,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 80,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/RXcsoU3X9j"
-          }
-        ]
-      },
-      "id": "2129158911819387266",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 254,
-        "like_count": 7,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan https://t.co/RXcsoU3X9j",
-      "url": "https://x.com/Sanjeevaryamla/status/2129158911819387266"
-    },
-    {
-      "author_id": "968396496591781888",
-      "created_at": "2026-12-05T10:02:49.000Z",
-      "edit_history_tweet_ids": [
-        "2129154518013387193"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: कांग्रेस अध्यक्ष श्री मल्लिकार्जुन खड़गे जी ।। पंचायती राज जनप्रतिनिधि आभार सम्मेलन, जयपुर",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 104,
-            "expanded_url": "https://x.com/i/broadcasts/2mdLXyndrPyPVE",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2129151319688822784/rNSbQXb1?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151319688822784/rNSbQXb1?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 81,
-            "status": 200,
-            "title": "Govind Singh Dotasra",
-            "unwound_url": "https://x.com/i/broadcasts/2mdLXyndrPyPVE",
-            "url": "https://t.co/EGJCiW63mE"
-          }
-        ]
-      },
-      "id": "2129154518013387193",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 461,
-        "like_count": 18,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n https://t.co/EGJCiW63mE",
-      "url": "https://x.com/yashveershoora/status/2129154518013387193"
-    },
-    {
-      "author_id": "3181564026",
-      "created_at": "2026-12-05T10:01:34.000Z",
-      "edit_history_tweet_ids": [
-        "2129154203243401276"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 104,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 81,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/bLAkB1R4rr"
-          }
-        ]
-      },
-      "id": "2129154203243401276",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 104,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n\nhttps://t.co/bLAkB1R4rr",
-      "url": "https://x.com/SandeepGuptaINC/status/2129154203243401276"
-    },
-    {
-      "author_id": "1906974517",
-      "created_at": "2026-12-05T09:50:58.000Z",
-      "edit_history_tweet_ids": [
-        "2129151534500090196"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 104,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 81,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/im7vtaaS5a"
-          }
-        ]
-      },
-      "id": "2129151534500090196",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1120,
-        "like_count": 10,
-        "quote_count": 0,
+        "quote_count": 2,
         "reply_count": 0,
         "retweet_count": 3
       },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n\nhttps://t.co/im7vtaaS5a",
-      "url": "https://x.com/INCUttarPradesh/status/2129151534500090196"
+      "text": "WATCH: Join our live stream for the latest news, breaking updates, and expert analysis https://t.co/SGzzqjRcBd",
+      "url": "https://x.com/LiveStreamprz/status/2129187042777010506"
     },
     {
-      "author_id": "1375137178762633217",
-      "created_at": "2026-12-05T10:38:31.000Z",
+      "author_id": "16116288",
+      "created_at": "2026-12-05T12:00:06.000Z",
       "edit_history_tweet_ids": [
-        "2129163502753546729"
+        "2129184035133862349"
       ],
       "entities": {
         "urls": [
           {
-            "description": "LIVE: Congress President Shri Mallikarjun Kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 114,
-            "expanded_url": "https://x.com/i/broadcasts/2kEKgdgYKZPWVO",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129163505349914624/Xu-DeX1g?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129163505349914624/Xu-DeX1g?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 91,
-            "status": 200,
-            "title": "INC TV",
-            "unwound_url": "https://x.com/i/broadcasts/2kEKgdgYKZPWVO",
-            "url": "https://t.co/qwGOnvG95P"
-          }
-        ]
-      },
-      "id": "2129163502753546729",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 747,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 4
-      },
-      "text": "LIVE: Congress President Shri Mallikarjun Kharge addresses the public in Jaipur, Rajasthan https://t.co/qwGOnvG95P",
-      "url": "https://x.com/INC_Television/status/2129163502753546729"
-    },
-    {
-      "author_id": "766154818436071424",
-      "created_at": "2026-12-05T10:10:49.000Z",
-      "edit_history_tweet_ids": [
-        "2129156532764107000"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 106,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 83,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/7mikr0AMxm"
-          }
-        ]
-      },
-      "id": "2129156532764107000",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1109,
-        "like_count": 51,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 10
-      },
-      "text": "LIVE: Congress President Shri @kharge ji addresses the public in Jaipur, Rajasthan https://t.co/7mikr0AMxm",
-      "url": "https://x.com/VinodJakharIN/status/2129156532764107000"
-    },
-    {
-      "author_id": "1714955538",
-      "created_at": "2026-12-05T10:06:39.000Z",
-      "edit_history_tweet_ids": [
-        "2129155484443963396"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 105,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 82,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/SwS2IWXg50"
-          }
-        ]
-      },
-      "id": "2129155484443963396",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 59,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n\n https://t.co/SwS2IWXg50",
-      "url": "https://x.com/INCPuducherry/status/2129155484443963396"
-    },
-    {
-      "author_id": "1806936843348570112",
-      "created_at": "2026-12-05T10:04:12.000Z",
-      "edit_history_tweet_ids": [
-        "2129154864999788721"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 104,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 81,
-            "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/StqlVL35ZE"
-          }
-        ]
-      },
-      "id": "2129154864999788721",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan  https://t.co/StqlVL35ZE",
-      "url": "https://x.com/SevadalWND/status/2129154864999788721"
-    },
-    {
-      "author_id": "16293020",
-      "created_at": "2026-12-05T09:58:35.000Z",
-      "edit_history_tweet_ids": [
-        "2129153453452931314"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 103,
-            "expanded_url": "https://x.com/i/broadcasts/2rJBRVNbyylgOR",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2129153470720884736/5kYc0bpM?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129153470720884736/5kYc0bpM?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 80,
-            "status": 200,
-            "title": "Indian Youth Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2rJBRVNbyylgOR",
-            "url": "https://t.co/qNsGjs7xGQ"
-          }
-        ]
-      },
-      "id": "2129153453452931314",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2823,
-        "like_count": 84,
-        "quote_count": 1,
-        "reply_count": 3,
-        "retweet_count": 28
-      },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan https://t.co/qNsGjs7xGQ",
-      "url": "https://x.com/IYC/status/2129153453452931314"
-    },
-    {
-      "author_id": "1603381991272984576",
-      "created_at": "2026-12-05T10:42:39.000Z",
-      "edit_history_tweet_ids": [
-        "2129164540474708010"
-      ],
-      "entities": {
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          },
-          {
-            "end": 93,
-            "id": "1667122507",
-            "start": 80,
-            "username": "INCRajasthan"
-          }
-        ],
-        "urls": [
-          {
-            "description": "LIVE: कांग्रेस अध्यक्ष श्री मल्लिकार्जुन खड़गे जी ।। पंचायती राज जनप्रतिनिधि आभार सम्मेलन, जयपुर",
+            "description": "Two Black Women Eye Congress in Louisiana, Baton Rouge GOTV Bus Banned, Historic 68-Member CBC",
             "display_url": "x.com/i/broadcasts/2…",
             "end": 118,
-            "expanded_url": "https://x.com/i/broadcasts/2mdLXyndrPyPVE",
+            "expanded_url": "https://x.com/i/broadcasts/2nQLXYNdnMKOqR",
             "images": [
               {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2129151319688822784/rNSbQXb1?format=jpg&name=orig",
-                "width": 1920
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2129112408790577153/UsCAPY-C?format=jpg&name=orig",
+                "width": 1200
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151319688822784/rNSbQXb1?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2129112408790577153/UsCAPY-C?format=jpg&name=150x150",
                 "width": 150
               }
             ],
             "start": 95,
             "status": 200,
-            "title": "Govind Singh Dotasra",
-            "unwound_url": "https://x.com/i/broadcasts/2mdLXyndrPyPVE",
-            "url": "https://t.co/JkIpA63o5S"
+            "title": "rolandsmartin",
+            "unwound_url": "https://x.com/i/broadcasts/2nQLXYNdnMKOqR",
+            "url": "https://t.co/0MTCcJSYz3"
           }
         ]
       },
-      "id": "2129164540474708010",
+      "id": "2129184035133862349",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1058,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Two Black Women Eye Congress in Louisiana, Baton Rouge GOTV Bus Banned, Historic 68-Member CBC https://t.co/0MTCcJSYz3",
+      "url": "https://x.com/rolandsmartin/status/2129184035133862349"
+    },
+    {
+      "author_id": "1441664234874556417",
+      "created_at": "2026-12-05T11:23:50.000Z",
+      "edit_history_tweet_ids": [
+        "2129174906458046769"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 50,
+            "id": "76134964",
+            "start": 39,
+            "username": "Pawankhera"
+          },
+          {
+            "end": 74,
+            "id": "2475514591",
+            "start": 59,
+            "username": "AdvRajendraPal"
+          },
+          {
+            "end": 95,
+            "id": "185782455",
+            "start": 81,
+            "username": "VikrantBhuria"
+          },
+          {
+            "end": 109,
+            "id": "928556561756065792",
+            "start": 99,
+            "username": "DrJaihind"
+          },
+          {
+            "end": 136,
+            "id": "2991792386",
+            "start": 124,
+            "username": "ShayarImran"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Congress party briefing by Shri @Pawankhera, Shri @AdvRajendraPal, Dr @VikrantBhuria, @DrJaihind Ji and Shri @ShayarImran at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 187,
+            "expanded_url": "https://x.com/i/broadcasts/2BlWoOMLpdZOYz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2129109527505330176/EF7XbnnX?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129109527505330176/EF7XbnnX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 164,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2BlWoOMLpdZOYz",
+            "url": "https://t.co/QQgJTBb3j1"
+          }
+        ]
+      },
+      "id": "2129174906458046769",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 18,
+        "impression_count": 37,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Congress party briefing by Shri \n@Pawankhera\n, Shri \n@AdvRajendraPal\n, Dr \n@VikrantBhuria\n, \n@DrJaihind\n Ji and Shri \n@ShayarImran\n at AICC Office, New Delhi\nhttps://t.co/QQgJTBb3j1",
+      "url": "https://x.com/AmirQureshi_IND/status/2129174906458046769"
+    },
+    {
+      "author_id": "46724627",
+      "created_at": "2026-12-05T14:03:22.000Z",
+      "edit_history_tweet_ids": [
+        "2129215055975580024"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Racing Across America - Decemberr 5th, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 67,
+            "expanded_url": "https://x.com/i/broadcasts/2qVRBzvQmeQEWK",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2129019388661530624/FXEiy6K-?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129019388661530624/FXEiy6K-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 44,
+            "status": 200,
+            "title": "Capital OTB",
+            "unwound_url": "https://x.com/i/broadcasts/2qVRBzvQmeQEWK",
+            "url": "https://t.co/sEkynINQVL"
+          }
+        ]
+      },
+      "id": "2129215055975580024",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 48,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Racing Across America - Decemberr 5th, 2026 https://t.co/sEkynINQVL",
+      "url": "https://x.com/capitalotb/status/2129215055975580024"
+    },
+    {
+      "author_id": "1039015705",
+      "created_at": "2026-12-05T13:23:40.000Z",
+      "edit_history_tweet_ids": [
+        "2129205065412145411"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 116,
+            "start": 99,
+            "tag": "delimitationbill"
+          },
+          {
+            "end": 129,
+            "start": 117,
+            "tag": "rahulgandhi"
+          },
+          {
+            "end": 137,
+            "start": 130,
+            "tag": "pmmodi"
+          }
+        ],
+        "urls": [
+          {
+            "description": "News Nation Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 161,
+            "expanded_url": "https://x.com/i/broadcasts/2vyaJPejNEepLk",
+            "start": 138,
+            "status": 200,
+            "title": "News Nation",
+            "unwound_url": "https://x.com/i/broadcasts/2vyaJPejNEepLk",
+            "url": "https://t.co/NKSNIM25Zo"
+          }
+        ]
+      },
+      "id": "2129205065412145411",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 311,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "News Nation LIVE TV: Delimitation Bill Passed | Womens Reservation | Rahul | PM Modi | Hindi News\n\n#delimitationbill #rahulgandhi #pmmodi https://t.co/NKSNIM25Zo",
+      "url": "https://x.com/NewsNationTV/status/2129205065412145411"
+    },
+    {
+      "author_id": "85814753",
+      "created_at": "2026-12-05T11:20:21.000Z",
+      "edit_history_tweet_ids": [
+        "2129174028279808418"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Sandesh News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 36,
+            "expanded_url": "https://x.com/i/broadcasts/2aWMZLPYlbOBZP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2129174029982744576/lSOZhEfI?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129174029982744576/lSOZhEfI?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 13,
+            "status": 200,
+            "title": "Sandesh",
+            "unwound_url": "https://x.com/i/broadcasts/2aWMZLPYlbOBZP",
+            "url": "https://t.co/cDAbEaBSuk"
+          }
+        ]
+      },
+      "id": "2129174028279808418",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 131,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan\n@INCRajasthan \nhttps://t.co/JkIpA63o5S",
-      "url": "https://x.com/Sanju_choudhwry/status/2129164540474708010"
+      "text": "Sandesh News https://t.co/cDAbEaBSuk",
+      "url": "https://x.com/sandeshnews/status/2129174028279808418"
     },
     {
-      "author_id": "1953786792",
-      "created_at": "2026-12-05T10:38:43.000Z",
+      "author_id": "17680851",
+      "created_at": "2026-12-05T13:47:19.000Z",
       "edit_history_tweet_ids": [
-        "2129163553915429070"
+        "2129211015954915541"
       ],
       "entities": {
-        "hashtags": [
-          {
-            "end": 99,
-            "start": 82,
-            "tag": "DelimitationBill"
-          },
-          {
-            "end": 107,
-            "start": 100,
-            "tag": "Jaipur"
-          },
-          {
-            "end": 115,
-            "start": 108,
-            "tag": "Mumbai"
-          }
-        ],
-        "mentions": [
-          {
-            "end": 37,
-            "id": "60053513",
-            "start": 30,
-            "username": "kharge"
-          },
-          {
-            "end": 127,
-            "id": "1153045459",
-            "start": 118,
-            "username": "INCIndia"
-          }
-        ],
         "urls": [
           {
-            "description": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan",
+            "description": "TEAM NEWS LIVE: Norwich City vs Wrexham",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 152,
-            "expanded_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
+            "end": 63,
+            "expanded_url": "https://x.com/i/broadcasts/2dKrJPaRMlJKqz",
             "images": [
               {
                 "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2129211058317316096/4YaBzPig?format=jpg&name=orig",
                 "width": 1280
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2129151271823441920/sNSEOm7B?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2129211058317316096/4YaBzPig?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 129,
+            "start": 40,
             "status": 200,
-            "title": "Congress",
-            "unwound_url": "https://x.com/i/broadcasts/2NgrVnWedzZOKE",
-            "url": "https://t.co/hqSmyv4x4U"
+            "title": "The Pink Un",
+            "unwound_url": "https://x.com/i/broadcasts/2dKrJPaRMlJKqz",
+            "url": "https://t.co/aclIOQ4zUQ"
           }
         ]
       },
-      "id": "2129163553915429070",
+      "id": "2129211015954915541",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 234,
-        "like_count": 0,
+        "impression_count": 1140,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "LIVE: Congress President Shri @kharge addresses the public in Jaipur, Rajasthan.\n\n#DelimitationBill #Jaipur #Mumbai \n\n@INCIndia\n\nhttps://t.co/hqSmyv4x4U",
-      "url": "https://x.com/INCMumbai/status/2129163553915429070"
+      "text": "TEAM NEWS LIVE: Norwich City vs Wrexham https://t.co/aclIOQ4zUQ",
+      "url": "https://x.com/pinkun/status/2129211015954915541"
+    },
+    {
+      "author_id": "714377713",
+      "created_at": "2026-12-05T12:03:03.000Z",
+      "edit_history_tweet_ids": [
+        "2129184776636579881"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "MIDDAY NEWS 05/12/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 46,
+            "expanded_url": "https://x.com/i/broadcasts/2AMlZpenMVznmz",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2129184819074523136/31joNU_v?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129184819074523136/31joNU_v?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 23,
+            "status": 200,
+            "title": "UTV Ghana",
+            "unwound_url": "https://x.com/i/broadcasts/2AMlZpenMVznmz",
+            "url": "https://t.co/EhD2IOD6M7"
+          }
+        ]
+      },
+      "id": "2129184776636579881",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1635,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "MIDDAY NEWS 05/12/2026 https://t.co/EhD2IOD6M7",
+      "url": "https://x.com/utvghana/status/2129184776636579881"
+    },
+    {
+      "author_id": "2107094653065449472",
+      "created_at": "2026-12-05T12:15:10.000Z",
+      "edit_history_tweet_ids": [
+        "2129187824515608692"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Marcus live: markets, charts and the news · Saturday, December 5, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2onKgkdmBERrkE",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2129187867079401472/aYW9ed6N?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129187867079401472/aYW9ed6N?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "FinVibe",
+            "unwound_url": "https://x.com/i/broadcasts/2onKgkdmBERrkE",
+            "url": "https://t.co/KUATiB94zB"
+          }
+        ]
+      },
+      "id": "2129187824515608692",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Marcus live: markets, charts and the news · Saturday, December 5, 2026 https://t.co/KUATiB94zB",
+      "url": "https://x.com/finvibelive/status/2129187824515608692"
+    },
+    {
+      "author_id": "2004700832126906368",
+      "created_at": "2026-12-05T13:06:09.000Z",
+      "edit_history_tweet_ids": [
+        "2129200654736408927"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Saturday Morning Radio: Top News Roundup of the Week",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 76,
+            "expanded_url": "https://x.com/i/broadcasts/2rJBgoqLkbVAbr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2129200697241370624/YSg5_7iK?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129200697241370624/YSg5_7iK?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 53,
+            "status": 200,
+            "title": "The killer Carl radio show",
+            "unwound_url": "https://x.com/i/broadcasts/2rJBgoqLkbVAbr",
+            "url": "https://t.co/km0eYLzlOr"
+          }
+        ]
+      },
+      "id": "2129200654736408927",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Saturday Morning Radio: Top News Roundup of the Week https://t.co/km0eYLzlOr",
+      "url": "https://x.com/killercarlshow/status/2129200654736408927"
+    },
+    {
+      "author_id": "15736066",
+      "created_at": "2026-12-05T13:58:02.000Z",
+      "edit_history_tweet_ids": [
+        "2129213713399808192"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Morning News Update & Chat LIVE With Pete Santilli - 9am EST",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 88,
+            "expanded_url": "https://x.com/i/broadcasts/2onKgOEWrlbAEK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2129213755942674432/hfdLAst2?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129213755942674432/hfdLAst2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 65,
+            "status": 200,
+            "title": "Pete Santilli 🇺🇸 🇮🇹 🎙️",
+            "unwound_url": "https://x.com/i/broadcasts/2onKgOEWrlbAEK",
+            "url": "https://t.co/YpJUfzHv6S"
+          }
+        ]
+      },
+      "id": "2129213713399808192",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 308,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Morning News Update &amp; Chat LIVE With Pete Santilli - 9am EST https://t.co/YpJUfzHv6S",
+      "url": "https://x.com/petersantilli/status/2129213713399808192"
+    },
+    {
+      "author_id": "1155036501652193281",
+      "created_at": "2026-12-05T13:47:15.000Z",
+      "edit_history_tweet_ids": [
+        "2129210999517380949"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Celtic v St Johnstone Team News Reaction & Match Predictions",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 88,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpJNvRbNEyKa",
+            "start": 65,
+            "status": 200,
+            "title": "CeltsAreHere",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpJNvRbNEyKa",
+            "url": "https://t.co/d3iA99ye4s"
+          }
+        ]
+      },
+      "id": "2129210999517380949",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 648,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Celtic v St Johnstone Team News Reaction &amp; Match Predictions https://t.co/d3iA99ye4s",
+      "url": "https://x.com/HereCelts/status/2129210999517380949"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2026-12-05T11:25:30.000Z",
+      "edit_history_tweet_ids": [
+        "2129175324483043362"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Catch the top news updates & headlines, only on India Today!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2JQaJPkyYqpZWR",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2129175368154189825/lqqvIXns?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129175368154189825/lqqvIXns?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2JQaJPkyYqpZWR",
+            "url": "https://t.co/FKFxCfbIqU"
+          }
+        ]
+      },
+      "id": "2129175324483043362",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3376,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "#LIVE | Catch the top news updates &amp; headlines, only on India Today! https://t.co/FKFxCfbIqU",
+      "url": "https://x.com/IndiaToday/status/2129175324483043362"
+    },
+    {
+      "author_id": "2790623228",
+      "created_at": "2026-12-05T14:00:08.000Z",
+      "edit_history_tweet_ids": [
+        "2129214239491449153"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "YouTube Tips, News and Q&A - Nimmin Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 68,
+            "expanded_url": "https://x.com/i/broadcasts/2KoMJpgvjzJLbq",
+            "start": 45,
+            "status": 200,
+            "title": "Nick Nimmin",
+            "unwound_url": "https://x.com/i/broadcasts/2KoMJpgvjzJLbq",
+            "url": "https://t.co/8RLo8bKnC6"
+          }
+        ]
+      },
+      "id": "2129214239491449153",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 60,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "YouTube Tips, News and Q&amp;A - Nimmin Live https://t.co/8RLo8bKnC6",
+      "url": "https://x.com/NickNimmin/status/2129214239491449153"
+    },
+    {
+      "author_id": "162949754",
+      "created_at": "2026-12-05T13:06:13.000Z",
+      "edit_history_tweet_ids": [
+        "2129200671274467363"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Saturday Morning Radio: Top News Roundup of the Week",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 76,
+            "expanded_url": "https://x.com/i/broadcasts/2brlXRaQVmWvkR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2129200713762807808/wncFD1Dw?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129200713762807808/wncFD1Dw?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 53,
+            "status": 200,
+            "title": "Ivan Raiklin",
+            "unwound_url": "https://x.com/i/broadcasts/2brlXRaQVmWvkR",
+            "url": "https://t.co/wrXKrguNaP"
+          }
+        ]
+      },
+      "id": "2129200671274467363",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2157,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "text": "Saturday Morning Radio: Top News Roundup of the Week https://t.co/wrXKrguNaP",
+      "url": "https://x.com/IvanRaiklin/status/2129200671274467363"
+    },
+    {
+      "author_id": "1603033354638708739",
+      "created_at": "2026-12-05T14:04:03.000Z",
+      "edit_history_tweet_ids": [
+        "2129215228160221312"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "PSB - 24-HOUR News/Commentary/Entertainment broadcaster hosted by EVERYDAY PATRIOTS. Tune in and join us! Visit our linktree in our profile.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 164,
+            "expanded_url": "https://x.com/i/broadcasts/2MEWgjndkaYkqm",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2129215270761676800/KrIzaqyQ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129215270761676800/KrIzaqyQ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 141,
+            "status": 200,
+            "title": "Patriots' Soapbox News & Entertainment",
+            "unwound_url": "https://x.com/i/broadcasts/2MEWgjndkaYkqm",
+            "url": "https://t.co/LnhqWSv7r6"
+          }
+        ]
+      },
+      "id": "2129215228160221312",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 22,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "PSB - 24-HOUR News/Commentary/Entertainment broadcaster hosted by EVERYDAY PATRIOTS. Tune in and join us! Visit our linktree in our profile. https://t.co/LnhqWSv7r6",
+      "url": "https://x.com/realPSBNews/status/2129215228160221312"
+    },
+    {
+      "author_id": "725382535396610048",
+      "created_at": "2026-12-05T12:01:31.000Z",
+      "edit_history_tweet_ids": [
+        "2129184390164938924"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Akan News @ 12pm On Peace 104.3 FM (05/12/2026)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 71,
+            "expanded_url": "https://x.com/i/broadcasts/2ZByJnZWRnQXLR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2129184432540041216/6SHKeX95?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129184432540041216/6SHKeX95?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 48,
+            "status": 200,
+            "title": "PEACE 104.3 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2ZByJnZWRnQXLR",
+            "url": "https://t.co/xhRgpEoAvo"
+          }
+        ]
+      },
+      "id": "2129184390164938924",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 190,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Akan News @ 12pm On Peace 104.3 FM (05/12/2026) https://t.co/xhRgpEoAvo",
+      "url": "https://x.com/Peace1043fm/status/2129184390164938924"
+    },
+    {
+      "author_id": "104872280",
+      "created_at": "2026-12-05T11:13:50.000Z",
+      "edit_history_tweet_ids": [
+        "2129172391209185442"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🚨 Citi FM LIVE: President Mahama Welcomes Black Challenge Amputee Team",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2VNXzLJpZvNqMR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2129184294992023552/-c_KmYFU?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129184294992023552/-c_KmYFU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "CITI FM 97.3",
+            "unwound_url": "https://x.com/i/broadcasts/2VNXzLJpZvNqMR",
+            "url": "https://t.co/7e8Lfbl5GQ"
+          }
+        ]
+      },
+      "id": "2129172391209185442",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1892,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "🚨 Citi FM LIVE: President Mahama Welcomes Black Challenge Amputee Team https://t.co/7e8Lfbl5GQ",
+      "url": "https://x.com/Citi973/status/2129172391209185442"
     }
   ],
   "users": [
     {
-      "id": "355989081",
-      "name": "ANI",
+      "id": "292475065",
+      "name": "कुशल मेहरा",
       "public_metrics": {
-        "followers_count": 9487429,
-        "following_count": 0,
-        "like_count": 71,
-        "listed_count": 7880,
-        "media_count": 768794,
-        "tweet_count": 1205138
+        "followers_count": 102098,
+        "following_count": 307,
+        "like_count": 138,
+        "listed_count": 315,
+        "media_count": 7435,
+        "tweet_count": 179271
       },
-      "username": "ANI",
+      "username": "kushal_mehra",
       "verified": true,
-      "verified_type": "business"
+      "verified_type": "blue"
+    },
+    {
+      "id": "1019455962",
+      "name": "Pakistan TV",
+      "public_metrics": {
+        "followers_count": 544592,
+        "following_count": 0,
+        "like_count": 340,
+        "listed_count": 589,
+        "media_count": 83193,
+        "tweet_count": 135437
+      },
+      "username": "PakTVGlobal",
+      "verified": true,
+      "verified_type": "business",
+      "withheld": {
+        "country_codes": [
+          "IN"
+        ]
+      }
     },
     {
       "id": "239358904",
@@ -1563,27 +1196,27 @@
       "public_metrics": {
         "followers_count": 31454,
         "following_count": 3876,
-        "like_count": 34454,
+        "like_count": 34457,
         "listed_count": 310,
-        "media_count": 4354,
-        "tweet_count": 33073
+        "media_count": 4355,
+        "tweet_count": 33076
       },
       "username": "HarrySymeou",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1716343326293778432",
-      "name": "Bharat 360° News",
+      "id": "2329010299",
+      "name": "Charu Pragya",
       "public_metrics": {
-        "followers_count": 141,
-        "following_count": 17,
-        "like_count": 1,
-        "listed_count": 0,
-        "media_count": 1252,
-        "tweet_count": 7550
+        "followers_count": 178631,
+        "following_count": 1417,
+        "like_count": 93726,
+        "listed_count": 149,
+        "media_count": 5390,
+        "tweet_count": 51527
       },
-      "username": "bharat360degree",
+      "username": "CharuPragya",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1593,312 +1226,297 @@
       "public_metrics": {
         "followers_count": 19997,
         "following_count": 3547,
-        "like_count": 22161,
+        "like_count": 22162,
         "listed_count": 20,
         "media_count": 9086,
-        "tweet_count": 27374
+        "tweet_count": 27375
       },
       "username": "kkc_india",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "810462255045349376",
-      "name": "Tika Ram Jully",
+      "id": "973080382991097857",
+      "name": "DD News Gujarati",
       "public_metrics": {
-        "followers_count": 69139,
-        "following_count": 443,
-        "like_count": 15035,
-        "listed_count": 64,
-        "media_count": 8425,
-        "tweet_count": 13682
+        "followers_count": 203232,
+        "following_count": 341,
+        "like_count": 5075,
+        "listed_count": 157,
+        "media_count": 180963,
+        "tweet_count": 221012
       },
-      "username": "TikaRamJullyINC",
+      "username": "DDNewsGujarati",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1334805645090934785",
-      "name": "Eldho Jobi 07 ( INC )",
+      "id": "2088531875618836480",
+      "name": "Live Streaming Press",
       "public_metrics": {
-        "followers_count": 4083,
-        "following_count": 2133,
-        "like_count": 864598,
-        "listed_count": 15,
-        "media_count": 32375,
-        "tweet_count": 1044867
-      },
-      "username": "07Eldho",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1667122507",
-      "name": "Rajasthan PCC",
-      "public_metrics": {
-        "followers_count": 411478,
-        "following_count": 80,
-        "like_count": 7803,
-        "listed_count": 287,
-        "media_count": 22232,
-        "tweet_count": 47834
-      },
-      "username": "INCRajasthan",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "60053513",
-      "name": "Mallikarjun Kharge",
-      "public_metrics": {
-        "followers_count": 836926,
-        "following_count": 134,
-        "like_count": 271,
-        "listed_count": 522,
-        "media_count": 3762,
-        "tweet_count": 6826
-      },
-      "username": "kharge",
-      "verified": true,
-      "verified_type": "government"
-    },
-    {
-      "id": "1489269855992053760",
-      "name": "Abhinav Siddharth",
-      "public_metrics": {
-        "followers_count": 774,
-        "following_count": 221,
-        "like_count": 3857,
-        "listed_count": 0,
-        "media_count": 2247,
-        "tweet_count": 4105
-      },
-      "username": "AbhiSiddIYC",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1153045459",
-      "name": "Congress",
-      "public_metrics": {
-        "followers_count": 11592698,
-        "following_count": 525,
-        "like_count": 1246,
-        "listed_count": 4086,
-        "media_count": 121192,
-        "tweet_count": 185782
-      },
-      "username": "INCIndia",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1734597537456365568",
-      "name": "Kerala Pradesh Congress, Minority Department",
-      "public_metrics": {
-        "followers_count": 251,
-        "following_count": 168,
-        "like_count": 54418,
-        "listed_count": 0,
-        "media_count": 5521,
-        "tweet_count": 103333
-      },
-      "username": "INCMinorityKL",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1119783552852406273",
-      "name": "Kerala Congress Sevadal",
-      "public_metrics": {
-        "followers_count": 2439,
-        "following_count": 323,
-        "like_count": 84204,
-        "listed_count": 7,
-        "media_count": 10641,
-        "tweet_count": 219904
-      },
-      "username": "SevadalKER",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "3080149050",
-      "name": "Aslam Shaikh, INC 🇮🇳",
-      "public_metrics": {
-        "followers_count": 61166,
-        "following_count": 66,
-        "like_count": 18858,
-        "listed_count": 77,
-        "media_count": 10320,
-        "tweet_count": 28036
-      },
-      "username": "AslamShaikh_MLA",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "897790577344905216",
-      "name": "Sanjeev Kumar Arya",
-      "public_metrics": {
-        "followers_count": 4057,
-        "following_count": 386,
-        "like_count": 4387,
-        "listed_count": 8,
-        "media_count": 2177,
-        "tweet_count": 4287
-      },
-      "username": "Sanjeevaryamla",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "968396496591781888",
-      "name": "YASHVEER SHOORA",
-      "public_metrics": {
-        "followers_count": 11837,
-        "following_count": 529,
-        "like_count": 15157,
-        "listed_count": 2,
-        "media_count": 3336,
-        "tweet_count": 9865
-      },
-      "username": "yashveershoora",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "3181564026",
-      "name": "𝐒𝐚𝐧𝐝𝐞𝐞𝐩 𝐆𝐮𝐩𝐭𝐚",
-      "public_metrics": {
-        "followers_count": 4566,
-        "following_count": 327,
-        "like_count": 60287,
-        "listed_count": 12,
-        "media_count": 12114,
-        "tweet_count": 80443
-      },
-      "username": "SandeepGuptaINC",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1906974517",
-      "name": "UP Congress",
-      "public_metrics": {
-        "followers_count": 633716,
-        "following_count": 479,
-        "like_count": 7837,
-        "listed_count": 428,
-        "media_count": 43545,
-        "tweet_count": 83403
-      },
-      "username": "INCUttarPradesh",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1375137178762633217",
-      "name": "INC TV",
-      "public_metrics": {
-        "followers_count": 134825,
-        "following_count": 130,
-        "like_count": 5736,
-        "listed_count": 84,
-        "media_count": 28374,
-        "tweet_count": 53419
-      },
-      "username": "INC_Television",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "766154818436071424",
-      "name": "VINOD JAKHAR",
-      "public_metrics": {
-        "followers_count": 73166,
-        "following_count": 2156,
-        "like_count": 57379,
-        "listed_count": 29,
-        "media_count": 9651,
-        "tweet_count": 22044
-      },
-      "username": "VinodJakharIN",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1714955538",
-      "name": "INC PUDUCHERRY",
-      "public_metrics": {
-        "followers_count": 24161,
-        "following_count": 79,
-        "like_count": 29326,
-        "listed_count": 69,
-        "media_count": 12041,
-        "tweet_count": 49386
-      },
-      "username": "INCPuducherry",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1806936843348570112",
-      "name": "Wayanad Congress Sevadal",
-      "public_metrics": {
-        "followers_count": 293,
-        "following_count": 178,
-        "like_count": 28336,
+        "followers_count": 49,
+        "following_count": 0,
+        "like_count": 0,
         "listed_count": 1,
-        "media_count": 2929,
-        "tweet_count": 55631
+        "media_count": 0,
+        "tweet_count": 13
       },
-      "username": "SevadalWND",
+      "username": "LiveStreamprz",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "16116288",
+      "name": "rolandsmartin",
+      "public_metrics": {
+        "followers_count": 710580,
+        "following_count": 4220,
+        "like_count": 96445,
+        "listed_count": 4654,
+        "media_count": 34719,
+        "tweet_count": 703181
+      },
+      "username": "rolandsmartin",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1441664234874556417",
+      "name": "Mohammad Amir Qureshi",
+      "public_metrics": {
+        "followers_count": 1677,
+        "following_count": 2119,
+        "like_count": 220159,
+        "listed_count": 0,
+        "media_count": 1898,
+        "tweet_count": 29358
+      },
+      "username": "AmirQureshi_IND",
       "verified": false,
       "verified_type": "none"
     },
     {
-      "id": "16293020",
-      "name": "Indian Youth Congress",
+      "id": "46724627",
+      "name": "Capital OTB",
       "public_metrics": {
-        "followers_count": 1718287,
-        "following_count": 500,
-        "like_count": 11324,
-        "listed_count": 994,
-        "media_count": 92306,
-        "tweet_count": 159989
+        "followers_count": 4896,
+        "following_count": 2196,
+        "like_count": 29909,
+        "listed_count": 88,
+        "media_count": 15186,
+        "tweet_count": 68414
       },
-      "username": "IYC",
+      "username": "capitalotb",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1039015705",
+      "name": "News Nation",
+      "public_metrics": {
+        "followers_count": 397965,
+        "following_count": 17,
+        "like_count": 1955,
+        "listed_count": 768,
+        "media_count": 307206,
+        "tweet_count": 620430
+      },
+      "username": "NewsNationTV",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1603381991272984576",
-      "name": "Sandeep_Beniwal_",
+      "id": "85814753",
+      "name": "Sandesh",
       "public_metrics": {
-        "followers_count": 1125,
-        "following_count": 1246,
-        "like_count": 4829,
+        "followers_count": 519965,
+        "following_count": 2,
+        "like_count": 1748,
+        "listed_count": 378,
+        "media_count": 229468,
+        "tweet_count": 469853
+      },
+      "username": "sandeshnews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "17680851",
+      "name": "The Pink Un",
+      "public_metrics": {
+        "followers_count": 32898,
+        "following_count": 522,
+        "like_count": 5117,
+        "listed_count": 288,
+        "media_count": 20673,
+        "tweet_count": 102783
+      },
+      "username": "pinkun",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "714377713",
+      "name": "UTV Ghana",
+      "public_metrics": {
+        "followers_count": 1496185,
+        "following_count": 205,
+        "like_count": 271,
+        "listed_count": 420,
+        "media_count": 61904,
+        "tweet_count": 94612
+      },
+      "username": "utvghana",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2107094653065449472",
+      "name": "FinVibe",
+      "public_metrics": {
+        "followers_count": 6,
+        "following_count": 0,
+        "like_count": 0,
         "listed_count": 0,
-        "media_count": 266,
-        "tweet_count": 1416
+        "media_count": 442,
+        "tweet_count": 477
       },
-      "username": "Sanju_choudhwry",
+      "username": "finvibelive",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1953786792",
-      "name": "Mumbai Congress",
+      "id": "2004700832126906368",
+      "name": "The killer Carl radio show",
       "public_metrics": {
-        "followers_count": 153932,
-        "following_count": 581,
-        "like_count": 43554,
-        "listed_count": 189,
-        "media_count": 35427,
-        "tweet_count": 88481
+        "followers_count": 324,
+        "following_count": 574,
+        "like_count": 729,
+        "listed_count": 1,
+        "media_count": 1086,
+        "tweet_count": 2995
       },
-      "username": "INCMumbai",
+      "username": "killercarlshow",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "15736066",
+      "name": "Pete Santilli 🇺🇸 🇮🇹 🎙️",
+      "public_metrics": {
+        "followers_count": 154951,
+        "following_count": 42886,
+        "like_count": 4217,
+        "listed_count": 449,
+        "media_count": 6654,
+        "tweet_count": 55315
+      },
+      "username": "petersantilli",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1155036501652193281",
+      "name": "CeltsAreHere",
+      "public_metrics": {
+        "followers_count": 40768,
+        "following_count": 345,
+        "like_count": 9097,
+        "listed_count": 102,
+        "media_count": 5939,
+        "tweet_count": 26890
+      },
+      "username": "HereCelts",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "19897138",
+      "name": "IndiaToday",
+      "public_metrics": {
+        "followers_count": 6279853,
+        "following_count": 79,
+        "like_count": 4431,
+        "listed_count": 7333,
+        "media_count": 591981,
+        "tweet_count": 1554960
+      },
+      "username": "IndiaToday",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2790623228",
+      "name": "Nick Nimmin",
+      "public_metrics": {
+        "followers_count": 17999,
+        "following_count": 1842,
+        "like_count": 19065,
+        "listed_count": 251,
+        "media_count": 1744,
+        "tweet_count": 14127
+      },
+      "username": "NickNimmin",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "162949754",
+      "name": "Ivan Raiklin",
+      "public_metrics": {
+        "followers_count": 255236,
+        "following_count": 16,
+        "like_count": 51167,
+        "listed_count": 716,
+        "media_count": 5383,
+        "tweet_count": 31399
+      },
+      "username": "IvanRaiklin",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1603033354638708739",
+      "name": "Patriots' Soapbox News & Entertainment",
+      "public_metrics": {
+        "followers_count": 2418,
+        "following_count": 461,
+        "like_count": 2381,
+        "listed_count": 5,
+        "media_count": 427,
+        "tweet_count": 11578
+      },
+      "username": "realPSBNews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "725382535396610048",
+      "name": "PEACE 104.3 FM",
+      "public_metrics": {
+        "followers_count": 127904,
+        "following_count": 17,
+        "like_count": 244,
+        "listed_count": 81,
+        "media_count": 17812,
+        "tweet_count": 36186
+      },
+      "username": "Peace1043fm",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "104872280",
+      "name": "CITI FM 97.3",
+      "public_metrics": {
+        "followers_count": 1734132,
+        "following_count": 526,
+        "like_count": 2890,
+        "listed_count": 712,
+        "media_count": 181203,
+        "tweet_count": 579509
+      },
+      "username": "Citi973",
       "verified": true,
       "verified_type": "blue"
     }
