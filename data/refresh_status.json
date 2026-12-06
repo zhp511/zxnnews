@@ -1,33 +1,36 @@
 {
- "x_failures": 0,
- "push_failures": 0,
- "last_error": null,
- "updated_at": "2026-12-06T03:49:20Z",
- "last_x_check": {
-  "at": "2026-12-06T03:49:20Z",
-  "new_posts": 0,
-  "new_post_ids": [],
-  "newest_id": "2129226059581391336",
-  "published": false,
-  "refreshed": [
-   "trending",
-   "xlive",
-   "tv"
-  ],
-  "skipped": {
-   "following": "featured_accounts empty",
-   "posts": "no new posts"
+  "x_failures": 0,
+  "push_failures": 0,
+  "last_error": null,
+  "updated_at": "2026-12-06T03:49:20Z",
+  "last_x_check": {
+    "at": "2026-12-06T03:49:20Z",
+    "new_posts": 0,
+    "new_post_ids": [],
+    "newest_id": "2129226059581391336",
+    "published": true,
+    "refreshed": [
+      "trending",
+      "xlive",
+      "tv"
+    ],
+    "skipped": {
+      "following": "featured_accounts empty",
+      "posts": "no new posts"
+    },
+    "notes": {
+      "posts": "no new posts",
+      "trending": "refreshed US politics news + US trends",
+      "following": "skipped, featured_accounts empty",
+      "tv": "refreshed",
+      "xlive": "refreshed search fetched_at 2026-12-06T03:49:20Z",
+      "update": "update.py ok",
+      "top_story": "featured_top set to 2129226059581391336",
+      "digest": "Friday Dec 4 Daily Digest left in place",
+      "publish": "pushed fe16a23 and 6f42d30; pages=built http=200"
+    }
   },
-  "notes": {
-   "posts": "no new posts",
-   "trending": "refreshed US politics news + US trends",
-   "following": "skipped, featured_accounts empty",
-   "tv": "refreshed",
-   "xlive": "refreshed search fetched_at 2026-12-06T03:49:20Z",
-   "update": "update.py ok"
-  }
- },
- "last_publish": null,
- "note": "commit pending",
- "failure_streak": 0
+  "last_publish": "2026-12-06T03:49:20Z",
+  "note": "pushed fe16a23 and 6f42d30; pages=built http=200",
+  "failure_streak": 0
 }
