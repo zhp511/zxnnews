@@ -1,0 +1,26 @@
+/* ZXN News Morning Briefs + Nightcaps archive (briefs.html) — extras on top of digest.css */
+.briefs-main{max-width:900px}
+.briefs-intro{margin-bottom:8px}
+.brief-section{margin-top:12px;scroll-margin-top:70px}
+.brief-count{color:var(--muted);font-weight:400}
+.brief-range{font-family:var(--serif);color:#273043;margin:6px 0 10px}
+.brief-index{margin:0 0 18px;font-family:var(--serif)}
+.brief-index summary{cursor:pointer;font-weight:700;color:var(--blue)}
+.brief-dates{columns:3;column-gap:24px;margin:10px 0 0;padding-left:1.4em;font-size:.95rem}
+.brief-dates a{color:var(--blue)}
+.brief-card{
+  background:#fff;border:1px solid var(--line);border-left:6px solid var(--red);
+  box-shadow:0 6px 20px rgba(7,29,59,.06);padding:18px 26px 14px;margin:0 0 22px;scroll-margin-top:70px}
+.brief-card:target{outline:3px solid var(--blue)}
+.brief-head h3{font-family:var(--serif);font-size:1.45rem;line-height:1.2;margin:8px 0 12px}
+.brief-head h3 a{color:inherit;text-decoration:none}
+.brief-h{font-family:var(--head);font-weight:700;font-size:1.05rem;letter-spacing:.06em;color:var(--blue);
+  margin:1.1em 0 .4em;padding:5px 0 5px 10px;border-left:5px solid var(--red);background:linear-gradient(90deg,rgba(10,49,97,.07),transparent 70%)}
+.brief-body p{font-family:var(--serif);font-size:1.08rem;line-height:1.55;color:#273043;margin:0 0 .75em}
+.brief-body p.brief-first{font-weight:700}
+.brief-list{margin:0 0 .8em;padding-left:1.3em}
+.brief-list li{font-family:var(--serif);font-size:1.08rem;line-height:1.55;color:#273043;margin:0 0 .55em}
+.brief-body a{color:var(--blue);text-decoration:underline;font-weight:600;word-break:break-word}
+.brief-meta{font-size:.82rem;color:var(--muted);margin:10px 0 0;border-top:1px solid var(--line);padding-top:8px}
+.brief-meta a{color:var(--blue)}
+@media (max-width:640px){.brief-card{padding:14px 16px 12px}.brief-dates{columns:2}}

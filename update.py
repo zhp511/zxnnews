@@ -439,6 +439,26 @@ def ensure_daily_digest():
         print("  restored Daily Digest markup in index.html")
 
 
+def ensure_briefs():
+    """Keep the Morning Briefs / Nightcaps link and home block in index.html.
+
+    The briefs themselves live in data/briefs.json (rendered to briefs.html by briefs.py).
+    This script never reads, writes, or deletes that file or briefs.html's text. It only
+    restores the homepage "Briefs" block and nav link between the briefs:start/end markers.
+    Add new briefs with: python3 briefs.py add --type morning|nightcap --date YYYY-MM-DD --file text.txt
+    """
+    here = os.path.dirname(os.path.abspath(__file__))
+    if not (os.path.exists(os.path.join(here, "briefs.py")) and os.path.exists(os.path.join(here, "data", "briefs.json"))):
+        return
+    try:
+        if here not in sys.path:
+            sys.path.insert(0, here)
+        import briefs
+        briefs.write_home(briefs.build())
+    except Exception as ex:  # never let the briefs block break a site refresh
+        print("  briefs block skipped:", ex)
+
+
 def build():
     import datetime
     raw = json.load(open(RAW))
@@ -630,6 +650,7 @@ def build():
     ensure_holiday_banner(config)
     ensure_featured_video(config)
     ensure_daily_digest()
+    ensure_briefs()
     for p in posts:
         if p["hidden"]:
             print(f"  hidden ({p['hidden_reason']}): {p['original_text'][:60]!r}")
