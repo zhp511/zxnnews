@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T02:04:31Z",
+ "fetched_at": "2026-12-07T16:09:56Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,156 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3599,
-   "following_count": 4391,
-   "like_count": 3320,
+   "followers_count": 3606,
+   "following_count": 4398,
+   "like_count": 3329,
    "listed_count": 2,
-   "media_count": 910,
-   "tweet_count": 6561
+   "media_count": 911,
+   "tweet_count": 6574
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2129967755525018005",
+     "created_at": "2026-12-07T15:54:20.000Z",
+     "edit_history_tweet_ids": [
+      "2129967755525018005"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 29,
+        "id": "1520385351281348608",
+        "start": 13,
+        "username": "CHELLESHOCKEDTM"
+       }
+      ],
+      "urls": [
+       {
+        "description": "🇺🇸Chelle🇺🇸's Space · Where live audio conversations happen",
+        "display_url": "x.com/i/spaces/1WXpe…",
+        "end": 90,
+        "expanded_url": "https://x.com/i/spaces/1WXpeQPVkjprNQ",
+        "images": [
+         {
+          "height": 630,
+          "url": "https://pbs.twimg.com/news_img/2129958511752732672/i-Pr8PlU?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2129958511752732672/i-Pr8PlU?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 67,
+        "status": 200,
+        "title": "Scheduled: Pearl Harbor Day: Warnings Missed Then, Threat Downplayed Now/Maness / X",
+        "unwound_url": "https://x.com/i/spaces/1WXpeQPVkjprNQ",
+        "url": "https://t.co/T4ucaHUO7K"
+       }
+      ]
+     },
+     "id": "2129967755525018005",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 27,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+     },
+     "text": "I’m going to @CHELLESHOCKEDTM’s upcoming Space. Will you join too? https://t.co/T4ucaHUO7K",
+     "url": "https://x.com/zxnbluehandus/status/2129967755525018005"
+    },
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2129957302631530556",
+     "created_at": "2026-12-07T15:12:48.000Z",
+     "edit_history_tweet_ids": [
+      "2129957302631530556"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 22,
+        "id": "1347671200454107138",
+        "start": 13,
+        "username": "stockmom"
+       }
+      ],
+      "urls": [
+       {
+        "description": "Stock Mom™'s Space · Where live audio conversations happen",
+        "display_url": "x.com/i/spaces/1WXpe…",
+        "end": 83,
+        "expanded_url": "https://x.com/i/spaces/1WXpeoKElznRJZ",
+        "images": [
+         {
+          "height": 630,
+          "url": "https://pbs.twimg.com/news_img/2129956160640090112/-p6igCdm?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2129956160640090112/-p6igCdm?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 60,
+        "status": 200,
+        "title": "Scheduled: Main St Meets Wall St: News📰 Money/Markets 📈Politics 🇺🇸 / X",
+        "unwound_url": "https://x.com/i/spaces/1WXpeoKElznRJZ",
+        "url": "https://t.co/WSosU37NCf"
+       }
+      ]
+     },
+     "id": "2129957302631530556",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 23,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+     },
+     "text": "I’m going to @stockmom’s upcoming Space. Will you join too? https://t.co/WSosU37NCf",
+     "url": "https://x.com/zxnbluehandus/status/2129957302631530556"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3606,
+       "following_count": 4398,
+       "like_count": 3329,
+       "listed_count": 2,
+       "media_count": 911,
+       "tweet_count": 6574
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2129967755525018005",
+    "oldest_id": "2129957302631530556",
+    "result_count": 2
+   }
+  },
   {
    "data": [
     {
