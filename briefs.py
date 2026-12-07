@@ -19,6 +19,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data", "briefs.json")
 OUT = os.path.join(ROOT, "briefs.html")
 INDEX = os.path.join(ROOT, "index.html")
+MORNING_DIR = os.path.join(ROOT, "morning")
 e = html.escape
 WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -122,7 +123,7 @@ KNOWN_HEADS = {h.lower() for h in [
 
 def card(b):
     kind1, _ = KIND[b["type"]]
-    title = "%s — %s" % (kind1, dlabel(b["date"]))
+    title = b.get("title") or ("%s — %s" % (kind1, dlabel(b["date"])))
     src = e(b.get("source", ""), quote=False)
     meta = ['Delivered %s %s' % (e(dlabel(b["date"]), quote=False), tlabel(b["delivered_at"]))] if b.get("delivered_at") else []
     if src:
@@ -132,6 +133,8 @@ def card(b):
     xl = ""
     if b.get("x_post_url"):
         xl = ' · <a href="%s" target="_blank" rel="noopener">Shortened copy on X</a>' % e(b["x_post_url"])
+    if b["type"] == "morning" and os.path.exists(os.path.join(MORNING_DIR, b["date"] + ".html")):
+        xl += ' · <a href="morning/%s.html">Open as its own page</a>' % e(b["date"])
     return (
         '<article class="brief-card" id="%s" data-type="%s" data-date="%s">\n'
         '<header class="brief-head"><span class="digest-kicker">%s</span>'
@@ -231,9 +234,10 @@ def build():
         '<p class="digest-lede">Every morning brief and nightcap in full, with the links intact. '
         '<strong>%d morning briefs</strong> and <strong>%d nightcaps</strong>.</p>\n'
         '<div class="digest-links"><a href="#morning">Morning Briefs (%d)</a> <a href="#nightcap">Nightcaps (%d)</a> '
-        '<a href="digest.html">Daily Digest</a> <a href="nightcap/index.html">Night Cap posts</a> <a href="index.html">← Back to ZXN News</a></div>\n'
+        '<a href="digest.html">Daily Digest</a> <a href="morning/index.html">Morning Brief posts</a> <a href="nightcap/index.html">Night Cap posts</a> <a href="index.html">← Back to ZXN News</a></div>\n'
         '<p class="digest-credit">Days with no brief here are days none was delivered (for example while the assistants\' billing was unpaid in October).</p>\n'
         '</article>\n' % (n_m, n_n, n_m, n_n))
+    write_morning_pages(by)
     page.append(section("morning", by["morning"]))
     page.append(section("nightcap", by["nightcap"]))
     page.append(FOOT)
@@ -244,12 +248,186 @@ def build():
 
 HOME_START, HOME_END = "<!-- briefs:start -->", "<!-- briefs:end -->"
 
-def latest_published_nightcap_href():
-    """Newest Night Cap post in nightcap/YYYY-MM-DD.html, if any."""
-    pages = sorted(glob.glob(os.path.join(ROOT, "nightcap", "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].html")))
+def latest_published_href(folder):
+    """Newest YYYY-MM-DD.html post in folder (morning/ or nightcap/), if any."""
+    pages = sorted(glob.glob(os.path.join(ROOT, folder, "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].html")))
     if pages:
-        return "nightcap/" + os.path.basename(pages[-1])
+        return folder + "/" + os.path.basename(pages[-1])
     return None
+
+
+def latest_published_nightcap_href():
+    return latest_published_href("nightcap")
+
+
+def latest_published_morning_href():
+    return latest_published_href("morning")
+
+
+def morning_title(b):
+    return b.get("title") or ("Morning Brief — %s" % dlabel(b["date"]))
+
+
+def write_morning_page(b):
+    """Write morning/YYYY-MM-DD.html for one morning brief (nightcap-style standalone page)."""
+    os.makedirs(MORNING_DIR, exist_ok=True)
+    title = morning_title(b)
+    date = b["date"]
+    label = dlabel(date)
+    desc = e((b.get("title") or ("ZXN morning brief for %s" % label)), quote=True)
+    body = render_text(b["text"])
+    html = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%s · ZXN News</title>
+<meta name="description" content="%s">
+<link rel="canonical" href="https://zxnnews.org/morning/%s.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/digest.css">
+<link rel="stylesheet" href="../assets/briefs.css">
+<link rel="stylesheet" href="../assets/christmas.css">
+</head>
+<body>
+<div class="flagbar"><span></span><span></span><span></span></div>
+<header class="masthead">
+  <div class="wrap mast-inner">
+    <div class="mast-date">%s</div>
+    <a class="brand" href="../index.html" aria-label="ZXN home">
+      <span class="brand-mark">Z<span class="x">X</span>N</span>
+      <span class="brand-sub">“we are bluehand” <span class="star">★</span> Patriot One Network</span>
+    </a>
+    <a class="follow-btn" href="https://x.com/zxnbluehandus" target="_blank" rel="noopener">Follow on 𝕏</a>
+  </div>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a href="../index.html">Home</a>
+      <a href="../digest.html">Daily Digest</a>
+      <a href="../briefs.html#morning">Morning Briefs</a>
+      <a href="index.html">Morning Brief posts</a>
+      <a href="../nightcap/index.html">Night Cap</a>
+      <a href="../index.html#top-story">Top Story</a>
+      <a href="../index.html#about">About</a>
+      <a href="https://x.com/zxnbluehandus" target="_blank" rel="noopener">@zxnbluehandus</a>
+    </div>
+  </nav>
+</header>
+<main class="wrap digest-page-main">
+<article class="digest-article">
+  <div class="digest-kicker-row"><span class="digest-kicker">ZXN Morning News Digest</span></div>
+  <time class="digest-date" datetime="%s">%s</time>
+  <h1>%s</h1>
+  <div class="brief-body">
+%s
+  </div>
+  <p class="digest-credit">ZXN Morning News Digest</p>
+  <div class="digest-links"><a class="readon" href="index.html">All Morning Brief posts</a> <a class="readon" href="../briefs.html#morning">Full archive</a> <a class="readon" href="../index.html">← Back to ZXN News</a></div>
+</article>
+</main>
+<footer class="footer">
+  <div class="flagbar thin"><span></span><span></span><span></span></div>
+  <div class="wrap foot-inner">
+    <div><strong>ZXN</strong> · “we are bluehand” · Patriot One Network</div>
+    <div>ZXN Morning News Digest. <a href="../index.html">Back to ZXN News</a> · <a href="https://x.com/zxnbluehandus" target="_blank" rel="noopener">@zxnbluehandus</a></div>
+  </div>
+</footer>
+<script src="../assets/christmas.js"></script>
+</body>
+</html>
+""" % (e(title, quote=True), desc, e(date), e(label), e(date), e(label), e(title), body)
+    open(os.path.join(MORNING_DIR, date + ".html"), "w", encoding="utf-8").write(html)
+
+
+def write_morning_index(items):
+    items = sorted(items, key=lambda b: b["date"], reverse=True)
+    lis = "\n".join(
+        '    <li><a href="%s.html">%s</a></li>' % (e(b["date"]), e(morning_title(b)))
+        for b in items
+    )
+    html = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZXN Morning News Digest · ZXN News</title>
+<meta name="description" content="Standalone ZXN morning news digest posts.">
+<link rel="canonical" href="https://zxnnews.org/morning/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/digest.css">
+<link rel="stylesheet" href="../assets/briefs.css">
+<link rel="stylesheet" href="../assets/christmas.css">
+</head>
+<body>
+<div class="flagbar"><span></span><span></span><span></span></div>
+<header class="masthead">
+  <div class="wrap mast-inner">
+    <div class="mast-date">Morning Briefs</div>
+    <a class="brand" href="../index.html" aria-label="ZXN home">
+      <span class="brand-mark">Z<span class="x">X</span>N</span>
+      <span class="brand-sub">“we are bluehand” <span class="star">★</span> Patriot One Network</span>
+    </a>
+    <a class="follow-btn" href="https://x.com/zxnbluehandus" target="_blank" rel="noopener">Follow on 𝕏</a>
+  </div>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a href="../index.html">Home</a>
+      <a href="../digest.html">Daily Digest</a>
+      <a href="../briefs.html#morning">Morning Briefs</a>
+      <a href="index.html">Morning Brief posts</a>
+      <a href="../nightcap/index.html">Night Cap</a>
+      <a href="../index.html#about">About</a>
+      <a href="https://x.com/zxnbluehandus" target="_blank" rel="noopener">@zxnbluehandus</a>
+    </div>
+  </nav>
+</header>
+<main class="wrap digest-page-main">
+<article class="digest-article">
+  <div class="digest-kicker-row"><span class="digest-kicker">ZXN Morning News Digest</span></div>
+  <h1>Morning News Digest</h1>
+  <p class="digest-lede">Standalone morning digest posts from ZXN News.</p>
+  <nav class="digest-more"><ul>
+%s
+  </ul></nav>
+  <div class="digest-links"><a class="readon" href="../briefs.html#morning">Full morning brief archive</a> <a class="readon" href="../index.html">← Back to ZXN News</a></div>
+</article>
+</main>
+<footer class="footer">
+  <div class="flagbar thin"><span></span><span></span><span></span></div>
+  <div class="wrap foot-inner">
+    <div><strong>ZXN</strong> · “we are bluehand” · Patriot One Network</div>
+    <div>ZXN Morning News Digest. <a href="../index.html">Back to ZXN News</a> · <a href="https://x.com/zxnbluehandus" target="_blank" rel="noopener">@zxnbluehandus</a></div>
+  </div>
+</footer>
+<script src="../assets/christmas.js"></script>
+</body>
+</html>
+""" % (lis,)
+    open(os.path.join(MORNING_DIR, "index.html"), "w", encoding="utf-8").write(html)
+
+
+def write_morning_pages(by):
+    """Write standalone pages for the latest morning brief and any already in morning/."""
+    items = list(by.get("morning") or [])
+    if not items:
+        return
+    existing = set()
+    if os.path.isdir(MORNING_DIR):
+        existing = {
+            fn[:10] for fn in os.listdir(MORNING_DIR)
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.html", fn)
+        }
+    latest = max(items, key=lambda x: (x["date"], x.get("delivered_at", "")))
+    written = []
+    for b in items:
+        if b["date"] in existing or b["date"] == latest["date"]:
+            write_morning_page(b)
+            written.append(b)
+    write_morning_index(written)
 
 
 def home_block(by):
@@ -266,9 +444,9 @@ def home_block(by):
         '      <p class="digest-lede">%d morning briefs and %d nightcaps, newest first, with every link.</p>\n'
         '      <div class="digest-links"><a class="readon" href="briefs.html#morning">Morning Briefs (%d)</a> '
         '<a class="readon" href="briefs.html#nightcap">Nightcaps (%d)</a> '
-        '<a class="readon" href="briefs.html#%s">Latest morning brief</a> '
+        '<a class="readon" href="%s">Latest morning brief</a> '
         '<a class="readon" href="%s">Latest nightcap</a></div>\n'
-        '    </div>\n  </section>\n  ' % (len(by["morning"]), len(by["nightcap"]), len(by["morning"]), len(by["nightcap"]), lm["id"], latest_published_nightcap_href() or ("briefs.html#%s" % ln["id"]))
+        '    </div>\n  </section>\n  ' % (len(by["morning"]), len(by["nightcap"]), len(by["morning"]), len(by["nightcap"]), latest_published_morning_href() or ("briefs.html#%s" % lm["id"]), latest_published_nightcap_href() or ("briefs.html#%s" % ln["id"]))
         + HOME_END
     )
 
@@ -310,9 +488,12 @@ def add(a):
     delivered = a.delivered or ("%sT%s-06:00" % (a.date, "07:30:00" if a.type == "morning" else "23:00:00"))
     ag = {"morning": ("Zxn News Conservative", "1b94db4a-6654-4f1f-8208-366f9a01c690"),
           "nightcap": ("Zxn Conservative News Night Cap", "efcc932c-3821-4754-93e1-1a3d882fd6e6")}[a.type]
-    d["briefs"].append({"id": bid, "type": a.type, "date": a.date, "delivered_at": delivered,
-                        "source": 'Delivered to Zachary by the "%s" assistant' % ag[0],
-                        "source_agent_id": ag[1], "text": text})
+    rec = {"id": bid, "type": a.type, "date": a.date, "delivered_at": delivered,
+           "source": 'Delivered to Zachary by the "%s" assistant' % ag[0],
+           "source_agent_id": ag[1], "text": text}
+    if getattr(a, "title", None):
+        rec["title"] = a.title
+    d["briefs"].append(rec)
     d["briefs"].sort(key=lambda b: (b["type"], b["date"]))
     save(d)
     print("added", bid)
@@ -325,6 +506,7 @@ if __name__ == "__main__":
     p.add_argument("--type", choices=["morning", "nightcap"], required=True)
     p.add_argument("--date", required=True)
     p.add_argument("--file", required=True)
+    p.add_argument("--title")
     p.add_argument("--delivered")
     p.add_argument("--replace", action="store_true")
     sub.add_parser("home")
