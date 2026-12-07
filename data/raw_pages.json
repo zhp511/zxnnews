@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T16:09:56Z",
+ "fetched_at": "2026-12-07T18:03:40Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,122 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3606,
-   "following_count": 4398,
-   "like_count": 3329,
+   "followers_count": 3608,
+   "following_count": 4399,
+   "like_count": 3331,
    "listed_count": 2,
    "media_count": 911,
-   "tweet_count": 6574
+   "tweet_count": 6578
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2129979857995956538",
+     "created_at": "2026-12-07T16:42:25.000Z",
+     "edit_history_tweet_ids": [
+      "2129979857995956538"
+     ],
+     "entities": {
+      "urls": [
+       {
+        "description": "Join #StashStockParty for a chance to win up to $100k in stock. Every party you join increases your chance to win.",
+        "display_url": "stash.com/party/referral…",
+        "end": 143,
+        "expanded_url": "https://www.stash.com/party/referral?stash_code_v2=sp30c5cr30f30c2-vEzqLUF9HL",
+        "images": [
+         {
+          "height": 630,
+          "url": "https://pbs.twimg.com/news_img/2129979858990014466/ktmGI6uq?format=png&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2129979858990014466/ktmGI6uq?format=png&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 120,
+        "status": 200,
+        "title": "Earn Bonus Stock | Stash StockParty 🎉📈",
+        "unwound_url": "https://www.stash.com/party/referral?stash_code_v2=sp30c5cr30f30c2-vEzqLUF9HL",
+        "url": "https://t.co/G6uShnk3el"
+       }
+      ]
+     },
+     "id": "2129979857995956538",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 18,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "I got my holiday bonus. 🥳 Get yours.\nJoin Stash with my link, deposit $5, get $30 to invest, and a chance to win $100K!\nhttps://t.co/G6uShnk3el",
+     "url": "https://x.com/zxnbluehandus/status/2129979857995956538"
+    },
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2129974795500728422",
+     "created_at": "2026-12-07T16:22:18.000Z",
+     "edit_history_tweet_ids": [
+      "2129974795500728422"
+     ],
+     "entities": {
+      "cashtags": [
+       {
+        "end": 4,
+        "start": 0,
+        "tag": "TKO"
+       }
+      ]
+     },
+     "id": "2129974795500728422",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 13,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "$TKO  cool",
+     "url": "https://x.com/zxnbluehandus/status/2129974795500728422"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3608,
+       "following_count": 4399,
+       "like_count": 3331,
+       "listed_count": 2,
+       "media_count": 911,
+       "tweet_count": 6578
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2129979857995956538",
+    "oldest_id": "2129974795500728422",
+    "result_count": 2
+   }
+  },
   {
    "data": [
     {
