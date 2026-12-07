@@ -8,8 +8,9 @@ Usage (from repo root):
 
 Brief format: line 1 "Night Cap — <Weekday Mon D, YYYY> (CT)"; "Watch overnight" + paragraph;
 then section headings, each followed by "• " bullets. A bullet's trailing "(Name: url ; Name: url)" becomes source links.
-Never touches data/*.json, update.py, or the Daily Digest. Only edits index.html between the
-<!-- nightcap:start --> / <!-- nightcap:end --> markers (and adds nav link once).
+Never touches data/*.json, update.py, or the Daily Digest. Edits index.html between the
+<!-- nightcap:start --> / <!-- nightcap:end --> markers (and adds nav link once). Also sets the
+archive card's "Latest nightcap" href to the newest nightcap/YYYY-MM-DD.html.
 """
 import glob, html, os, re, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -157,6 +158,14 @@ def main():
         h = h.replace(anchor, block + "\n  " + anchor, 1)
     if 'href="nightcap/index.html">Night Cap</a>' not in h:
         h = h.replace('<a href="#top-story">Top Story</a>', '<a href="nightcap/index.html">Night Cap</a>\n      <a href="#top-story">Top Story</a>', 1)
+    # Keep the archive card's "Latest nightcap" on the newest nightcap/ post.
+    # briefs.py home_block() does the same when update.py runs ensure_briefs().
+    h = re.sub(
+        r'(href=")(?:briefs\.html#nightcap-[0-9]{4}-[0-9]{2}-[0-9]{2}|nightcap/[0-9]{4}-[0-9]{2}-[0-9]{2}\.html)(">[^<]*Latest nightcap</a>)',
+        r'\1nightcap/' + latest["date"] + r'.html\2',
+        h,
+        count=1,
+    )
     open(ix, "w", encoding="utf-8").write(h)
     print("built", len(briefs), "night cap(s); latest", latest["date"])
 

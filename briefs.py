@@ -13,7 +13,7 @@ Rendering only styles the text: [label](url) links become clickable links, bare
 https:// URLs are linked, **bold** / *italic* are styled, and "- " / "• " lines become
 bullet lists.  The words and links themselves are never changed.
 """
-import argparse, datetime, html, json, os, re, sys
+import argparse, datetime, glob, html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data", "briefs.json")
@@ -244,6 +244,13 @@ def build():
 
 HOME_START, HOME_END = "<!-- briefs:start -->", "<!-- briefs:end -->"
 
+def latest_published_nightcap_href():
+    """Newest Night Cap post in nightcap/YYYY-MM-DD.html, if any."""
+    pages = sorted(glob.glob(os.path.join(ROOT, "nightcap", "[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].html")))
+    if pages:
+        return "nightcap/" + os.path.basename(pages[-1])
+    return None
+
 
 def home_block(by):
     def latest(k):
@@ -260,8 +267,8 @@ def home_block(by):
         '      <div class="digest-links"><a class="readon" href="briefs.html#morning">Morning Briefs (%d)</a> '
         '<a class="readon" href="briefs.html#nightcap">Nightcaps (%d)</a> '
         '<a class="readon" href="briefs.html#%s">Latest morning brief</a> '
-        '<a class="readon" href="briefs.html#%s">Latest nightcap</a></div>\n'
-        '    </div>\n  </section>\n  ' % (len(by["morning"]), len(by["nightcap"]), len(by["morning"]), len(by["nightcap"]), lm["id"], ln["id"])
+        '<a class="readon" href="%s">Latest nightcap</a></div>\n'
+        '    </div>\n  </section>\n  ' % (len(by["morning"]), len(by["nightcap"]), len(by["morning"]), len(by["nightcap"]), lm["id"], latest_published_nightcap_href() or ("briefs.html#%s" % ln["id"]))
         + HOME_END
     )
 
