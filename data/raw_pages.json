@@ -1,24 +1,121 @@
 {
- "fetched_at": "2026-12-08T18:05:21Z",
+ "fetched_at": "2026-12-08T22:04:41Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
   "id": "2011476148178599939",
   "location": "God’s country, US TN",
   "name": "ZXN “ we are bluehand ” AND patriot one network",
-  "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1795490678",
+  "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3626,
-   "following_count": 4413,
-   "like_count": 3347,
+   "followers_count": 3624,
+   "following_count": 4418,
+   "like_count": 3354,
    "listed_count": 2,
-   "media_count": 916,
-   "tweet_count": 6613
+   "media_count": 925,
+   "tweet_count": 6640
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2130420448106332540",
+     "created_at": "2026-12-08T21:58:00.000Z",
+     "edit_history_tweet_ids": [
+      "2130421664676786193"
+     ],
+     "id": "2130421664676786193",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "Your  X header",
+     "url": "https://x.com/zxnbluehandus/status/2130421664676786193"
+    },
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2130410231385715099",
+     "created_at": "2026-12-08T21:12:34.000Z",
+     "edit_history_tweet_ids": [
+      "2130410231385715099"
+     ],
+     "entities": {
+      "urls": [
+       {
+        "description": "Starlink delivers fast, reliable internet at home and on the go. Seamlessly stream, video call, game and more with high-speed connectivity even in the most rural and remote places.",
+        "display_url": "starlink.com/?referral=RC-D…",
+        "end": 23,
+        "expanded_url": "https://starlink.com/?referral=RC-DF-10396799-26867-19",
+        "images": [
+         {
+          "height": 1749,
+          "url": "https://pbs.twimg.com/news_img/2130410236595101696/keRDR-IF?format=jpg&name=orig",
+          "width": 2560
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2130410236595101696/keRDR-IF?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 0,
+        "status": 200,
+        "title": "Starlink",
+        "unwound_url": "https://starlink.com/?referral=RC-DF-10396799-26867-19",
+        "url": "https://t.co/58GcL6uhSr"
+       }
+      ]
+     },
+     "id": "2130410231385715099",
+     "lang": "zxx",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 18,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "https://t.co/58GcL6uhSr",
+     "url": "https://x.com/zxnbluehandus/status/2130410231385715099"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3624,
+       "following_count": 4418,
+       "like_count": 3354,
+       "listed_count": 2,
+       "media_count": 925,
+       "tweet_count": 6640
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2130421664676786193",
+    "oldest_id": "2130410231385715099",
+    "result_count": 2
+   }
+  },
   {
    "data": [
     {
