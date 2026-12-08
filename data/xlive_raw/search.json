@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-08T06:00:31Z",
+  "fetched_at": "2026-12-08T07:59:54Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-08T03:00:31Z",
+    "start_time": "2026-12-08T04:59:54Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,220 +25,266 @@
   },
   "data": [
     {
+      "author_id": "1618490684",
+      "created_at": "2026-12-08T07:18:43.000Z",
+      "edit_history_tweet_ids": [
+        "2130200385239527661"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 68,
+            "id": "252018855",
+            "start": 52,
+            "username": "SudhanshuTrived"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Press conference by BJP National Spokesperson @SudhanshuTrived Ji in New Delhi.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 109,
+            "expanded_url": "https://x.com/i/broadcasts/2lgKgvOpezdPLW",
+            "start": 86,
+            "status": 200,
+            "title": "BJP Madhya Pradesh",
+            "unwound_url": "https://x.com/i/broadcasts/2lgKgvOpezdPLW",
+            "url": "https://t.co/34t4S10vvF"
+          }
+        ]
+      },
+      "id": "2130200385239527661",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1104,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5
+      },
+      "text": "LIVE: Press conference by BJP National Spokesperson @SudhanshuTrived Ji in New Delhi. https://t.co/34t4S10vvF",
+      "url": "https://x.com/BJP4MP/status/2130200385239527661"
+    },
+    {
+      "author_id": "207809313",
+      "created_at": "2026-12-08T07:17:11.000Z",
+      "edit_history_tweet_ids": [
+        "2130199996649914373"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 78,
+            "id": "252018855",
+            "start": 62,
+            "username": "SudhanshuTrived"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Watch LIVE: Press conference by BJP National Spokesperson Dr. @SudhanshuTrived in New Delhi.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2zkrkKQLKENVlZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130199999317524480/9WbxyG1p?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130199999317524480/9WbxyG1p?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 93,
+            "status": 200,
+            "title": "BJP",
+            "unwound_url": "https://x.com/i/broadcasts/2zkrkKQLKENVlZ",
+            "url": "https://t.co/EukTl0zY5X"
+          }
+        ]
+      },
+      "id": "2130199996649914373",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 12237,
+        "like_count": 64,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 35
+      },
+      "text": "Watch LIVE: Press conference by BJP National Spokesperson Dr. @SudhanshuTrived in New Delhi. https://t.co/EukTl0zY5X",
+      "url": "https://x.com/BJP4India/status/2130199996649914373"
+    },
+    {
+      "author_id": "150623438",
+      "created_at": "2026-12-08T07:17:44.000Z",
+      "edit_history_tweet_ids": [
+        "2130200137771151522"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Watch LIVE: Press conference by BJP National Spokesperson Dr. Sudhanshu Trivedi in New Delhi.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 117,
+            "expanded_url": "https://x.com/i/broadcasts/2OdEdvdVOdpqLP",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130200180297265152/sPFMjf0O?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130200180297265152/sPFMjf0O?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 94,
+            "status": 200,
+            "title": "Prabhasakshi",
+            "unwound_url": "https://x.com/i/broadcasts/2OdEdvdVOdpqLP",
+            "url": "https://t.co/9mPxHWlQqS"
+          }
+        ]
+      },
+      "id": "2130200137771151522",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 66,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Watch LIVE: Press conference by BJP National Spokesperson Dr. Sudhanshu Trivedi in New Delhi. https://t.co/9mPxHWlQqS",
+      "url": "https://x.com/prabhasakshi/status/2130200137771151522"
+    },
+    {
+      "author_id": "150623438",
+      "created_at": "2026-12-08T07:18:14.000Z",
+      "edit_history_tweet_ids": [
+        "2130200264825053630"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Watch LIVE: Press conference by BJP National Spokesperson Dr. Sudhanshu Trivedi in New Delhi.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 117,
+            "expanded_url": "https://x.com/i/broadcasts/2EmRmZLqZNgARo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130200307472662528/HqpLhzFx?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130200307472662528/HqpLhzFx?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 94,
+            "status": 200,
+            "title": "Prabhasakshi",
+            "unwound_url": "https://x.com/i/broadcasts/2EmRmZLqZNgARo",
+            "url": "https://t.co/oEcnntxV4p"
+          }
+        ]
+      },
+      "id": "2130200264825053630",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 13,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Watch LIVE: Press conference by BJP National Spokesperson Dr. Sudhanshu Trivedi in New Delhi. https://t.co/oEcnntxV4p",
+      "url": "https://x.com/prabhasakshi/status/2130200264825053630"
+    },
+    {
+      "author_id": "1480287717992849415",
+      "created_at": "2026-12-08T07:03:57.000Z",
+      "edit_history_tweet_ids": [
+        "2130196668750385623"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Democrats win House and Senate as more election results roll in | full coverage",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 103,
+            "expanded_url": "https://x.com/i/broadcasts/2XyeyYoPPqQZEJ",
+            "start": 80,
+            "status": 200,
+            "title": "Ibrahim El MouttaQi",
+            "unwound_url": "https://x.com/i/broadcasts/2XyeyYoPPqQZEJ",
+            "url": "https://t.co/HjvIgV8uBl"
+          }
+        ]
+      },
+      "id": "2130196668750385623",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Democrats win House and Senate as more election results roll in | full coverage https://t.co/HjvIgV8uBl",
+      "url": "https://x.com/ibrahimelmotaqi/status/2130196668750385623"
+    },
+    {
       "author_id": "2050186006130028544",
       "created_at": "2026-12-08T05:37:18.000Z",
       "edit_history_tweet_ids": [
         "2130174860634497499"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "<3 | HAPPY MONDAY! | TUCKER CARLSON X IRAN FOREIGN MINISTER ABBAS ARAGHCHI | DRAMA!!!! | NEWS | ANDREW WILSON DEBATE | GTA VI",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 152,
+            "expanded_url": "https://x.com/i/broadcasts/2nQLWejzNjapNr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130174903101923328/JXGslund?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130174903101923328/JXGslund?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 129,
+            "status": 200,
+            "title": "Pio AF",
+            "unwound_url": "https://x.com/i/broadcasts/2nQLWejzNjapNr",
+            "url": "https://t.co/os0kvR3IIW"
+          }
+        ]
+      },
       "id": "2130174860634497499",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 66,
-        "like_count": 3,
+        "impression_count": 186,
+        "like_count": 5,
         "quote_count": 0,
-        "reply_count": 0,
+        "reply_count": 1,
         "retweet_count": 0
       },
       "text": "&lt;3 | HAPPY MONDAY! | TUCKER CARLSON X IRAN FOREIGN MINISTER ABBAS ARAGHCHI | DRAMA!!!! | NEWS | ANDREW WILSON DEBATE | GTA VI https://t.co/os0kvR3IIW",
       "url": "https://x.com/PioShowAF/status/2130174860634497499"
-    },
-    {
-      "author_id": "1761697828655480832",
-      "created_at": "2026-12-08T03:03:43.000Z",
-      "edit_history_tweet_ids": [
-        "2130136210685444425"
-      ],
-      "id": "2130136210685444425",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 411,
-        "like_count": 9,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 7
-      },
-      "text": "America Rising News https://t.co/ZxQYCXXb4u",
-      "url": "https://x.com/_ARMedia/status/2130136210685444425"
-    },
-    {
-      "author_id": "971898792185335808",
-      "created_at": "2026-12-08T03:03:43.000Z",
-      "edit_history_tweet_ids": [
-        "2130136210769379513"
-      ],
-      "id": "2130136210769379513",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 268,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "America Rising News https://t.co/NFxacRviMB",
-      "url": "https://x.com/SeanAnon82/status/2130136210769379513"
-    },
-    {
-      "author_id": "1260105217082875905",
-      "created_at": "2026-12-08T03:53:45.000Z",
-      "edit_history_tweet_ids": [
-        "2130148801973526900"
-      ],
-      "id": "2130148801973526900",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 95,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "JMD NEWS LIVE | UP News | Breaking News | CM Yogi | Akhilesh Yadav | Uttar Pradesh https://t.co/PiBU0l3fUN",
-      "url": "https://x.com/jmdnewsflash/status/2130148801973526900"
-    },
-    {
-      "author_id": "1045335219509768192",
-      "created_at": "2026-12-08T03:31:28.000Z",
-      "edit_history_tweet_ids": [
-        "2130143196059763017"
-      ],
-      "id": "2130143196059763017",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 22,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "News TV India Live : देश-दुनिया की बड़ी खबरें | Breaking News | Top Headlines | Live Updates https://t.co/PnScxC5xFJ",
-      "url": "https://x.com/TheNewsTVIndia/status/2130143196059763017"
-    },
-    {
-      "author_id": "259814245",
-      "created_at": "2026-12-08T03:03:29.000Z",
-      "edit_history_tweet_ids": [
-        "2130136154016039404"
-      ],
-      "id": "2130136154016039404",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 280,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BREAKING NEWS: Chargers Part Ways with OC Josh McDaniel, Shane Day Steps In | FIXING JUSTIN HERBERT https://t.co/bky8XEFleK",
-      "url": "https://x.com/JakeTHefner/status/2130136154016039404"
-    },
-    {
-      "author_id": "1378945438619893762",
-      "created_at": "2026-12-08T03:03:29.000Z",
-      "edit_history_tweet_ids": [
-        "2130136153932136809"
-      ],
-      "id": "2130136153932136809",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 588,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 1
-      },
-      "text": "BREAKING NEWS: Chargers Part Ways with OC Josh McDaniel, Shane Day Steps In | FIXING JUSTIN HERBERT https://t.co/ip54WpmFXQ",
-      "url": "https://x.com/LAC_Unleashed/status/2130136153932136809"
-    },
-    {
-      "author_id": "1171144656291155968",
-      "created_at": "2026-12-08T03:03:29.000Z",
-      "edit_history_tweet_ids": [
-        "2130136153223229465"
-      ],
-      "id": "2130136153223229465",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1156,
-        "like_count": 10,
-        "quote_count": 0,
-        "reply_count": 4,
-        "retweet_count": 1
-      },
-      "text": "BREAKING NEWS: Chargers Part Ways with OC Josh McDaniel, Shane Day Steps In | FIXING JUSTIN HERBERT https://t.co/2TQqfgezQ9",
-      "url": "https://x.com/DanWSports/status/2130136153223229465"
-    },
-    {
-      "author_id": "1586105801265090561",
-      "created_at": "2026-12-08T03:57:46.000Z",
-      "edit_history_tweet_ids": [
-        "2130149814029738451"
-      ],
-      "id": "2130149814029738451",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 19,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump Tells Defense Forum That “America Would Be Lost” If Republicans Lose Upcoming 2026 Midterms, Stoking Fears of Dementia! As Alex Jones Predicted, Anthropic CEO Caught Using Cyber Emergency To Push AI Dictatorship Behind Scenes!\nhttps://t.co/zY60k69ETu",
-      "url": "https://x.com/RobSHANK228/status/2130149814029738451"
-    },
-    {
-      "author_id": "1586105801265090561",
-      "created_at": "2026-12-08T03:58:58.000Z",
-      "edit_history_tweet_ids": [
-        "2130150115604107368"
-      ],
-      "id": "2130150115604107368",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 20,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump Tells Defense Forum That “America Would Be Lost” If Republicans Lose Upcoming 2026 Midterms, Stoking Fears of Dementia! As Alex Jones Predicted, Anthropic CEO Caught Using Cyber Emergency To Push AI Dictatorship Behind Scenes!\nhttps://t.co/rnjBf1Jt79",
-      "url": "https://x.com/RobSHANK228/status/2130150115604107368"
-    },
-    {
-      "author_id": "1586105801265090561",
-      "created_at": "2026-12-08T03:58:24.000Z",
-      "edit_history_tweet_ids": [
-        "2130149974247645208"
-      ],
-      "id": "2130149974247645208",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 22,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump Tells Defense Forum That “America Would Be Lost” If Republicans Lose Upcoming 2026 Midterms, Stoking Fears of Dementia! As Alex Jones Predicted, Anthropic CEO Caught Using Cyber Emergency To Push AI Dictatorship Behind Scenes!\nhttps://t.co/Yg4V4HPGdj",
-      "url": "https://x.com/RobSHANK228/status/2130149974247645208"
-    },
-    {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-08T05:25:01.000Z",
-      "edit_history_tweet_ids": [
-        "2130171770070040780"
-      ],
-      "id": "2130171770070040780",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 24,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Donald Trump Presents 2026 Kennedy Center Honors Medallions in Oval Office https://t.co/d0yYrTFKzj",
-      "url": "https://x.com/meawwcom/status/2130171770070040780"
     },
     {
       "author_id": "1053941908722991105",
@@ -246,10 +292,37 @@
       "edit_history_tweet_ids": [
         "2130172194659451076"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Donald Trump Presents 2026 Kennedy Center Honors Medallions in Oval Office",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 108,
+            "expanded_url": "https://x.com/i/broadcasts/2vyaoLAYOnlEZW",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130172237055467520/BM0q3sw2?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130172237055467520/BM0q3sw2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 85,
+            "status": 200,
+            "title": "MEAWW News",
+            "unwound_url": "https://x.com/i/broadcasts/2vyaoLAYOnlEZW",
+            "url": "https://t.co/QqYDCIhHNM"
+          }
+        ]
+      },
       "id": "2130172194659451076",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 24,
+        "impression_count": 36,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
@@ -259,15 +332,87 @@
       "url": "https://x.com/meawwcom/status/2130172194659451076"
     },
     {
+      "author_id": "1053941908722991105",
+      "created_at": "2026-12-08T05:25:01.000Z",
+      "edit_history_tweet_ids": [
+        "2130171770070040780"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Donald Trump Presents 2026 Kennedy Center Honors Medallions in Oval Office",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 108,
+            "expanded_url": "https://x.com/i/broadcasts/2zkrdLPArrqVdE",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130171812470300672/zJ5S1qkI?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130171812470300672/zJ5S1qkI?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 85,
+            "status": 200,
+            "title": "MEAWW News",
+            "unwound_url": "https://x.com/i/broadcasts/2zkrdLPArrqVdE",
+            "url": "https://t.co/d0yYrTFKzj"
+          }
+        ]
+      },
+      "id": "2130171770070040780",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 37,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "President Donald Trump Presents 2026 Kennedy Center Honors Medallions in Oval Office https://t.co/d0yYrTFKzj",
+      "url": "https://x.com/meawwcom/status/2130171770070040780"
+    },
+    {
       "author_id": "1889057090183839744",
       "created_at": "2026-12-08T05:06:17.000Z",
       "edit_history_tweet_ids": [
         "2130167056469225677"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "The Senate Scorecard: Cherargei Outperforms Sifuna, But Who Delivers More?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 98,
+            "expanded_url": "https://x.com/i/broadcasts/2zkrdXWqzXQaEM",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130167099242799104/z80LE4m8?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130167099242799104/z80LE4m8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "Political Headache",
+            "unwound_url": "https://x.com/i/broadcasts/2zkrdXWqzXQaEM",
+            "url": "https://t.co/TcbWkkJ4l9"
+          }
+        ]
+      },
       "id": "2130167056469225677",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 8,
+        "impression_count": 13,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -277,58 +422,213 @@
       "url": "https://x.com/headacheke/status/2130167056469225677"
     },
     {
-      "author_id": "1317304122",
-      "created_at": "2026-12-08T03:06:05.000Z",
+      "author_id": "381429945",
+      "created_at": "2026-12-08T06:31:49.000Z",
       "edit_history_tweet_ids": [
-        "2130136807769522324"
+        "2130188581503222114",
+        "2130189973039059063"
       ],
-      "id": "2130136807769522324",
+      "entities": {
+        "urls": [
+          {
+            "description": "(S/Final) Debate: \"Cultural Preservation Should Never Override Individual Freedom\"",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 106,
+            "expanded_url": "https://x.com/i/broadcasts/2nQLWQbqQLVnYj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130188624113147904/DkuGCfEu?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130188624113147904/DkuGCfEu?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 83,
+            "status": 200,
+            "title": "Nigeria Info FM 99.3",
+            "unwound_url": "https://x.com/i/broadcasts/2nQLWQbqQLVnYj",
+            "url": "https://t.co/6ZrWwQYAqw"
+          }
+        ]
+      },
+      "id": "2130188581503222114",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 3142,
-        "like_count": 41,
+        "impression_count": 1606,
+        "like_count": 2,
         "quote_count": 0,
-        "reply_count": 8,
-        "retweet_count": 17
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "Election Fraud, USAID &amp; The War Against Our Constitution https://t.co/yIs2daNuXc",
-      "url": "https://x.com/RenzTom/status/2130136807769522324"
+      "text": "(S/Final) Debate: \"Cultural Preservation Should Never Override Individual Freedom\" https://t.co/6ZrWwQYAqw",
+      "url": "https://x.com/NigeriainfoFM/status/2130188581503222114"
     },
     {
-      "author_id": "1888814399378567168",
-      "created_at": "2026-12-08T03:35:24.000Z",
+      "author_id": "4624133423",
+      "created_at": "2026-12-08T06:16:21.000Z",
       "edit_history_tweet_ids": [
-        "2130144186565378254"
+        "2130184689109348430"
       ],
-      "id": "2130144186565378254",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 163,
+            "start": 150,
+            "tag": "NewsAndViews"
+          },
+          {
+            "end": 187,
+            "start": 164,
+            "tag": "HumanitarianJournalism"
+          },
+          {
+            "end": 197,
+            "start": 188,
+            "tag": "pakistan"
+          },
+          {
+            "end": 207,
+            "start": 198,
+            "tag": "security"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Pakistan’s security crisis: foreign threats or failures at home? Professor of Law, Religion and Global Politics, Prof. Junaid S Ahmad shares insight. #NewsAndViews #HumanitarianJournalism #pakistan #security",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 231,
+            "expanded_url": "https://x.com/i/broadcasts/2rJBvVQPajoAmJ",
+            "start": 208,
+            "status": 200,
+            "title": "Salaamedia",
+            "unwound_url": "https://x.com/i/broadcasts/2rJBvVQPajoAmJ",
+            "url": "https://t.co/QS5qvJ2Why"
+          }
+        ]
+      },
+      "id": "2130184689109348430",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
+        "impression_count": 45,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: Congress party briefing by Shri @kanhaiyakumar at AICC Office, New Delhi https://t.co/nz6JwfPgfj…\n\nhttps:",
-      "url": "https://x.com/ShariqueKh68379/status/2130144186565378254"
+      "text": "Pakistan’s security crisis: foreign threats or failures at home? Professor of Law, Religion and Global Politics, Prof. Junaid S Ahmad shares insight. #NewsAndViews #HumanitarianJournalism #pakistan #security https://t.co/QS5qvJ2Why",
+      "url": "https://x.com/salaamedia/status/2130184689109348430"
     },
     {
-      "author_id": "1468039338558590976",
-      "created_at": "2026-12-08T03:19:35.000Z",
+      "author_id": "19897138",
+      "created_at": "2026-12-08T07:27:38.000Z",
       "edit_history_tweet_ids": [
-        "2130140202630832459"
+        "2130202629536100635"
       ],
-      "id": "2130140202630832459",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 167,
+            "start": 152,
+            "tag": "AgendaAajTak26"
+          },
+          {
+            "end": 180,
+            "start": 168,
+            "tag": "SachinPilot"
+          },
+          {
+            "end": 196,
+            "start": 183,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 211,
+            "id": "2410755840",
+            "start": 199,
+            "username": "SachinPilot"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Congress leader Sachin Pilot joins Agenda AajTak 2026 for a conversation on the party's political strategy, its challenges and the road ahead. #AgendaAajTak26 #SachinPilot | #ITLivestream | @SachinPilot",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 235,
+            "expanded_url": "https://x.com/i/broadcasts/2kEKEOABRYplpd",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130202631457087488/uoUr_617?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130202631457087488/uoUr_617?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 212,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2kEKEOABRYplpd",
+            "url": "https://t.co/GIMHXKDXZ0"
+          }
+        ]
+      },
+      "id": "2130202629536100635",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 59,
+        "impression_count": 1676,
         "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "#LIVE | Congress leader Sachin Pilot joins Agenda AajTak 2026 for a conversation on the party's political strategy, its challenges and the road ahead.  #AgendaAajTak26 #SachinPilot | #ITLivestream | @SachinPilot https://t.co/GIMHXKDXZ0",
+      "url": "https://x.com/IndiaToday/status/2130202629536100635"
+    },
+    {
+      "author_id": "973080382991097857",
+      "created_at": "2026-12-08T07:30:28.000Z",
+      "edit_history_tweet_ids": [
+        "2130203339346547088"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "08-12-2026|MIDDAY NEWS @ 1 PM |PM MODI|Sports|WEATHER UPDATE | Gujarati News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 100,
+            "expanded_url": "https://x.com/i/broadcasts/2gqLqJbOkbPZZv",
+            "start": 77,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2gqLqJbOkbPZZv",
+            "url": "https://t.co/KoLR1qjrMH"
+          }
+        ]
+      },
+      "id": "2130203339346547088",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 393,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "America First Ep. 1789 https://t.co/W8jI4ov6a2",
-      "url": "https://x.com/LoomersFanClub/status/2130140202630832459"
+      "text": "08-12-2026|MIDDAY NEWS @ 1 PM |PM MODI|Sports|WEATHER UPDATE | Gujarati News https://t.co/KoLR1qjrMH",
+      "url": "https://x.com/DDNewsGujarati/status/2130203339346547088"
     },
     {
       "author_id": "1874956079630794752",
@@ -336,17 +636,89 @@
       "edit_history_tweet_ids": [
         "2130173048594530339"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "THE BETRAYAL OF AMERICA!: Political Corruption & Institutional Failure",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 98,
+            "expanded_url": "https://x.com/i/broadcasts/2EmRJVEyLmNEpp",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130173091200278528/t-480KS4?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130173091200278528/t-480KS4?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "Stew Peters Network",
+            "unwound_url": "https://x.com/i/broadcasts/2EmRJVEyLmNEpp",
+            "url": "https://t.co/xPfgO1ZK2v"
+          }
+        ]
+      },
       "id": "2130173048594530339",
       "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 505,
-        "like_count": 12,
+        "bookmark_count": 3,
+        "impression_count": 833,
+        "like_count": 24,
         "quote_count": 1,
-        "reply_count": 3,
-        "retweet_count": 5
+        "reply_count": 6,
+        "retweet_count": 8
       },
       "text": "THE BETRAYAL OF AMERICA!: Political Corruption &amp; Institutional Failure https://t.co/xPfgO1ZK2v",
       "url": "https://x.com/StewPetersNet/status/2130173048594530339"
+    },
+    {
+      "author_id": "1490787217677201412",
+      "created_at": "2026-12-08T06:40:19.000Z",
+      "edit_history_tweet_ids": [
+        "2130190720774406370"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Fur a Good Cause! | Day 6 of the Guide Dogs of America Charity Drive!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 93,
+            "expanded_url": "https://x.com/i/broadcasts/2evZyPAkbKQndY",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130190763413663744/-51RVFUE?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130190763413663744/-51RVFUE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 70,
+            "status": 200,
+            "title": "ObserverAndrea",
+            "unwound_url": "https://x.com/i/broadcasts/2evZyPAkbKQndY",
+            "url": "https://t.co/fqoCNDfabz"
+          }
+        ]
+      },
+      "id": "2130190720774406370",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Fur a Good Cause! | Day 6 of the Guide Dogs of America Charity Drive! https://t.co/fqoCNDfabz",
+      "url": "https://x.com/ObserverAndrea/status/2130190720774406370"
     },
     {
       "author_id": "1691380072517664769",
@@ -355,10 +727,37 @@
         "2130176232017084795",
         "2130176297720770690"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE NSC9 NEWS",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 38,
+            "expanded_url": "https://x.com/i/broadcasts/2MEWjylmldLXnW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130176275377737728/hDy0w0Hd?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130176275377737728/hDy0w0Hd?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 15,
+            "status": 200,
+            "title": "NSC9 News",
+            "unwound_url": "https://x.com/i/broadcasts/2MEWjylmldLXnW",
+            "url": "https://t.co/ueukAEY4oi"
+          }
+        ]
+      },
       "id": "2130176232017084795",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 10,
+        "impression_count": 11,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -374,10 +773,37 @@
         "2130176232017084795",
         "2130176297720770690"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE NSC9 NEWS",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 47,
+            "expanded_url": "https://x.com/i/broadcasts/2MEWjylmldLXnW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130176275377737728/hDy0w0Hd?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130176275377737728/hDy0w0Hd?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 24,
+            "status": 200,
+            "title": "NSC9 News",
+            "unwound_url": "https://x.com/i/broadcasts/2MEWjylmldLXnW",
+            "url": "https://t.co/ueukAEY4oi"
+          }
+        ]
+      },
       "id": "2130176297720770690",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 36,
+        "impression_count": 68,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -387,22 +813,49 @@
       "url": "https://x.com/nsc9news/status/2130176297720770690"
     },
     {
-      "author_id": "1438604288025153542",
-      "created_at": "2026-12-08T04:01:27.000Z",
+      "author_id": "25887412",
+      "created_at": "2026-12-08T05:00:09.000Z",
       "edit_history_tweet_ids": [
-        "2130150740471472500"
+        "2130165512357441845"
       ],
-      "id": "2130150740471472500",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Pat Cummins Speaks Ahead Of New Zealand Test | 10 News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 84,
+            "expanded_url": "https://x.com/i/broadcasts/2mdLlEEvLNWLyl",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130165554925502464/NC0TVj2o?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130165554925502464/NC0TVj2o?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 61,
+            "status": 200,
+            "title": "10 News",
+            "unwound_url": "https://x.com/i/broadcasts/2mdLlEEvLNWLyl",
+            "url": "https://t.co/3qWiBStZ7V"
+          }
+        ]
+      },
+      "id": "2130165512357441845",
       "public_metrics": {
         "bookmark_count": 2,
-        "impression_count": 704,
-        "like_count": 18,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 8
+        "impression_count": 1821,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
       },
-      "text": "Rapid Fire News #1260 ~MAGA MONDAY~ https://t.co/0bwfzTUMhp",
-      "url": "https://x.com/AJPArmy/status/2130150740471472500"
+      "text": "LIVE: Pat Cummins Speaks Ahead Of New Zealand Test | 10 News https://t.co/3qWiBStZ7V",
+      "url": "https://x.com/10NewsAU/status/2130165512357441845"
     },
     {
       "author_id": "1339166129110065152",
@@ -410,208 +863,431 @@
       "edit_history_tweet_ids": [
         "2130180559926395388"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "GB News",
+            "display_url": "x.com/i/broadcasts/1…",
+            "end": 31,
+            "expanded_url": "https://x.com/i/broadcasts/1yoKMPXbXXDxQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130180562652667904/iab86m_l?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130180562652667904/iab86m_l?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 8,
+            "status": 200,
+            "title": "GB News",
+            "unwound_url": "https://x.com/i/broadcasts/1yoKMPXbXXDxQ",
+            "url": "https://t.co/ZaCyQ97iyi"
+          }
+        ]
+      },
       "id": "2130180559926395388",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 899,
-        "like_count": 0,
+        "impression_count": 4251,
+        "like_count": 8,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 10,
+        "retweet_count": 4
       },
       "text": "GB News https://t.co/ZaCyQ97iyi",
       "url": "https://x.com/GBNEWS/status/2130180559926395388"
     },
     {
-      "author_id": "25887412",
-      "created_at": "2026-12-08T05:00:09.000Z",
+      "author_id": "714377713",
+      "created_at": "2026-12-08T06:44:58.000Z",
       "edit_history_tweet_ids": [
-        "2130165512357441845"
+        "2130191889571676568"
       ],
-      "id": "2130165512357441845",
+      "entities": {
+        "urls": [
+          {
+            "description": "LATE NEWS DISCUSSION 07/12/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 55,
+            "expanded_url": "https://x.com/i/broadcasts/2peymWVddbYeNe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130191931963523072/cd59BiXL?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130191931963523072/cd59BiXL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 32,
+            "status": 200,
+            "title": "UTV Ghana",
+            "unwound_url": "https://x.com/i/broadcasts/2peymWVddbYeNe",
+            "url": "https://t.co/Q3N2b3XhDQ"
+          }
+        ]
+      },
+      "id": "2130191889571676568",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1303,
-        "like_count": 2,
+        "bookmark_count": 0,
+        "impression_count": 1076,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "LATE NEWS DISCUSSION 07/12/2026 https://t.co/Q3N2b3XhDQ",
+      "url": "https://x.com/utvghana/status/2130191889571676568"
+    },
+    {
+      "author_id": "725382535396610048",
+      "created_at": "2026-12-08T06:00:39.000Z",
+      "edit_history_tweet_ids": [
+        "2130180739232600542"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Akan News @ 6am On Peace 104.3 FM (08/12/2026)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 70,
+            "expanded_url": "https://x.com/i/broadcasts/2peymNzWqQmAkR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130180781649559552/6gitt8HN?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130180781649559552/6gitt8HN?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 47,
+            "status": 200,
+            "title": "PEACE 104.3 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2peymNzWqQmAkR",
+            "url": "https://t.co/tqHcNfu9JA"
+          }
+        ]
+      },
+      "id": "2130180739232600542",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 159,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 0
       },
-      "text": "LIVE: Pat Cummins Speaks Ahead Of New Zealand Test | 10 News https://t.co/3qWiBStZ7V",
-      "url": "https://x.com/10NewsAU/status/2130165512357441845"
+      "text": "Akan News @ 6am On Peace 104.3 FM (08/12/2026) https://t.co/tqHcNfu9JA",
+      "url": "https://x.com/Peace1043fm/status/2130180739232600542"
     },
     {
-      "author_id": "1302508792698015749",
-      "created_at": "2026-12-08T03:34:14.000Z",
+      "author_id": "973080382991097857",
+      "created_at": "2026-12-08T05:31:44.000Z",
       "edit_history_tweet_ids": [
-        "2130143891386999069"
+        "2130173460433498481"
       ],
-      "id": "2130143891386999069",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 492,
-        "like_count": 14,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 3
+      "entities": {
+        "urls": [
+          {
+            "description": "08-12-2026|SAMACHAR @ 11 AM |PM MODI|Sports|WEATHER UPDATE | Gujarati News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 98,
+            "expanded_url": "https://x.com/i/broadcasts/2dKrNbXJaRkeXj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130173503056101376/x8VIn1z1?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130173503056101376/x8VIn1z1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2dKrNbXJaRkeXj",
+            "url": "https://t.co/WwY7g8gVVe"
+          }
+        ]
       },
-      "text": "MENTAL HEALTH MUSIC MONDAY | CRASHOUTS | MUSIC | NEWS | CHAT https://t.co/0bgazGuztK",
-      "url": "https://x.com/NubbinSaint/status/2130143891386999069"
-    },
-    {
-      "author_id": "1518719055590395905",
-      "created_at": "2026-12-08T03:02:47.000Z",
-      "edit_history_tweet_ids": [
-        "2130135976504647717"
-      ],
-      "id": "2130135976504647717",
+      "id": "2130173460433498481",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 20,
+        "impression_count": 424,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Radio Baloney Live! Konstantin Kisin Vs Communists, Carney Immigration, News Review https://t.co/eGRP1hiilk",
-      "url": "https://x.com/RadioBaloney/status/2130135976504647717"
+      "text": "08-12-2026|SAMACHAR @ 11 AM |PM MODI|Sports|WEATHER UPDATE | Gujarati News https://t.co/WwY7g8gVVe",
+      "url": "https://x.com/DDNewsGujarati/status/2130173460433498481"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2026-12-08T05:29:45.000Z",
+      "edit_history_tweet_ids": [
+        "2130172961097396460"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 125,
+            "start": 112,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 109,
+            "id": "282163133",
+            "start": 98,
+            "username": "PoojaShali"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Akhilesh Yadav to visit Ayodhya today. Watch this and more news updates at this hour with @PoojaShali | #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 149,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpoOQRnjNBMv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130173003573141504/Zb9xpwIZ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130173003573141504/Zb9xpwIZ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 126,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpoOQRnjNBMv",
+            "url": "https://t.co/lA6FXJ5VHl"
+          }
+        ]
+      },
+      "id": "2130172961097396460",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2099,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "#LIVE | Akhilesh Yadav to visit Ayodhya today. Watch this and more news updates at this hour with @PoojaShali | #ITLivestream https://t.co/lA6FXJ5VHl",
+      "url": "https://x.com/IndiaToday/status/2130172961097396460"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2026-12-08T06:26:39.000Z",
+      "edit_history_tweet_ids": [
+        "2130187282057695444"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 124,
+            "start": 111,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 108,
+            "id": "282163133",
+            "start": 97,
+            "username": "PoojaShali"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Akhilesh Yadav's big Ram mandir card. Watch this and more news updates at this hour with @PoojaShali | #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 148,
+            "expanded_url": "https://x.com/i/broadcasts/2MEWjjyvvdOEkQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130187283337011202/sbyPZHrF?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130187283337011202/sbyPZHrF?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 125,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2MEWjjyvvdOEkQ",
+            "url": "https://t.co/VUFzdjm1PT"
+          }
+        ]
+      },
+      "id": "2130187282057695444",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2109,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "#LIVE | Akhilesh Yadav's big Ram mandir card. Watch this and more news updates at this hour with @PoojaShali | #ITLivestream https://t.co/VUFzdjm1PT",
+      "url": "https://x.com/IndiaToday/status/2130187282057695444"
+    },
+    {
+      "author_id": "839004849249345536",
+      "created_at": "2026-12-08T07:00:15.000Z",
+      "edit_history_tweet_ids": [
+        "2130195737879445754"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 15,
+            "start": 7,
+            "tag": "Dancers"
+          },
+          {
+            "end": 48,
+            "start": 38,
+            "tag": "Sumalatha"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE : #Dancers Association President #Sumalatha Press Meet | Telugu 70mm",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpRXrgZWrrqV",
+            "start": 74,
+            "status": 200,
+            "title": "Telugu70mm",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpRXrgZWrrqV",
+            "url": "https://t.co/wpNWPnJFms"
+          }
+        ]
+      },
+      "id": "2130195737879445754",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 45,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE : #Dancers Association President #Sumalatha Press Meet | Telugu 70mm https://t.co/wpNWPnJFms",
+      "url": "https://x.com/Telugu70mmweb/status/2130195737879445754"
     }
   ],
   "users": [
     {
+      "id": "1618490684",
+      "name": "BJP Madhya Pradesh",
+      "public_metrics": {
+        "followers_count": 1327544,
+        "following_count": 214,
+        "like_count": 1194,
+        "listed_count": 420,
+        "media_count": 67388,
+        "tweet_count": 100286
+      },
+      "username": "BJP4MP",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "207809313",
+      "name": "BJP",
+      "public_metrics": {
+        "followers_count": 23002534,
+        "following_count": 4,
+        "like_count": 0,
+        "listed_count": 5772,
+        "media_count": 158887,
+        "tweet_count": 312624
+      },
+      "username": "BJP4India",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "150623438",
+      "name": "Prabhasakshi",
+      "public_metrics": {
+        "followers_count": 5575,
+        "following_count": 228,
+        "like_count": 472,
+        "listed_count": 39,
+        "media_count": 50536,
+        "tweet_count": 243291
+      },
+      "username": "prabhasakshi",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1480287717992849415",
+      "name": "Ibrahim El MouttaQi",
+      "public_metrics": {
+        "followers_count": 9,
+        "following_count": 48,
+        "like_count": 21,
+        "listed_count": 1,
+        "media_count": 147,
+        "tweet_count": 253
+      },
+      "username": "ibrahimelmotaqi",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "2050186006130028544",
       "name": "Pio AF",
       "public_metrics": {
-        "followers_count": 1555,
-        "following_count": 1383,
-        "like_count": 17332,
+        "followers_count": 1553,
+        "following_count": 1381,
+        "like_count": 17334,
         "listed_count": 5,
         "media_count": 356,
-        "tweet_count": 7101
+        "tweet_count": 7104
       },
       "username": "PioShowAF",
       "verified": true,
       "verified_type": "blue"
-    },
-    {
-      "id": "1761697828655480832",
-      "name": "America Rising Media",
-      "public_metrics": {
-        "followers_count": 1799,
-        "following_count": 237,
-        "like_count": 6450,
-        "listed_count": 4,
-        "media_count": 1414,
-        "tweet_count": 8499
-      },
-      "username": "_ARMedia",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "971898792185335808",
-      "name": "Mr. Baker",
-      "public_metrics": {
-        "followers_count": 8352,
-        "following_count": 6073,
-        "like_count": 64554,
-        "listed_count": 28,
-        "media_count": 8773,
-        "tweet_count": 46925
-      },
-      "username": "SeanAnon82",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1260105217082875905",
-      "name": "JMD NEWS",
-      "public_metrics": {
-        "followers_count": 6980,
-        "following_count": 1,
-        "like_count": 11009,
-        "listed_count": 18,
-        "media_count": 126355,
-        "tweet_count": 138642
-      },
-      "username": "jmdnewsflash",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1045335219509768192",
-      "name": "News Tv India",
-      "public_metrics": {
-        "followers_count": 1190,
-        "following_count": 58,
-        "like_count": 739,
-        "listed_count": 2,
-        "media_count": 21872,
-        "tweet_count": 24722
-      },
-      "username": "TheNewsTVIndia",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "259814245",
-      "name": "Jake Hefner",
-      "public_metrics": {
-        "followers_count": 4234,
-        "following_count": 5140,
-        "like_count": 44167,
-        "listed_count": 59,
-        "media_count": 2528,
-        "tweet_count": 26050
-      },
-      "username": "JakeTHefner",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1378945438619893762",
-      "name": "Chargers Unleashed",
-      "public_metrics": {
-        "followers_count": 8582,
-        "following_count": 1918,
-        "like_count": 4367,
-        "listed_count": 94,
-        "media_count": 1239,
-        "tweet_count": 5382
-      },
-      "username": "LAC_Unleashed",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1171144656291155968",
-      "name": "Dan W.",
-      "public_metrics": {
-        "followers_count": 14205,
-        "following_count": 2724,
-        "like_count": 31270,
-        "listed_count": 137,
-        "media_count": 4500,
-        "tweet_count": 47248
-      },
-      "username": "DanWSports",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1586105801265090561",
-      "name": "⛨ RobSHANK ⛨ ⚔️🛡️🗡️",
-      "public_metrics": {
-        "followers_count": 4511,
-        "following_count": 4176,
-        "like_count": 51524,
-        "listed_count": 2,
-        "media_count": 11853,
-        "tweet_count": 106938
-      },
-      "username": "RobSHANK228",
-      "verified": false,
-      "verified_type": "none"
     },
     {
       "id": "1053941908722991105",
@@ -621,8 +1297,8 @@
         "following_count": 38,
         "like_count": 13,
         "listed_count": 1,
-        "media_count": 6279,
-        "tweet_count": 6884
+        "media_count": 6289,
+        "tweet_count": 6894
       },
       "username": "meawwcom",
       "verified": true,
@@ -644,47 +1320,62 @@
       "verified_type": "blue"
     },
     {
-      "id": "1317304122",
-      "name": "Tom Renz",
+      "id": "381429945",
+      "name": "Nigeria Info FM 99.3",
       "public_metrics": {
-        "followers_count": 360724,
-        "following_count": 688,
-        "like_count": 13339,
-        "listed_count": 805,
-        "media_count": 2100,
-        "tweet_count": 21330
+        "followers_count": 1189121,
+        "following_count": 631,
+        "like_count": 4528,
+        "listed_count": 755,
+        "media_count": 29237,
+        "tweet_count": 246988
       },
-      "username": "RenzTom",
+      "username": "NigeriainfoFM",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1888814399378567168",
-      "name": "Mohammad Sharique khan",
+      "id": "4624133423",
+      "name": "Salaamedia",
       "public_metrics": {
-        "followers_count": 99,
-        "following_count": 88,
-        "like_count": 12319,
-        "listed_count": 0,
-        "media_count": 5093,
-        "tweet_count": 14231
+        "followers_count": 9480,
+        "following_count": 1999,
+        "like_count": 1966,
+        "listed_count": 66,
+        "media_count": 10133,
+        "tweet_count": 35593
       },
-      "username": "ShariqueKh68379",
-      "verified": false,
-      "verified_type": "none"
+      "username": "salaamedia",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
-      "id": "1468039338558590976",
-      "name": "Loomer Fan Club",
+      "id": "19897138",
+      "name": "IndiaToday",
       "public_metrics": {
-        "followers_count": 9167,
-        "following_count": 3202,
-        "like_count": 16666,
-        "listed_count": 34,
-        "media_count": 8932,
-        "tweet_count": 117419
+        "followers_count": 6280721,
+        "following_count": 79,
+        "like_count": 4431,
+        "listed_count": 7334,
+        "media_count": 592594,
+        "tweet_count": 1555743
       },
-      "username": "LoomersFanClub",
+      "username": "IndiaToday",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "973080382991097857",
+      "name": "DD News Gujarati",
+      "public_metrics": {
+        "followers_count": 203246,
+        "following_count": 341,
+        "like_count": 5075,
+        "listed_count": 156,
+        "media_count": 181181,
+        "tweet_count": 221269
+      },
+      "username": "DDNewsGujarati",
       "verified": true,
       "verified_type": "blue"
     },
@@ -692,14 +1383,29 @@
       "id": "1874956079630794752",
       "name": "Stew Peters Network",
       "public_metrics": {
-        "followers_count": 55980,
+        "followers_count": 55978,
         "following_count": 119,
         "like_count": 412,
         "listed_count": 111,
         "media_count": 180,
-        "tweet_count": 2537
+        "tweet_count": 2538
       },
       "username": "StewPetersNet",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1490787217677201412",
+      "name": "ObserverAndrea",
+      "public_metrics": {
+        "followers_count": 918,
+        "following_count": 973,
+        "like_count": 6697,
+        "listed_count": 15,
+        "media_count": 1149,
+        "tweet_count": 7259
+      },
+      "username": "ObserverAndrea",
       "verified": true,
       "verified_type": "blue"
     },
@@ -711,48 +1417,18 @@
         "following_count": 4,
         "like_count": 1562,
         "listed_count": 0,
-        "media_count": 23926,
-        "tweet_count": 36750
+        "media_count": 23933,
+        "tweet_count": 36757
       },
       "username": "nsc9news",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1438604288025153542",
-      "name": "Average Joe Patriot 1776",
-      "public_metrics": {
-        "followers_count": 11736,
-        "following_count": 4764,
-        "like_count": 101056,
-        "listed_count": 13,
-        "media_count": 4854,
-        "tweet_count": 59647
-      },
-      "username": "AJPArmy",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1339166129110065152",
-      "name": "GB News",
-      "public_metrics": {
-        "followers_count": 994498,
-        "following_count": 50,
-        "like_count": 0,
-        "listed_count": 2729,
-        "media_count": 172724,
-        "tweet_count": 334678
-      },
-      "username": "GBNEWS",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
       "id": "25887412",
       "name": "10 News",
       "public_metrics": {
-        "followers_count": 226038,
+        "followers_count": 226042,
         "following_count": 754,
         "like_count": 1788,
         "listed_count": 1285,
@@ -764,32 +1440,62 @@
       "verified_type": "business"
     },
     {
-      "id": "1302508792698015749",
-      "name": "Nubbin St. Nubbins",
+      "id": "1339166129110065152",
+      "name": "GB News",
       "public_metrics": {
-        "followers_count": 2219,
-        "following_count": 2494,
-        "like_count": 16022,
-        "listed_count": 3,
-        "media_count": 574,
-        "tweet_count": 12360
+        "followers_count": 994512,
+        "following_count": 50,
+        "like_count": 0,
+        "listed_count": 2729,
+        "media_count": 172732,
+        "tweet_count": 334694
       },
-      "username": "NubbinSaint",
+      "username": "GBNEWS",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "714377713",
+      "name": "UTV Ghana",
+      "public_metrics": {
+        "followers_count": 1496405,
+        "following_count": 205,
+        "like_count": 271,
+        "listed_count": 419,
+        "media_count": 62005,
+        "tweet_count": 94725
+      },
+      "username": "utvghana",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1518719055590395905",
-      "name": "RADIO BALONEY",
+      "id": "725382535396610048",
+      "name": "PEACE 104.3 FM",
       "public_metrics": {
-        "followers_count": 1433,
-        "following_count": 870,
-        "like_count": 1505,
-        "listed_count": 3,
-        "media_count": 2102,
-        "tweet_count": 3152
+        "followers_count": 127928,
+        "following_count": 17,
+        "like_count": 244,
+        "listed_count": 81,
+        "media_count": 17852,
+        "tweet_count": 36248
       },
-      "username": "RadioBaloney",
+      "username": "Peace1043fm",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "839004849249345536",
+      "name": "Telugu70mm",
+      "public_metrics": {
+        "followers_count": 13371,
+        "following_count": 1080,
+        "like_count": 1293,
+        "listed_count": 29,
+        "media_count": 46077,
+        "tweet_count": 63493
+      },
+      "username": "Telugu70mmweb",
       "verified": true,
       "verified_type": "blue"
     }
