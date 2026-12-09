@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-08T22:04:41Z",
+  "fetched_at": "2026-12-09T00:04:52Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-08T19:04:41Z",
+    "start_time": "2026-12-08T21:04:52Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -30,125 +30,356 @@
       "edit_history_tweet_ids": [
         "2130411919303487980"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH: Sec. Mullin, AG Blanche Hold Press Conference on Historic HSTF Narcotics Seizure",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2onKeZokgdjdzp",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130411921929113600/Dm_7TW4J?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130411921929113600/Dm_7TW4J?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 88,
+            "status": 200,
+            "title": "Homeland Security",
+            "unwound_url": "https://x.com/i/broadcasts/2onKeZokgdjdzp",
+            "url": "https://t.co/A99PGapdjP"
+          }
+        ]
+      },
       "id": "2130411919303487980",
       "public_metrics": {
-        "bookmark_count": 9,
-        "impression_count": 13063,
-        "like_count": 203,
-        "quote_count": 7,
-        "reply_count": 25,
-        "retweet_count": 56
+        "bookmark_count": 12,
+        "impression_count": 19259,
+        "like_count": 305,
+        "quote_count": 9,
+        "reply_count": 32,
+        "retweet_count": 78
       },
       "text": "WATCH: Sec. Mullin, AG Blanche Hold Press Conference on Historic HSTF Narcotics Seizure https://t.co/A99PGapdjP",
       "url": "https://x.com/DHSgov/status/2130411919303487980"
     },
     {
-      "author_id": "4041824789",
-      "created_at": "2026-12-08T19:27:28.000Z",
+      "author_id": "8824902",
+      "created_at": "2026-12-08T22:44:27.000Z",
       "edit_history_tweet_ids": [
-        "2130383779973718026"
+        "2130432336449671449",
+        "2130433354675966278"
       ],
-      "id": "2130383779973718026",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 5746,
-        "like_count": 34,
-        "quote_count": 1,
-        "reply_count": 13,
-        "retweet_count": 11
+      "entities": {
+        "hashtags": [
+          {
+            "end": 120,
+            "start": 111,
+            "tag": "DALvsLAR"
+          },
+          {
+            "end": 150,
+            "start": 136,
+            "tag": "DallasCowboys"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 157,
+            "id": "14620190",
+            "start": 153,
+            "username": "ATT"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Brian Schottenheimer Press Conference | 12-08-26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 182,
+            "expanded_url": "https://x.com/i/broadcasts/2MEWOEEYmBZYvy",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130432351255613440/I5PODjj4?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130432351255613440/I5PODjj4?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 159,
+            "status": 200,
+            "title": "Dallas Cowboys",
+            "unwound_url": "https://x.com/i/broadcasts/2MEWOEEYmBZYvy",
+            "url": "https://t.co/yb5l2RWRV6"
+          }
+        ]
       },
-      "text": "LIVE: AG Blanche Holds Press Conference on Disrupting Cartel Operations - 12/08/26 https://t.co/kOxdsQMZmE",
-      "url": "https://x.com/RSBNetwork/status/2130383779973718026"
-    },
-    {
-      "author_id": "3310883851",
-      "created_at": "2026-12-08T19:24:24.000Z",
-      "edit_history_tweet_ids": [
-        "2130383009979220069"
-      ],
-      "id": "2130383009979220069",
+      "id": "2130433354675966278",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 200,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Press Conference For 8 Year Old Girl Detained By ICE On Her Way To School In Irving https://t.co/3Qbl2YSbvR",
-      "url": "https://x.com/SmashDaTopic/status/2130383009979220069"
-    },
-    {
-      "author_id": "14437914",
-      "created_at": "2026-12-08T19:25:53.000Z",
-      "edit_history_tweet_ids": [
-        "2130383381884030976"
-      ],
-      "id": "2130383381884030976",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 3476,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
+        "bookmark_count": 6,
+        "impression_count": 16315,
+        "like_count": 31,
+        "quote_count": 10,
+        "reply_count": 39,
         "retweet_count": 3
       },
-      "text": "WATCH LIVE: Senate Republican leaders hold news conference https://t.co/S4YU668Z6M",
-      "url": "https://x.com/NewsHour/status/2130383381884030976"
+      "text": "Join HC Brian Schottenheimer from The Star in Frisco for a press conference presented by AT&amp;T\n \nUp Next 📺: #DALvsLAR 12/20 on CBS\n \n#DallasCowboys | @ATT\n\nhttps://t.co/yb5l2RWRV6",
+      "url": "https://x.com/dallascowboys/status/2130433354675966278"
     },
     {
-      "author_id": "14437914",
-      "created_at": "2026-12-08T19:42:29.000Z",
+      "author_id": "8824902",
+      "created_at": "2026-12-08T22:40:25.000Z",
       "edit_history_tweet_ids": [
-        "2130387559641432396"
+        "2130432336449671449",
+        "2130433354675966278"
       ],
-      "id": "2130387559641432396",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 3111,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 2
+      "entities": {
+        "hashtags": [
+          {
+            "end": 120,
+            "start": 111,
+            "tag": "DALvsLAR"
+          },
+          {
+            "end": 144,
+            "start": 130,
+            "tag": "DallasCowboys"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 158,
+            "id": "211267402",
+            "start": 147,
+            "username": "ATTStadium"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Brian Schottenheimer Press Conference | 12-08-26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 184,
+            "expanded_url": "https://x.com/i/broadcasts/2MEWOEEYmBZYvy",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130432351255613440/I5PODjj4?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130432351255613440/I5PODjj4?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 161,
+            "status": 200,
+            "title": "Dallas Cowboys",
+            "unwound_url": "https://x.com/i/broadcasts/2MEWOEEYmBZYvy",
+            "url": "https://t.co/yb5l2RWk5y"
+          }
+        ]
       },
-      "text": "WATCH LIVE: Senate Democratic leaders hold news conference https://t.co/IYndtRj8VP",
-      "url": "https://x.com/NewsHour/status/2130387559641432396"
-    },
-    {
-      "author_id": "1217198127591186437",
-      "created_at": "2026-12-08T21:00:15.000Z",
-      "edit_history_tweet_ids": [
-        "2130407131014746214"
-      ],
-      "id": "2130407131014746214",
+      "id": "2130432336449671449",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 2212,
-        "like_count": 5,
+        "impression_count": 6650,
+        "like_count": 11,
         "quote_count": 0,
-        "reply_count": 1,
+        "reply_count": 3,
         "retweet_count": 2
       },
-      "text": "AOC announced she's running for Senate, not president. Is she making a big mistake? Prove It! https://t.co/KRAsSqkCxY",
-      "url": "https://x.com/NewsNation/status/2130407131014746214"
+      "text": "Join HC Brian Schottenheimer from The Star in Frisco for a press conference presented by AT&amp;T\n \nUp Next 📺: #DALvsLAR on CBS\n \n#DallasCowboys | @ATTStadium \n\nhttps://t.co/yb5l2RWk5y",
+      "url": "https://x.com/dallascowboys/status/2130432336449671449"
     },
     {
-      "author_id": "22455409",
-      "created_at": "2026-12-08T19:23:06.000Z",
+      "author_id": "10685542",
+      "created_at": "2026-12-08T22:46:51.000Z",
       "edit_history_tweet_ids": [
-        "2130382680080412840"
+        "2130433955358990687"
       ],
-      "id": "2130382680080412840",
+      "entities": {
+        "urls": [
+          {
+            "description": "Two teenage girls are dead and at least one \"person of interest\" is in custody after a fight escalated into gunfire around 3 p.m. on Dec. 8 outside Weinland Park Elementary School. A press conference will be held at 6 p.m. at Columbus City Hall.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 269,
+            "expanded_url": "https://x.com/i/broadcasts/2ybWmMnLXoKZEl",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130433997931229185/Ybe-cWJY?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130433997931229185/Ybe-cWJY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 246,
+            "status": 200,
+            "title": "Columbus Dispatch",
+            "unwound_url": "https://x.com/i/broadcasts/2ybWmMnLXoKZEl",
+            "url": "https://t.co/A7XP2SKcJm"
+          }
+        ]
+      },
+      "id": "2130433955358990687",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2930,
+        "like_count": 11,
+        "quote_count": 2,
+        "reply_count": 9,
+        "retweet_count": 6
+      },
+      "text": "Two teenage girls are dead and at least one \"person of interest\" is in custody after a fight escalated into gunfire around 3 p.m. on Dec. 8 outside Weinland Park Elementary School. A press conference will be held at 6 p.m. at Columbus City Hall. https://t.co/A7XP2SKcJm",
+      "url": "https://x.com/DispatchAlerts/status/2130433955358990687"
+    },
+    {
+      "author_id": "451374125",
+      "created_at": "2026-12-08T23:57:13.000Z",
+      "edit_history_tweet_ids": [
+        "2130451665920688154"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "AOC Announces NY Senate Run, Democrats and Republicans in Congress and AG Todd Blanche",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2aWEBjobWoEolK",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2130451709759475712/AWM2tUYs?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130451709759475712/AWM2tUYs?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "Alex R. Wagner 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2aWEBjobWoEolK",
+            "url": "https://t.co/wCdJiBdQ49"
+          }
+        ]
+      },
+      "id": "2130451665920688154",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 174,
+        "impression_count": 5,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Pentagon Shutdown Plan, Trump’s $300M TikTok Settlement &amp; AOC Senate Run | Eric Deters Show National #ericdetersshow#politicalnews#trump#pentagon#governmentshutdown#ukraine#tiktoksettlement#trumparch#aoc https://t.co/k1tMB17Grf",
-      "url": "https://x.com/bulllaw/status/2130382680080412840"
+      "text": "AOC Announces NY Senate Run, Democrats and Republicans in Congress and AG Todd Blanche https://t.co/wCdJiBdQ49",
+      "url": "https://x.com/realalexrwagner/status/2130451665920688154"
+    },
+    {
+      "author_id": "2079977829572501504",
+      "created_at": "2026-12-09T00:00:20.000Z",
+      "edit_history_tweet_ids": [
+        "2130452448795930832"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "DAN MECK | Election Certification & Accountability | On Tap News | 12.8.26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 102,
+            "expanded_url": "https://x.com/i/broadcasts/2JQpkeXMRlELnn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130452491191951360/HDIewOnl?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130452491191951360/HDIewOnl?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 79,
+            "status": 200,
+            "title": "On Tap News",
+            "unwound_url": "https://x.com/i/broadcasts/2JQpkeXMRlELnn",
+            "url": "https://t.co/QNAfpegVB4"
+          }
+        ]
+      },
+      "id": "2130452448795930832",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "DAN MECK | Election Certification &amp; Accountability | On Tap News | 12.8.26 https://t.co/QNAfpegVB4",
+      "url": "https://x.com/OnTapNewsShow/status/2130452448795930832"
+    },
+    {
+      "author_id": "1434798710169513984",
+      "created_at": "2026-12-08T23:04:10.000Z",
+      "edit_history_tweet_ids": [
+        "2130438313848795209"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "😻 TUESDAY CHARITY STRIM #2 !!! 😻 🙀AOC FOR SENATE!🙀🙀GOV SHUTDOWN COMMING!?!🙀CHEUNG OUT! 😺 NEWS, DRAMA & OPENING V-CARDS! 😺",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 149,
+            "expanded_url": "https://x.com/i/broadcasts/2vyQVVAqzMzoVO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130438356525776897/PcAHaErQ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130438356525776897/PcAHaErQ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 126,
+            "status": 200,
+            "title": "NinjaGato",
+            "unwound_url": "https://x.com/i/broadcasts/2vyQVVAqzMzoVO",
+            "url": "https://t.co/erPVwsd11o"
+          }
+        ]
+      },
+      "id": "2130438313848795209",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 26,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "😻 TUESDAY CHARITY STRIM #2 !!! 😻 🙀AOC FOR SENATE!🙀🙀GOV SHUTDOWN COMMING!?!🙀CHEUNG OUT! 😺 NEWS, DRAMA &amp; OPENING V-CARDS! 😺 https://t.co/erPVwsd11o",
+      "url": "https://x.com/ninjagato465/status/2130438313848795209"
     },
     {
       "author_id": "18137749",
@@ -156,35 +387,89 @@
       "edit_history_tweet_ids": [
         "2130419876393107931"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Van Hollen Speaks on Senate Floor in Support of Blocking Proposed U.S.-Saudi Nuclear Deal",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 284,
+            "expanded_url": "https://x.com/i/broadcasts/2WXpWrkkyegQoL",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130419878653820928/de8qHPrT?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130419878653820928/de8qHPrT?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 261,
+            "status": 200,
+            "title": "Senator Chris Van Hollen",
+            "unwound_url": "https://x.com/i/broadcasts/2WXpWrkkyegQoL",
+            "url": "https://t.co/2NLaNfbkE3"
+          }
+        ]
+      },
       "id": "2130419876393107931",
       "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 2213,
-        "like_count": 108,
-        "quote_count": 1,
-        "reply_count": 9,
-        "retweet_count": 37
+        "bookmark_count": 16,
+        "impression_count": 7328,
+        "like_count": 386,
+        "quote_count": 4,
+        "reply_count": 25,
+        "retweet_count": 133
       },
       "text": "The Trump admin’s proposed nuclear cooperation agreement with Saudi Arabia lacks important safeguards, risks igniting a regional nuclear arms race, &amp; undermines efforts to limit nuclear proliferation.\n\nI’m on the Floor urging the Senate to block this deal: https://t.co/2NLaNfbkE3",
       "url": "https://x.com/ChrisVanHollen/status/2130419876393107931"
     },
     {
-      "author_id": "890980517855866881",
-      "created_at": "2026-12-08T21:03:28.000Z",
+      "author_id": "1783593837052465152",
+      "created_at": "2026-12-09T00:00:19.000Z",
       "edit_history_tweet_ids": [
-        "2130407938498183598"
+        "2130452445549547885"
       ],
-      "id": "2130407938498183598",
+      "entities": {
+        "urls": [
+          {
+            "description": "Secret America Live! - Episode 295 - President Obama Caught Red-Handed",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2JQpkelzplnLrr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130452488016855041/Nzph2Ukd?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130452488016855041/Nzph2Ukd?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "Secret America Live!",
+            "unwound_url": "https://x.com/i/broadcasts/2JQpkelzplnLrr",
+            "url": "https://t.co/JOhkaODpfD"
+          }
+        ]
+      },
+      "id": "2130452445549547885",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 433,
-        "like_count": 1,
-        "quote_count": 0,
+        "impression_count": 130,
+        "like_count": 7,
+        "quote_count": 2,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 6
       },
-      "text": "✰✰✰✰✰ War Room LIVE: Scrutiny Intensifies Over Nvidia's China Ties Amid Chip-Smuggling Charges, Reports of Spy Agency Links, As Trump Faced Up To $104 Million In Stock Losses Before Helping Reinstate CEO... PLUS, AOC Plans To Run For Senate   https://t.co/YVqfXIqHB3",
-      "url": "https://x.com/WarRoomShow/status/2130407938498183598"
+      "text": "Secret America Live! - Episode 295 - President Obama Caught Red-Handed https://t.co/JOhkaODpfD",
+      "url": "https://x.com/SecretAmericaTV/status/2130452445549547885"
     },
     {
       "author_id": "1731447196455989248",
@@ -192,15 +477,78 @@
       "edit_history_tweet_ids": [
         "2130421879655535089"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 112,
+            "start": 107,
+            "tag": "2Way"
+          },
+          {
+            "end": 119,
+            "start": 113,
+            "tag": "Trump"
+          },
+          {
+            "end": 130,
+            "start": 120,
+            "tag": "Democrats"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 13,
+            "id": "184136149",
+            "start": 0,
+            "username": "MarkHalperin"
+          },
+          {
+            "end": 39,
+            "id": "268573257",
+            "start": 27,
+            "username": "Albydelphia"
+          },
+          {
+            "end": 61,
+            "id": "1719743378491904000",
+            "start": 46,
+            "username": "MaddiesHotTake"
+          }
+        ],
+        "urls": [
+          {
+            "description": "2WAY TONIGHT | Mark Halperin on Trump’s Second Term, the Democrats and the Latest Political News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 154,
+            "expanded_url": "https://x.com/i/broadcasts/2BlWyXlbVVovWb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130421922420715520/Rw36pnN3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130421922420715520/Rw36pnN3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 131,
+            "status": 200,
+            "title": "2WAY",
+            "unwound_url": "https://x.com/i/broadcasts/2BlWyXlbVVovWb",
+            "url": "https://t.co/Worojz8A93"
+          }
+        ]
+      },
       "id": "2130421879655535089",
-      "in_reply_to_user_id": "184136149",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 374,
-        "like_count": 1,
+        "bookmark_count": 1,
+        "impression_count": 3804,
+        "like_count": 8,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 3
       },
       "text": "@MarkHalperin is joined by @Albydelphia &amp; @MaddiesHotTake to break down the latest in political news.  #2Way #Trump #Democrats https://t.co/Worojz8A93",
       "url": "https://x.com/2waytvapp/status/2130421879655535089"
@@ -211,14 +559,41 @@
       "edit_history_tweet_ids": [
         "2130422349182693534"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "The Buddy-System President: Trump Needs Adult Supervision",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 81,
+            "expanded_url": "https://x.com/i/broadcasts/2YRpvWlvJnWJOo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130422604653563904/ln_Io98H?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130422604653563904/ln_Io98H?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 58,
+            "status": 200,
+            "title": "The Lincoln Project",
+            "unwound_url": "https://x.com/i/broadcasts/2YRpvWlvJnWJOo",
+            "url": "https://t.co/GhFYlpJr0B"
+          }
+        ]
+      },
       "id": "2130422349182693534",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 3320,
-        "like_count": 8,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 2
+        "bookmark_count": 2,
+        "impression_count": 16380,
+        "like_count": 78,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 20
       },
       "text": "The Buddy-System President: Trump Needs Adult Supervision https://t.co/GhFYlpJr0B",
       "url": "https://x.com/ProjectLincoln/status/2130422349182693534"
@@ -229,125 +604,269 @@
       "edit_history_tweet_ids": [
         "2130408980136555005"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Says Government Shutdown Will Force Him To Fulfill Campaign Promises Like Ending Wars And Foreign Aid",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 141,
+            "expanded_url": "https://x.com/i/broadcasts/2evZkqKlOYaYlg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130409022729666560/d-q4-Kj5?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130409022729666560/d-q4-Kj5?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 118,
+            "status": 200,
+            "title": "Owen Shroyer",
+            "unwound_url": "https://x.com/i/broadcasts/2evZkqKlOYaYlg",
+            "url": "https://t.co/Yut6vSzD7i"
+          }
+        ]
+      },
       "id": "2130408980136555005",
       "public_metrics": {
-        "bookmark_count": 8,
-        "impression_count": 6041,
-        "like_count": 188,
-        "quote_count": 1,
-        "reply_count": 15,
-        "retweet_count": 27
+        "bookmark_count": 9,
+        "impression_count": 9380,
+        "like_count": 327,
+        "quote_count": 3,
+        "reply_count": 29,
+        "retweet_count": 55
       },
       "text": "President Trump Says Government Shutdown Will Force Him To Fulfill Campaign Promises Like Ending Wars And Foreign Aid https://t.co/Yut6vSzD7i",
       "url": "https://x.com/OwenShroyer1776/status/2130408980136555005"
     },
     {
-      "author_id": "2259792259",
-      "created_at": "2026-12-08T20:50:49.000Z",
+      "author_id": "75417460",
+      "created_at": "2026-12-08T23:02:17.000Z",
       "edit_history_tweet_ids": [
-        "2130404754941522135"
+        "2130437842685886817"
       ],
-      "id": "2130404754941522135",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 731,
-        "like_count": 18,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 2
+      "entities": {
+        "urls": [
+          {
+            "description": "COLLEGE IS A FINANCIAL SCAM, LIVE DEBATE!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 65,
+            "expanded_url": "https://x.com/i/broadcasts/2kEKzzzkWRyebN",
+            "images": [
+              {
+                "height": 1440,
+                "url": "https://pbs.twimg.com/news_img/2130437886818283521/kIDjmR4z?format=jpg&name=orig",
+                "width": 2560
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130437886818283521/kIDjmR4z?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 42,
+            "status": 200,
+            "title": "Anthony Glenn II",
+            "unwound_url": "https://x.com/i/broadcasts/2kEKzzzkWRyebN",
+            "url": "https://t.co/cSjec90VZg"
+          }
+        ]
       },
-      "text": "Jacky Liang's Death Is a Culture Problem, Not a Race Debate https://t.co/qHF4OtgLZU",
-      "url": "https://x.com/ShemekaMichelle/status/2130404754941522135"
-    },
-    {
-      "author_id": "1711789027437768704",
-      "created_at": "2026-12-08T19:38:07.000Z",
-      "edit_history_tweet_ids": [
-        "2130386461627240713"
-      ],
-      "id": "2130386461627240713",
+      "id": "2130437842685886817",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
+        "impression_count": 23,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "UMINGLE LIVE DEBATE 08/12/2026 https://t.co/Ur0EBo8Jhg",
-      "url": "https://x.com/avihuunfiltered/status/2130386461627240713"
+      "text": "COLLEGE IS A FINANCIAL SCAM, LIVE DEBATE! https://t.co/cSjec90VZg",
+      "url": "https://x.com/aglennii/status/2130437842685886817"
     },
     {
-      "author_id": "1711789027437768704",
-      "created_at": "2026-12-08T19:21:45.000Z",
+      "author_id": "28064568",
+      "created_at": "2026-12-08T23:55:35.000Z",
       "edit_history_tweet_ids": [
-        "2130382341050650709"
+        "2130451253360509142"
       ],
-      "id": "2130382341050650709",
+      "entities": {
+        "urls": [
+          {
+            "description": "AOC Runs for Senate, Daniel Penny Strikes Back & Microsoft Says AI Is Talking Behind Our Backs",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 122,
+            "expanded_url": "https://x.com/i/broadcasts/2VNJeRyjkYLaXv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130451295894986752/Qrw3Cfou?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130451295894986752/Qrw3Cfou?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 99,
+            "status": 200,
+            "title": "Chase Geiser",
+            "unwound_url": "https://x.com/i/broadcasts/2VNJeRyjkYLaXv",
+            "url": "https://t.co/PQxku6WmY1"
+          }
+        ]
+      },
+      "id": "2130451253360509142",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 19,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "UMINGLE LIVE DEBATE 08/12/2026 https://t.co/QPinLsNA0t",
-      "url": "https://x.com/avihuunfiltered/status/2130382341050650709"
-    },
-    {
-      "author_id": "2451343801",
-      "created_at": "2026-12-08T19:30:00.000Z",
-      "edit_history_tweet_ids": [
-        "2130384418422358211"
-      ],
-      "id": "2130384418422358211",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 13,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Washington is already talking about who might run in 2028. I’m interested too, but first tell me what you’re getting done this week. Today’s show covers the shutdown deadline, the SNAP debate and the early 2028 talk.\n\nWATCH: https://t.co/KkmZa9YzOg",
-      "url": "https://x.com/TheDupreeReport/status/2130384418422358211"
-    },
-    {
-      "author_id": "14344823",
-      "created_at": "2026-12-08T19:24:12.000Z",
-      "edit_history_tweet_ids": [
-        "2130382959668555849"
-      ],
-      "id": "2130382959668555849",
-      "public_metrics": {
-        "bookmark_count": 4,
-        "impression_count": 3941,
+        "impression_count": 671,
         "like_count": 9,
-        "quote_count": 1,
-        "reply_count": 30,
-        "retweet_count": 11
-      },
-      "text": "LIVE: Senate GOP Speaks to the Press 12-08-26 https://t.co/4CXbLNZ1Sd",
-      "url": "https://x.com/SenateGOP/status/2130382959668555849"
-    },
-    {
-      "author_id": "243878865",
-      "created_at": "2026-12-08T20:00:23.000Z",
-      "edit_history_tweet_ids": [
-        "2130392065188012195"
-      ],
-      "id": "2130392065188012195",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 1626,
-        "like_count": 16,
         "quote_count": 0,
         "reply_count": 1,
-        "retweet_count": 11
+        "retweet_count": 2
       },
-      "text": "Deny UK Entry To Meghan Markle | AOC Run For Senate | Justice For Jacky Liang | Jezebels In Church https://t.co/ZBD0bzS1gI",
-      "url": "https://x.com/SholaMos1/status/2130392065188012195"
+      "text": "AOC Runs for Senate, Daniel Penny Strikes Back &amp; Microsoft Says AI Is Talking Behind Our Backs https://t.co/PQxku6WmY1",
+      "url": "https://x.com/realchasegeiser/status/2130451253360509142"
+    },
+    {
+      "author_id": "2336748419",
+      "created_at": "2026-12-08T22:36:17.000Z",
+      "edit_history_tweet_ids": [
+        "2130431296715268558"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Animals Murder Jacky Liang, AOC Senate 2028 Race, USAID Files Blocked",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 93,
+            "expanded_url": "https://x.com/i/broadcasts/2XyemyenEokMmk",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130431339123937280/pFtGJLPO?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130431339123937280/pFtGJLPO?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 70,
+            "status": 200,
+            "title": "Woke Societies",
+            "unwound_url": "https://x.com/i/broadcasts/2XyemyenEokMmk",
+            "url": "https://t.co/v5AdGsmpzg"
+          }
+        ]
+      },
+      "id": "2130431296715268558",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 435,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Animals Murder Jacky Liang, AOC Senate 2028 Race, USAID Files Blocked https://t.co/v5AdGsmpzg",
+      "url": "https://x.com/wokesocieties/status/2130431296715268558"
+    },
+    {
+      "author_id": "1874956079630794752",
+      "created_at": "2026-12-08T23:30:06.000Z",
+      "edit_history_tweet_ids": [
+        "2130444840349360554"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Senate Prepares to Pass NDAA, Merge with Israel - The Based Report",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 90,
+            "expanded_url": "https://x.com/i/broadcasts/2EmzBKoPNgMRmK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130444842064818176/dBTL01gL?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130444842064818176/dBTL01gL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 67,
+            "status": 200,
+            "title": "Stew Peters Network",
+            "unwound_url": "https://x.com/i/broadcasts/2EmzBKoPNgMRmK",
+            "url": "https://t.co/cUq7BhV3Le"
+          }
+        ]
+      },
+      "id": "2130444840349360554",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 457,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "Senate Prepares to Pass NDAA, Merge with Israel - The Based Report https://t.co/cUq7BhV3Le",
+      "url": "https://x.com/StewPetersNet/status/2130444840349360554"
+    },
+    {
+      "author_id": "1696626078591164416",
+      "created_at": "2026-12-08T23:30:06.000Z",
+      "edit_history_tweet_ids": [
+        "2130444838952738902"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Senate Prepares to Pass NDAA, Merge with Israel - The Based Report",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 90,
+            "expanded_url": "https://x.com/i/broadcasts/2POnjXQMzkOvLa",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130444840949186561/5D7IbCG3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130444840949186561/5D7IbCG3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 67,
+            "status": 200,
+            "title": "Frankie Stockes",
+            "unwound_url": "https://x.com/i/broadcasts/2POnjXQMzkOvLa",
+            "url": "https://t.co/IBdsSHDbam"
+          }
+        ]
+      },
+      "id": "2130444838952738902",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 300,
+        "like_count": 9,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 3
+      },
+      "text": "Senate Prepares to Pass NDAA, Merge with Israel - The Based Report https://t.co/IBdsSHDbam",
+      "url": "https://x.com/realStockes/status/2130444838952738902"
     },
     {
       "author_id": "21406834",
@@ -355,89 +874,44 @@
       "edit_history_tweet_ids": [
         "2130423287394062763"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Live on the Senate floor to block the proposed U.S.-Saudi nuclear deal.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 95,
+            "expanded_url": "https://x.com/i/broadcasts/2dKrBgmNWBEyoz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130423329970352128/lanxxU76?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130423329970352128/lanxxU76?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 72,
+            "status": 200,
+            "title": "Ed Markey",
+            "unwound_url": "https://x.com/i/broadcasts/2dKrBgmNWBEyoz",
+            "url": "https://t.co/Nrb0MQPjEh"
+          }
+        ]
+      },
       "id": "2130423287394062763",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 47,
-        "like_count": 0,
+        "bookmark_count": 3,
+        "impression_count": 1338,
+        "like_count": 44,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 7,
+        "retweet_count": 15
       },
       "text": "Live on the Senate floor to block the proposed U.S.-Saudi nuclear deal. https://t.co/Nrb0MQPjEh",
       "url": "https://x.com/SenMarkey/status/2130423287394062763"
-    },
-    {
-      "author_id": "759829996009558016",
-      "created_at": "2026-12-08T19:43:07.000Z",
-      "edit_history_tweet_ids": [
-        "2130387716831322308"
-      ],
-      "id": "2130387716831322308",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 3,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "AOC OFFICIALLY RUNNING FOR SENATE IN 2028! She's Taking on Chuck Schumer's Seat https://t.co/z7X3iN0mtO",
-      "url": "https://x.com/RonyRon305/status/2130387716831322308"
-    },
-    {
-      "author_id": "2027388554146680832",
-      "created_at": "2026-12-08T19:08:33.000Z",
-      "edit_history_tweet_ids": [
-        "2130379017803165712"
-      ],
-      "id": "2130379017803165712",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1005,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Live on @Newsforce right now with @MacyGunnell and @TheMaineWonk.\n\nTalking about Mike Walz as new press sec, Mamdani's \"Tax the Rich\" rally, and AOC's Senate candidacy for 2028.\n\nTUNE IN NOW.\n\nhttps://t.co/vkK65gIfvT",
-      "url": "https://x.com/PatSchnecker/status/2130379017803165712"
-    },
-    {
-      "author_id": "22771961",
-      "created_at": "2026-12-08T21:03:47.000Z",
-      "edit_history_tweet_ids": [
-        "2130408021020811567"
-      ],
-      "id": "2130408021020811567",
-      "public_metrics": {
-        "bookmark_count": 6,
-        "impression_count": 12121,
-        "like_count": 90,
-        "quote_count": 0,
-        "reply_count": 11,
-        "retweet_count": 14
-      },
-      "text": "Trump's niece @MaryLTrump has watched this family up close her whole life. I'm asking her what she's seeing in her uncle now. Plus @tarapalmeri on AOC's Senate run, Abdul El-Sayed's $3M book deal and the Epstein files fight. https://t.co/R4WPyu09rX",
-      "url": "https://x.com/Acosta/status/2130408021020811567"
-    },
-    {
-      "author_id": "272572385",
-      "created_at": "2026-12-08T19:53:10.000Z",
-      "edit_history_tweet_ids": [
-        "2130390247242617028"
-      ],
-      "id": "2130390247242617028",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2073,
-        "like_count": 24,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 2
-      },
-      "text": "The federal government wants to stop staffers who commit misconduct from finding jobs in new schools. Parents of a missing teen plead with SCOTUS to take action. A look at what bills state lawmakers plan to push in 2027. AOC launches bid for U.S. Senate.\nhttps://t.co/EfHFNL9KYE",
-      "url": "https://x.com/BrandiKruse/status/2130390247242617028"
     },
     {
       "author_id": "1326462342679441409",
@@ -445,35 +919,290 @@
       "edit_history_tweet_ids": [
         "2130423090974744976"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Congress DROPS Key U.S.-Israel Defense Pact From Pentagon Bill - w/ Anthony Aguilar",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 107,
+            "expanded_url": "https://x.com/i/broadcasts/2LPlgAAJdMypAQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130423133567848448/WF4Zt5lz?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130423133567848448/WF4Zt5lz?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 84,
+            "status": 200,
+            "title": "Dialogue works",
+            "unwound_url": "https://x.com/i/broadcasts/2LPlgAAJdMypAQ",
+            "url": "https://t.co/maoDnbVKMF"
+          }
+        ]
+      },
       "id": "2130423090974744976",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 95,
-        "like_count": 2,
+        "bookmark_count": 1,
+        "impression_count": 1006,
+        "like_count": 54,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+        "reply_count": 4,
+        "retweet_count": 10
       },
       "text": "Congress DROPS Key U.S.-Israel Defense Pact From Pentagon Bill - w/ Anthony Aguilar https://t.co/maoDnbVKMF",
       "url": "https://x.com/Dialogue_NRA/status/2130423090974744976"
     },
     {
-      "author_id": "2010490096899002368",
-      "created_at": "2026-12-08T19:41:59.000Z",
+      "author_id": "1205226529455632385",
+      "created_at": "2026-12-08T22:57:11.000Z",
       "edit_history_tweet_ids": [
-        "2130387433938366905"
+        "2130436557404282958"
       ],
-      "id": "2130387433938366905",
+      "entities": {
+        "urls": [
+          {
+            "description": "Epstein Survivor Dani Bensky on Institutional Failure, Her Fight for Accountability, and What Congress Still Hasn't Done ⚖️🕊️",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 149,
+            "expanded_url": "https://x.com/i/broadcasts/2zkrvvYbYpBQpW",
+            "start": 126,
+            "status": 200,
+            "title": "The Lincoln Project",
+            "unwound_url": "https://x.com/i/broadcasts/2zkrvvYbYpBQpW",
+            "url": "https://t.co/Yd0xLA1mIL"
+          }
+        ]
+      },
+      "id": "2130436557404282958",
       "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 492,
-        "like_count": 0,
+        "bookmark_count": 3,
+        "impression_count": 14415,
+        "like_count": 87,
         "quote_count": 0,
         "reply_count": 1,
-        "retweet_count": 2
+        "retweet_count": 32
       },
-      "text": "PREDICTION MARKET OGs LIVE:\n\n@AOC is out. We're re-appraising the 2028 race. \nFed hikes -- December &amp; November? \nJacky Liang's tragedy \nGolden Globes &amp; Nathan Fielder \nAvengers: Doomsday \n\nCongress megabill w/ Prince Hal, @ZoltarSSG, and @pjchougule \n\nhttps://t.co/JggBc8s0YE",
-      "url": "https://x.com/EventualNews/status/2130387433938366905"
+      "text": "Epstein Survivor Dani Bensky on Institutional Failure, Her Fight for Accountability, and What Congress Still Hasn't Done ⚖️🕊️ https://t.co/Yd0xLA1mIL",
+      "url": "https://x.com/ProjectLincoln/status/2130436557404282958"
+    },
+    {
+      "author_id": "1314334797146337280",
+      "created_at": "2026-12-09T00:00:43.000Z",
+      "edit_history_tweet_ids": [
+        "2130452545868902666"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "08DEC26 | Hochul's Taxes, AOC's Senate Bid & the Voter-Roll Fight",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 93,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXdqlEYmyoJq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130452588566835200/wtEu9SWV?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130452588566835200/wtEu9SWV?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 70,
+            "status": 200,
+            "title": "The Don't Unfriend Me Show",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXdqlEYmyoJq",
+            "url": "https://t.co/aWttzAe9m9"
+          }
+        ]
+      },
+      "id": "2130452545868902666",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "08DEC26 | Hochul's Taxes, AOC's Senate Bid &amp; the Voter-Roll Fight https://t.co/aWttzAe9m9",
+      "url": "https://x.com/TheDUMShow/status/2130452545868902666"
+    },
+    {
+      "author_id": "1921810315",
+      "created_at": "2026-12-09T00:01:04.000Z",
+      "edit_history_tweet_ids": [
+        "2130452632871342169"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "AOC RUNNING FOR SENATE... THIS IS GOLD!!!!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 66,
+            "expanded_url": "https://x.com/i/broadcasts/2RenKPkgOgzkQL",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130452675384750080/F-ve_DYU?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130452675384750080/F-ve_DYU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 43,
+            "status": 200,
+            "title": "kevin smith",
+            "unwound_url": "https://x.com/i/broadcasts/2RenKPkgOgzkQL",
+            "url": "https://t.co/903v32BV74"
+          }
+        ]
+      },
+      "id": "2130452632871342169",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 109,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "AOC RUNNING FOR SENATE... THIS IS GOLD!!!! https://t.co/903v32BV74",
+      "url": "https://x.com/kevin_smith45/status/2130452632871342169"
+    },
+    {
+      "author_id": "4627222575",
+      "created_at": "2026-12-08T22:32:19.000Z",
+      "edit_history_tweet_ids": [
+        "2130430300425715920"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WHATS HAPPENING AMERICA",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 47,
+            "expanded_url": "https://x.com/i/broadcasts/2evZkyNJpWRNpK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130430342859464705/2BkTugLY?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130430342859464705/2BkTugLY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 24,
+            "status": 200,
+            "title": "0HOUR",
+            "unwound_url": "https://x.com/i/broadcasts/2evZkyNJpWRNpK",
+            "url": "https://t.co/5irBkGzjDB"
+          }
+        ]
+      },
+      "id": "2130430300425715920",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2572,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "WHATS HAPPENING AMERICA https://t.co/5irBkGzjDB",
+      "url": "https://x.com/__0HOUR_/status/2130430300425715920"
+    },
+    {
+      "author_id": "1809111331896971264",
+      "created_at": "2026-12-08T23:56:06.000Z",
+      "edit_history_tweet_ids": [
+        "2130451384663146580"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "America First - w/ Dave & Paul LeBron",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 65,
+            "expanded_url": "https://x.com/i/broadcasts/2peYzlZbbVjROQ",
+            "start": 42,
+            "status": 200,
+            "title": "Wolf Nation Network",
+            "unwound_url": "https://x.com/i/broadcasts/2peYzlZbbVjROQ",
+            "url": "https://t.co/WhV4N3Fegv"
+          }
+        ]
+      },
+      "id": "2130451384663146580",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 15,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "America First - w/ Dave &amp; Paul LeBron https://t.co/WhV4N3Fegv",
+      "url": "https://x.com/SFP_CB_Nation/status/2130451384663146580"
+    },
+    {
+      "author_id": "1271305619669225472",
+      "created_at": "2026-12-08T21:08:25.000Z",
+      "edit_history_tweet_ids": [
+        "2130409186404208743"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Is It Time for the Watchers to Gather?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 48,
+            "expanded_url": "https://x.com/i/broadcasts/2AMlYdQWQjbJaP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130406646643843072/7_hXgXuC?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130406646643843072/7_hXgXuC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 25,
+            "status": 200,
+            "title": "Hawks Mustard Seeds",
+            "unwound_url": "https://x.com/i/broadcasts/2AMlYdQWQjbJaP",
+            "url": "https://t.co/yIUYcjNscR"
+          }
+        ]
+      },
+      "id": "2130409186404208743",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "God bless America  ❤️🤍💙\n\nhttps://t.co/yIUYcjNscR",
+      "url": "https://x.com/SudduthBrenda/status/2130409186404208743"
     }
   ],
   "users": [
@@ -485,85 +1214,85 @@
         "following_count": 218,
         "like_count": 3314,
         "listed_count": 14365,
-        "media_count": 10929,
-        "tweet_count": 38412
+        "media_count": 10934,
+        "tweet_count": 38419
       },
       "username": "DHSgov",
       "verified": true,
       "verified_type": "government"
     },
     {
-      "id": "4041824789",
-      "name": "RSBN 🇺🇸",
+      "id": "8824902",
+      "name": "Dallas Cowboys",
       "public_metrics": {
-        "followers_count": 1160201,
-        "following_count": 977,
-        "like_count": 12411,
-        "listed_count": 2969,
-        "media_count": 17528,
-        "tweet_count": 50775
+        "followers_count": 4147323,
+        "following_count": 269,
+        "like_count": 2622,
+        "listed_count": 12020,
+        "media_count": 40640,
+        "tweet_count": 90770
       },
-      "username": "RSBNetwork",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "3310883851",
-      "name": "SmashDaTopic",
-      "public_metrics": {
-        "followers_count": 7025,
-        "following_count": 1892,
-        "like_count": 138,
-        "listed_count": 14,
-        "media_count": 548,
-        "tweet_count": 1864
-      },
-      "username": "SmashDaTopic",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "14437914",
-      "name": "PBS News",
-      "public_metrics": {
-        "followers_count": 1224213,
-        "following_count": 79267,
-        "like_count": 18568,
-        "listed_count": 14191,
-        "media_count": 38505,
-        "tweet_count": 285181
-      },
-      "username": "NewsHour",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1217198127591186437",
-      "name": "NewsNation",
-      "public_metrics": {
-        "followers_count": 319548,
-        "following_count": 247,
-        "like_count": 627,
-        "listed_count": 1477,
-        "media_count": 42179,
-        "tweet_count": 125941
-      },
-      "username": "NewsNation",
+      "username": "dallascowboys",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "22455409",
-      "name": "Eric Deters",
+      "id": "10685542",
+      "name": "Columbus Dispatch",
       "public_metrics": {
-        "followers_count": 27798,
-        "following_count": 3790,
-        "like_count": 7435,
-        "listed_count": 58,
-        "media_count": 23792,
-        "tweet_count": 71128
+        "followers_count": 203340,
+        "following_count": 374,
+        "like_count": 3332,
+        "listed_count": 1885,
+        "media_count": 10098,
+        "tweet_count": 266073
       },
-      "username": "bulllaw",
+      "username": "DispatchAlerts",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "451374125",
+      "name": "Alex R. Wagner 🇺🇸",
+      "public_metrics": {
+        "followers_count": 968,
+        "following_count": 715,
+        "like_count": 3470,
+        "listed_count": 24,
+        "media_count": 3300,
+        "tweet_count": 12954
+      },
+      "username": "realalexrwagner",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2079977829572501504",
+      "name": "On Tap News",
+      "public_metrics": {
+        "followers_count": 1389,
+        "following_count": 75,
+        "like_count": 18,
+        "listed_count": 3,
+        "media_count": 155,
+        "tweet_count": 351
+      },
+      "username": "OnTapNewsShow",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1434798710169513984",
+      "name": "NinjaGato",
+      "public_metrics": {
+        "followers_count": 378,
+        "following_count": 252,
+        "like_count": 12617,
+        "listed_count": 2,
+        "media_count": 6200,
+        "tweet_count": 8062
+      },
+      "username": "ninjagato465",
       "verified": true,
       "verified_type": "blue"
     },
@@ -571,7 +1300,7 @@
       "id": "18137749",
       "name": "Senator Chris Van Hollen",
       "public_metrics": {
-        "followers_count": 320160,
+        "followers_count": 320168,
         "following_count": 947,
         "like_count": 590,
         "listed_count": 3706,
@@ -583,26 +1312,26 @@
       "verified_type": "government"
     },
     {
-      "id": "890980517855866881",
-      "name": "War Room Live",
+      "id": "1783593837052465152",
+      "name": "Secret America Live!",
       "public_metrics": {
-        "followers_count": 54329,
-        "following_count": 557,
-        "like_count": 7532,
-        "listed_count": 194,
-        "media_count": 2618,
-        "tweet_count": 13212
+        "followers_count": 11808,
+        "following_count": 706,
+        "like_count": 12831,
+        "listed_count": 9,
+        "media_count": 329,
+        "tweet_count": 9796
       },
-      "username": "WarRoomShow",
-      "verified": false,
-      "verified_type": "none"
+      "username": "SecretAmericaTV",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "1731447196455989248",
       "name": "2WAY",
       "public_metrics": {
-        "followers_count": 60518,
-        "following_count": 831,
+        "followers_count": 60516,
+        "following_count": 832,
         "like_count": 1635,
         "listed_count": 307,
         "media_count": 2538,
@@ -616,12 +1345,12 @@
       "id": "1205226529455632385",
       "name": "The Lincoln Project",
       "public_metrics": {
-        "followers_count": 2835340,
+        "followers_count": 2835330,
         "following_count": 1181,
         "like_count": 23693,
         "listed_count": 10110,
-        "media_count": 20814,
-        "tweet_count": 56678
+        "media_count": 20815,
+        "tweet_count": 56681
       },
       "username": "ProjectLincoln",
       "verified": true,
@@ -631,7 +1360,7 @@
       "id": "1702750026986921985",
       "name": "Owen Shroyer",
       "public_metrics": {
-        "followers_count": 474283,
+        "followers_count": 474290,
         "following_count": 804,
         "like_count": 32286,
         "listed_count": 1386,
@@ -643,77 +1372,77 @@
       "verified_type": "blue"
     },
     {
-      "id": "2259792259",
-      "name": "Shemeka Michelle",
+      "id": "75417460",
+      "name": "Anthony Glenn II",
       "public_metrics": {
-        "followers_count": 165466,
-        "following_count": 3761,
-        "like_count": 216034,
-        "listed_count": 325,
-        "media_count": 3122,
-        "tweet_count": 34974
+        "followers_count": 2704,
+        "following_count": 582,
+        "like_count": 1169,
+        "listed_count": 2,
+        "media_count": 629,
+        "tweet_count": 1576
       },
-      "username": "ShemekaMichelle",
+      "username": "aglennii",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1711789027437768704",
-      "name": "avihuUnfiltered",
+      "id": "28064568",
+      "name": "Chase Geiser",
       "public_metrics": {
-        "followers_count": 125,
-        "following_count": 23,
-        "like_count": 18,
-        "listed_count": 1,
-        "media_count": 91,
-        "tweet_count": 160
+        "followers_count": 360022,
+        "following_count": 1295,
+        "like_count": 115793,
+        "listed_count": 753,
+        "media_count": 2808,
+        "tweet_count": 25121
       },
-      "username": "avihuunfiltered",
+      "username": "realchasegeiser",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2451343801",
-      "name": "The Dupree Report",
+      "id": "2336748419",
+      "name": "Woke Societies",
       "public_metrics": {
-        "followers_count": 2569,
-        "following_count": 1304,
-        "like_count": 394,
-        "listed_count": 66,
-        "media_count": 3674,
-        "tweet_count": 115524
+        "followers_count": 126528,
+        "following_count": 1973,
+        "like_count": 79447,
+        "listed_count": 227,
+        "media_count": 6067,
+        "tweet_count": 33465
       },
-      "username": "TheDupreeReport",
+      "username": "wokesocieties",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "14344823",
-      "name": "Senate Republicans",
+      "id": "1874956079630794752",
+      "name": "Stew Peters Network",
       "public_metrics": {
-        "followers_count": 1673369,
-        "following_count": 147,
-        "like_count": 18989,
-        "listed_count": 10397,
-        "media_count": 7436,
-        "tweet_count": 57542
+        "followers_count": 55990,
+        "following_count": 119,
+        "like_count": 415,
+        "listed_count": 111,
+        "media_count": 180,
+        "tweet_count": 2544
       },
-      "username": "SenateGOP",
+      "username": "StewPetersNet",
       "verified": true,
-      "verified_type": "government"
+      "verified_type": "blue"
     },
     {
-      "id": "243878865",
-      "name": "Dr Shola Mos-Shogbamimu",
+      "id": "1696626078591164416",
+      "name": "Frankie Stockes",
       "public_metrics": {
-        "followers_count": 213720,
-        "following_count": 3387,
-        "like_count": 56546,
-        "listed_count": 972,
-        "media_count": 4526,
-        "tweet_count": 20977
+        "followers_count": 29501,
+        "following_count": 2861,
+        "like_count": 35438,
+        "listed_count": 100,
+        "media_count": 3410,
+        "tweet_count": 16877
       },
-      "username": "SholaMos1",
+      "username": "realStockes",
       "verified": true,
       "verified_type": "blue"
     },
@@ -721,82 +1450,22 @@
       "id": "21406834",
       "name": "Ed Markey",
       "public_metrics": {
-        "followers_count": 275953,
+        "followers_count": 275970,
         "following_count": 1781,
-        "like_count": 1165,
+        "like_count": 1167,
         "listed_count": 4113,
         "media_count": 4887,
-        "tweet_count": 24975
+        "tweet_count": 24977
       },
       "username": "SenMarkey",
       "verified": true,
       "verified_type": "government"
     },
     {
-      "id": "759829996009558016",
-      "name": "Rony Ron",
-      "public_metrics": {
-        "followers_count": 140,
-        "following_count": 500,
-        "like_count": 1324,
-        "listed_count": 1,
-        "media_count": 3231,
-        "tweet_count": 4374
-      },
-      "username": "RonyRon305",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2027388554146680832",
-      "name": "Patrick Schnecker",
-      "public_metrics": {
-        "followers_count": 448,
-        "following_count": 321,
-        "like_count": 1504,
-        "listed_count": 2,
-        "media_count": 68,
-        "tweet_count": 573
-      },
-      "username": "PatSchnecker",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "22771961",
-      "name": "Jim Acosta",
-      "public_metrics": {
-        "followers_count": 2469748,
-        "following_count": 5416,
-        "like_count": 20235,
-        "listed_count": 13195,
-        "media_count": 3587,
-        "tweet_count": 50209
-      },
-      "username": "Acosta",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "272572385",
-      "name": "Brandi Kruse",
-      "public_metrics": {
-        "followers_count": 208914,
-        "following_count": 2829,
-        "like_count": 12542,
-        "listed_count": 1001,
-        "media_count": 9517,
-        "tweet_count": 46976
-      },
-      "username": "BrandiKruse",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "1326462342679441409",
       "name": "Dialogue works",
       "public_metrics": {
-        "followers_count": 20028,
+        "followers_count": 20035,
         "following_count": 86,
         "like_count": 1161,
         "listed_count": 166,
@@ -808,19 +1477,79 @@
       "verified_type": "blue"
     },
     {
-      "id": "2010490096899002368",
-      "name": "Eventual",
+      "id": "1314334797146337280",
+      "name": "The Don't Unfriend Me Show",
       "public_metrics": {
-        "followers_count": 1488,
-        "following_count": 263,
-        "like_count": 171,
-        "listed_count": 44,
-        "media_count": 450,
-        "tweet_count": 999
+        "followers_count": 5513,
+        "following_count": 887,
+        "like_count": 1858,
+        "listed_count": 16,
+        "media_count": 3772,
+        "tweet_count": 14889
       },
-      "username": "EventualNews",
+      "username": "TheDUMShow",
       "verified": true,
       "verified_type": "blue"
+    },
+    {
+      "id": "1921810315",
+      "name": "kevin smith",
+      "public_metrics": {
+        "followers_count": 66085,
+        "following_count": 2660,
+        "like_count": 7190,
+        "listed_count": 68,
+        "media_count": 9305,
+        "tweet_count": 50479
+      },
+      "username": "kevin_smith45",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "4627222575",
+      "name": "0HOUR",
+      "public_metrics": {
+        "followers_count": 365449,
+        "following_count": 1068,
+        "like_count": 26495,
+        "listed_count": 1627,
+        "media_count": 38153,
+        "tweet_count": 99549
+      },
+      "username": "__0HOUR_",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1809111331896971264",
+      "name": "Wolf Nation Network",
+      "public_metrics": {
+        "followers_count": 16423,
+        "following_count": 17998,
+        "like_count": 11426,
+        "listed_count": 2,
+        "media_count": 731,
+        "tweet_count": 7681
+      },
+      "username": "SFP_CB_Nation",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1271305619669225472",
+      "name": "Brenda Sudduth",
+      "public_metrics": {
+        "followers_count": 450,
+        "following_count": 984,
+        "like_count": 26186,
+        "listed_count": 1,
+        "media_count": 1923,
+        "tweet_count": 16930
+      },
+      "username": "SudduthBrenda",
+      "verified": false,
+      "verified_type": "none"
     }
   ]
 }
