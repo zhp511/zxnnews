@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T20:02:49Z",
+ "fetched_at": "2026-12-09T22:08:00Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,156 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3638,
-   "following_count": 4458,
-   "like_count": 3381,
+   "followers_count": 3633,
+   "following_count": 4459,
+   "like_count": 3383,
    "listed_count": 2,
-   "media_count": 938,
-   "tweet_count": 6747
+   "media_count": 939,
+   "tweet_count": 6754
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2130782714358124930",
+     "created_at": "2026-12-09T21:52:41.000Z",
+     "edit_history_tweet_ids": [
+      "2130782714358124930"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 29,
+        "id": "1251628170882822159",
+        "start": 13,
+        "username": "Kenneth55389509"
+       }
+      ],
+      "urls": [
+       {
+        "description": "Charlene 4.11🇺🇸🍑's Space · Where live audio conversations happen",
+        "display_url": "x.com/i/spaces/1jPKp…",
+        "end": 90,
+        "expanded_url": "https://x.com/i/spaces/1jPKpWgQPRlYAy",
+        "images": [
+         {
+          "height": 630,
+          "url": "https://pbs.twimg.com/news_img/2130415396335607808/4C70oL7L?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2130415396335607808/4C70oL7L?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 67,
+        "status": 200,
+        "title": "Scheduled: Patriot Chat : Special guest Jack Danger NEW📕 By Design 1st Black Prez / X",
+        "unwound_url": "https://x.com/i/spaces/1jPKpWgQPRlYAy",
+        "url": "https://t.co/pmm0KJaEXc"
+       }
+      ]
+     },
+     "id": "2130782714358124930",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 9,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "I’m going to @Kenneth55389509’s upcoming Space. Will you join too? https://t.co/pmm0KJaEXc",
+     "url": "https://x.com/zxnbluehandus/status/2130782714358124930"
+    },
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2130782510426870242",
+     "created_at": "2026-12-09T21:51:53.000Z",
+     "edit_history_tweet_ids": [
+      "2130782510426870242"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 25,
+        "id": "1491884343224061965",
+        "start": 13,
+        "username": "KissMyCarol"
+       }
+      ],
+      "urls": [
+       {
+        "description": "𝘈𝘱𝘰𝘵𝘩𝘦𝘊𝘢𝘳𝘰𝘭's Space · Where live audio conversations happen",
+        "display_url": "x.com/i/spaces/1brlY…",
+        "end": 86,
+        "expanded_url": "https://x.com/i/spaces/1brlYaqljJpWep",
+        "images": [
+         {
+          "height": 630,
+          "url": "https://pbs.twimg.com/news_img/2130392756753481729/fn7PZBT3?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2130392756753481729/fn7PZBT3?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 63,
+        "status": 200,
+        "title": "Scheduled: ⚕️uhWHOLLY HELLTHcare⚕️ 𝑪𝒐𝒗𝒆𝒓𝒂𝒈𝒆 𝑪𝒉𝒂𝒊𝒏𝒔 / X",
+        "unwound_url": "https://x.com/i/spaces/1brlYaqljJpWep",
+        "url": "https://t.co/eJicVnzBqa"
+       }
+      ]
+     },
+     "id": "2130782510426870242",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 11,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "I’m going to @KissMyCarol’s upcoming Space. Will you join too? https://t.co/eJicVnzBqa",
+     "url": "https://x.com/zxnbluehandus/status/2130782510426870242"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3633,
+       "following_count": 4459,
+       "like_count": 3383,
+       "listed_count": 2,
+       "media_count": 939,
+       "tweet_count": 6754
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2130782714358124930",
+    "oldest_id": "2130782510426870242",
+    "result_count": 2
+   }
+  },
   {
    "data": [
     {
