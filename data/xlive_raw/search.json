@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-09T16:01:20Z",
+  "fetched_at": "2026-12-09T18:01:27Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-09T13:01:20Z",
+    "start_time": "2026-12-09T15:01:27Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,130 +25,230 @@
   },
   "data": [
     {
-      "author_id": "1616613165864714242",
-      "created_at": "2026-12-09T14:33:25.000Z",
+      "author_id": "832035949",
+      "created_at": "2026-12-09T17:10:38.000Z",
       "edit_history_tweet_ids": [
-        "2130672169818448229"
+        "2130711732062462058"
       ],
-      "id": "2130672169818448229",
+      "entities": {
+        "urls": [
+          {
+            "description": "🚨 LIVE WATCH PARTY: Marco Rubio’s Year-End Press Conference | Iran, Trump & Global Security",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2evXgqXolPeeLX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130711774663999488/Uq9C9wGm?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130711774663999488/Uq9C9wGm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "Goldie Ghamari | گلسا قمری 🇮🇷",
+            "unwound_url": "https://x.com/i/broadcasts/2evXgqXolPeeLX",
+            "url": "https://t.co/3KeDxcZEeI"
+          }
+        ]
+      },
+      "id": "2130711732062462058",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 2079,
+        "like_count": 81,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 23
+      },
+      "text": "🚨 LIVE WATCH PARTY: Marco Rubio’s Year-End Press Conference | Iran, Trump &amp; Global Security https://t.co/3KeDxcZEeI",
+      "url": "https://x.com/gghamari/status/2130711732062462058"
+    },
+    {
+      "author_id": "24179879",
+      "created_at": "2026-12-09T17:59:49.000Z",
+      "edit_history_tweet_ids": [
+        "2130724111735284185",
+        "2130724295236370781"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Zac Taylor Press Conference - December 9",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 64,
+            "expanded_url": "https://x.com/i/broadcasts/2aWEOnPPrpXzZL",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130724154160680960/vNeWXThN?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130724154160680960/vNeWXThN?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 41,
+            "status": 200,
+            "title": "Cincinnati Bengals",
+            "unwound_url": "https://x.com/i/broadcasts/2aWEOnPPrpXzZL",
+            "url": "https://t.co/Hnan38OT39"
+          }
+        ]
+      },
+      "id": "2130724111735284185",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 356,
+        "impression_count": 1691,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Zac Taylor Press Conference - December 9 https://t.co/Hnan38OT39",
+      "url": "https://x.com/Bengals/status/2130724111735284185"
+    },
+    {
+      "author_id": "761730780",
+      "created_at": "2026-12-09T17:53:19.000Z",
+      "edit_history_tweet_ids": [
+        "2130722473968615435"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "North Alabama Football End of Year Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 75,
+            "expanded_url": "https://x.com/i/broadcasts/2brvndXnlgJeMb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130722516763045888/Cz-Roanq?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130722516763045888/Cz-Roanq?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 52,
+            "status": 200,
+            "title": "North Alabama Athletics",
+            "unwound_url": "https://x.com/i/broadcasts/2brvndXnlgJeMb",
+            "url": "https://t.co/OvJFy9YAeG"
+          }
+        ]
+      },
+      "id": "2130722473968615435",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 47,
         "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 3
+        "retweet_count": 2
       },
-      "text": "Senate Republicans' press conference on Fostering the Future Accounts https://t.co/YdzmlMVhru",
-      "url": "https://x.com/Th_Midwesterner/status/2130672169818448229"
+      "text": "North Alabama Football End of Year Press Conference https://t.co/OvJFy9YAeG",
+      "url": "https://x.com/UNAAthletics/status/2130722473968615435"
     },
     {
-      "author_id": "975200486",
-      "created_at": "2026-12-09T13:58:11.000Z",
+      "author_id": "1197064033",
+      "created_at": "2026-12-09T17:26:16.000Z",
       "edit_history_tweet_ids": [
-        "2130663303038832706"
+        "2130715666428674450"
       ],
-      "id": "2130663303038832706",
-      "public_metrics": {
-        "bookmark_count": 23,
-        "impression_count": 29881,
-        "like_count": 882,
-        "quote_count": 20,
-        "reply_count": 63,
-        "retweet_count": 200
+      "entities": {
+        "urls": [
+          {
+            "description": "Live Now 🎥: Jeremiah Smith Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 67,
+            "expanded_url": "https://x.com/i/broadcasts/2evXgooqArNNyW",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130715708854079488/MjAXefvi?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130715708854079488/MjAXefvi?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 44,
+            "status": 200,
+            "title": "Ohio State Buckeyes 🌰",
+            "unwound_url": "https://x.com/i/broadcasts/2evXgooqArNNyW",
+            "url": "https://t.co/FbbrdNAyJT"
+          }
+        ]
       },
-      "text": "War Powers Press Conference https://t.co/YCqrYFT0tl",
-      "url": "https://x.com/RepThomasMassie/status/2130663303038832706"
-    },
-    {
-      "author_id": "633956395",
-      "created_at": "2026-12-09T14:29:56.000Z",
-      "edit_history_tweet_ids": [
-        "2130671293418930283"
-      ],
-      "id": "2130671293418930283",
+      "id": "2130715666428674450",
       "public_metrics": {
         "bookmark_count": 13,
-        "impression_count": 12824,
-        "like_count": 90,
-        "quote_count": 5,
-        "reply_count": 1,
-        "retweet_count": 18
-      },
-      "text": "Tyson Fury vs Anthony Joshua | FINAL PRESS CONFERENCE https://t.co/LaoJ2wKk4M",
-      "url": "https://x.com/ringmagazine/status/2130671293418930283"
-    },
-    {
-      "author_id": "376118814",
-      "created_at": "2026-12-09T14:59:57.000Z",
-      "edit_history_tweet_ids": [
-        "2130678843375788401"
-      ],
-      "id": "2130678843375788401",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 2150,
-        "like_count": 13,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 3
-      },
-      "text": "FURY V JOSHUA | FIGHT WEEK PRESS CONFERENCE LIVE https://t.co/jk66nSzQSh",
-      "url": "https://x.com/Queensberry/status/2130678843375788401"
-    },
-    {
-      "author_id": "419107960",
-      "created_at": "2026-12-09T14:34:04.000Z",
-      "edit_history_tweet_ids": [
-        "2130672333371130106"
-      ],
-      "id": "2130672333371130106",
-      "public_metrics": {
-        "bookmark_count": 11,
-        "impression_count": 83406,
-        "like_count": 337,
-        "quote_count": 2,
-        "reply_count": 42,
-        "retweet_count": 37
-      },
-      "text": "Tyson Fury vs Anthony Joshua | FINAL PRESS CONFERENCE https://t.co/ghnREWjJ56",
-      "url": "https://x.com/Turki_alalshikh/status/2130672333371130106"
-    },
-    {
-      "author_id": "15207668",
-      "created_at": "2026-12-09T15:01:05.000Z",
-      "edit_history_tweet_ids": [
-        "2130679128651125169"
-      ],
-      "id": "2130679128651125169",
-      "public_metrics": {
-        "bookmark_count": 5,
-        "impression_count": 3232,
-        "like_count": 22,
+        "impression_count": 3875,
+        "like_count": 88,
         "quote_count": 1,
-        "reply_count": 10,
-        "retweet_count": 8
+        "reply_count": 0,
+        "retweet_count": 10
       },
-      "text": "🚨LIVE: House Republican Press Conference https://t.co/2oUzty0pMt",
-      "url": "https://x.com/HouseGOP/status/2130679128651125169"
+      "text": "Live Now 🎥: Jeremiah Smith Press Conference https://t.co/FbbrdNAyJT",
+      "url": "https://x.com/OhioStAthletics/status/2130715666428674450"
     },
     {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-09T15:28:53.000Z",
+      "author_id": "2841146601",
+      "created_at": "2026-12-09T17:59:02.000Z",
       "edit_history_tweet_ids": [
-        "2130686127191318868"
+        "2130723914653245518"
       ],
-      "id": "2130686127191318868",
+      "entities": {
+        "urls": [
+          {
+            "description": "Wilfried Nancy Introductory Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 68,
+            "expanded_url": "https://x.com/i/broadcasts/2evXgbWqEKXpNX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130723957250600960/vr965RTv?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130723957250600960/vr965RTv?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 45,
+            "status": 200,
+            "title": "LAFC",
+            "unwound_url": "https://x.com/i/broadcasts/2evXgbWqEKXpNX",
+            "url": "https://t.co/zP8kW60yXk"
+          }
+        ]
+      },
+      "id": "2130723914653245518",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 8,
-        "like_count": 0,
+        "impression_count": 557,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
-      "text": "House Speaker Mike Johnson &amp; House GOP Leadership Hold Capitol Hill Press Conference https://t.co/ihIfLRoAvq",
-      "url": "https://x.com/meawwcom/status/2130686127191318868"
+      "text": "Wilfried Nancy Introductory Press Conference https://t.co/zP8kW60yXk",
+      "url": "https://x.com/LAFC/status/2130723914653245518"
     },
     {
       "author_id": "1420014400744927245",
@@ -156,10 +256,37 @@
       "edit_history_tweet_ids": [
         "2130681745548677423"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: House Republicans Hold Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 75,
+            "expanded_url": "https://x.com/i/broadcasts/2YReYXjKAAMMBz",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130681787995086848/J1Pzp3T1?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130681787995086848/J1Pzp3T1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 52,
+            "status": 200,
+            "title": "Off The Press",
+            "unwound_url": "https://x.com/i/broadcasts/2YReYXjKAAMMBz",
+            "url": "https://t.co/Mj9XRYiOMm"
+          }
+        ]
+      },
       "id": "2130681745548677423",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 96,
+        "impression_count": 124,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -169,40 +296,229 @@
       "url": "https://x.com/OffThePress1/status/2130681745548677423"
     },
     {
-      "author_id": "1925441220542963716",
-      "created_at": "2026-12-09T14:59:56.000Z",
+      "author_id": "1585667220591345674",
+      "created_at": "2026-12-09T17:25:58.000Z",
       "edit_history_tweet_ids": [
-        "2130678842721497298"
+        "2130715590218154051"
       ],
-      "id": "2130678842721497298",
+      "entities": {
+        "urls": [
+          {
+            "description": "Badlands Coverage: Secretary of State Marco Rubio Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 90,
+            "expanded_url": "https://x.com/i/broadcasts/2NgVKvpPZgMqkV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130715632773574657/AZEc4U9q?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130715632773574657/AZEc4U9q?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 67,
+            "status": 200,
+            "title": "Badlands Media",
+            "unwound_url": "https://x.com/i/broadcasts/2NgVKvpPZgMqkV",
+            "url": "https://t.co/aGJkYuWB2d"
+          }
+        ]
+      },
+      "id": "2130715590218154051",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 10723,
-        "like_count": 19,
+        "impression_count": 436,
+        "like_count": 9,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 6
+        "retweet_count": 1
       },
-      "text": "TYSON FURY vs. ANTHONY JOSHUA | Final Press Conference | Netflix https://t.co/0Ai9yC7MyK",
-      "url": "https://x.com/netflixsports/status/2130678842721497298"
+      "text": "Badlands Coverage: Secretary of State Marco Rubio Press Conference https://t.co/aGJkYuWB2d",
+      "url": "https://x.com/BadlandsMedia_/status/2130715590218154051"
     },
     {
-      "author_id": "2032472886921830400",
-      "created_at": "2026-12-09T14:20:40.000Z",
+      "author_id": "1053941908722991105",
+      "created_at": "2026-12-09T15:28:53.000Z",
       "edit_history_tweet_ids": [
-        "2130668958680244732"
+        "2130686127191318868"
       ],
-      "id": "2130668958680244732",
+      "entities": {
+        "urls": [
+          {
+            "description": "House Speaker Mike Johnson & House GOP Leadership Hold Capitol Hill Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2ZBnYZLZOvWoEY",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130686169646084096/S5X8HpTM?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130686169646084096/S5X8HpTM?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "MEAWW News",
+            "unwound_url": "https://x.com/i/broadcasts/2ZBnYZLZOvWoEY",
+            "url": "https://t.co/ihIfLRoAvq"
+          }
+        ]
+      },
+      "id": "2130686127191318868",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 227,
+        "impression_count": 17,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: Fed rate decision 2:00 PM ET + Powell press conference | live whale flow https://t.co/hb6gaFPir4",
-      "url": "https://x.com/DeepBlueAlpha/status/2130668958680244732"
+      "text": "House Speaker Mike Johnson &amp; House GOP Leadership Hold Capitol Hill Press Conference https://t.co/ihIfLRoAvq",
+      "url": "https://x.com/meawwcom/status/2130686127191318868"
+    },
+    {
+      "author_id": "1367531",
+      "created_at": "2026-12-09T17:32:05.000Z",
+      "edit_history_tweet_ids": [
+        "2130717130970534177"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: Rubio holds year-end press conference as government shutdown looms.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 103,
+            "expanded_url": "https://x.com/i/broadcasts/2aWEOAZZyzVvBN",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130717175077863424/1dvf-5zV?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130717175077863424/1dvf-5zV?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 80,
+            "status": 200,
+            "title": "Fox News",
+            "unwound_url": "https://x.com/i/broadcasts/2aWEOAZZyzVvBN",
+            "url": "https://t.co/NzikKmQIU3"
+          }
+        ]
+      },
+      "id": "2130717130970534177",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 26180,
+        "like_count": 44,
+        "quote_count": 1,
+        "reply_count": 11,
+        "retweet_count": 13
+      },
+      "text": "WATCH LIVE: Rubio holds year-end press conference as government shutdown looms. https://t.co/NzikKmQIU3",
+      "url": "https://x.com/FoxNews/status/2130717130970534177"
+    },
+    {
+      "author_id": "19834403",
+      "created_at": "2026-12-09T16:55:05.000Z",
+      "edit_history_tweet_ids": [
+        "2130707818466382091"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Mayor Mamdani Holds Press Conference to Make Street Homelessness Announcement",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2rJRPlqABLnrvd",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130707861218947072/IxBGi-6S?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130707861218947072/IxBGi-6S?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 78,
+            "status": 200,
+            "title": "Mayor Zohran Kwame Mamdani",
+            "unwound_url": "https://x.com/i/broadcasts/2rJRPlqABLnrvd",
+            "url": "https://t.co/sNWs73uUZQ"
+          }
+        ]
+      },
+      "id": "2130707818466382091",
+      "public_metrics": {
+        "bookmark_count": 41,
+        "impression_count": 40098,
+        "like_count": 931,
+        "quote_count": 14,
+        "reply_count": 177,
+        "retweet_count": 95
+      },
+      "text": "Mayor Mamdani Holds Press Conference to Make Street Homelessness Announcement https://t.co/sNWs73uUZQ",
+      "url": "https://x.com/NYCMayor/status/2130707818466382091"
+    },
+    {
+      "author_id": "1202989513607450624",
+      "created_at": "2026-12-09T17:24:33.000Z",
+      "edit_history_tweet_ids": [
+        "2130715233324871718"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Press Conference: Jeremiah Smith Discusses Heisman Trophy, CFB Awards & Ohio State Football",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2evXgoZBRKWpbA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130715275863449600/AW9-1dKi?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130715275863449600/AW9-1dKi?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "The Silver Bulletin",
+            "unwound_url": "https://x.com/i/broadcasts/2evXgoZBRKWpbA",
+            "url": "https://t.co/2sCdNkGzMs"
+          }
+        ]
+      },
+      "id": "2130715233324871718",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 1650,
+        "like_count": 31,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "Press Conference: Jeremiah Smith Discusses Heisman Trophy, CFB Awards &amp; Ohio State Football https://t.co/2sCdNkGzMs",
+      "url": "https://x.com/tSilverBulletin/status/2130715233324871718"
     },
     {
       "author_id": "1925441220542963716",
@@ -210,35 +526,182 @@
       "edit_history_tweet_ids": [
         "2130679323619422424"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "TYSON FURY vs. ANTHONY JOSHUA | Final Press Conference | Netflix",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 85,
+            "expanded_url": "https://x.com/i/broadcasts/2RenYBnQJdXmEo",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2130678447953575937/7Eqmm1vs?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130678447953575937/7Eqmm1vs?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 62,
+            "status": 200,
+            "title": "Netflix Sports",
+            "unwound_url": "https://x.com/i/broadcasts/2RenYBnQJdXmEo",
+            "url": "https://t.co/0Ai9yC7MyK"
+          }
+        ]
+      },
       "id": "2130679323619422424",
       "public_metrics": {
-        "bookmark_count": 6,
-        "impression_count": 24592,
-        "like_count": 119,
-        "quote_count": 0,
+        "bookmark_count": 13,
+        "impression_count": 37965,
+        "like_count": 161,
+        "quote_count": 1,
         "reply_count": 6,
-        "retweet_count": 24
+        "retweet_count": 37
       },
       "text": "🥊 TYSON FURY vs. ANTHONY JOSHUA 🥊\n\nFINAL PRESS CONFERENCE 🗣️ \nhttps://t.co/0Ai9yC7MyK",
       "url": "https://x.com/netflixsports/status/2130679323619422424"
     },
     {
-      "author_id": "2295041216",
-      "created_at": "2026-12-09T14:14:56.000Z",
+      "author_id": "19383279",
+      "created_at": "2026-12-09T17:05:11.000Z",
       "edit_history_tweet_ids": [
-        "2130667514652725692"
+        "2130710360462139558"
       ],
-      "id": "2130667514652725692",
-      "public_metrics": {
-        "bookmark_count": 4,
-        "impression_count": 3953,
-        "like_count": 29,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 3
+      "entities": {
+        "urls": [
+          {
+            "description": "Live Press Conference: 11:10 AM CT: HC Robert Saleh and QB Cam Ward",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 91,
+            "expanded_url": "https://x.com/i/broadcasts/2KoqBZvZKYJyJe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130710402929430528/SE1SA3T1?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130710402929430528/SE1SA3T1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 68,
+            "status": 200,
+            "title": "Tennessee Titans",
+            "unwound_url": "https://x.com/i/broadcasts/2KoqBZvZKYJyJe",
+            "url": "https://t.co/OHMD7tH0GW"
+          }
+        ]
       },
-      "text": "Head Coach Pat Kelsey press conference, Presented by @NeilHuffman 12-9-2026 https://t.co/qW1hxjBnkN",
-      "url": "https://x.com/LouisvilleMBB/status/2130667514652725692"
+      "id": "2130710360462139558",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4414,
+        "like_count": 38,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 6
+      },
+      "text": "Live Press Conference: 11:10 AM CT: HC Robert Saleh and QB Cam Ward https://t.co/OHMD7tH0GW",
+      "url": "https://x.com/Titans/status/2130710360462139558"
+    },
+    {
+      "author_id": "2117939320149676032",
+      "created_at": "2026-12-09T17:43:42.000Z",
+      "edit_history_tweet_ids": [
+        "2130720056032243895"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/broadcasts/2",
+            "end": 103,
+            "expanded_url": "https://x.com/i/broadcasts/2",
+            "start": 80,
+            "status": 404,
+            "unwound_url": "https://x.com/i/broadcasts/2",
+            "url": "https://t.co/NDT8Glvz2P"
+          },
+          {
+            "display_url": "asiafilm.org/4/c12a9563be42…",
+            "end": 127,
+            "expanded_url": "https://asiafilm.org/4/c12a9563be420e017ee437461f4ad8f3",
+            "start": 104,
+            "status": 200,
+            "unwound_url": "https://asiafilm.org/4/c12a9563be420e017ee437461f4ad8f3",
+            "url": "https://t.co/oEBcTz07au"
+          },
+          {
+            "display_url": "pic.x.com/H2n9YLZKTF",
+            "end": 151,
+            "expanded_url": "https://x.com/oliviajuaf/status/2130720056032243895/photo/1",
+            "media_key": "3_2130720044611145729",
+            "start": 128,
+            "url": "https://t.co/H2n9YLZKTF"
+          }
+        ]
+      },
+      "id": "2130720056032243895",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 18,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "WATCH LIVE: Rubio holds year-end press conference as government shutdown looms. https://t.co/NDT8Glvz2P…https://t.co/oEBcTz07au https://t.co/H2n9YLZKTF",
+      "url": "https://x.com/oliviajuaf/status/2130720056032243895"
+    },
+    {
+      "author_id": "940430173517811714",
+      "created_at": "2026-12-09T17:04:43.000Z",
+      "edit_history_tweet_ids": [
+        "2130710242539323765"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Crossfire Report: FBI Intercepted Flynn’s White House Calls; Trump Declassifies Deep State Trap",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2yblrBeQLeyqEq",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130710284952117248/gdnEcfIM?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130710284952117248/gdnEcfIM?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "Jeffrey Pedersen",
+            "unwound_url": "https://x.com/i/broadcasts/2yblrBeQLeyqEq",
+            "url": "https://t.co/VBpqpqPHIp"
+          }
+        ]
+      },
+      "id": "2130710242539323765",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1040,
+        "like_count": 37,
+        "quote_count": 3,
+        "reply_count": 4,
+        "retweet_count": 18
+      },
+      "text": "Crossfire Report: FBI Intercepted Flynn’s White House Calls; Trump Declassifies Deep State Trap https://t.co/VBpqpqPHIp",
+      "url": "https://x.com/intheMatrixxx/status/2130710242539323765"
     },
     {
       "author_id": "954005112174862336",
@@ -246,11 +709,38 @@
       "edit_history_tweet_ids": [
         "2130687033882427805"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "GOOGLE DEFENDS BITCOIN! (Emergency White House Meeting)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 79,
+            "expanded_url": "https://x.com/i/broadcasts/2evXganZmXMErz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130687076370636800/fNYGXPSO?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130687076370636800/fNYGXPSO?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 56,
+            "status": 200,
+            "title": "Discover Crypto | AI Investing",
+            "unwound_url": "https://x.com/i/broadcasts/2evXganZmXMErz",
+            "url": "https://t.co/MqDo5g4Kn9"
+          }
+        ]
+      },
       "id": "2130687033882427805",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 5983,
-        "like_count": 12,
+        "impression_count": 8517,
+        "like_count": 15,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 3
@@ -264,11 +754,38 @@
       "edit_history_tweet_ids": [
         "2130687033060229517"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "GOOGLE DEFENDS BITCOIN! (Emergency White House Meeting)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 79,
+            "expanded_url": "https://x.com/i/broadcasts/2WXnVQgpQvPgkQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130687075582156800/0SRnOvGg?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130687075582156800/0SRnOvGg?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 56,
+            "status": 200,
+            "title": "Drewth",
+            "unwound_url": "https://x.com/i/broadcasts/2WXnVQgpQvPgkQ",
+            "url": "https://t.co/iMwqhalwFL"
+          }
+        ]
+      },
       "id": "2130687033060229517",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 253,
-        "like_count": 5,
+        "impression_count": 535,
+        "like_count": 8,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 1
@@ -277,130 +794,285 @@
       "url": "https://x.com/DrewWeidert/status/2130687033060229517"
     },
     {
-      "author_id": "1731447196455989248",
-      "created_at": "2026-12-09T13:57:46.000Z",
+      "author_id": "290894597",
+      "created_at": "2026-12-09T17:41:20.000Z",
       "edit_history_tweet_ids": [
-        "2130663196398608752"
+        "2130719460805759044"
       ],
-      "id": "2130663196398608752",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1328,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump's White House Fencing To Repel Deepstate Democrat Terrorist Attacks When Treason Is Revealed?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2mdXzJEbpOpNLP",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2130676272103596032/hdGsHA2d?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130676272103596032/hdGsHA2d?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "The New American Media",
+            "unwound_url": "https://x.com/i/broadcasts/2mdXzJEbpOpNLP",
+            "url": "https://t.co/to4ngV138N"
+          }
+        ]
       },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E153 https://t.co/j1nKHnLbEC",
-      "url": "https://x.com/2waytvapp/status/2130663196398608752"
-    },
-    {
-      "author_id": "1215781540073918465",
-      "created_at": "2026-12-09T13:57:46.000Z",
-      "edit_history_tweet_ids": [
-        "2130663196889317786"
-      ],
-      "id": "2130663196889317786",
+      "id": "2130719460805759044",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 9,
+        "impression_count": 17,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E153 https://t.co/HMlchG0j0o",
-      "url": "https://x.com/Walkingduckprod/status/2130663196889317786"
+      "text": "Trump's White House Fencing To Repel Deepstate Democrat Terrorist Attacks When Treason Is Revealed? https://t.co/to4ngV138N",
+      "url": "https://x.com/American_Media_/status/2130719460805759044"
     },
     {
-      "author_id": "1572199491503022080",
-      "created_at": "2026-12-09T14:05:13.000Z",
+      "author_id": "1443241576969408514",
+      "created_at": "2026-12-09T17:00:10.000Z",
       "edit_history_tweet_ids": [
-        "2130665071084716167"
+        "2130709099209756952"
       ],
-      "id": "2130665071084716167",
+      "entities": {
+        "mentions": [
+          {
+            "end": 141,
+            "id": "14094570",
+            "start": 133,
+            "username": "mvizard"
+          },
+          {
+            "end": 150,
+            "id": "1425402020",
+            "start": 142,
+            "username": "AshimeL"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "techstrong.tv/techstronggang",
+            "end": 223,
+            "expanded_url": "https://techstrong.tv/techstronggang",
+            "start": 200,
+            "status": 404,
+            "unwound_url": "https://techstrong.tv/techstronggang",
+            "url": "https://t.co/rOLRmf4CZU"
+          },
+          {
+            "description": "Cyber threat safe harbor from the White House, EU rules that make AWS and Azure ease cloud switching, and AI stress on tech workers. @mvizard @ashimel with Jon Swartz, Teri Robinson and JP Morgenthal https://techstrong.tv/techstronggang",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 247,
+            "expanded_url": "https://x.com/i/broadcasts/2BloONlEyjrJzd",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130709141995839489/leFRENjO?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130709141995839489/leFRENjO?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 224,
+            "status": 200,
+            "title": "Techstrong TV",
+            "unwound_url": "https://x.com/i/broadcasts/2BloONlEyjrJzd",
+            "url": "https://t.co/dEWQqIW2T2"
+          }
+        ]
+      },
+      "id": "2130709099209756952",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 8,
+        "impression_count": 17,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Breaking News🚨, Politics🙄, Internet Drama😡, &amp; Trending Clips😂 - Live🔴 https://t.co/0NoXe5bK8T",
-      "url": "https://x.com/colludiumwolf/status/2130665071084716167"
+      "text": "Cyber threat safe harbor from the White House, EU rules that make AWS and Azure ease cloud switching, and AI stress on tech workers. @mvizard @ashimel with Jon Swartz, Teri Robinson and JP Morgenthal https://t.co/rOLRmf4CZU https://t.co/dEWQqIW2T2",
+      "url": "https://x.com/TechstrongTV/status/2130709099209756952"
     },
     {
-      "author_id": "17963831",
-      "created_at": "2026-12-09T15:00:15.000Z",
+      "author_id": "2050186006130028544",
+      "created_at": "2026-12-09T17:34:25.000Z",
       "edit_history_tweet_ids": [
-        "2130678918906523808"
+        "2130717717049041038"
       ],
-      "id": "2130678918906523808",
+      "entities": {
+        "urls": [
+          {
+            "description": "<3 | HAPPY WEDNESDAY | FREE THE TATES | MYRON GAINES FIU FULL DEBATE | ANDREW WILSON | NEWS | DRAMA! | SEXBOTS?!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 139,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXPlKnZNXXnk",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130717759470264320/IvzWutzT?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130717759470264320/IvzWutzT?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 116,
+            "status": 200,
+            "title": "Pio AF",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXPlKnZNXXnk",
+            "url": "https://t.co/IaSaihSVZ4"
+          }
+        ]
+      },
+      "id": "2130717717049041038",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 14,
+        "impression_count": 92,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "DAVE ANDERSON MORNING NEWS (D.A.M.N) 12.09.2026 | News • Culture • Politics • Roast • No B.S https://t.co/2yjYHtBjop",
-      "url": "https://x.com/DaBusinessBully/status/2130678918906523808"
+      "text": "&lt;3 | HAPPY WEDNESDAY | FREE THE TATES | MYRON GAINES FIU FULL DEBATE | ANDREW WILSON | NEWS | DRAMA! | SEXBOTS?! https://t.co/IaSaihSVZ4",
+      "url": "https://x.com/PioShowAF/status/2130717717049041038"
     },
     {
-      "author_id": "1519009150042206208",
-      "created_at": "2026-12-09T14:00:06.000Z",
+      "author_id": "739326540",
+      "created_at": "2026-12-09T16:32:06.000Z",
       "edit_history_tweet_ids": [
-        "2130663782909128890"
+        "2130702034080809231"
       ],
-      "id": "2130663782909128890",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 191,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "SHUTDOWN SHOWDOWN: Is Trump Bringing Troops Home for Unrest in America?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 95,
+            "expanded_url": "https://x.com/i/broadcasts/2lgXWKVVJYkKzE",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130702076539711488/fZxRRW1h?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130702076539711488/fZxRRW1h?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 72,
+            "status": 200,
+            "title": "David Nino Rodriguez",
+            "unwound_url": "https://x.com/i/broadcasts/2lgXWKVVJYkKzE",
+            "url": "https://t.co/unKBzAe6ks"
+          }
+        ]
       },
-      "text": "President Obama Caught Red-Handed | Secret America Live! - Episode 295 https://t.co/ciA01MZa7U",
-      "url": "https://x.com/TalkRedOfficial/status/2130663782909128890"
+      "id": "2130702034080809231",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 2665,
+        "like_count": 68,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 17
+      },
+      "text": "SHUTDOWN SHOWDOWN: Is Trump Bringing Troops Home for Unrest in America? https://t.co/unKBzAe6ks",
+      "url": "https://x.com/ninoboxer/status/2130702034080809231"
     },
     {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-09T15:00:42.000Z",
+      "author_id": "1559643145469497344",
+      "created_at": "2026-12-09T17:05:06.000Z",
       "edit_history_tweet_ids": [
-        "2130679033470074973"
+        "2130710342053626312"
       ],
-      "id": "2130679033470074973",
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Issues More Pardons for People Convicted of Federal Marijuana Offenses",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXPolYZWljJv",
+            "start": 87,
+            "status": 200,
+            "title": "Highat9news",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXPolYZWljJv",
+            "url": "https://t.co/zKKkTtaftq"
+          }
+        ]
+      },
+      "id": "2130710342053626312",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 378,
+        "impression_count": 25,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: 09-12-2026 | NEWS FOCUS |Breaking News | GUJ | DRUGS | FIRING | PM MODI | WEATHER https://t.co/LOAFlL65T9",
-      "url": "https://x.com/DDNewsGujarati/status/2130679033470074973"
+      "text": "President Trump Issues More Pardons for People Convicted of Federal Marijuana Offenses https://t.co/zKKkTtaftq",
+      "url": "https://x.com/highat9news/status/2130710342053626312"
     },
     {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-09T13:30:13.000Z",
+      "author_id": "2250858631",
+      "created_at": "2026-12-09T17:00:30.000Z",
       "edit_history_tweet_ids": [
-        "2130656262312653108"
+        "2130709183821389915"
       ],
-      "id": "2130656262312653108",
+      "entities": {
+        "urls": [
+          {
+            "description": "Live floor debate from the House of Representatives - 12/9/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 149,
+            "expanded_url": "https://x.com/i/broadcasts/2dKEdWXVeOALlb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130709227131846656/5qre4WJw?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130709227131846656/5qre4WJw?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 126,
+            "status": 200,
+            "title": "Federal Network",
+            "unwound_url": "https://x.com/i/broadcasts/2dKEdWXVeOALlb",
+            "url": "https://t.co/Xo3Ztok5mr"
+          }
+        ]
+      },
+      "id": "2130709183821389915",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 446,
-        "like_count": 1,
+        "impression_count": 23,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: 09-12-2026 | EVENING NEWS |Breaking News | GUJ | DRUGS | FIRING | PM MODI | WEATHER https://t.co/T4m6cV3o73",
-      "url": "https://x.com/DDNewsGujarati/status/2130656262312653108"
+      "text": "US House debates bill to fund government into March 2027, suspension bills, last push to impeach President Trump this session https://t.co/Xo3Ztok5mr",
+      "url": "https://x.com/FedNet/status/2130709183821389915"
     },
     {
       "author_id": "2032486202541268992",
@@ -408,10 +1080,37 @@
       "edit_history_tweet_ids": [
         "2130680801553424738"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "4 Countries Debate USAID Leak! AMERICAN in RUSSIA Questions, GERANY, UK, USA & Canada!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2dKEdalyLejjyy",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130680844159201280/W8NQ5gA1?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130680844159201280/W8NQ5gA1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 91,
+            "status": 200,
+            "title": "EXPATAmerican1974",
+            "unwound_url": "https://x.com/i/broadcasts/2dKEdalyLejjyy",
+            "url": "https://t.co/h435BcSir8"
+          }
+        ]
+      },
       "id": "2130680801553424738",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 32,
+        "impression_count": 40,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -421,150 +1120,156 @@
       "url": "https://x.com/EXPATAmerican51/status/2130680801553424738"
     },
     {
-      "author_id": "381429945",
-      "created_at": "2026-12-09T15:10:33.000Z",
+      "author_id": "125346858",
+      "created_at": "2026-12-09T18:00:55.000Z",
       "edit_history_tweet_ids": [
-        "2130681513897320770"
+        "2130724387821072787"
       ],
-      "id": "2130681513897320770",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1648,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "Politics Today",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 38,
+            "expanded_url": "https://x.com/i/broadcasts/2YReYqdjLNkYpv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130724412169015296/VRSuXIRG?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130724412169015296/VRSuXIRG?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 15,
+            "status": 200,
+            "title": "Channels Television",
+            "unwound_url": "https://x.com/i/broadcasts/2YReYqdjLNkYpv",
+            "url": "https://t.co/qxS4hGWXlu"
+          }
+        ]
       },
-      "text": "I Beg To Differ' Secondary School Debate Tournament Season 10, Wednesday 09/12/2026 https://t.co/oBHPShH4GP",
-      "url": "https://x.com/NigeriainfoFM/status/2130681513897320770"
-    },
-    {
-      "author_id": "136791586",
-      "created_at": "2026-12-09T13:47:23.000Z",
-      "edit_history_tweet_ids": [
-        "2130660582252564980"
-      ],
-      "id": "2130660582252564980",
+      "id": "2130724387821072787",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 435,
-        "like_count": 0,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🔴 LIVE Wednesday 8:45 AM ET! Join @JimCoyleISB &amp; @CoachGriff55 with @DylanSinn, @KyleNeddenriep &amp; @rickbozich. IU vs. BYU, CFP résumé debate, IU basketball’s 11–0 start, Purdue hoops &amp; Indiana HS sports. #IUFB #IUBB #ISBRadio https://t.co/evhmxyhYQz",
-      "url": "https://x.com/CoachGriff55/status/2130660582252564980"
-    },
-    {
-      "author_id": "993896381139116036",
-      "created_at": "2026-12-09T14:59:10.000Z",
-      "edit_history_tweet_ids": [
-        "2130678648428491182"
-      ],
-      "id": "2130678648428491182",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 9,
+        "impression_count": 7464,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Cowboy State Politics Live: Dec 9 https://t.co/tNI1Fggxqi",
-      "url": "https://x.com/DavidDomIverson/status/2130678648428491182"
+      "text": "Politics Today https://t.co/qxS4hGWXlu",
+      "url": "https://x.com/channelstv/status/2130724387821072787"
     }
   ],
   "users": [
     {
-      "id": "1616613165864714242",
-      "name": "The Midwesterner",
+      "id": "832035949",
+      "name": "Goldie Ghamari | گلسا قمری 🇮🇷",
       "public_metrics": {
-        "followers_count": 14954,
-        "following_count": 5,
-        "like_count": 28,
-        "listed_count": 63,
-        "media_count": 641,
-        "tweet_count": 4937
+        "followers_count": 268233,
+        "following_count": 3927,
+        "like_count": 88917,
+        "listed_count": 878,
+        "media_count": 7125,
+        "tweet_count": 32691
       },
-      "username": "Th_Midwesterner",
+      "username": "gghamari",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "975200486",
-      "name": "Thomas Massie",
+      "id": "24179879",
+      "name": "Cincinnati Bengals",
       "public_metrics": {
-        "followers_count": 1825867,
-        "following_count": 25721,
-        "like_count": 257454,
-        "listed_count": 7351,
-        "media_count": 4205,
-        "tweet_count": 26099
+        "followers_count": 1645686,
+        "following_count": 188,
+        "like_count": 3264,
+        "listed_count": 7292,
+        "media_count": 22927,
+        "tweet_count": 43703
       },
-      "username": "RepThomasMassie",
-      "verified": true,
-      "verified_type": "government"
-    },
-    {
-      "id": "633956395",
-      "name": "Ring Magazine",
-      "public_metrics": {
-        "followers_count": 397552,
-        "following_count": 1,
-        "like_count": 965,
-        "listed_count": 1102,
-        "media_count": 23042,
-        "tweet_count": 54323
-      },
-      "username": "ringmagazine",
+      "username": "Bengals",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "376118814",
-      "name": "Queensberry Promotions",
+      "id": "761730780",
+      "name": "North Alabama Athletics",
       "public_metrics": {
-        "followers_count": 297137,
-        "following_count": 131,
-        "like_count": 3823,
-        "listed_count": 762,
-        "media_count": 30577,
-        "tweet_count": 69799
+        "followers_count": 19446,
+        "following_count": 431,
+        "like_count": 16464,
+        "listed_count": 73,
+        "media_count": 9873,
+        "tweet_count": 36009
       },
-      "username": "Queensberry",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "419107960",
-      "name": "TURKI ALALSHIKH",
-      "public_metrics": {
-        "followers_count": 7369192,
-        "following_count": 667,
-        "like_count": 26601,
-        "listed_count": 3241,
-        "media_count": 12800,
-        "tweet_count": 27439
-      },
-      "username": "Turki_alalshikh",
+      "username": "UNAAthletics",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "15207668",
-      "name": "House Republicans",
+      "id": "1197064033",
+      "name": "Ohio State Buckeyes 🌰",
       "public_metrics": {
-        "followers_count": 1769432,
-        "following_count": 673,
-        "like_count": 12071,
-        "listed_count": 9371,
-        "media_count": 9517,
-        "tweet_count": 70734
+        "followers_count": 657173,
+        "following_count": 800,
+        "like_count": 74225,
+        "listed_count": 1483,
+        "media_count": 36267,
+        "tweet_count": 100257
       },
-      "username": "HouseGOP",
+      "username": "OhioStAthletics",
       "verified": true,
-      "verified_type": "government"
+      "verified_type": "blue"
+    },
+    {
+      "id": "2841146601",
+      "name": "LAFC",
+      "public_metrics": {
+        "followers_count": 513888,
+        "following_count": 809,
+        "like_count": 14406,
+        "listed_count": 1551,
+        "media_count": 24246,
+        "tweet_count": 38162
+      },
+      "username": "LAFC",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1420014400744927245",
+      "name": "Off The Press",
+      "public_metrics": {
+        "followers_count": 19195,
+        "following_count": 1930,
+        "like_count": 988,
+        "listed_count": 142,
+        "media_count": 41310,
+        "tweet_count": 122559
+      },
+      "username": "OffThePress1",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1585667220591345674",
+      "name": "Badlands Media",
+      "public_metrics": {
+        "followers_count": 47516,
+        "following_count": 49,
+        "like_count": 3322,
+        "listed_count": 136,
+        "media_count": 3633,
+        "tweet_count": 31102
+      },
+      "username": "BadlandsMedia_",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "1053941908722991105",
@@ -574,25 +1279,55 @@
         "following_count": 38,
         "like_count": 13,
         "listed_count": 1,
-        "media_count": 6367,
-        "tweet_count": 6976
+        "media_count": 6374,
+        "tweet_count": 6985
       },
       "username": "meawwcom",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1420014400744927245",
-      "name": "Off The Press",
+      "id": "1367531",
+      "name": "Fox News",
       "public_metrics": {
-        "followers_count": 19194,
-        "following_count": 1929,
-        "like_count": 988,
-        "listed_count": 142,
-        "media_count": 41290,
-        "tweet_count": 122530
+        "followers_count": 29429185,
+        "following_count": 186,
+        "like_count": 38,
+        "listed_count": 80739,
+        "media_count": 188081,
+        "tweet_count": 711510
       },
-      "username": "OffThePress1",
+      "username": "FoxNews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "19834403",
+      "name": "Mayor Zohran Kwame Mamdani",
+      "public_metrics": {
+        "followers_count": 2891391,
+        "following_count": 108,
+        "like_count": 1390,
+        "listed_count": 6801,
+        "media_count": 11992,
+        "tweet_count": 41485
+      },
+      "username": "NYCMayor",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1202989513607450624",
+      "name": "The Silver Bulletin",
+      "public_metrics": {
+        "followers_count": 14392,
+        "following_count": 341,
+        "like_count": 278,
+        "listed_count": 78,
+        "media_count": 3346,
+        "tweet_count": 6024
+      },
+      "username": "tSilverBulletin",
       "verified": true,
       "verified_type": "blue"
     },
@@ -600,44 +1335,59 @@
       "id": "1925441220542963716",
       "name": "Netflix Sports",
       "public_metrics": {
-        "followers_count": 77852,
+        "followers_count": 78002,
         "following_count": 251,
         "like_count": 885,
         "listed_count": 243,
-        "media_count": 1979,
-        "tweet_count": 2329
+        "media_count": 1991,
+        "tweet_count": 2341
       },
       "username": "netflixsports",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "2032472886921830400",
-      "name": "DeepBlueAlpha",
+      "id": "19383279",
+      "name": "Tennessee Titans",
       "public_metrics": {
-        "followers_count": 4375,
-        "following_count": 104,
-        "like_count": 4263,
-        "listed_count": 11,
-        "media_count": 5519,
-        "tweet_count": 11286
+        "followers_count": 1046240,
+        "following_count": 1873,
+        "like_count": 26515,
+        "listed_count": 6630,
+        "media_count": 30656,
+        "tweet_count": 68959
       },
-      "username": "DeepBlueAlpha",
+      "username": "Titans",
       "verified": true,
-      "verified_type": "blue"
+      "verified_type": "business"
     },
     {
-      "id": "2295041216",
-      "name": "Louisville Men's Basketball",
+      "id": "2117939320149676032",
+      "name": "Olivia",
       "public_metrics": {
-        "followers_count": 109670,
-        "following_count": 164,
-        "like_count": 1668,
-        "listed_count": 442,
-        "media_count": 9703,
-        "tweet_count": 13832
+        "followers_count": 57,
+        "following_count": 845,
+        "like_count": 429,
+        "listed_count": 0,
+        "media_count": 97,
+        "tweet_count": 208
       },
-      "username": "LouisvilleMBB",
+      "username": "oliviajuaf",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "940430173517811714",
+      "name": "Jeffrey Pedersen",
+      "public_metrics": {
+        "followers_count": 182220,
+        "following_count": 42542,
+        "like_count": 344388,
+        "listed_count": 697,
+        "media_count": 52841,
+        "tweet_count": 148766
+      },
+      "username": "intheMatrixxx",
       "verified": true,
       "verified_type": "blue"
     },
@@ -645,12 +1395,12 @@
       "id": "954005112174862336",
       "name": "Discover Crypto | AI Investing",
       "public_metrics": {
-        "followers_count": 1029354,
-        "following_count": 1759,
-        "like_count": 57682,
-        "listed_count": 5856,
+        "followers_count": 1029307,
+        "following_count": 1758,
+        "like_count": 57684,
+        "listed_count": 5855,
         "media_count": 7841,
-        "tweet_count": 44717
+        "tweet_count": 44720
       },
       "username": "DiscoverCrypto",
       "verified": true,
@@ -660,9 +1410,9 @@
       "id": "1487611963592962052",
       "name": "Drewth",
       "public_metrics": {
-        "followers_count": 9568,
+        "followers_count": 9572,
         "following_count": 1463,
-        "like_count": 36928,
+        "like_count": 36930,
         "listed_count": 54,
         "media_count": 2979,
         "tweet_count": 10371
@@ -672,92 +1422,92 @@
       "verified_type": "blue"
     },
     {
-      "id": "1731447196455989248",
-      "name": "2WAY",
+      "id": "290894597",
+      "name": "The New American Media",
       "public_metrics": {
-        "followers_count": 60508,
-        "following_count": 832,
-        "like_count": 1637,
-        "listed_count": 307,
-        "media_count": 2540,
-        "tweet_count": 5305
+        "followers_count": 9212,
+        "following_count": 9942,
+        "like_count": 115976,
+        "listed_count": 144,
+        "media_count": 9378,
+        "tweet_count": 142790
       },
-      "username": "2waytvapp",
+      "username": "American_Media_",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1215781540073918465",
-      "name": "Walking Duck",
+      "id": "1443241576969408514",
+      "name": "Techstrong TV",
       "public_metrics": {
-        "followers_count": 497,
-        "following_count": 1657,
-        "like_count": 453,
+        "followers_count": 1072,
+        "following_count": 284,
+        "like_count": 1256,
+        "listed_count": 11,
+        "media_count": 3063,
+        "tweet_count": 4998
+      },
+      "username": "TechstrongTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2050186006130028544",
+      "name": "Pio AF",
+      "public_metrics": {
+        "followers_count": 1583,
+        "following_count": 1403,
+        "like_count": 17458,
         "listed_count": 5,
-        "media_count": 648,
-        "tweet_count": 2061
+        "media_count": 358,
+        "tweet_count": 7163
       },
-      "username": "Walkingduckprod",
+      "username": "PioShowAF",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1572199491503022080",
-      "name": "GamingWade",
+      "id": "739326540",
+      "name": "David Nino Rodriguez",
       "public_metrics": {
-        "followers_count": 163,
-        "following_count": 66,
-        "like_count": 514,
-        "listed_count": 0,
-        "media_count": 2400,
-        "tweet_count": 3519
+        "followers_count": 331917,
+        "following_count": 1067,
+        "like_count": 14841,
+        "listed_count": 363,
+        "media_count": 5595,
+        "tweet_count": 25584
       },
-      "username": "colludiumwolf",
+      "username": "ninoboxer",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "17963831",
-      "name": "Dave Anderson",
+      "id": "1559643145469497344",
+      "name": "Highat9news",
       "public_metrics": {
-        "followers_count": 8383,
-        "following_count": 7034,
-        "like_count": 6539,
-        "listed_count": 150,
-        "media_count": 1071,
-        "tweet_count": 39536
+        "followers_count": 935,
+        "following_count": 753,
+        "like_count": 6437,
+        "listed_count": 4,
+        "media_count": 3709,
+        "tweet_count": 6907
       },
-      "username": "DaBusinessBully",
+      "username": "highat9news",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1519009150042206208",
-      "name": "Talk Red",
+      "id": "2250858631",
+      "name": "Federal Network",
       "public_metrics": {
-        "followers_count": 47143,
-        "following_count": 714,
-        "like_count": 36899,
-        "listed_count": 185,
-        "media_count": 7453,
-        "tweet_count": 39709
+        "followers_count": 851,
+        "following_count": 718,
+        "like_count": 11,
+        "listed_count": 77,
+        "media_count": 4026,
+        "tweet_count": 30647
       },
-      "username": "TalkRedOfficial",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "973080382991097857",
-      "name": "DD News Gujarati",
-      "public_metrics": {
-        "followers_count": 203276,
-        "following_count": 341,
-        "like_count": 5075,
-        "listed_count": 155,
-        "media_count": 181356,
-        "tweet_count": 221464
-      },
-      "username": "DDNewsGujarati",
+      "username": "FedNet",
       "verified": true,
       "verified_type": "blue"
     },
@@ -765,7 +1515,7 @@
       "id": "2032486202541268992",
       "name": "EXPATAmerican1974",
       "public_metrics": {
-        "followers_count": 113,
+        "followers_count": 114,
         "following_count": 144,
         "like_count": 484,
         "listed_count": 2,
@@ -777,47 +1527,17 @@
       "verified_type": "blue"
     },
     {
-      "id": "381429945",
-      "name": "Nigeria Info FM 99.3",
+      "id": "125346858",
+      "name": "Channels Television",
       "public_metrics": {
-        "followers_count": 1189097,
-        "following_count": 632,
-        "like_count": 4537,
-        "listed_count": 755,
-        "media_count": 29250,
-        "tweet_count": 247036
+        "followers_count": 7404344,
+        "following_count": 177,
+        "like_count": 4797,
+        "listed_count": 3895,
+        "media_count": 168536,
+        "tweet_count": 254307
       },
-      "username": "NigeriainfoFM",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "136791586",
-      "name": "Shannon Griffith",
-      "public_metrics": {
-        "followers_count": 1949,
-        "following_count": 2877,
-        "like_count": 16472,
-        "listed_count": 21,
-        "media_count": 771,
-        "tweet_count": 15668
-      },
-      "username": "CoachGriff55",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "993896381139116036",
-      "name": "David Iverson",
-      "public_metrics": {
-        "followers_count": 892,
-        "following_count": 175,
-        "like_count": 712,
-        "listed_count": 12,
-        "media_count": 147,
-        "tweet_count": 6879
-      },
-      "username": "DavidDomIverson",
+      "username": "channelstv",
       "verified": true,
       "verified_type": "blue"
     }
