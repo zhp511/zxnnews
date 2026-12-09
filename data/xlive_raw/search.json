@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-09T10:00:35Z",
+  "fetched_at": "2026-12-09T12:04:12Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-09T07:00:35Z",
+    "start_time": "2026-12-09T09:04:12Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,58 +25,228 @@
   },
   "data": [
     {
-      "author_id": "711694309",
-      "created_at": "2026-12-09T09:01:34.000Z",
+      "author_id": "962240859570876416",
+      "created_at": "2026-12-09T10:37:41.000Z",
       "edit_history_tweet_ids": [
-        "2130588654678720688"
+        "2130612844345573460"
       ],
-      "id": "2130588654678720688",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 3318,
-        "like_count": 14,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 6
+      "entities": {
+        "hashtags": [
+          {
+            "end": 81,
+            "start": 65,
+            "tag": "SindhGovernment"
+          },
+          {
+            "end": 86,
+            "start": 82,
+            "tag": "PPP"
+          },
+          {
+            "end": 95,
+            "start": 87,
+            "tag": "Karachi"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2LPQJkgkVJEEBZ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130613650960375808/ZYSsJu2A?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130613650960375808/ZYSsJu2A?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "Times of Karachi",
+            "unwound_url": "https://x.com/i/broadcasts/2LPQJkgkVJEEBZ",
+            "url": "https://t.co/ibzIeCJqKY"
+          }
+        ]
       },
-      "text": "AAP Delhi State President @Saurabh_MLAgk Addressing an Important Press Conference | LIVE https://t.co/53jQWOnyrA",
-      "url": "https://x.com/AamAadmiParty/status/2130588654678720688"
-    },
-    {
-      "author_id": "2299699574",
-      "created_at": "2026-12-09T09:01:36.000Z",
-      "edit_history_tweet_ids": [
-        "2130588662819942414"
-      ],
-      "id": "2130588662819942414",
+      "id": "2130612844345573460",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 802,
-        "like_count": 3,
+        "impression_count": 108,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 3
+        "retweet_count": 1
       },
-      "text": "AAP Delhi State President @Saurabh_MLAgk Addressing an Important Press Conference | LIVE https://t.co/LlPpb6ZVVv",
-      "url": "https://x.com/AAPDelhi/status/2130588662819942414"
+      "text": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi https://t.co/ibzIeCJqKY",
+      "url": "https://x.com/TOKCityOfLights/status/2130612844345573460"
     },
     {
-      "author_id": "711694309",
-      "created_at": "2026-12-09T08:13:13.000Z",
+      "author_id": "962240859570876416",
+      "created_at": "2026-12-09T10:43:13.000Z",
       "edit_history_tweet_ids": [
-        "2130576486277234734"
+        "2130614237148143668"
       ],
-      "id": "2130576486277234734",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 4515,
-        "like_count": 61,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 27
+      "entities": {
+        "hashtags": [
+          {
+            "end": 81,
+            "start": 65,
+            "tag": "SindhGovernment"
+          },
+          {
+            "end": 86,
+            "start": 82,
+            "tag": "PPP"
+          },
+          {
+            "end": 95,
+            "start": 87,
+            "tag": "Karachi"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2WXnoXeLYNeodr",
+            "start": 96,
+            "status": 200,
+            "title": "Times of Karachi",
+            "unwound_url": "https://x.com/i/broadcasts/2WXnoXeLYNeodr",
+            "url": "https://t.co/ZK8Ven41K1"
+          }
+        ]
       },
-      "text": "Senior AAP Leader &amp; Rajya Sabha MP @SanjayAzadSln Addressing an Important Press Conference | LIVE https://t.co/ntRHuRrfKC",
-      "url": "https://x.com/AamAadmiParty/status/2130576486277234734"
+      "id": "2130614237148143668",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 111,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi https://t.co/ZK8Ven41K1",
+      "url": "https://x.com/TOKCityOfLights/status/2130614237148143668"
+    },
+    {
+      "author_id": "962240859570876416",
+      "created_at": "2026-12-09T10:20:42.000Z",
+      "edit_history_tweet_ids": [
+        "2130608568097448084"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 81,
+            "start": 65,
+            "tag": "SindhGovernment"
+          },
+          {
+            "end": 86,
+            "start": 82,
+            "tag": "PPP"
+          },
+          {
+            "end": 95,
+            "start": 87,
+            "tag": "Karachi"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2mdXvyMbqAJQYg",
+            "start": 96,
+            "status": 200,
+            "title": "Times of Karachi",
+            "unwound_url": "https://x.com/i/broadcasts/2mdXvyMbqAJQYg",
+            "url": "https://t.co/kyicty0Czi"
+          }
+        ]
+      },
+      "id": "2130608568097448084",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 139,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi https://t.co/kyicty0Czi",
+      "url": "https://x.com/TOKCityOfLights/status/2130608568097448084"
+    },
+    {
+      "author_id": "962240859570876416",
+      "created_at": "2026-12-09T10:26:43.000Z",
+      "edit_history_tweet_ids": [
+        "2130610085164638453"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 81,
+            "start": 65,
+            "tag": "SindhGovernment"
+          },
+          {
+            "end": 86,
+            "start": 82,
+            "tag": "PPP"
+          },
+          {
+            "end": 95,
+            "start": 87,
+            "tag": "Karachi"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2OdnvPLQdWLWPn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130610127493529600/iPXVnwTk?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130610127493529600/iPXVnwTk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "Times of Karachi",
+            "unwound_url": "https://x.com/i/broadcasts/2OdnvPLQdWLWPn",
+            "url": "https://t.co/5iWvfiBz2y"
+          }
+        ]
+      },
+      "id": "2130610085164638453",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 116,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Live: Sindh information minister Sharjeel Memon press conference #SindhGovernment #PPP #Karachi https://t.co/5iWvfiBz2y",
+      "url": "https://x.com/TOKCityOfLights/status/2130610085164638453"
     },
     {
       "author_id": "207809313",
@@ -84,14 +254,49 @@
       "edit_history_tweet_ids": [
         "2130589595851227208"
       ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 47,
+            "id": "59112159",
+            "start": 31,
+            "username": "gauravbhatiabjp"
+          }
+        ],
+        "urls": [
+          {
+            "description": "BJP National Spokesperson Shri @gauravbhatiabjp addresses press conference at BJP headquarters, New Delhi.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 130,
+            "expanded_url": "https://x.com/i/broadcasts/2MEnPZOeQnpkbo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130589638427561984/DaK2hg_e?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130589638427561984/DaK2hg_e?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 107,
+            "status": 200,
+            "title": "BJP",
+            "unwound_url": "https://x.com/i/broadcasts/2MEnPZOeQnpkbo",
+            "url": "https://t.co/7G077460Wy"
+          }
+        ]
+      },
       "id": "2130589595851227208",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 11798,
-        "like_count": 67,
-        "quote_count": 1,
+        "impression_count": 13492,
+        "like_count": 94,
+        "quote_count": 0,
         "reply_count": 1,
-        "retweet_count": 34
+        "retweet_count": 47
       },
       "text": "BJP National Spokesperson Shri @gauravbhatiabjp addresses press conference at BJP headquarters, New Delhi. https://t.co/7G077460Wy",
       "url": "https://x.com/BJP4India/status/2130589595851227208"
@@ -102,97 +307,767 @@
       "edit_history_tweet_ids": [
         "2130590899352826106"
       ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 53,
+            "id": "59112159",
+            "start": 37,
+            "username": "gauravbhatiabjp"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: BJP National Spokesperson Shri @gauravbhatiabjp Ji addresses press conference at BJP HQ, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 128,
+            "expanded_url": "https://x.com/i/broadcasts/2onXREvRZdRNMJ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130590941715337217/wJwpjhwJ?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130590941715337217/wJwpjhwJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 105,
+            "status": 200,
+            "title": "BJP Madhya Pradesh",
+            "unwound_url": "https://x.com/i/broadcasts/2onXREvRZdRNMJ",
+            "url": "https://t.co/5qzsVX5kFL"
+          }
+        ]
+      },
       "id": "2130590899352826106",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1168,
-        "like_count": 1,
+        "impression_count": 1347,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 2
+        "retweet_count": 4
       },
       "text": "LIVE: BJP National Spokesperson Shri @gauravbhatiabjp Ji addresses press conference at BJP HQ, New Delhi https://t.co/5qzsVX5kFL",
       "url": "https://x.com/BJP4MP/status/2130590899352826106"
     },
     {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-09T07:30:36.000Z",
+      "author_id": "104872280",
+      "created_at": "2026-12-09T11:59:56.000Z",
       "edit_history_tweet_ids": [
-        "2130565762737909786"
+        "2130633543109824691"
       ],
-      "id": "2130565762737909786",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 89,
+            "start": 76,
+            "tag": "CitiNewsroom"
+          }
+        ],
+        "urls": [
+          {
+            "description": "🚨 Citi FM LIVE!!! | Citi Prime News - Breaking News From Ghana | 09-12-26 | #CitiNewsroom",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 113,
+            "expanded_url": "https://x.com/i/broadcasts/2brvLapAldLajR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130633585581318145/FVrHmc63?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130633585581318145/FVrHmc63?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 90,
+            "status": 200,
+            "title": "CITI FM 97.3",
+            "unwound_url": "https://x.com/i/broadcasts/2brvLapAldLajR",
+            "url": "https://t.co/vDKVg6oadK"
+          }
+        ]
+      },
+      "id": "2130633543109824691",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 810,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🚨 Citi FM LIVE!!! | Citi Prime News - Breaking News From Ghana | 09-12-26 | #CitiNewsroom https://t.co/vDKVg6oadK",
+      "url": "https://x.com/Citi973/status/2130633543109824691"
+    },
+    {
+      "author_id": "973080382991097857",
+      "created_at": "2026-12-09T10:30:11.000Z",
+      "edit_history_tweet_ids": [
+        "2130610955935752576"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: 09-12-2026 | Samachar@4 PM |Breaking News | GUJ | DRUGS | FIRING | PM MODI | WEATHER",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2jPXMonndYVWRR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130610998591762432/66lRjnDu?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130610998591762432/66lRjnDu?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 91,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2jPXMonndYVWRR",
+            "url": "https://t.co/jCE0aiFC1Q"
+          }
+        ]
+      },
+      "id": "2130610955935752576",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 385,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: 09-12-2026 | Samachar@4 PM |Breaking News | GUJ | DRUGS | FIRING | PM MODI | WEATHER https://t.co/jCE0aiFC1Q",
+      "url": "https://x.com/DDNewsGujarati/status/2130610955935752576"
+    },
+    {
+      "author_id": "1292108047238782979",
+      "created_at": "2026-12-09T10:53:37.000Z",
+      "edit_history_tweet_ids": [
+        "2130616854301327868"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "GUBERNATORIAL ELECTION TOWN HALL: Lagos, What is the Plan?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 83,
+            "expanded_url": "https://x.com/i/broadcasts/2MEnPaPLrrzyAQ",
+            "images": [
+              {
+                "height": 512,
+                "url": "https://pbs.twimg.com/news_img/2130616896684777473/JtBzZCBL?format=jpg&name=orig",
+                "width": 288
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130616896684777473/JtBzZCBL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 60,
+            "status": 200,
+            "title": "C A P P A",
+            "unwound_url": "https://x.com/i/broadcasts/2MEnPaPLrrzyAQ",
+            "url": "https://t.co/JZe9gmYcHw"
+          }
+        ]
+      },
+      "id": "2130616854301327868",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 461,
+        "impression_count": 151,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 9
+      },
+      "text": "GUBERNATORIAL ELECTION TOWN HALL:  Lagos, What is the Plan? https://t.co/JZe9gmYcHw",
+      "url": "https://x.com/CAPPAfrica/status/2130616854301327868"
+    },
+    {
+      "author_id": "251047484",
+      "created_at": "2026-12-09T10:59:45.000Z",
+      "edit_history_tweet_ids": [
+        "2130618395951235168"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 107,
+            "start": 102,
+            "tag": "RCCG"
+          },
+          {
+            "end": 120,
+            "start": 108,
+            "tag": "RCCGHGC2026"
+          },
+          {
+            "end": 136,
+            "start": 121,
+            "tag": "TheLordOfHosts"
+          },
+          {
+            "end": 158,
+            "start": 137,
+            "tag": "RCCGYouthExpressions"
+          },
+          {
+            "end": 173,
+            "start": 159,
+            "tag": "ShineFestival"
+          },
+          {
+            "end": 189,
+            "start": 174,
+            "tag": "RCCGYAYAGlobal"
+          },
+          {
+            "end": 198,
+            "start": 190,
+            "tag": "HGC2026"
+          }
+        ],
+        "urls": [
+          {
+            "description": "YAYA - YOUTH EXPRESSIONS || RCCG HOLY GHOST CONGRESS 2026 || THE LORD OF HOSTS || WED, 9TH DEC 2026 - #RCCG #RCCGHGC2026 #TheLordOfHosts #RCCGYouthExpressions #ShineFestival #RCCGYAYAGlobal #HGC2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 222,
+            "expanded_url": "https://x.com/i/broadcasts/2KoqjPymBlmeqp",
+            "start": 199,
+            "status": 200,
+            "title": "Gbemi Dennis™",
+            "unwound_url": "https://x.com/i/broadcasts/2KoqjPymBlmeqp",
+            "url": "https://t.co/sCceNVfD5d"
+          }
+        ]
+      },
+      "id": "2130618395951235168",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 44,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "YAYA - YOUTH EXPRESSIONS || RCCG HOLY GHOST CONGRESS 2026 || THE LORD OF HOSTS || WED, 9TH DEC 2026 - #RCCG #RCCGHGC2026 #TheLordOfHosts #RCCGYouthExpressions #ShineFestival #RCCGYAYAGlobal #HGC2026 https://t.co/sCceNVfD5d",
+      "url": "https://x.com/GbemiDennis/status/2130618395951235168"
+    },
+    {
+      "author_id": "38711343",
+      "created_at": "2026-12-09T11:05:18.000Z",
+      "edit_history_tweet_ids": [
+        "2130619791882781045"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 85,
+            "id": "3146471857",
+            "start": 74,
+            "username": "MarcCox971"
+          },
+          {
+            "end": 101,
+            "id": "19519241",
+            "start": 90,
+            "username": "StOnge_Kim"
+          },
+          {
+            "end": 126,
+            "id": "2334349891",
+            "start": 110,
+            "username": "NicoleSMurray15"
+          },
+          {
+            "end": 136,
+            "id": "10168082",
+            "start": 127,
+            "username": "Heritage"
+          },
+          {
+            "end": 149,
+            "id": "2207332064",
+            "start": 137,
+            "username": "RiggsReport"
+          },
+          {
+            "end": 162,
+            "id": "56413858",
+            "start": 150,
+            "username": "FoxBusiness"
+          },
+          {
+            "end": 171,
+            "id": "1367531",
+            "start": 163,
+            "username": "FoxNews"
+          },
+          {
+            "end": 183,
+            "id": "285399460",
+            "start": 172,
+            "username": "SteveYates"
+          },
+          {
+            "end": 205,
+            "id": "278546390",
+            "start": 198,
+            "username": "punkmc"
+          },
+          {
+            "end": 219,
+            "id": "309692291",
+            "start": 210,
+            "username": "Susan676"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Nancy Pelosi gives final speech before Congress: Good Wednesday AM! Today @MarcCox971 and @StOnge_Kim welcome @NicoleSMurray15 @Heritage @RiggsReport @FoxBusiness @FoxNews @SteveYates & more w/ @punkmc and @susan676",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 243,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXJzEQkLbgpy",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130619835285487616/ahXLNJe8?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130619835285487616/ahXLNJe8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 220,
+            "status": 200,
+            "title": "97.1 FM Talk",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXJzEQkLbgpy",
+            "url": "https://t.co/Icl2uHXQvs"
+          }
+        ]
+      },
+      "id": "2130619791882781045",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 155,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "Nancy Pelosi gives final speech before Congress: Good Wednesday AM! Today @MarcCox971 and @StOnge_Kim welcome @NicoleSMurray15 @Heritage @RiggsReport @FoxBusiness @FoxNews @SteveYates &amp; more w/ @punkmc and @susan676 https://t.co/Icl2uHXQvs",
+      "url": "https://x.com/971FMTalk/status/2130619791882781045"
+    },
+    {
+      "author_id": "1605851814",
+      "created_at": "2026-12-09T10:57:11.000Z",
+      "edit_history_tweet_ids": [
+        "2130617749483233629"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Day Break | America on Alert: Rising Costs, Failing Systems & the Fight for Security",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2WXnozMPPnrbqR",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130617792105730048/X8QYhpK3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130617792105730048/X8QYhpK3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "Steve Gruber",
+            "unwound_url": "https://x.com/i/broadcasts/2WXnozMPPnrbqR",
+            "url": "https://t.co/NmyjcSRYzx"
+          }
+        ]
+      },
+      "id": "2130617749483233629",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 326,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "LIVE: Breaking News | GUJ | DRUGS | FIRING | PM MODI | WEATHER | 09-12-2026| MIDDAY NEWS https://t.co/hiYBYTQmWn",
-      "url": "https://x.com/DDNewsGujarati/status/2130565762737909786"
+      "text": "Day Break | America on Alert: Rising Costs, Failing Systems &amp; the Fight for Security https://t.co/NmyjcSRYzx",
+      "url": "https://x.com/stevegrubershow/status/2130617749483233629"
     },
     {
-      "author_id": "1179441552411824133",
-      "created_at": "2026-12-09T09:00:13.000Z",
+      "author_id": "161482772",
+      "created_at": "2026-12-09T11:59:56.000Z",
       "edit_history_tweet_ids": [
-        "2130588317020279289"
+        "2130633543500087666"
       ],
-      "id": "2130588317020279289",
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1841988608825466880",
+            "start": 0,
+            "username": "america"
+          }
+        ],
+        "urls": [
+          {
+            "description": "@america Academy: Design a Winning Vision",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 65,
+            "expanded_url": "https://x.com/i/broadcasts/2EmRJoaWQAVnVX",
+            "start": 42,
+            "status": 200,
+            "title": "@america",
+            "unwound_url": "https://x.com/i/broadcasts/2EmRJoaWQAVnVX",
+            "url": "https://t.co/QmqbV4uQiy"
+          }
+        ]
+      },
+      "id": "2130633543500087666",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 382,
-        "like_count": 3,
+        "impression_count": 38,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 0
       },
-      "text": "Ethnic Nationalism and Religious Nationalism in Nigeria Politics (1) https://t.co/8vmcEp3V17",
-      "url": "https://x.com/AKakanfo/status/2130588317020279289"
+      "text": "@america Academy: Design a Winning Vision https://t.co/QmqbV4uQiy",
+      "url": "https://x.com/atamerica/status/2130633543500087666"
     },
     {
-      "author_id": "1473493615007703045",
-      "created_at": "2026-12-09T09:00:15.000Z",
+      "author_id": "65172298",
+      "created_at": "2026-12-09T11:57:03.000Z",
       "edit_history_tweet_ids": [
-        "2130588324913951102"
+        "2130632818355040716"
       ],
-      "id": "2130588324913951102",
+      "entities": {
+        "urls": [
+          {
+            "description": "ASIAN AMERICANS HAVE HAD ENOUGH: Who Speaks for Chinese Americans in America?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2jPXLOQdYRpVzg",
+            "start": 78,
+            "status": 200,
+            "title": "Carl Zha",
+            "unwound_url": "https://x.com/i/broadcasts/2jPXLOQdYRpVzg",
+            "url": "https://t.co/WWB1vcdXin"
+          }
+        ]
+      },
+      "id": "2130632818355040716",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 423,
+        "bookmark_count": 0,
+        "impression_count": 207,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "text": "ASIAN AMERICANS HAVE HAD ENOUGH: Who Speaks for Chinese Americans in America? https://t.co/WWB1vcdXin",
+      "url": "https://x.com/CarlZha/status/2130632818355040716"
+    },
+    {
+      "author_id": "1705649608964091904",
+      "created_at": "2026-12-09T11:00:02.000Z",
+      "edit_history_tweet_ids": [
+        "2130618466755383434"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 237,
+            "id": "63899697",
+            "start": 224,
+            "username": "SpudMcKenzie"
+          },
+          {
+            "end": 248,
+            "id": "2008911765728550912",
+            "start": 238,
+            "username": "NYStrong_"
+          },
+          {
+            "end": 262,
+            "id": "30576650",
+            "start": 249,
+            "username": "only1showers"
+          },
+          {
+            "end": 278,
+            "id": "1568623080884273152",
+            "start": 263,
+            "username": "Unshakablewapr"
+          }
+        ],
+        "urls": [
+          {
+            "description": "🎙️ UNFILTERED VISION NEWS: WOMEN AND WELLNESS WEDNESDAY!!!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2gqLMMZOmqRbzv",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2130618467212546048/38nRFEz9?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130618467212546048/38nRFEz9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "Founder Redemption Party",
+            "unwound_url": "https://x.com/i/broadcasts/2gqLMMZOmqRbzv",
+            "url": "https://t.co/VbnSC1DSuw"
+          },
+          {
+            "description": "In this uplifting and empowering episode, Dr. Ashaki Noni Nichols d...",
+            "display_url": "youtube.com/live/RfMOGUUDJ…",
+            "end": 188,
+            "expanded_url": "https://www.youtube.com/live/RfMOGUUDJz0?si=ZAPJ39AIaM5DbtEb",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130618469188059136/XeoRhT1i?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130618469188059136/XeoRhT1i?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 165,
+            "status": 200,
+            "title": "🎙️ UNFILTERED VISION NEWS: WOMEN AND WELLNESS WEDNESDAY!!!",
+            "unwound_url": "https://www.youtube.com/live/RfMOGUUDJz0?si=ZAPJ39AIaM5DbtEb",
+            "url": "https://t.co/OyuNqGReFF"
+          },
+          {
+            "description": "In this uplifting and empowering episode, Dr. Ashaki Noni Nichols d...",
+            "display_url": "youtube.com/live/2WphZK2y4…",
+            "end": 222,
+            "expanded_url": "https://www.youtube.com/live/2WphZK2y4zs?si=L9pCB2befusEA3ES",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130618469175410688/s85zAVwa?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130618469175410688/s85zAVwa?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 199,
+            "status": 200,
+            "title": "🎙️ UNFILTERED VISION NEWS: WOMEN AND WELLNESS WEDNESDAY!!! 📱",
+            "unwound_url": "https://www.youtube.com/live/2WphZK2y4zs?si=L9pCB2befusEA3ES",
+            "url": "https://t.co/PUxhRnCJf2"
+          },
+          {
+            "display_url": "pic.x.com/TCO8XUwFwn",
+            "end": 302,
+            "expanded_url": "https://x.com/itsourturnrp/status/2130618466755383434/photo/1",
+            "media_key": "3_2128937107099942912",
+            "start": 279,
+            "url": "https://t.co/TCO8XUwFwn"
+          }
+        ]
+      },
+      "id": "2130618466755383434",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 237,
+              "id": "63899697",
+              "start": 224,
+              "username": "SpudMcKenzie"
+            },
+            {
+              "end": 248,
+              "id": "2008911765728550912",
+              "start": 238,
+              "username": "NYStrong_"
+            },
+            {
+              "end": 262,
+              "id": "30576650",
+              "start": 249,
+              "username": "only1showers"
+            },
+            {
+              "end": 278,
+              "id": "1568623080884273152",
+              "start": 263,
+              "username": "Unshakablewapr"
+            },
+            {
+              "end": 289,
+              "id": "1615386603295211524",
+              "start": 279,
+              "username": "RacerNYC2"
+            },
+            {
+              "end": 304,
+              "id": "1328790708002697224",
+              "start": 290,
+              "username": "QuentonJordan"
+            },
+            {
+              "end": 320,
+              "id": "2030390900166152192",
+              "start": 305,
+              "username": "AmericanAlphaX"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/i/broadcasts/2…",
+              "end": 82,
+              "expanded_url": "https://x.com/i/broadcasts/2gqLMMZOmqRbzv",
+              "start": 59,
+              "url": "https://t.co/vMct3QePeD"
+            },
+            {
+              "display_url": "youtube.com/live/RfMOGUUDJ…",
+              "end": 188,
+              "expanded_url": "https://www.youtube.com/live/RfMOGUUDJz0?si=ZAPJ39AIaM5DbtEb",
+              "start": 165,
+              "url": "https://t.co/SxFa0ec8Yj"
+            },
+            {
+              "display_url": "youtube.com/live/2WphZK2y4…",
+              "end": 222,
+              "expanded_url": "https://www.youtube.com/live/2WphZK2y4zs?si=L9pCB2befusEA3ES",
+              "start": 199,
+              "url": "https://t.co/9y6NqDydeF"
+            }
+          ]
+        },
+        "text": "🎙️ UNFILTERED VISION NEWS: WOMEN AND WELLNESS WEDNESDAY!!!\nhttps://t.co/vMct3QePeD \n\nJoin us this morning for Unfiltered Vision News at 7:30am EST. Join by Desktop; https://t.co/SxFa0ec8Yj or Phone; https://t.co/9y6NqDydeF\n\n@SpudMcKenzie\n@NYStrong_\n@only1showers\n@Unshakablewapr\n@RacerNYC2\n@QuentonJordan\n@AmericanAlphaX"
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 51,
         "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 2
       },
-      "text": "Ethnic Nationalism and Religious Nationalism in Nigeria Politics (1) https://t.co/wfnPYhlxoe",
-      "url": "https://x.com/ThinkYoruba_1st/status/2130588324913951102"
+      "text": "🎙️ UNFILTERED VISION NEWS: WOMEN AND WELLNESS WEDNESDAY!!!\nhttps://t.co/VbnSC1DSuw \n\nJoin us this morning for Unfiltered Vision News at 7:30am EST. Join by Desktop; https://t.co/OyuNqGReFF or Phone; https://t.co/PUxhRnCJf2\n\n@SpudMcKenzie\n@NYStrong_\n@only1showers\n@Unshakablewapr https://t.co/TCO8XUwFwn",
+      "url": "https://x.com/itsourturnrp/status/2130618466755383434"
     },
     {
-      "author_id": "17409452",
-      "created_at": "2026-12-09T08:08:15.000Z",
+      "author_id": "85814753",
+      "created_at": "2026-12-09T10:33:56.000Z",
       "edit_history_tweet_ids": [
-        "2130575238467395963"
+        "2130611898492362901"
       ],
-      "id": "2130575238467395963",
+      "entities": {
+        "urls": [
+          {
+            "description": "Sandesh News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 36,
+            "expanded_url": "https://x.com/i/broadcasts/2QnQVWdWrYdReq",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130611899746394112/aBpSCcrk?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130611899746394112/aBpSCcrk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 13,
+            "status": 200,
+            "title": "Sandesh",
+            "unwound_url": "https://x.com/i/broadcasts/2QnQVWdWrYdReq",
+            "url": "https://t.co/HB9eCJGD0c"
+          }
+        ]
+      },
+      "id": "2130611898492362901",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 11730,
-        "like_count": 13,
-        "quote_count": 1,
-        "reply_count": 2,
-        "retweet_count": 3
+        "bookmark_count": 0,
+        "impression_count": 330,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "LIVE: Tinubu Signs State Police Bill—What Happens Next? | Gambia’s Election | SaharaTV Morning Show https://t.co/MQXkSRZFw5",
-      "url": "https://x.com/SaharaReporters/status/2130575238467395963"
+      "text": "Sandesh News https://t.co/HB9eCJGD0c",
+      "url": "https://x.com/sandeshnews/status/2130611898492362901"
     },
     {
-      "author_id": "1909518471341473792",
-      "created_at": "2026-12-09T08:00:07.000Z",
+      "author_id": "2050677654211227649",
+      "created_at": "2026-12-09T11:59:56.000Z",
       "edit_history_tweet_ids": [
-        "2130573189705007364"
+        "2130633544234041702"
       ],
-      "id": "2130573189705007364",
+      "entities": {
+        "urls": [
+          {
+            "description": "HypeTrade Live: X News Update (Morning)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 63,
+            "expanded_url": "https://x.com/i/broadcasts/2RenJMoQXEmARj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130633586823090176/-d1J--Q3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130633586823090176/-d1J--Q3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 40,
+            "status": 200,
+            "title": "HypeTradeIO",
+            "unwound_url": "https://x.com/i/broadcasts/2RenJMoQXEmARj",
+            "url": "https://t.co/S2vzr1JdyD"
+          }
+        ]
+      },
+      "id": "2130633544234041702",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 2,
@@ -201,98 +1076,8 @@
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Voice of Freedom Dec 9th ALIEN ENCOUNTERS, ELECTION QUESTIONS AND THE DIGITAL MONEY REVOLUTION! https://t.co/71HIKoNuZC",
-      "url": "https://x.com/VoFreal/status/2130573189705007364"
-    },
-    {
-      "author_id": "1913274246664695808",
-      "created_at": "2026-12-09T08:13:46.000Z",
-      "edit_history_tweet_ids": [
-        "2130576626991894775"
-      ],
-      "id": "2130576626991894775",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 23,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Tinubu Signs State Police Bill—What Happens Next? | Gambia’s Election | SaharaTV Morning Show\n\nhttps://t.co/s4kRzTNYEh",
-      "url": "https://x.com/SaharaTV1/status/2130576626991894775"
-    },
-    {
-      "author_id": "2530363285",
-      "created_at": "2026-12-09T07:56:01.000Z",
-      "edit_history_tweet_ids": [
-        "2130572159642698084"
-      ],
-      "id": "2130572159642698084",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2672,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: TV3 Newday;vNDC Goes To Congress || 09-12-2026 https://t.co/JsixiiUibv",
-      "url": "https://x.com/tv3_ghana/status/2130572159642698084"
-    },
-    {
-      "author_id": "3181564026",
-      "created_at": "2026-12-09T07:19:14.000Z",
-      "edit_history_tweet_ids": [
-        "2130562903577407596"
-      ],
-      "id": "2130562903577407596",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 92,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Congress party briefing by Shri @shaktisinhgohil at AICC Office, New Delhi\n\nhttps://t.co/Do2tf9ewp4",
-      "url": "https://x.com/SandeepGuptaINC/status/2130562903577407596"
-    },
-    {
-      "author_id": "2530363285",
-      "created_at": "2026-12-09T07:56:35.000Z",
-      "edit_history_tweet_ids": [
-        "2130572303503114561"
-      ],
-      "id": "2130572303503114561",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 3104,
-        "like_count": 15,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "LIVE: TV3 Newday;NDC Goes To Congress || 09-12-2026 https://t.co/zNbp7AXj4p",
-      "url": "https://x.com/tv3_ghana/status/2130572303503114561"
-    },
-    {
-      "author_id": "1882052538",
-      "created_at": "2026-12-09T07:35:13.000Z",
-      "edit_history_tweet_ids": [
-        "2130566925965308405"
-      ],
-      "id": "2130566925965308405",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 385,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 3
-      },
-      "text": "LIVE: Congress party briefing by Shri @shaktisinhgohil at AICC Office, New Delhi\n\nhttps://t.co/E6P4X4392I",
-      "url": "https://x.com/INCHaryana/status/2130566925965308405"
+      "text": "HypeTrade Live: X News Update (Morning) https://t.co/S2vzr1JdyD",
+      "url": "https://x.com/HypeTradeIO/status/2130633544234041702"
     },
     {
       "author_id": "508912396",
@@ -300,17 +1085,89 @@
       "edit_history_tweet_ids": [
         "2130589839686791573"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "AIT LIVE NEWS",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 37,
+            "expanded_url": "https://x.com/i/broadcasts/2XynLBvzArQaBe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130589882401611776/zGnZvp8b?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130589882401611776/zGnZvp8b?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 14,
+            "status": 200,
+            "title": "Africa Independent Television",
+            "unwound_url": "https://x.com/i/broadcasts/2XynLBvzArQaBe",
+            "url": "https://t.co/ihL3wtIqtY"
+          }
+        ]
+      },
       "id": "2130589839686791573",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 2005,
-        "like_count": 2,
+        "impression_count": 2357,
+        "like_count": 4,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 2
       },
       "text": "AIT LIVE NEWS https://t.co/ihL3wtIqtY",
       "url": "https://x.com/AIT_Online/status/2130589839686791573"
+    },
+    {
+      "author_id": "2530363285",
+      "created_at": "2026-12-09T12:01:34.000Z",
+      "edit_history_tweet_ids": [
+        "2130633951899156536"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: News Central || 09-12-2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 56,
+            "expanded_url": "https://x.com/i/broadcasts/2MEnBrQAJBrkzl",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130633994257440768/bDpD0N2t?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130633994257440768/bDpD0N2t?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 33,
+            "status": 200,
+            "title": "#TV3GH",
+            "unwound_url": "https://x.com/i/broadcasts/2MEnBrQAJBrkzl",
+            "url": "https://t.co/vmIXnvyZzO"
+          }
+        ]
+      },
+      "id": "2130633951899156536",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1520,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: News Central || 09-12-2026 https://t.co/vmIXnvyZzO",
+      "url": "https://x.com/tv3_ghana/status/2130633951899156536"
     },
     {
       "author_id": "19897138",
@@ -318,10 +1175,57 @@
       "edit_history_tweet_ids": [
         "2130595790674628633"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 60,
+            "start": 47,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 77,
+            "id": "399882926",
+            "start": 63,
+            "username": "sakshibatra18"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE || Take a look at the top news headlines #ITLivestream | @Sakshibatra18",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2JQpYKNXORoeOb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130595833154560000/zAWn20Lp?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130595833154560000/zAWn20Lp?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 78,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2JQpYKNXORoeOb",
+            "url": "https://t.co/m6XpAI8a7P"
+          }
+        ]
+      },
       "id": "2130595790674628633",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1793,
+        "impression_count": 2137,
         "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
@@ -331,155 +1235,262 @@
       "url": "https://x.com/IndiaToday/status/2130595790674628633"
     },
     {
-      "author_id": "2127845735974465536",
-      "created_at": "2026-12-09T09:00:32.000Z",
+      "author_id": "714377713",
+      "created_at": "2026-12-09T12:03:32.000Z",
       "edit_history_tweet_ids": [
-        "2130588396804595985"
+        "2130634447057809821"
       ],
-      "id": "2130588396804595985",
+      "entities": {
+        "urls": [
+          {
+            "description": "MIDDAY NEWS 09/12/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 46,
+            "expanded_url": "https://x.com/i/broadcasts/2QnQAeAmMRzpaJ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130634489470529536/2alZOUk_?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130634489470529536/2alZOUk_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 23,
+            "status": 200,
+            "title": "UTV Ghana",
+            "unwound_url": "https://x.com/i/broadcasts/2QnQAeAmMRzpaJ",
+            "url": "https://t.co/zzx4SnHazM"
+          }
+        ]
+      },
+      "id": "2130634447057809821",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 6,
+        "impression_count": 515,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "MIDDAY NEWS 09/12/2026 https://t.co/zzx4SnHazM",
+      "url": "https://x.com/utvghana/status/2130634447057809821"
+    },
+    {
+      "author_id": "1281206457090945024",
+      "created_at": "2026-12-09T12:02:31.000Z",
+      "edit_history_tweet_ids": [
+        "2130634191368851666"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "MID-DAY NEWS || 09/12/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 48,
+            "expanded_url": "https://x.com/i/broadcasts/2peYvlWdenBLNP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130634496017866752/lwOeeT27?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130634496017866752/lwOeeT27?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 25,
+            "status": 200,
+            "title": "#AtinkaTvGh",
+            "unwound_url": "https://x.com/i/broadcasts/2peYvlWdenBLNP",
+            "url": "https://t.co/C0ejY2CsxA"
+          }
+        ]
+      },
+      "id": "2130634191368851666",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "FirstPrint Live: SEC filings, news and dilution in real time https://t.co/EfcmzR9H2o",
-      "url": "https://x.com/FirstPrintWire/status/2130588396804595985"
+      "text": "MID-DAY NEWS || 09/12/26 https://t.co/C0ejY2CsxA",
+      "url": "https://x.com/atinkatvgh/status/2130634191368851666"
     },
     {
-      "author_id": "1999037304103723008",
-      "created_at": "2026-12-09T07:54:58.000Z",
+      "author_id": "162901927",
+      "created_at": "2026-12-09T11:00:11.000Z",
       "edit_history_tweet_ids": [
-        "2130571896462917750"
+        "2130618504311144919"
       ],
-      "id": "2130571896462917750",
+      "entities": {
+        "urls": [
+          {
+            "description": "Mayibuye President reflects on What is to be Done post elections.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 89,
+            "expanded_url": "https://x.com/i/broadcasts/2mdXvgAMrBOEXA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2130618548431069184/R8LA99Dy?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130618548431069184/R8LA99Dy?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 66,
+            "status": 200,
+            "title": "Floyd Shivambu",
+            "unwound_url": "https://x.com/i/broadcasts/2mdXvgAMrBOEXA",
+            "url": "https://t.co/8T7S5kJ2rI"
+          }
+        ]
+      },
+      "id": "2130618504311144919",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 4297,
+        "like_count": 51,
+        "quote_count": 1,
+        "reply_count": 11,
+        "retweet_count": 13
+      },
+      "text": "Mayibuye President reflects on What is to be Done post elections. https://t.co/8T7S5kJ2rI",
+      "url": "https://x.com/FloydShivambu/status/2130618504311144919"
+    },
+    {
+      "author_id": "725382535396610048",
+      "created_at": "2026-12-09T12:01:48.000Z",
+      "edit_history_tweet_ids": [
+        "2130634013760954692"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Akan News @ Midday On Peace 104.3 FM (09/12/2026)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 73,
+            "expanded_url": "https://x.com/i/broadcasts/2dKEjRmoOaNpNz",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130634056190578688/yjwV_uL5?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130634056190578688/yjwV_uL5?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 50,
+            "status": 200,
+            "title": "PEACE 104.3 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2dKEjRmoOaNpNz",
+            "url": "https://t.co/mQOwBOsBrz"
+          }
+        ]
+      },
+      "id": "2130634013760954692",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 11,
+        "impression_count": 75,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "GrowthNow News LIVE https://t.co/tb764Yja97",
-      "url": "https://x.com/growthnownews/status/2130571896462917750"
+      "text": "Akan News @ Midday On Peace 104.3 FM (09/12/2026) https://t.co/mQOwBOsBrz",
+      "url": "https://x.com/Peace1043fm/status/2130634013760954692"
     },
     {
-      "author_id": "1060814021333581824",
-      "created_at": "2026-12-09T09:02:56.000Z",
+      "author_id": "342918897",
+      "created_at": "2026-12-09T11:58:04.000Z",
       "edit_history_tweet_ids": [
-        "2130588999160869354"
+        "2130633074522104238"
       ],
-      "id": "2130588999160869354",
+      "entities": {
+        "urls": [
+          {
+            "description": "Robby & Rexrode: Preds Lose & CFB News | Kuharsky Talking Titans",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2peYvlyBdyWEMz",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2130633118730080256/amwRA1-T?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130633118730080256/amwRA1-T?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "102.5 The Game",
+            "unwound_url": "https://x.com/i/broadcasts/2peYvlyBdyWEMz",
+            "url": "https://t.co/8vZSRVGkP0"
+          }
+        ]
+      },
+      "id": "2130633074522104238",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 49,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "text": "Real Sports: Latest Sports News Updates https://t.co/ZPYx0b5get",
-      "url": "https://x.com/guguddetvuganda/status/2130588999160869354"
-    },
-    {
-      "author_id": "1942927435378388992",
-      "created_at": "2026-12-09T09:01:56.000Z",
-      "edit_history_tweet_ids": [
-        "2130588747100004481"
-      ],
-      "id": "2130588747100004481",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 88,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE ON Youtube! | Leeds Summer DOUBLE SWOOP! | Leeds Youngster Signs New Deal! | Radrizzani Gutted | #LUFC News https://t.co/a9xRmW2jDD",
-      "url": "https://x.com/TheLeedsLens/status/2130588747100004481"
-    },
-    {
-      "author_id": "950380857545646080",
-      "created_at": "2026-12-09T08:45:58.000Z",
-      "edit_history_tweet_ids": [
-        "2130584728793178251"
-      ],
-      "id": "2130584728793178251",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "ON THE STAND-BY  WITH LEVITE &amp; THE NEWS UNIT: https://t.co/fxgnNMyVBl",
-      "url": "https://x.com/The_News_UNIT/status/2130584728793178251"
-    },
-    {
-      "author_id": "1969537548155322368",
-      "created_at": "2026-12-09T07:15:11.000Z",
-      "edit_history_tweet_ids": [
-        "2130561882662613414"
-      ],
-      "id": "2130561882662613414",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 17,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "I used to be just like u\n\nback when i didnt have a clue \n\nyou could see me watchin on the fox news \n\na big corporation ran by \n\n...\nhttps://t.co/6Ug3KesZUe",
-      "url": "https://x.com/Nomadic_Noticer/status/2130561882662613414"
+      "text": "Robby &amp; Rexrode: Preds Lose &amp; CFB News | Kuharsky Talking Titans https://t.co/8vZSRVGkP0",
+      "url": "https://x.com/1025TheGame/status/2130633074522104238"
     }
   ],
   "users": [
     {
-      "id": "711694309",
-      "name": "AAP",
+      "id": "962240859570876416",
+      "name": "Times of Karachi",
       "public_metrics": {
-        "followers_count": 6103294,
-        "following_count": 191,
-        "like_count": 3157,
-        "listed_count": 2299,
-        "media_count": 80373,
-        "tweet_count": 184170
+        "followers_count": 99022,
+        "following_count": 1001,
+        "like_count": 1489,
+        "listed_count": 125,
+        "media_count": 75387,
+        "tweet_count": 84212
       },
-      "username": "AamAadmiParty",
+      "username": "TOKCityOfLights",
       "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2299699574",
-      "name": "Aam Aadmi Party Delhi",
-      "public_metrics": {
-        "followers_count": 425420,
-        "following_count": 217,
-        "like_count": 6306,
-        "listed_count": 392,
-        "media_count": 35186,
-        "tweet_count": 91224
-      },
-      "username": "AAPDelhi",
-      "verified": true,
-      "verified_type": "blue"
+      "verified_type": "blue",
+      "withheld": {
+        "country_codes": [
+          "IN"
+        ]
+      }
     },
     {
       "id": "207809313",
       "name": "BJP",
       "public_metrics": {
-        "followers_count": 23002514,
+        "followers_count": 23002524,
         "following_count": 4,
         "like_count": 0,
         "listed_count": 5774,
-        "media_count": 158932,
-        "tweet_count": 312692
+        "media_count": 158939,
+        "tweet_count": 312699
       },
       "username": "BJP4India",
       "verified": true,
@@ -489,14 +1500,29 @@
       "id": "1618490684",
       "name": "BJP Madhya Pradesh",
       "public_metrics": {
-        "followers_count": 1327532,
+        "followers_count": 1327533,
         "following_count": 214,
-        "like_count": 1195,
+        "like_count": 1194,
         "listed_count": 419,
-        "media_count": 67437,
-        "tweet_count": 100343
+        "media_count": 67441,
+        "tweet_count": 100348
       },
       "username": "BJP4MP",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "104872280",
+      "name": "CITI FM 97.3",
+      "public_metrics": {
+        "followers_count": 1734206,
+        "following_count": 527,
+        "like_count": 2927,
+        "listed_count": 712,
+        "media_count": 181498,
+        "tweet_count": 580024
+      },
+      "username": "Citi973",
       "verified": true,
       "verified_type": "blue"
     },
@@ -504,134 +1530,154 @@
       "id": "973080382991097857",
       "name": "DD News Gujarati",
       "public_metrics": {
-        "followers_count": 203268,
+        "followers_count": 203270,
         "following_count": 341,
         "like_count": 5075,
         "listed_count": 155,
-        "media_count": 181306,
-        "tweet_count": 221407
+        "media_count": 181323,
+        "tweet_count": 221427
       },
       "username": "DDNewsGujarati",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1179441552411824133",
-      "name": "Aare kurunmi kakanfo",
+      "id": "1292108047238782979",
+      "name": "C A P P A",
       "public_metrics": {
-        "followers_count": 33905,
-        "following_count": 3283,
-        "like_count": 253738,
-        "listed_count": 50,
-        "media_count": 2673,
-        "tweet_count": 66905
+        "followers_count": 1987,
+        "following_count": 46,
+        "like_count": 339,
+        "listed_count": 8,
+        "media_count": 1684,
+        "tweet_count": 3801
       },
-      "username": "AKakanfo",
+      "username": "CAPPAfrica",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1473493615007703045",
-      "name": "THINK YORUBA FIRST",
+      "id": "251047484",
+      "name": "Gbemi Dennis™",
       "public_metrics": {
-        "followers_count": 72318,
-        "following_count": 162,
-        "like_count": 51088,
-        "listed_count": 63,
-        "media_count": 9119,
-        "tweet_count": 34526
+        "followers_count": 57906,
+        "following_count": 31472,
+        "like_count": 100354,
+        "listed_count": 24,
+        "media_count": 10495,
+        "tweet_count": 92609
       },
-      "username": "ThinkYoruba_1st",
+      "username": "GbemiDennis",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "17409452",
-      "name": "Sahara Reporters",
+      "id": "38711343",
+      "name": "97.1 FM Talk",
       "public_metrics": {
-        "followers_count": 5532701,
-        "following_count": 608,
-        "like_count": 261,
-        "listed_count": 3348,
-        "media_count": 142888,
-        "tweet_count": 225821
+        "followers_count": 10611,
+        "following_count": 184,
+        "like_count": 1993,
+        "listed_count": 162,
+        "media_count": 1570,
+        "tweet_count": 36219
       },
-      "username": "SaharaReporters",
+      "username": "971FMTalk",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1909518471341473792",
-      "name": "The Voice of Freedom",
+      "id": "1605851814",
+      "name": "Steve Gruber",
       "public_metrics": {
-        "followers_count": 18,
-        "following_count": 11,
-        "like_count": 9,
-        "listed_count": 0,
-        "media_count": 65,
-        "tweet_count": 281
+        "followers_count": 67033,
+        "following_count": 6505,
+        "like_count": 31614,
+        "listed_count": 231,
+        "media_count": 8966,
+        "tweet_count": 57460
       },
-      "username": "VoFreal",
+      "username": "stevegrubershow",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1913274246664695808",
-      "name": "SaharaTV",
+      "id": "161482772",
+      "name": "@america",
       "public_metrics": {
-        "followers_count": 407,
+        "followers_count": 90859,
+        "following_count": 547,
+        "like_count": 2287,
+        "listed_count": 380,
+        "media_count": 8007,
+        "tweet_count": 15385
+      },
+      "username": "atamerica",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "65172298",
+      "name": "Carl Zha",
+      "public_metrics": {
+        "followers_count": 211060,
+        "following_count": 880,
+        "like_count": 232325,
+        "listed_count": 1552,
+        "media_count": 26541,
+        "tweet_count": 78863
+      },
+      "username": "CarlZha",
+      "verified": true,
+      "verified_type": "blue",
+      "withheld": {
+        "country_codes": [
+          "IN"
+        ]
+      }
+    },
+    {
+      "id": "1705649608964091904",
+      "name": "Founder Redemption Party",
+      "public_metrics": {
+        "followers_count": 2671,
+        "following_count": 2782,
+        "like_count": 7098,
+        "listed_count": 5,
+        "media_count": 1273,
+        "tweet_count": 14707
+      },
+      "username": "itsourturnrp",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "85814753",
+      "name": "Sandesh",
+      "public_metrics": {
+        "followers_count": 519991,
         "following_count": 2,
-        "like_count": 141,
+        "like_count": 1748,
+        "listed_count": 376,
+        "media_count": 230114,
+        "tweet_count": 470548
+      },
+      "username": "sandeshnews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2050677654211227649",
+      "name": "HypeTradeIO",
+      "public_metrics": {
+        "followers_count": 15,
+        "following_count": 66,
+        "like_count": 64,
         "listed_count": 0,
-        "media_count": 214,
-        "tweet_count": 300
+        "media_count": 11,
+        "tweet_count": 66
       },
-      "username": "SaharaTV1",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "2530363285",
-      "name": "#TV3GH",
-      "public_metrics": {
-        "followers_count": 2938332,
-        "following_count": 121,
-        "like_count": 16308,
-        "listed_count": 641,
-        "media_count": 138476,
-        "tweet_count": 333325
-      },
-      "username": "tv3_ghana",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "3181564026",
-      "name": "𝐒𝐚𝐧𝐝𝐞𝐞𝐩 𝐆𝐮𝐩𝐭𝐚",
-      "public_metrics": {
-        "followers_count": 4567,
-        "following_count": 327,
-        "like_count": 60304,
-        "listed_count": 12,
-        "media_count": 12121,
-        "tweet_count": 80466
-      },
-      "username": "SandeepGuptaINC",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1882052538",
-      "name": "Haryana Congress",
-      "public_metrics": {
-        "followers_count": 163779,
-        "following_count": 301,
-        "like_count": 20332,
-        "listed_count": 229,
-        "media_count": 16479,
-        "tweet_count": 41724
-      },
-      "username": "INCHaryana",
+      "username": "HypeTradeIO",
       "verified": true,
       "verified_type": "blue"
     },
@@ -639,14 +1685,29 @@
       "id": "508912396",
       "name": "Africa Independent Television",
       "public_metrics": {
-        "followers_count": 976731,
+        "followers_count": 976727,
         "following_count": 76,
         "like_count": 1158,
         "listed_count": 713,
-        "media_count": 31975,
-        "tweet_count": 90236
+        "media_count": 31977,
+        "tweet_count": 90252
       },
       "username": "AIT_Online",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2530363285",
+      "name": "#TV3GH",
+      "public_metrics": {
+        "followers_count": 2938351,
+        "following_count": 121,
+        "like_count": 16309,
+        "listed_count": 641,
+        "media_count": 138492,
+        "tweet_count": 333361
+      },
+      "username": "tv3_ghana",
       "verified": true,
       "verified_type": "blue"
     },
@@ -654,104 +1715,89 @@
       "id": "19897138",
       "name": "IndiaToday",
       "public_metrics": {
-        "followers_count": 6281066,
+        "followers_count": 6281094,
         "following_count": 79,
         "like_count": 4431,
         "listed_count": 7335,
-        "media_count": 592939,
-        "tweet_count": 1556184
+        "media_count": 592980,
+        "tweet_count": 1556227
       },
       "username": "IndiaToday",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2127845735974465536",
-      "name": "FirstPrint News",
+      "id": "714377713",
+      "name": "UTV Ghana",
       "public_metrics": {
-        "followers_count": 27,
-        "following_count": 3,
-        "like_count": 2,
-        "listed_count": 0,
-        "media_count": 87,
-        "tweet_count": 199
+        "followers_count": 1496542,
+        "following_count": 205,
+        "like_count": 271,
+        "listed_count": 419,
+        "media_count": 62078,
+        "tweet_count": 94811
       },
-      "username": "FirstPrintWire",
+      "username": "utvghana",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1999037304103723008",
-      "name": "Growthnownews",
+      "id": "1281206457090945024",
+      "name": "#AtinkaTvGh",
       "public_metrics": {
-        "followers_count": 238,
-        "following_count": 14,
-        "like_count": 1132,
+        "followers_count": 1792,
+        "following_count": 8,
+        "like_count": 3112,
         "listed_count": 2,
-        "media_count": 5953,
-        "tweet_count": 7680
+        "media_count": 3247,
+        "tweet_count": 4454
       },
-      "username": "growthnownews",
+      "username": "atinkatvgh",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "162901927",
+      "name": "Floyd Shivambu",
+      "public_metrics": {
+        "followers_count": 1573180,
+        "following_count": 8856,
+        "like_count": 16191,
+        "listed_count": 557,
+        "media_count": 3424,
+        "tweet_count": 17463
+      },
+      "username": "FloydShivambu",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1060814021333581824",
-      "name": "Gugudde TV Uganda",
+      "id": "725382535396610048",
+      "name": "PEACE 104.3 FM",
       "public_metrics": {
-        "followers_count": 3564,
-        "following_count": 286,
-        "like_count": 12423,
-        "listed_count": 4,
-        "media_count": 18578,
-        "tweet_count": 48235
-      },
-      "username": "guguddetvuganda",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1942927435378388992",
-      "name": "TheLeedsLens",
-      "public_metrics": {
-        "followers_count": 525,
+        "followers_count": 127944,
         "following_count": 17,
-        "like_count": 38,
-        "listed_count": 1,
-        "media_count": 840,
-        "tweet_count": 1673
+        "like_count": 244,
+        "listed_count": 81,
+        "media_count": 17896,
+        "tweet_count": 36306
       },
-      "username": "TheLeedsLens",
-      "verified": true,
-      "verified_type": "blue"
+      "username": "Peace1043fm",
+      "verified": false,
+      "verified_type": "none"
     },
     {
-      "id": "950380857545646080",
-      "name": "News UNIT",
+      "id": "342918897",
+      "name": "102.5 The Game",
       "public_metrics": {
-        "followers_count": 321,
-        "following_count": 397,
-        "like_count": 99,
-        "listed_count": 4,
-        "media_count": 16548,
-        "tweet_count": 53109
+        "followers_count": 23720,
+        "following_count": 1380,
+        "like_count": 47790,
+        "listed_count": 314,
+        "media_count": 33666,
+        "tweet_count": 226349
       },
-      "username": "The_News_UNIT",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1969537548155322368",
-      "name": "Christopher",
-      "public_metrics": {
-        "followers_count": 1980,
-        "following_count": 3428,
-        "like_count": 28280,
-        "listed_count": 1,
-        "media_count": 3350,
-        "tweet_count": 7797
-      },
-      "username": "Nomadic_Noticer",
+      "username": "1025TheGame",
       "verified": true,
       "verified_type": "blue"
     }
