@@ -1,0 +1,29 @@
+/* Homepage "Live on X Spaces" card (between <!-- space:start --> / <!-- space:end -->) and spaces/ pages. */
+.live-space{margin:22px 0 8px}
+.live-space-card{
+  display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:20px 26px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-top:6px solid var(--red);
+  box-shadow:0 10px 30px rgba(7,29,59,.10);padding:20px 24px;
+}
+.live-space-art{display:block;border-radius:6px;overflow:hidden;line-height:0;background:#5b3df5}
+.live-space-art img{width:100%;height:auto;display:block}
+.live-space-badge{
+  display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;
+  font-family:var(--head);font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  font-size:.85rem;padding:4px 10px;
+}
+.live-space-dot{width:10px;height:10px;border-radius:50%;background:#fff;animation:liveSpacePulse 1.1s infinite}
+@keyframes liveSpacePulse{0%{transform:scale(.8);opacity:1}50%{transform:scale(1.25);opacity:.45}100%{transform:scale(.8);opacity:1}}
+.live-space-card h2{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.15;margin:12px 0 8px;color:var(--ink)}
+.live-space-meta{font-size:.98rem;color:#273043;margin:0 0 6px}
+.live-space-meta strong{color:var(--blue)}
+.live-space-actions{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px}
+.live-space-btn{
+  display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:800;
+  font-family:var(--head);letter-spacing:.06em;text-transform:uppercase;font-size:1.05rem;
+  padding:11px 22px;border-radius:4px;box-shadow:0 4px 12px rgba(178,34,52,.28);
+}
+.live-space-btn:hover{background:var(--red-d)}
+.live-space-link{font-weight:700;color:var(--blue);text-decoration:underline}
+@media (max-width:700px){.live-space-card{grid-template-columns:1fr;padding:16px}}
+@media (prefers-reduced-motion:reduce){.live-space-dot{animation:none}}
