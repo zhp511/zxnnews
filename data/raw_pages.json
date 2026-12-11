@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T22:00:50Z",
+ "fetched_at": "2026-12-11T04:07:23Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,120 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3639,
-   "following_count": 4485,
-   "like_count": 3401,
+   "followers_count": 3644,
+   "following_count": 4511,
+   "like_count": 3408,
    "listed_count": 2,
-   "media_count": 946,
-   "tweet_count": 6804
+   "media_count": 947,
+   "tweet_count": 6828
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "created_at": "2026-12-11T03:19:05.000Z",
+     "edit_history_tweet_ids": [
+      "2131227242638307532"
+     ],
+     "id": "2131227242638307532",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 45,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "referenced_tweets": [
+      {
+       "id": "2131217160529735902",
+       "type": "quoted"
+      }
+     ],
+     "text": "Welcome to #SmackDown https://t.co/1zJTNmdE0u",
+     "url": "https://x.com/zxnbluehandus/status/2131227242638307532"
+    },
+    {
+     "attachments": {
+      "media_keys": [
+       "3_2131218422864220160"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "created_at": "2026-12-11T02:44:05.000Z",
+     "edit_history_tweet_ids": [
+      "2131218436093292622"
+     ],
+     "id": "2131218436093292622",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 29,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+     },
+     "text": "https://t.co/F9c5qgiWOa https://t.co/xiAwuP0qYI",
+     "url": "https://x.com/zxnbluehandus/status/2131218436093292622"
+    },
+    {
+     "author_id": "2011476148178599939",
+     "created_at": "2026-12-11T02:39:01.000Z",
+     "edit_history_tweet_ids": [
+      "2131217160529735902"
+     ],
+     "id": "2131217160529735902",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 125,
+      "like_count": 0,
+      "quote_count": 5,
+      "reply_count": 1,
+      "retweet_count": 0
+     },
+     "text": "https://t.co/F9c5qgioYC",
+     "url": "https://x.com/zxnbluehandus/status/2131217160529735902"
+    }
+   ],
+   "includes": {
+    "media": [
+     {
+      "height": 248,
+      "media_key": "3_2131218422864220160",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZOb3SmXEAAk5UX.jpg",
+      "width": 440
+     }
+    ],
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3644,
+       "following_count": 4511,
+       "like_count": 3408,
+       "listed_count": 2,
+       "media_count": 947,
+       "tweet_count": 6828
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2131227242638307532",
+    "oldest_id": "2131217160529735902",
+    "result_count": 3
+   }
+  },
   {
    "data": [
     {
