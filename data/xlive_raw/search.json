@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-11T04:07:23Z",
+  "fetched_at": "2026-12-11T06:02:15Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-11T01:07:23Z",
+    "start_time": "2026-12-11T03:02:15Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,51 +25,42 @@
   },
   "data": [
     {
-      "author_id": "2004926250754998275",
-      "created_at": "2026-12-11T01:16:01.000Z",
-      "edit_history_tweet_ids": [
-        "2131196272795111599"
-      ],
-      "id": "2131196272795111599",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 18,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Charlo Pulled Out?! LIVE Press Conference | 580 Reaction. https://t.co/RacsTSPyWK",
-      "url": "https://x.com/Mr__TBH/status/2131196272795111599"
-    },
-    {
-      "author_id": "434915043",
-      "created_at": "2026-12-11T02:02:41.000Z",
-      "edit_history_tweet_ids": [
-        "2131208014619091294"
-      ],
-      "id": "2131208014619091294",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 487,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "Episode 455 - Ryan Richter Named Philadelphia Union Head Coach &amp; End of  Season Press Conference https://t.co/dojArqQtZq",
-      "url": "https://x.com/JoserNunez91/status/2131208014619091294"
-    },
-    {
       "author_id": "451374125",
       "created_at": "2026-12-11T03:48:42.000Z",
       "edit_history_tweet_ids": [
         "2131234695052464174"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "House Dems Press Conference, AG Todd Blanche, Speaker Johnson and Shutdown Talks",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 104,
+            "expanded_url": "https://x.com/i/broadcasts/2vyQJNOJOdWWJp",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2131234738085998592/2PewcjM9?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131234738085998592/2PewcjM9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 81,
+            "status": 200,
+            "title": "Alex R. Wagner 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2vyQJNOJOdWWJp",
+            "url": "https://t.co/Z0jmrmqyxR"
+          }
+        ]
+      },
       "id": "2131234695052464174",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 11,
+        "impression_count": 18,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -79,40 +70,91 @@
       "url": "https://x.com/realalexrwagner/status/2131234695052464174"
     },
     {
-      "author_id": "1037734799606251521",
-      "created_at": "2026-12-11T02:02:41.000Z",
+      "author_id": "355989081",
+      "created_at": "2026-12-11T04:29:30.000Z",
       "edit_history_tweet_ids": [
-        "2131208014820417922"
+        "2131244962935349656"
       ],
-      "id": "2131208014820417922",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 109,
+            "start": 102,
+            "tag": "cmyogi"
+          },
+          {
+            "end": 123,
+            "start": 110,
+            "tag": "uttarpradesh"
+          },
+          {
+            "end": 141,
+            "start": 124,
+            "tag": "delimitationbill"
+          },
+          {
+            "end": 163,
+            "start": 142,
+            "tag": "womenreservationbill"
+          },
+          {
+            "end": 168,
+            "start": 164,
+            "tag": "bjp"
+          },
+          {
+            "end": 184,
+            "start": 169,
+            "tag": "samajwadiparty"
+          },
+          {
+            "end": 193,
+            "start": 185,
+            "tag": "lucknow"
+          },
+          {
+            "end": 199,
+            "start": 194,
+            "tag": "live"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: CM Yogi Adityanath Addresses Press Conference on Women's Quota and Delimitation Bill | BJP |SP",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 223,
+            "expanded_url": "https://x.com/i/broadcasts/2VNJzlqNjnKreL",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131245007449509889/XqNG4Pbf?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131245007449509889/XqNG4Pbf?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 200,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2VNJzlqNjnKreL",
+            "url": "https://t.co/xwp4DxL7xy"
+          }
+        ]
+      },
+      "id": "2131244962935349656",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 356,
-        "like_count": 9,
+        "impression_count": 13827,
+        "like_count": 12,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
+        "reply_count": 1,
+        "retweet_count": 1
       },
-      "text": "Episode 455 - Ryan Richter Named Philadelphia Union Head Coach &amp; End of  Season Press Conference https://t.co/Gy0UvU4Lzi",
-      "url": "https://x.com/ItsAToddLife/status/2131208014820417922"
-    },
-    {
-      "author_id": "443161825",
-      "created_at": "2026-12-11T02:01:33.000Z",
-      "edit_history_tweet_ids": [
-        "2131207731331698786"
-      ],
-      "id": "2131207731331698786",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 32,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Debate: Trump has given up on America | Loodle Miss Debates VS Tareyak https://t.co/xtf0mbQEbL",
-      "url": "https://x.com/IamSpeakeazy/status/2131207731331698786"
+      "text": "LIVE: CM Yogi Adityanath Addresses Press Conference on Women's Quota and Delimitation Bill | BJP |SP\n\n#cmyogi #uttarpradesh #delimitationbill #womenreservationbill #bjp #samajwadiparty #lucknow #live https://t.co/xwp4DxL7xy",
+      "url": "https://x.com/ANI/status/2131244962935349656"
     },
     {
       "author_id": "1761697828655480832",
@@ -120,287 +162,200 @@
       "edit_history_tweet_ids": [
         "2131223581686374899"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "America Rising News - Lifting The Veil",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 62,
+            "expanded_url": "https://x.com/i/broadcasts/2NgVVzzrXdEWnE",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131223583603212288/XYXeHLAF?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131223583603212288/XYXeHLAF?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 39,
+            "status": 200,
+            "title": "America Rising Media",
+            "unwound_url": "https://x.com/i/broadcasts/2NgVVzzrXdEWnE",
+            "url": "https://t.co/ngvuGmbqIR"
+          }
+        ]
+      },
       "id": "2131223581686374899",
       "public_metrics": {
         "bookmark_count": 2,
-        "impression_count": 196,
-        "like_count": 11,
+        "impression_count": 277,
+        "like_count": 13,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 8
+        "retweet_count": 9
       },
       "text": "America Rising News - Lifting The Veil https://t.co/ngvuGmbqIR",
       "url": "https://x.com/_ARMedia/status/2131223581686374899"
     },
     {
-      "author_id": "289762786",
-      "created_at": "2026-12-11T02:14:02.000Z",
-      "edit_history_tweet_ids": [
-        "2131210870407762353"
-      ],
-      "id": "2131210870407762353",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 14,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Blueprint for Disarmament – John B. Wells LIVE with Dylan Stocker\n@greatidahoshow\n• Could America be disarmed without changing a single word of the Second Amendment? 9 PM–11 PM CT • News &amp; tunes surround the main event. Join us! https://t.co/adSGuZThVd",
-      "url": "https://x.com/L_Khodra/status/2131210870407762353"
-    },
-    {
-      "author_id": "2163908557",
-      "created_at": "2026-12-11T01:55:56.000Z",
-      "edit_history_tweet_ids": [
-        "2131206318971085265"
-      ],
-      "id": "2131206318971085265",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 861,
-        "like_count": 32,
-        "quote_count": 2,
-        "reply_count": 5,
-        "retweet_count": 18
-      },
-      "text": "Blueprint for Disarmament – John B. Wells LIVE with Dylan Stocker @greatidahoshow • Could America be disarmed without changing a single word of the Second Amendment? 9 PM–11 PM CT • News &amp; tunes surround the main event. Join us! https://t.co/h0DcytHCCM",
-      "url": "https://x.com/JohnBWellsCTM/status/2131206318971085265"
-    },
-    {
       "author_id": "973080382991097857",
-      "created_at": "2026-12-11T02:59:56.000Z",
+      "created_at": "2026-12-11T05:30:32.000Z",
       "edit_history_tweet_ids": [
-        "2131222424134013004"
+        "2131260323374260305"
       ],
-      "id": "2131222424134013004",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 11-12-2026 | Samachar at 11:00 AM",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2brvXgpQqmpELK",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131260365887639552/Wh-PRZLW?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131260365887639552/Wh-PRZLW?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2brvXgpQqmpELK",
+            "url": "https://t.co/rAXaLjiXKB"
+          }
+        ]
+      },
+      "id": "2131260323374260305",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 322,
+        "impression_count": 286,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 11-12-2026 | Morning News https://t.co/rrnGNnZ0Ez",
-      "url": "https://x.com/DDNewsGujarati/status/2131222424134013004"
+      "text": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 11-12-2026 | Samachar at 11:00 AM https://t.co/rAXaLjiXKB",
+      "url": "https://x.com/DDNewsGujarati/status/2131260323374260305"
     },
     {
-      "author_id": "2053643897809608705",
-      "created_at": "2026-12-11T02:02:45.000Z",
+      "author_id": "1024661303154094081",
+      "created_at": "2026-12-11T04:22:08.000Z",
       "edit_history_tweet_ids": [
-        "2131208031379620159"
+        "2131243111183520041"
       ],
-      "id": "2131208031379620159",
+      "entities": {
+        "urls": [
+          {
+            "description": "Free Grace vs. Calvinistic Lordship Salvation | Debate 57",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 81,
+            "expanded_url": "https://x.com/i/broadcasts/2yblJQMENlRNeA",
+            "start": 58,
+            "status": 200,
+            "title": "The Layman's Seminary",
+            "unwound_url": "https://x.com/i/broadcasts/2yblJQMENlRNeA",
+            "url": "https://t.co/RtOLHbJc2X"
+          }
+        ]
+      },
+      "id": "2131243111183520041",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
+        "impression_count": 27,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Loodle Miss v. Tareyak \"Resolved: Trump Has Abandoned America\" https://t.co/WhDu26kdnK",
-      "url": "https://x.com/GrantWins364/status/2131208031379620159"
+      "text": "Free Grace vs. Calvinistic Lordship Salvation | Debate 57 https://t.co/RtOLHbJc2X",
+      "url": "https://x.com/LaymansSeminary/status/2131243111183520041"
     },
     {
-      "author_id": "2053643897809608705",
-      "created_at": "2026-12-11T02:08:12.000Z",
+      "author_id": "2390562422",
+      "created_at": "2026-12-11T05:34:00.000Z",
       "edit_history_tweet_ids": [
-        "2131209402455630045"
+        "2131261196699586705"
       ],
-      "id": "2131209402455630045",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Harish Rao Exposes Congress Global Summit Claims | Telangana Bhavan",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2vyQJZBqdbqLPK",
+            "start": 74,
+            "status": 200,
+            "title": "TNews Telugu",
+            "unwound_url": "https://x.com/i/broadcasts/2vyQJZBqdbqLPK",
+            "url": "https://t.co/9A7atBUoXN"
+          }
+        ]
+      },
+      "id": "2131261196699586705",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 31,
+        "impression_count": 230,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Loodle Miss v. Tareyak \"Resolved: Trump Has Abandoned America\" https://t.co/PgWiULCJRl",
-      "url": "https://x.com/GrantWins364/status/2131209402455630045"
+      "text": "LIVE: Harish Rao Exposes Congress Global Summit Claims | Telangana Bhavan https://t.co/9A7atBUoXN",
+      "url": "https://x.com/TNewsTelugu/status/2131261196699586705"
     },
     {
-      "author_id": "38425596",
-      "created_at": "2026-12-11T01:34:39.000Z",
+      "author_id": "533461373",
+      "created_at": "2026-12-11T05:21:03.000Z",
       "edit_history_tweet_ids": [
-        "2131200961314009145"
+        "2131257934181007394"
       ],
-      "id": "2131200961314009145",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 53,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "Congress Poland | Victoria 3 State & Revolution DLC | Livestream 1",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2onXgEzOkRyNLP",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131257976874774529/v4rivhR0?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131257976874774529/v4rivhR0?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "Caleb Buchinger - The7StarGeneral",
+            "unwound_url": "https://x.com/i/broadcasts/2onXgEzOkRyNLP",
+            "url": "https://t.co/tlOoXuGcXu"
+          }
+        ]
       },
-      "text": "LIVE: President Trump and the First Lady Host the Congressional Ball 🇺🇸  https://t.co/FdJYKK1GTZ",
-      "url": "https://x.com/AsenjoX/status/2131200961314009145"
-    },
-    {
-      "author_id": "2002517143246774272",
-      "created_at": "2026-12-11T01:31:26.000Z",
-      "edit_history_tweet_ids": [
-        "2131200151163388100"
-      ],
-      "id": "2131200151163388100",
+      "id": "2131257934181007394",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 28,
+        "impression_count": 13,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "https://t.co/gpPXSqXExC President Trump and the First Lady Host the Congressional Ball",
-      "url": "https://x.com/MelgarPaolo96/status/2131200151163388100"
-    },
-    {
-      "author_id": "2002517143246774272",
-      "created_at": "2026-12-11T01:31:51.000Z",
-      "edit_history_tweet_ids": [
-        "2131200256855724485"
-      ],
-      "id": "2131200256855724485",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 89,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "https://t.co/nNXq54andf LIVE: President Trump and the First Lady Host the Congressional Ball - 12/10/26",
-      "url": "https://x.com/MelgarPaolo96/status/2131200256855724485"
-    },
-    {
-      "author_id": "1337422884",
-      "created_at": "2026-12-11T01:51:49.000Z",
-      "edit_history_tweet_ids": [
-        "2131205281312808994"
-      ],
-      "id": "2131205281312808994",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 547,
-        "like_count": 0,
-        "quote_count": 2,
-        "reply_count": 3,
-        "retweet_count": 1
-      },
-      "text": "#LIVE: President Trump and the First Lady Host the Congressional Ball ✨💫\n\n@WhiteHouse @POTUS @FLOTUS 💙🤍❤️ https://t.co/NLenysdtEv",
-      "url": "https://x.com/Richard4m/status/2131205281312808994"
-    },
-    {
-      "author_id": "4041824789",
-      "created_at": "2026-12-11T01:15:48.000Z",
-      "edit_history_tweet_ids": [
-        "2131196216616620094"
-      ],
-      "id": "2131196216616620094",
-      "public_metrics": {
-        "bookmark_count": 10,
-        "impression_count": 9115,
-        "like_count": 178,
-        "quote_count": 5,
-        "reply_count": 7,
-        "retweet_count": 46
-      },
-      "text": "LIVE: President Trump and the First Lady Host the Congressional Ball - 12/10/26 https://t.co/zV81nFlfLG",
-      "url": "https://x.com/RSBNetwork/status/2131196216616620094"
-    },
-    {
-      "author_id": "1683937299468263424",
-      "created_at": "2026-12-11T02:16:03.000Z",
-      "edit_history_tweet_ids": [
-        "2131211378941669612"
-      ],
-      "id": "2131211378941669612",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 1859,
-        "like_count": 18,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 7
-      },
-      "text": "BREAKING: Why Trump MUST Strike Iran | New Iranian Facility https://t.co/JHRTRgJ3tA",
-      "url": "https://x.com/angertab/status/2131211378941669612"
-    },
-    {
-      "author_id": "1384282002858266629",
-      "created_at": "2026-12-11T02:04:33.000Z",
-      "edit_history_tweet_ids": [
-        "2131208485622751510"
-      ],
-      "id": "2131208485622751510",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 33,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Hurricane Warning:  Coach Dawson to FAU!!!! https://t.co/qmmiQv1C5x",
-      "url": "https://x.com/FinsTalkNetwork/status/2131208485622751510"
-    },
-    {
-      "author_id": "1337866800181039104",
-      "created_at": "2026-12-11T01:19:00.000Z",
-      "edit_history_tweet_ids": [
-        "2131197021465755903"
-      ],
-      "id": "2131197021465755903",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 91,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Jake Dickert to Michigan? | CFP Controversy, Heisman Debate &amp; Coaching Carousel https://t.co/P5solkNWgE",
-      "url": "https://x.com/Duke4143/status/2131197021465755903"
-    },
-    {
-      "author_id": "1975026615462883328",
-      "created_at": "2026-12-11T02:01:07.000Z",
-      "edit_history_tweet_ids": [
-        "2131207620719530467"
-      ],
-      "id": "2131207620719530467",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 4,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "@MostlyPeacefulPolynesiann  vs. Athests Debate Review https://t.co/gQZ6PHUUz4",
-      "url": "https://x.com/ExaminationShow/status/2131207620719530467"
-    },
-    {
-      "author_id": "1211406412468776961",
-      "created_at": "2026-12-11T01:27:06.000Z",
-      "edit_history_tweet_ids": [
-        "2131199061214543960"
-      ],
-      "id": "2131199061214543960",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 326,
-        "like_count": 11,
-        "quote_count": 2,
-        "reply_count": 1,
-        "retweet_count": 6
-      },
-      "text": "A WARNING TO THE WEST |  Rhodesia, South Africa &amp; the Politics of White Guilt w/ Daniel Clark https://t.co/1LxCwZ8bek",
-      "url": "https://x.com/strangebrewcast/status/2131199061214543960"
+      "text": "Congress Poland | Victoria 3 State &amp; Revolution DLC | Livestream 1 https://t.co/tlOoXuGcXu",
+      "url": "https://x.com/CalebBuchinger/status/2131257934181007394"
     },
     {
       "author_id": "275639475",
@@ -409,10 +364,37 @@
         "2131225738770800911",
         "2131226352002990534"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Holiday Conversation: Grief, Humor & New Traditions | nik the hat - The First Season, Ep. 14",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2ybWBPPoLmoEEQ",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2130346672366735360/xZYEDa0P?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130346672366735360/xZYEDa0P?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 78,
+            "status": 200,
+            "title": "nik the hat",
+            "unwound_url": "https://x.com/i/broadcasts/2ybWBPPoLmoEEQ",
+            "url": "https://t.co/PDDYuDgqX1"
+          }
+        ]
+      },
       "id": "2131226352002990534",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 240,
+        "impression_count": 314,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -422,22 +404,229 @@
       "url": "https://x.com/nikthehat/status/2131226352002990534"
     },
     {
-      "author_id": "2801319137",
-      "created_at": "2026-12-11T01:59:39.000Z",
+      "author_id": "935942321756966912",
+      "created_at": "2026-12-11T04:59:56.000Z",
       "edit_history_tweet_ids": [
-        "2131207254066008107"
+        "2131252623030591488"
       ],
-      "id": "2131207254066008107",
+      "entities": {
+        "urls": [
+          {
+            "description": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT",
+            "display_url": "x.com/i/broadcasts/1…",
+            "end": 60,
+            "expanded_url": "https://x.com/i/broadcasts/1qxoNYzkXdZJv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131252665397207041/RyZN6k2a?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131252665397207041/RyZN6k2a?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 37,
+            "status": 200,
+            "title": "Real America's Voice (RAV)",
+            "unwound_url": "https://x.com/i/broadcasts/1qxoNYzkXdZJv",
+            "url": "https://t.co/3fsb07cvkS"
+          }
+        ]
+      },
+      "id": "2131252623030591488",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 31,
-        "like_count": 1,
+        "impression_count": 2885,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "AMERICA SPEAKS WITH WAYNE ALLYN ROOT https://t.co/3fsb07cvkS",
+      "url": "https://x.com/RealAmVoice/status/2131252623030591488"
+    },
+    {
+      "author_id": "2116398720858177536",
+      "created_at": "2026-12-11T05:05:24.000Z",
+      "edit_history_tweet_ids": [
+        "2131253998430658641"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "America first Live on x",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 47,
+            "expanded_url": "https://x.com/i/broadcasts/2yblJyjbRJjJpE",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131254041225170944/4m5xS37v?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131254041225170944/4m5xS37v?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 24,
+            "status": 200,
+            "title": "HOOSIER AF (groyper)",
+            "unwound_url": "https://x.com/i/broadcasts/2yblJyjbRJjJpE",
+            "url": "https://t.co/AdoLd4aVII"
+          }
+        ]
+      },
+      "id": "2131253998430658641",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 58,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "The Two Major Problems In America. https://t.co/zyPa3XvI3M",
-      "url": "https://x.com/JMcCaney/status/2131207254066008107"
+      "text": "America first Live on x https://t.co/AdoLd4aVII",
+      "url": "https://x.com/HOOSIERAFF/status/2131253998430658641"
+    },
+    {
+      "author_id": "1317304122",
+      "created_at": "2026-12-11T03:16:16.000Z",
+      "edit_history_tweet_ids": [
+        "2131226532488024400"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Bibi Out In Israel & Measles Are Going To Destroy America... Or Something",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXXOvOBaOnPV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131229081169534977/HIy-88P_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131229081169534977/HIy-88P_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 78,
+            "status": 200,
+            "title": "Tom Renz",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXXOvOBaOnPV",
+            "url": "https://t.co/B67qGoQYNB"
+          }
+        ]
+      },
+      "id": "2131226532488024400",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2380,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 4
+      },
+      "text": "Bibi Out In Israel &amp; Measles Are Going To Destroy America... Or Something https://t.co/B67qGoQYNB",
+      "url": "https://x.com/RenzTom/status/2131226532488024400"
+    },
+    {
+      "author_id": "431076757",
+      "created_at": "2026-12-11T03:12:14.000Z",
+      "edit_history_tweet_ids": [
+        "2131225519643381801"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 wtf is ethan klein doing 🔴 anthony mackie is captain america 🔴 scott colom disappoints 🔴 fun reacts 🔴",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 127,
+            "expanded_url": "https://x.com/i/broadcasts/2mdXXgvKNMymlA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131225562559434752/GB3i4clj?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131225562559434752/GB3i4clj?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 104,
+            "status": 200,
+            "title": "kristina.",
+            "unwound_url": "https://x.com/i/broadcasts/2mdXXgvKNMymlA",
+            "url": "https://t.co/3nF0GLvupd"
+          }
+        ]
+      },
+      "id": "2131225519643381801",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 532,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "🔴 wtf is ethan klein doing 🔴 anthony mackie is captain america 🔴 scott colom disappoints 🔴 fun reacts 🔴 https://t.co/3nF0GLvupd",
+      "url": "https://x.com/cosmepolitics/status/2131225519643381801"
+    },
+    {
+      "author_id": "2116398720858177536",
+      "created_at": "2026-12-11T05:08:12.000Z",
+      "edit_history_tweet_ids": [
+        "2131254701635014941"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "America first Live on x",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 138,
+            "expanded_url": "https://x.com/i/broadcasts/2yblJyjbRJjJpE",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131254041225170944/4m5xS37v?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131254041225170944/4m5xS37v?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 115,
+            "status": 200,
+            "title": "HOOSIER AF (groyper)",
+            "unwound_url": "https://x.com/i/broadcasts/2yblJyjbRJjJpE",
+            "url": "https://t.co/AdoLd4aVII"
+          }
+        ]
+      },
+      "id": "2131254701635014941",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 70,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "I am going to start streaming America first on X! Monday through Friday as long as it’s not an exclusive stream!\n\n https://t.co/AdoLd4aVII",
+      "url": "https://x.com/HOOSIERAFF/status/2131254701635014941"
     },
     {
       "author_id": "85814753",
@@ -445,10 +634,37 @@
       "edit_history_tweet_ids": [
         "2131228728873365724"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Sandesh News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 36,
+            "expanded_url": "https://x.com/i/broadcasts/2rJRgkvjEXkNvP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131228771428765696/dFzS7kKx?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131228771428765696/dFzS7kKx?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 13,
+            "status": 200,
+            "title": "Sandesh",
+            "unwound_url": "https://x.com/i/broadcasts/2rJRgkvjEXkNvP",
+            "url": "https://t.co/wBpRUQWEEI"
+          }
+        ]
+      },
       "id": "2131228728873365724",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 298,
+        "impression_count": 360,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -458,55 +674,491 @@
       "url": "https://x.com/sandeshnews/status/2131228728873365724"
     },
     {
-      "author_id": "1317304122",
-      "created_at": "2026-12-11T03:16:16.000Z",
+      "author_id": "1339166129110065152",
+      "created_at": "2026-12-11T05:59:56.000Z",
       "edit_history_tweet_ids": [
-        "2131226532488024400"
+        "2131267721958727861"
       ],
-      "id": "2131226532488024400",
+      "entities": {
+        "urls": [
+          {
+            "description": "GB News",
+            "display_url": "x.com/i/broadcasts/1…",
+            "end": 31,
+            "expanded_url": "https://x.com/i/broadcasts/1mnxeNlqlONKX",
+            "start": 8,
+            "status": 200,
+            "title": "GB News",
+            "unwound_url": "https://x.com/i/broadcasts/1mnxeNlqlONKX",
+            "url": "https://t.co/SmjijeaHyo"
+          }
+        ]
+      },
+      "id": "2131267721958727861",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1906,
-        "like_count": 16,
+        "impression_count": 1071,
+        "like_count": 1,
         "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 3
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "Bibi Out In Israel &amp; Measles Are Going To Destroy America... Or Something https://t.co/B67qGoQYNB",
-      "url": "https://x.com/RenzTom/status/2131226532488024400"
+      "text": "GB News https://t.co/SmjijeaHyo",
+      "url": "https://x.com/GBNEWS/status/2131267721958727861"
+    },
+    {
+      "author_id": "1438604288025153542",
+      "created_at": "2026-12-11T04:02:47.000Z",
+      "edit_history_tweet_ids": [
+        "2131238241256841260"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Rapid Fire News #1262 ~ STUFF & THINGS THURSDAY~",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 76,
+            "expanded_url": "https://x.com/i/broadcasts/2jPXgQQjAJmLkg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131238242749956096/WIUYgKoA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131238242749956096/WIUYgKoA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 53,
+            "status": 200,
+            "title": "Average Joe Patriot 1776",
+            "unwound_url": "https://x.com/i/broadcasts/2jPXgQQjAJmLkg",
+            "url": "https://t.co/qR6MsCqib0"
+          }
+        ]
+      },
+      "id": "2131238241256841260",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1275,
+        "like_count": 27,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 10
+      },
+      "text": "Rapid Fire News #1262 ~ STUFF &amp; THINGS THURSDAY~ https://t.co/qR6MsCqib0",
+      "url": "https://x.com/AJPArmy/status/2131238241256841260"
+    },
+    {
+      "author_id": "1707048293883056128",
+      "created_at": "2026-12-11T04:52:29.000Z",
+      "edit_history_tweet_ids": [
+        "2131250748507709801"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "COLLEGE BASKETBALL PICKS 12/11 | CBB PREDICTIONS | NEWS, BETS, ANALYSIS| PUMP FAKE POD",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2qVyggjNmWQRZz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131250791054811136/eLpKxw8x?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131250791054811136/eLpKxw8x?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 88,
+            "status": 200,
+            "title": "Pump Fake Pod",
+            "unwound_url": "https://x.com/i/broadcasts/2qVyggjNmWQRZz",
+            "url": "https://t.co/Ix7pLGomE7"
+          }
+        ]
+      },
+      "id": "2131250748507709801",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 186,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "COLLEGE BASKETBALL PICKS 12/11  | CBB PREDICTIONS | NEWS, BETS, ANALYSIS| PUMP FAKE POD https://t.co/Ix7pLGomE7",
+      "url": "https://x.com/PumpFakePod/status/2131250748507709801"
+    },
+    {
+      "author_id": "1438604288025153542",
+      "created_at": "2026-12-11T04:02:55.000Z",
+      "edit_history_tweet_ids": [
+        "2131238272718234064"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Rapid Fire News #1262 ~ STUFF & THINGS THURSDAY~",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 76,
+            "expanded_url": "https://x.com/i/broadcasts/2jPXgQQjAJmLkg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131238242749956096/WIUYgKoA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131238242749956096/WIUYgKoA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 53,
+            "status": 200,
+            "title": "Average Joe Patriot 1776",
+            "unwound_url": "https://x.com/i/broadcasts/2jPXgQQjAJmLkg",
+            "url": "https://t.co/qR6MsCqib0"
+          }
+        ]
+      },
+      "id": "2131238272718234064",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 868,
+        "like_count": 18,
+        "quote_count": 2,
+        "reply_count": 0,
+        "retweet_count": 11
+      },
+      "text": "Rapid Fire News #1262 ~ STUFF &amp; THINGS THURSDAY~\nhttps://t.co/qR6MsCqib0",
+      "url": "https://x.com/AJPArmy/status/2131238272718234064"
+    },
+    {
+      "author_id": "3214466631",
+      "created_at": "2026-12-11T04:37:50.000Z",
+      "edit_history_tweet_ids": [
+        "2131247059030208547"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Know More News LIVE w/ Adam Green",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 57,
+            "expanded_url": "https://x.com/i/broadcasts/2EmzXRgQeReeoN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131247102248243200/1UkQadxs?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131247102248243200/1UkQadxs?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 34,
+            "status": 200,
+            "title": "Adam Green - Know More News",
+            "unwound_url": "https://x.com/i/broadcasts/2EmzXRgQeReeoN",
+            "url": "https://t.co/sTKsnb9EKn"
+          }
+        ]
+      },
+      "id": "2131247059030208547",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 635,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "Know More News LIVE w/ Adam Green https://t.co/sTKsnb9EKn",
+      "url": "https://x.com/Know_More_News/status/2131247059030208547"
+    },
+    {
+      "author_id": "49365553",
+      "created_at": "2026-12-11T04:14:09.000Z",
+      "edit_history_tweet_ids": [
+        "2131241099406541108"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Hip-Hop News & Rap Debates: Let’s Talk Music! Episode 24 | KLASIC LIVE (TRENDING TOPIC THURSDAY)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2dKEJRPkWvXWAj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131241142670733312/U32JXBv9?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131241142670733312/U32JXBv9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 101,
+            "status": 200,
+            "title": "KLASIC",
+            "unwound_url": "https://x.com/i/broadcasts/2dKEJRPkWvXWAj",
+            "url": "https://t.co/SQa6rAvgMo"
+          }
+        ]
+      },
+      "id": "2131241099406541108",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 45,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Hip-Hop News &amp; Rap Debates: Let’s Talk Music! Episode 24 | KLASIC LIVE (TRENDING TOPIC THURSDAY) https://t.co/SQa6rAvgMo",
+      "url": "https://x.com/KLASICS/status/2131241099406541108"
+    },
+    {
+      "author_id": "275639475",
+      "created_at": "2026-12-11T03:13:07.000Z",
+      "edit_history_tweet_ids": [
+        "2131225738770800911",
+        "2131226352002990534"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Holiday Conversation: Grief, Humor & New Traditions | nik the hat - The First Season, Ep. 14",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2ybWBPPoLmoEEQ",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2130346672366735360/xZYEDa0P?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130346672366735360/xZYEDa0P?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "nik the hat",
+            "unwound_url": "https://x.com/i/broadcasts/2ybWBPPoLmoEEQ",
+            "url": "https://t.co/PDDYuDgYMz"
+          }
+        ]
+      },
+      "id": "2131225738770800911",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 216,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "A BLOCK • The news is on now with Nik the Hat. Watch the live show here: https://t.co/PDDYuDgYMz",
+      "url": "https://x.com/nikthehat/status/2131225738770800911"
+    },
+    {
+      "author_id": "41716369",
+      "created_at": "2026-12-11T04:49:43.000Z",
+      "edit_history_tweet_ids": [
+        "2131250052836344074"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "TNA THURSDAY NIGHT IMPACT 12.10.26 REVIEW | TREY MIGUEL & THE HARDYS! NEWS & MORE | TNI",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXXZzVeAkEnv",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2131200394042736640/Z3s8cOo4?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131200394042736640/Z3s8cOo4?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "William Gardner",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXXZzVeAkEnv",
+            "url": "https://t.co/7LA9tSAYCa"
+          }
+        ]
+      },
+      "id": "2131250052836344074",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 82,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "TNA THURSDAY NIGHT IMPACT 12.10.26 REVIEW | TREY MIGUEL &amp; THE HARDYS! NEWS &amp; MORE | TNI https://t.co/7LA9tSAYCa",
+      "url": "https://x.com/williammgardner/status/2131250052836344074"
+    },
+    {
+      "author_id": "275639475",
+      "created_at": "2026-12-11T03:05:05.000Z",
+      "edit_history_tweet_ids": [
+        "2131223719804637412"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Holiday Conversation: Grief, Humor & New Traditions | nik the hat - The First Season, Ep. 14",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 164,
+            "expanded_url": "https://x.com/i/broadcasts/2ybWBPPoLmoEEQ",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2130346672366735360/xZYEDa0P?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130346672366735360/xZYEDa0P?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 141,
+            "status": 200,
+            "title": "nik the hat",
+            "unwound_url": "https://x.com/i/broadcasts/2ybWBPPoLmoEEQ",
+            "url": "https://t.co/PDDYuDgqX1"
+          }
+        ]
+      },
+      "id": "2131223719804637412",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 310,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🔴 We’re live now with Nik the Hat, Season 1 Episode 14. Tonight: the news, James M. Beidler, season highlights, and Dali Kaafar. Watch here: https://t.co/PDDYuDgqX1",
+      "url": "https://x.com/nikthehat/status/2131223719804637412"
+    },
+    {
+      "author_id": "1964614034235310080",
+      "created_at": "2026-12-11T05:34:10.000Z",
+      "edit_history_tweet_ids": [
+        "2131261236432044294"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump Mating Strategy",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 45,
+            "expanded_url": "https://x.com/i/broadcasts/2POnYqAbaLBedZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131261278932852736/Jcy-pmxS?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131261278932852736/Jcy-pmxS?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 22,
+            "status": 200,
+            "title": "Square.Peg",
+            "unwound_url": "https://x.com/i/broadcasts/2POnYqAbaLBedZ",
+            "url": "https://t.co/okxFs7ZaCl"
+          }
+        ]
+      },
+      "id": "2131261236432044294",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Trump Mating Strategy https://t.co/okxFs7ZaCl",
+      "url": "https://x.com/SquarePegx/status/2131261236432044294"
+    },
+    {
+      "author_id": "1245226694400598023",
+      "created_at": "2026-12-11T04:30:32.000Z",
+      "edit_history_tweet_ids": [
+        "2131245224441586176"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Gadi Eisenkot Replaces Netanyahu as Israel’s Prime Minister — What Happens Now? | LIVE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 120,
+            "expanded_url": "https://x.com/i/broadcasts/2KoqJzybQdBQlq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131245266980233217/ZNuTijel?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131245266980233217/ZNuTijel?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 97,
+            "status": 200,
+            "title": "Nick Matau",
+            "unwound_url": "https://x.com/i/broadcasts/2KoqJzybQdBQlq",
+            "url": "https://t.co/h0teEtPr8L"
+          }
+        ]
+      },
+      "id": "2131245224441586176",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1044,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "text": "BREAKING: Gadi Eisenkot Replaces Netanyahu as Israel’s Prime Minister — What Happens Now? | LIVE https://t.co/h0teEtPr8L",
+      "url": "https://x.com/nick_matau/status/2131245224441586176"
     }
   ],
   "users": [
-    {
-      "id": "2004926250754998275",
-      "name": "580 Unfiltered with Big Mel",
-      "public_metrics": {
-        "followers_count": 10,
-        "following_count": 76,
-        "like_count": 44,
-        "listed_count": 0,
-        "media_count": 15,
-        "tweet_count": 310
-      },
-      "username": "Mr__TBH",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "434915043",
-      "name": "José Roberto Nuñez",
-      "public_metrics": {
-        "followers_count": 5069,
-        "following_count": 3132,
-        "like_count": 51132,
-        "listed_count": 80,
-        "media_count": 8433,
-        "tweet_count": 34326
-      },
-      "username": "JoserNunez91",
-      "verified": true,
-      "verified_type": "blue"
-    },
     {
       "id": "451374125",
       "name": "Alex R. Wagner 🇺🇸",
@@ -523,40 +1175,25 @@
       "verified_type": "blue"
     },
     {
-      "id": "1037734799606251521",
-      "name": "Todd Lewis",
+      "id": "355989081",
+      "name": "ANI",
       "public_metrics": {
-        "followers_count": 1105,
-        "following_count": 438,
-        "like_count": 7706,
-        "listed_count": 22,
-        "media_count": 1303,
-        "tweet_count": 4753
+        "followers_count": 9489055,
+        "following_count": 0,
+        "like_count": 71,
+        "listed_count": 7893,
+        "media_count": 771635,
+        "tweet_count": 1208674
       },
-      "username": "ItsAToddLife",
+      "username": "ANI",
       "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "443161825",
-      "name": "SpeakeaZy",
-      "public_metrics": {
-        "followers_count": 479,
-        "following_count": 192,
-        "like_count": 126,
-        "listed_count": 1,
-        "media_count": 76,
-        "tweet_count": 599
-      },
-      "username": "IamSpeakeazy",
-      "verified": true,
-      "verified_type": "blue"
+      "verified_type": "business"
     },
     {
       "id": "1761697828655480832",
       "name": "America Rising Media",
       "public_metrics": {
-        "followers_count": 1803,
+        "followers_count": 1804,
         "following_count": 238,
         "like_count": 6489,
         "listed_count": 4,
@@ -568,197 +1205,62 @@
       "verified_type": "blue"
     },
     {
-      "id": "289762786",
-      "name": "Lakeem Khodra",
-      "public_metrics": {
-        "followers_count": 5043,
-        "following_count": 347,
-        "like_count": 102636,
-        "listed_count": 25,
-        "media_count": 64945,
-        "tweet_count": 265494
-      },
-      "username": "L_Khodra",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "2163908557",
-      "name": "John B Wells",
-      "public_metrics": {
-        "followers_count": 68126,
-        "following_count": 31187,
-        "like_count": 59028,
-        "listed_count": 242,
-        "media_count": 6327,
-        "tweet_count": 31792
-      },
-      "username": "JohnBWellsCTM",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "973080382991097857",
       "name": "DD News Gujarati",
       "public_metrics": {
-        "followers_count": 203326,
+        "followers_count": 203327,
         "following_count": 341,
         "like_count": 5075,
         "listed_count": 155,
-        "media_count": 181477,
-        "tweet_count": 221613
+        "media_count": 181487,
+        "tweet_count": 221626
       },
       "username": "DDNewsGujarati",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2053643897809608705",
-      "name": "Dialectically Challenged",
+      "id": "1024661303154094081",
+      "name": "The Layman's Seminary",
       "public_metrics": {
-        "followers_count": 579,
-        "following_count": 1024,
-        "like_count": 9540,
-        "listed_count": 6,
-        "media_count": 698,
-        "tweet_count": 6531
+        "followers_count": 2177,
+        "following_count": 3692,
+        "like_count": 29028,
+        "listed_count": 14,
+        "media_count": 1262,
+        "tweet_count": 20901
       },
-      "username": "GrantWins364",
+      "username": "LaymansSeminary",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "38425596",
-      "name": "Jose Asenjo",
+      "id": "2390562422",
+      "name": "TNews Telugu",
       "public_metrics": {
-        "followers_count": 1206,
-        "following_count": 895,
-        "like_count": 136441,
-        "listed_count": 6,
-        "media_count": 4393,
-        "tweet_count": 38617
+        "followers_count": 36311,
+        "following_count": 22,
+        "like_count": 4622,
+        "listed_count": 171,
+        "media_count": 31074,
+        "tweet_count": 82928
       },
-      "username": "AsenjoX",
+      "username": "TNewsTelugu",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2002517143246774272",
-      "name": "Sebastian Paolo Tamigi Melgar",
+      "id": "533461373",
+      "name": "Caleb Buchinger - The7StarGeneral",
       "public_metrics": {
-        "followers_count": 55,
-        "following_count": 1293,
-        "like_count": 89199,
-        "listed_count": 2,
-        "media_count": 982,
-        "tweet_count": 38010
+        "followers_count": 898,
+        "following_count": 655,
+        "like_count": 112401,
+        "listed_count": 16,
+        "media_count": 1672,
+        "tweet_count": 28024
       },
-      "username": "MelgarPaolo96",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1337422884",
-      "name": "Richard M Masliah B, Sc. LLL. LLB.",
-      "public_metrics": {
-        "followers_count": 44727,
-        "following_count": 13867,
-        "like_count": 795836,
-        "listed_count": 85,
-        "media_count": 122396,
-        "tweet_count": 493072
-      },
-      "username": "Richard4m",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "4041824789",
-      "name": "RSBN 🇺🇸",
-      "public_metrics": {
-        "followers_count": 1160043,
-        "following_count": 977,
-        "like_count": 12411,
-        "listed_count": 2968,
-        "media_count": 17585,
-        "tweet_count": 50872
-      },
-      "username": "RSBNetwork",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1683937299468263424",
-      "name": "Matt Tardio",
-      "public_metrics": {
-        "followers_count": 116947,
-        "following_count": 834,
-        "like_count": 12286,
-        "listed_count": 242,
-        "media_count": 2512,
-        "tweet_count": 18447
-      },
-      "username": "angertab",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1384282002858266629",
-      "name": "Fins Talk Sports Network",
-      "public_metrics": {
-        "followers_count": 1620,
-        "following_count": 1148,
-        "like_count": 6996,
-        "listed_count": 6,
-        "media_count": 2127,
-        "tweet_count": 10357
-      },
-      "username": "FinsTalkNetwork",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1337866800181039104",
-      "name": "Duke414",
-      "public_metrics": {
-        "followers_count": 277,
-        "following_count": 1910,
-        "like_count": 1318,
-        "listed_count": 0,
-        "media_count": 1615,
-        "tweet_count": 6187
-      },
-      "username": "Duke4143",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1975026615462883328",
-      "name": "Re:Examination",
-      "public_metrics": {
-        "followers_count": 86,
-        "following_count": 549,
-        "like_count": 684,
-        "listed_count": 0,
-        "media_count": 94,
-        "tweet_count": 1854
-      },
-      "username": "ExaminationShow",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1211406412468776961",
-      "name": "Strange Brew Podcast!",
-      "public_metrics": {
-        "followers_count": 5438,
-        "following_count": 286,
-        "like_count": 8249,
-        "listed_count": 7,
-        "media_count": 1091,
-        "tweet_count": 3707
-      },
-      "username": "strangebrewcast",
+      "username": "CalebBuchinger",
       "verified": true,
       "verified_type": "blue"
     },
@@ -766,44 +1268,44 @@
       "id": "275639475",
       "name": "nik the hat",
       "public_metrics": {
-        "followers_count": 37762,
+        "followers_count": 37761,
         "following_count": 1511,
-        "like_count": 22123,
+        "like_count": 22124,
         "listed_count": 104,
-        "media_count": 5868,
-        "tweet_count": 35809
+        "media_count": 5869,
+        "tweet_count": 35811
       },
       "username": "nikthehat",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2801319137",
-      "name": "Jay McCaney The Christian Conservative 🇺🇸",
+      "id": "935942321756966912",
+      "name": "Real America's Voice (RAV)",
       "public_metrics": {
-        "followers_count": 2065,
-        "following_count": 1365,
-        "like_count": 9204,
-        "listed_count": 6,
-        "media_count": 875,
-        "tweet_count": 10231
+        "followers_count": 577077,
+        "following_count": 1928,
+        "like_count": 12317,
+        "listed_count": 1601,
+        "media_count": 88689,
+        "tweet_count": 140999
       },
-      "username": "JMcCaney",
+      "username": "RealAmVoice",
       "verified": true,
-      "verified_type": "blue"
+      "verified_type": "business"
     },
     {
-      "id": "85814753",
-      "name": "Sandesh",
+      "id": "2116398720858177536",
+      "name": "HOOSIER AF (groyper)",
       "public_metrics": {
-        "followers_count": 520009,
-        "following_count": 2,
-        "like_count": 1748,
-        "listed_count": 376,
-        "media_count": 230337,
-        "tweet_count": 470776
+        "followers_count": 380,
+        "following_count": 134,
+        "like_count": 644,
+        "listed_count": 0,
+        "media_count": 26,
+        "tweet_count": 342
       },
-      "username": "sandeshnews",
+      "username": "HOOSIERAFF",
       "verified": true,
       "verified_type": "blue"
     },
@@ -811,14 +1313,164 @@
       "id": "1317304122",
       "name": "Tom Renz",
       "public_metrics": {
-        "followers_count": 360654,
+        "followers_count": 360658,
         "following_count": 688,
-        "like_count": 13421,
+        "like_count": 13429,
         "listed_count": 806,
         "media_count": 2106,
-        "tweet_count": 21374
+        "tweet_count": 21377
       },
       "username": "RenzTom",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "431076757",
+      "name": "kristina.",
+      "public_metrics": {
+        "followers_count": 12190,
+        "following_count": 4449,
+        "like_count": 86798,
+        "listed_count": 103,
+        "media_count": 19751,
+        "tweet_count": 464933
+      },
+      "username": "cosmepolitics",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "85814753",
+      "name": "Sandesh",
+      "public_metrics": {
+        "followers_count": 520007,
+        "following_count": 2,
+        "like_count": 1748,
+        "listed_count": 376,
+        "media_count": 230357,
+        "tweet_count": 470796
+      },
+      "username": "sandeshnews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1339166129110065152",
+      "name": "GB News",
+      "public_metrics": {
+        "followers_count": 994723,
+        "following_count": 50,
+        "like_count": 1,
+        "listed_count": 2725,
+        "media_count": 172877,
+        "tweet_count": 335038
+      },
+      "username": "GBNEWS",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "1438604288025153542",
+      "name": "Average Joe Patriot 1776",
+      "public_metrics": {
+        "followers_count": 11765,
+        "following_count": 4764,
+        "like_count": 101394,
+        "listed_count": 14,
+        "media_count": 4860,
+        "tweet_count": 59838
+      },
+      "username": "AJPArmy",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1707048293883056128",
+      "name": "Pump Fake Pod",
+      "public_metrics": {
+        "followers_count": 1077,
+        "following_count": 74,
+        "like_count": 1897,
+        "listed_count": 5,
+        "media_count": 397,
+        "tweet_count": 1774
+      },
+      "username": "PumpFakePod",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "3214466631",
+      "name": "Adam Green - Know More News",
+      "public_metrics": {
+        "followers_count": 95613,
+        "following_count": 2448,
+        "like_count": 129648,
+        "listed_count": 309,
+        "media_count": 9708,
+        "tweet_count": 69443
+      },
+      "username": "Know_More_News",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "49365553",
+      "name": "KLASIC",
+      "public_metrics": {
+        "followers_count": 81701,
+        "following_count": 31872,
+        "like_count": 2826,
+        "listed_count": 160,
+        "media_count": 1313,
+        "tweet_count": 20205
+      },
+      "username": "KLASICS",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "41716369",
+      "name": "William Gardner",
+      "public_metrics": {
+        "followers_count": 1339,
+        "following_count": 1802,
+        "like_count": 13474,
+        "listed_count": 7,
+        "media_count": 629,
+        "tweet_count": 1801
+      },
+      "username": "williammgardner",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1964614034235310080",
+      "name": "Square.Peg",
+      "public_metrics": {
+        "followers_count": 8,
+        "following_count": 64,
+        "like_count": 97,
+        "listed_count": 0,
+        "media_count": 8,
+        "tweet_count": 471
+      },
+      "username": "SquarePegx",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1245226694400598023",
+      "name": "Nick Matau",
+      "public_metrics": {
+        "followers_count": 63613,
+        "following_count": 409,
+        "like_count": 5838,
+        "listed_count": 346,
+        "media_count": 4346,
+        "tweet_count": 14343
+      },
+      "username": "nick_matau",
       "verified": true,
       "verified_type": "blue"
     }
