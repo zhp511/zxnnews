@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T04:07:23Z",
+ "fetched_at": "2026-12-11T10:09:11Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,239 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3644,
-   "following_count": 4511,
-   "like_count": 3408,
+   "followers_count": 3646,
+   "following_count": 4521,
+   "like_count": 3420,
    "listed_count": 2,
-   "media_count": 947,
-   "tweet_count": 6828
+   "media_count": 951,
+   "tweet_count": 6847
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2131328197010563490",
+     "created_at": "2026-12-11T10:00:14.000Z",
+     "edit_history_tweet_ids": [
+      "2131328197010563490"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 4,
+        "start": 0,
+        "tag": "ZXN"
+       },
+       {
+        "end": 11,
+        "start": 5,
+        "tag": "xlive"
+       },
+       {
+        "end": 27,
+        "start": 12,
+        "tag": "wearethepeople"
+       },
+       {
+        "end": 37,
+        "start": 28,
+        "tag": "bluehand"
+       },
+       {
+        "end": 43,
+        "start": 39,
+        "tag": "PON"
+       },
+       {
+        "end": 60,
+        "start": 44,
+        "tag": "tellmeyourstory"
+       },
+       {
+        "end": 71,
+        "start": 61,
+        "tag": "smackdown"
+       }
+      ],
+      "urls": [
+       {
+        "description": "#ZXN #xlive #wearethepeople #bluehand #PON #tellmeyourstory #smackdown",
+        "display_url": "x.com/i/broadcasts/2…",
+        "end": 95,
+        "expanded_url": "https://x.com/i/broadcasts/2XynnAqgbarOvd",
+        "images": [
+         {
+          "height": 675,
+          "url": "https://pbs.twimg.com/news_img/2131217161985163264/U-xbGd6a?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2131217161985163264/U-xbGd6a?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 72,
+        "status": 200,
+        "title": "ZXN “ we are bluehand ” AND patriot one network",
+        "unwound_url": "https://x.com/i/broadcasts/2XynnAqgbarOvd",
+        "url": "https://t.co/F9c5qgioYC"
+       }
+      ]
+     },
+     "id": "2131328197010563490",
+     "lang": "qme",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 39,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "#ZXN #xlive #wearethepeople #bluehand  #PON #tellmeyourstory #smackdown https://t.co/F9c5qgioYC",
+     "url": "https://x.com/zxnbluehandus/status/2131328197010563490"
+    },
+    {
+     "attachments": {
+      "media_keys": [
+       "13_2131326884067553280"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "conversation_id": "2131326923049435409",
+     "created_at": "2026-12-11T09:55:11.000Z",
+     "edit_history_tweet_ids": [
+      "2131326923049435409"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 16,
+        "start": 6,
+        "tag": "smackdown"
+       },
+       {
+        "end": 26,
+        "start": 18,
+        "tag": "zxnnews"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/ifbOKjJypb",
+        "end": 50,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2131326923049435409/video/1",
+        "media_key": "13_2131326884067553280",
+        "start": 27,
+        "url": "https://t.co/ifbOKjJypb"
+       }
+      ]
+     },
+     "id": "2131326923049435409",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 48,
+      "like_count": 2,
+      "quote_count": 1,
+      "reply_count": 0,
+      "retweet_count": 2
+     },
+     "text": "5mins #smackdown  #zxnnews https://t.co/ifbOKjJypb",
+     "url": "https://x.com/zxnbluehandus/status/2131326923049435409"
+    },
+    {
+     "attachments": {
+      "media_keys": [
+       "3_2131308469697273857"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "conversation_id": "2131308473811878257",
+     "created_at": "2026-12-11T08:41:52.000Z",
+     "edit_history_tweet_ids": [
+      "2131308473811878257"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 10,
+        "start": 0,
+        "tag": "redfriday"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/9A2Donbrqx",
+        "end": 34,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2131308473811878257/photo/1",
+        "media_key": "3_2131308469697273857",
+        "start": 11,
+        "url": "https://t.co/9A2Donbrqx"
+       }
+      ]
+     },
+     "id": "2131308473811878257",
+     "lang": "qme",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 79,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 2,
+      "retweet_count": 4
+     },
+     "text": "#redfriday https://t.co/9A2Donbrqx",
+     "url": "https://x.com/zxnbluehandus/status/2131308473811878257"
+    }
+   ],
+   "includes": {
+    "media": [
+     {
+      "height": 720,
+      "media_key": "13_2131326884067553280",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131326884067553280/img/Gma6NRgvPo9dYwku.jpg",
+      "type": "video",
+      "width": 1280
+     },
+     {
+      "height": 941,
+      "media_key": "3_2131308469697273857",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZPtwtMWYAE_HZm.jpg",
+      "width": 1672
+     }
+    ],
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3646,
+       "following_count": 4521,
+       "like_count": 3420,
+       "listed_count": 2,
+       "media_count": 951,
+       "tweet_count": 6847
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2131328197010563490",
+    "oldest_id": "2131308473811878257",
+    "result_count": 3
+   }
+  },
   {
    "data": [
     {
