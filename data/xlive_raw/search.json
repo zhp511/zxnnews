@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-11T16:08:23Z",
+  "fetched_at": "2026-12-11T18:07:43Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-11T13:08:23Z",
+    "start_time": "2026-12-11T15:07:43Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,40 +25,139 @@
   },
   "data": [
     {
-      "author_id": "34613288",
-      "created_at": "2026-12-11T14:03:57.000Z",
+      "author_id": "56443153",
+      "created_at": "2026-12-11T17:20:40.000Z",
       "edit_history_tweet_ids": [
-        "2131389528157917343"
+        "2131439035365142698"
       ],
-      "id": "2131389528157917343",
-      "public_metrics": {
-        "bookmark_count": 12,
-        "impression_count": 86446,
-        "like_count": 696,
-        "quote_count": 3,
-        "reply_count": 22,
-        "retweet_count": 95
+      "entities": {
+        "urls": [
+          {
+            "description": "Dave Canales Live Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 58,
+            "expanded_url": "https://x.com/i/broadcasts/2LPQZZnqKgelQj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131439078063104001/tVkHDRbk?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131439078063104001/tVkHDRbk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 35,
+            "status": 200,
+            "title": "Carolina Panthers",
+            "unwound_url": "https://x.com/i/broadcasts/2LPQZZnqKgelQj",
+            "url": "https://t.co/76GFZAnj4C"
+          }
+        ]
       },
-      "text": "PRESS CONFERENCE | Mikel Arteta previews AFC Bournemouth | Premier League https://t.co/l6alWG9SH2",
-      "url": "https://x.com/Arsenal/status/2131389528157917343"
-    },
-    {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-11T15:07:18.000Z",
-      "edit_history_tweet_ids": [
-        "2131405470820688272"
-      ],
-      "id": "2131405470820688272",
+      "id": "2131439035365142698",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 5,
-        "like_count": 0,
+        "bookmark_count": 2,
+        "impression_count": 5328,
+        "like_count": 20,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 5
       },
-      "text": "House Speaker-Designate Hakeem Jeffries Speaks at Capitol Press Conference After Votes https://t.co/A5klGuRJXg",
-      "url": "https://x.com/meawwcom/status/2131405470820688272"
+      "text": "Dave Canales Live Press Conference https://t.co/76GFZAnj4C",
+      "url": "https://x.com/Panthers/status/2131439035365142698"
+    },
+    {
+      "author_id": "19383279",
+      "created_at": "2026-12-11T16:25:11.000Z",
+      "edit_history_tweet_ids": [
+        "2131425071222739026"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Live Press Conference: 10:30 AM CT: HC Robert Saleh  ",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2MEnZeQOJAjzYr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131425113652297728/HMwX9Ryk?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131425113652297728/HMwX9Ryk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "Tennessee Titans",
+            "unwound_url": "https://x.com/i/broadcasts/2MEnZeQOJAjzYr",
+            "url": "https://t.co/D9tWazUD9N"
+          }
+        ]
+      },
+      "id": "2131425071222739026",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4868,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5
+      },
+      "text": "Live Press Conference: 10:30 AM CT: HC Robert Saleh   https://t.co/D9tWazUD9N",
+      "url": "https://x.com/Titans/status/2131425071222739026"
+    },
+    {
+      "author_id": "19834403",
+      "created_at": "2026-12-11T17:10:06.000Z",
+      "edit_history_tweet_ids": [
+        "2131436374628631005"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Mayor Mamdani Holds Press Conference to Make Transportation Announcement",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2dKEvWYYyQNoek",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131436417267982336/c2pvGf3H?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131436417267982336/c2pvGf3H?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "Mayor Zohran Kwame Mamdani",
+            "unwound_url": "https://x.com/i/broadcasts/2dKEvWYYyQNoek",
+            "url": "https://t.co/D1Un2hzEzk"
+          }
+        ]
+      },
+      "id": "2131436374628631005",
+      "public_metrics": {
+        "bookmark_count": 21,
+        "impression_count": 29719,
+        "like_count": 453,
+        "quote_count": 3,
+        "reply_count": 77,
+        "retweet_count": 41
+      },
+      "text": "Mayor Mamdani Holds Press Conference to Make Transportation Announcement https://t.co/D1Un2hzEzk",
+      "url": "https://x.com/NYCMayor/status/2131436374628631005"
     },
     {
       "author_id": "1326462342679441409",
@@ -66,143 +165,77 @@
       "edit_history_tweet_ids": [
         "2131420153610985724"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Col. Larry Wilkerson & Chas Freeman: NYT Bombshell:CENTCOM Chief to White House—This Could Turn Ugly",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 128,
+            "expanded_url": "https://x.com/i/broadcasts/2jPXJQMKdrkKAp",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131424834169290752/_Tkpqm-6?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131424834169290752/_Tkpqm-6?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 105,
+            "status": 200,
+            "title": "Dialogue works",
+            "unwound_url": "https://x.com/i/broadcasts/2jPXJQMKdrkKAp",
+            "url": "https://t.co/32nANpe7GJ"
+          }
+        ]
+      },
       "id": "2131420153610985724",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 132,
-        "like_count": 2,
-        "quote_count": 0,
+        "bookmark_count": 6,
+        "impression_count": 1017,
+        "like_count": 41,
+        "quote_count": 1,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 13
       },
       "text": "Col. Larry Wilkerson &amp; Chas Freeman: NYT Bombshell:CENTCOM Chief to White House—This Could Turn Ugly https://t.co/32nANpe7GJ",
       "url": "https://x.com/Dialogue_NRA/status/2131420153610985724"
     },
     {
-      "author_id": "1731447196455989248",
-      "created_at": "2026-12-11T13:57:17.000Z",
+      "author_id": "22455409",
+      "created_at": "2026-12-11T17:08:41.000Z",
       "edit_history_tweet_ids": [
-        "2131387848578232325"
+        "2131436015990579365"
       ],
-      "id": "2131387848578232325",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1333,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "Senate Faces Midnight Shutdown Deadline | Eric Deters Show National #trump#donaldtrump#governmentshutdown#shutdowndeadline#republicans#congress#ussenate#iranwar#epsteinfiles#news",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 202,
+            "expanded_url": "https://x.com/i/broadcasts/2MEnZLaNVlNYQl",
+            "start": 179,
+            "status": 200,
+            "title": "Eric Deters",
+            "unwound_url": "https://x.com/i/broadcasts/2MEnZLaNVlNYQl",
+            "url": "https://t.co/RwXnzsciTn"
+          }
+        ]
       },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E155 https://t.co/6lc8hKsFDW",
-      "url": "https://x.com/2waytvapp/status/2131387848578232325"
-    },
-    {
-      "author_id": "1215781540073918465",
-      "created_at": "2026-12-11T13:57:17.000Z",
-      "edit_history_tweet_ids": [
-        "2131387850117501136"
-      ],
-      "id": "2131387850117501136",
+      "id": "2131436015990579365",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 16,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E155 https://t.co/OTp3pmsMHf",
-      "url": "https://x.com/Walkingduckprod/status/2131387850117501136"
-    },
-    {
-      "author_id": "1572199491503022080",
-      "created_at": "2026-12-11T14:10:19.000Z",
-      "edit_history_tweet_ids": [
-        "2131391130323300426"
-      ],
-      "id": "2131391130323300426",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 6,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Breaking News🚨, Politics🙄, Internet Drama😡, &amp; Trending Clips😂 - Live🔴 https://t.co/SE2YEHIOcz",
-      "url": "https://x.com/colludiumwolf/status/2131391130323300426"
-    },
-    {
-      "author_id": "2250858631",
-      "created_at": "2026-12-11T14:59:55.000Z",
-      "edit_history_tweet_ids": [
-        "2131403613901574243"
-      ],
-      "id": "2131403613901574243",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 16,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Live floor debate from the US Senate - 12/11/26 https://t.co/tEhyMhsYp8",
-      "url": "https://x.com/FedNet/status/2131403613901574243"
-    },
-    {
-      "author_id": "356592761",
-      "created_at": "2026-12-11T14:35:33.000Z",
-      "edit_history_tweet_ids": [
-        "2131397479468007601"
-      ],
-      "id": "2131397479468007601",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 420,
+        "impression_count": 167,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "All Politics Are Local\n\n- What the entire US media got wrong about Israel's election\n- Seattle Times doesn't want your kids getting an education\n- Katie Wilson claims she is resuming encampment sweeps\n- Joe Kent thinks his family was targeted\n\nhttps://t.co/zfW3pVUo4w",
-      "url": "https://x.com/thehoffather/status/2131397479468007601"
-    },
-    {
-      "author_id": "17963831",
-      "created_at": "2026-12-11T15:00:08.000Z",
-      "edit_history_tweet_ids": [
-        "2131403666129137790"
-      ],
-      "id": "2131403666129137790",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 29,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "DAVE ANDERSON MORNING NEWS (D.A.M.N) 12.11.2026 | News • Culture • Politics • Roast • No B.S https://t.co/3OkTdkQwBY",
-      "url": "https://x.com/DaBusinessBully/status/2131403666129137790"
-    },
-    {
-      "author_id": "14437914",
-      "created_at": "2026-12-11T15:06:50.000Z",
-      "edit_history_tweet_ids": [
-        "2131405355263357175"
-      ],
-      "id": "2131405355263357175",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 2606,
-        "like_count": 12,
-        "quote_count": 0,
-        "reply_count": 4,
-        "retweet_count": 2
-      },
-      "text": "WATCH LIVE: Jeffries holds news conference as Congress attempts to avoid shutdown https://t.co/QU6OK41nr4",
-      "url": "https://x.com/NewsHour/status/2131405355263357175"
+      "text": "Senate Faces Midnight Shutdown Deadline | Eric Deters Show National #trump#donaldtrump#governmentshutdown#shutdowndeadline#republicans#congress#ussenate#iranwar#epsteinfiles#news https://t.co/RwXnzsciTn",
+      "url": "https://x.com/bulllaw/status/2131436015990579365"
     },
     {
       "author_id": "1913722626218110976",
@@ -210,10 +243,54 @@
       "edit_history_tweet_ids": [
         "2131418782983684210"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 73,
+            "start": 58,
+            "tag": "HakeemJeffries"
+          },
+          {
+            "end": 83,
+            "start": 74,
+            "tag": "Congress"
+          },
+          {
+            "end": 95,
+            "start": 84,
+            "tag": "USPolitics"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Speaker-Designate Hakeem Jeffries Holds News Conference | #HakeemJeffries #Congress #USPolitics",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2evXpMmBQvpeKg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131418825572704256/xnvHTYdC?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131418825572704256/xnvHTYdC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "Spin City News",
+            "unwound_url": "https://x.com/i/broadcasts/2evXpMmBQvpeKg",
+            "url": "https://t.co/r6Hcl6WL0G"
+          }
+        ]
+      },
       "id": "2131418782983684210",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 18,
+        "impression_count": 37,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -223,87 +300,42 @@
       "url": "https://x.com/spnctynews/status/2131418782983684210"
     },
     {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-11T15:00:11.000Z",
-      "edit_history_tweet_ids": [
-        "2131403680729759857"
-      ],
-      "id": "2131403680729759857",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 421,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE:Breaking News | President | Drugs Data | Weather | Sports | 11-12-2026 | News Focus https://t.co/pY13e3OvOY",
-      "url": "https://x.com/DDNewsGujarati/status/2131403680729759857"
-    },
-    {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-11T13:30:27.000Z",
-      "edit_history_tweet_ids": [
-        "2131381098211144151"
-      ],
-      "id": "2131381098211144151",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 318,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE:Breaking News | President | Drugs Data | Weather | Sensex | Sports | 11-12-2026 | Evening News https://t.co/w8RYOl7EPQ",
-      "url": "https://x.com/DDNewsGujarati/status/2131381098211144151"
-    },
-    {
-      "author_id": "104872280",
-      "created_at": "2026-12-11T15:00:26.000Z",
-      "edit_history_tweet_ids": [
-        "2131403742545166369"
-      ],
-      "id": "2131403742545166369",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1319,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🚨 Citi FM LIVE!!! | Citi Prime News - Breaking News From Ghana | 11-12-26 | #CitiNewsroom https://t.co/zYlwimFYM6",
-      "url": "https://x.com/Citi973/status/2131403742545166369"
-    },
-    {
-      "author_id": "16892009",
-      "created_at": "2026-12-11T13:28:42.000Z",
-      "edit_history_tweet_ids": [
-        "2131380657796313544"
-      ],
-      "id": "2131380657796313544",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 762,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Breaking News: Launching Bispecific Antibodies for Multiple Myeloma in Community Practice https://t.co/9JET3yGbJK",
-      "url": "https://x.com/Medscape/status/2131380657796313544"
-    },
-    {
       "author_id": "11435642",
       "created_at": "2026-12-11T16:06:19.000Z",
       "edit_history_tweet_ids": [
         "2131420324252012955"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Breaking the News - Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 48,
+            "expanded_url": "https://x.com/i/broadcasts/2onXobAZdBgooN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131420366698348545/PQXJkXBr?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131420366698348545/PQXJkXBr?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 25,
+            "status": 200,
+            "title": "Jeff (Hot Type) Jarvis",
+            "unwound_url": "https://x.com/i/broadcasts/2onXobAZdBgooN",
+            "url": "https://t.co/k74CtykqLL"
+          }
+        ]
+      },
       "id": "2131420324252012955",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 70,
+        "impression_count": 422,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -313,60 +345,160 @@
       "url": "https://x.com/jeffjarvis/status/2131420324252012955"
     },
     {
-      "author_id": "71065453",
-      "created_at": "2026-12-11T13:53:14.000Z",
+      "author_id": "22455409",
+      "created_at": "2026-12-11T17:20:01.000Z",
       "edit_history_tweet_ids": [
-        "2131386830775861556",
-        "2131388154703991015"
+        "2131438870814228621"
       ],
-      "id": "2131386830775861556",
+      "entities": {
+        "urls": [
+          {
+            "description": "New Federal Hemp Restrictions Take Effect | Eric Deters Local News NKY & Kentucky #kentucky#nky#northernkentucky#kentuckynews#hemp#hempindustry#hemprestrictions#randpaul#trump#jamescomer",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 214,
+            "expanded_url": "https://x.com/i/broadcasts/2RenQQgayNXlAz",
+            "start": 191,
+            "status": 200,
+            "title": "Eric Deters",
+            "unwound_url": "https://x.com/i/broadcasts/2RenQQgayNXlAz",
+            "url": "https://t.co/VbbrxHLoOx"
+          }
+        ]
+      },
+      "id": "2131438870814228621",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 51,
+        "impression_count": 99,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Special Agent Trump + President Mamdani? + Fauci's Foot Fascination: The Regular Joe Show LIVE https://t.co/s4Ugehm2E2",
-      "url": "https://x.com/RegJoeShow/status/2131386830775861556"
+      "text": "New Federal Hemp Restrictions Take Effect | Eric Deters Local News NKY &amp; Kentucky #kentucky#nky#northernkentucky#kentuckynews#hemp#hempindustry#hemprestrictions#randpaul#trump#jamescomer https://t.co/VbbrxHLoOx",
+      "url": "https://x.com/bulllaw/status/2131438870814228621"
     },
     {
-      "author_id": "1683908399258566656",
-      "created_at": "2026-12-11T13:27:40.000Z",
+      "author_id": "22455409",
+      "created_at": "2026-12-11T17:25:01.000Z",
       "edit_history_tweet_ids": [
-        "2131380396353028427"
+        "2131440130015539454"
       ],
-      "id": "2131380396353028427",
+      "entities": {
+        "urls": [
+          {
+            "description": "Kroger Under Federal Review as Labor Certifications Paused | Eric Deters Local News Cincinnati Ohio #kroger#cincinnati#ohio#breakingnews#greencard#departmentoflabor#americanjobs#immigration#trump#teehiggins",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 230,
+            "expanded_url": "https://x.com/i/broadcasts/2KoqZaeYQQnyBK",
+            "start": 207,
+            "status": 200,
+            "title": "Eric Deters",
+            "unwound_url": "https://x.com/i/broadcasts/2KoqZaeYQQnyBK",
+            "url": "https://t.co/gMGljC0kLv"
+          }
+        ]
+      },
+      "id": "2131440130015539454",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 511,
-        "like_count": 2,
+        "impression_count": 193,
+        "like_count": 6,
         "quote_count": 0,
-        "reply_count": 0,
+        "reply_count": 1,
         "retweet_count": 1
       },
-      "text": "On now with @TomGazzola &amp; @Eddie_Steele97...\n\n@RyanMPaton breaking down games and news from across the #NHL.\n\nListen live on the AM dial, online, or watch ⬇️\nhttps://t.co/N8Rc7f9mHB",
-      "url": "https://x.com/Sports1440/status/2131380396353028427"
+      "text": "Kroger Under Federal Review as Labor Certifications Paused | Eric Deters Local News Cincinnati Ohio #kroger#cincinnati#ohio#breakingnews#greencard#departmentoflabor#americanjobs#immigration#trump#teehiggins https://t.co/gMGljC0kLv",
+      "url": "https://x.com/bulllaw/status/2131440130015539454"
     },
     {
-      "author_id": "71065453",
-      "created_at": "2026-12-11T13:58:30.000Z",
+      "author_id": "1502201830255824899",
+      "created_at": "2026-12-11T16:16:30.000Z",
       "edit_history_tweet_ids": [
-        "2131386830775861556",
-        "2131388154703991015"
+        "2131422884836802836"
       ],
-      "id": "2131388154703991015",
+      "entities": {
+        "urls": [
+          {
+            "description": "DPNK NEWS 12/10 RECAP⏰",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 214,
+            "expanded_url": "https://x.com/i/broadcasts/2MEnZrqWlLPbkA",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131422927593549824/N04dzFMR?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131422927593549824/N04dzFMR?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 191,
+            "status": 200,
+            "title": "Donk Media ♻️™",
+            "unwound_url": "https://x.com/i/broadcasts/2MEnZrqWlLPbkA",
+            "url": "https://t.co/sKTnLadyC8"
+          }
+        ]
+      },
+      "id": "2131422884836802836",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 1197,
+        "like_count": 39,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 27
+      },
+      "text": "MY FIRST OFFICIAL DONK NEWS\n\n02:33 Trump gets his FBI participation trophy\n08:00 The House tables impeachment\n10:04 Two bills. Very different priorities.\n\nJOIN ME ON SPACES AT 7PM TONIGHT!!! https://t.co/sKTnLadyC8",
+      "url": "https://x.com/donkoclock/status/2131422884836802836"
+    },
+    {
+      "author_id": "81901215",
+      "created_at": "2026-12-11T16:24:54.000Z",
+      "edit_history_tweet_ids": [
+        "2131424999844007961"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump was named an honorary special agent of the FBI on Thursday, FBI Director Kash Patel announced.-By Dr.Afshan Hashmi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 154,
+            "expanded_url": "https://x.com/i/broadcasts/2onXoqYZBpNdAj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131425042294620160/0NuIjrVT?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131425042294620160/0NuIjrVT?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 131,
+            "status": 200,
+            "title": "Dr. Afshan Hashmi",
+            "unwound_url": "https://x.com/i/broadcasts/2onXoqYZBpNdAj",
+            "url": "https://t.co/kdZn7W8Ymw"
+          }
+        ]
+      },
+      "id": "2131424999844007961",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 227,
+        "impression_count": 10,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "From Fauci and his feet to Special Agent Trump and a potential President Mamdani, we've got plenty to talk about this morning!  Let's wrap up the week strong, be sure to like and SHARE the stream! https://t.co/s4UgehmAtA",
-      "url": "https://x.com/RegJoeShow/status/2131388154703991015"
+      "text": "President Trump was named an honorary special agent of the FBI on Thursday, FBI Director Kash Patel announced.-By Dr.Afshan Hashmi https://t.co/kdZn7W8Ymw",
+      "url": "https://x.com/afshanhashmi/status/2131424999844007961"
     },
     {
       "author_id": "2009625324993265664",
@@ -374,11 +506,38 @@
       "edit_history_tweet_ids": [
         "2131418473012002847"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Full Throttle Friday | UK Pickpocket Debate, Spaceballs Trailer & “DO NOT DETAIN ME”",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2POnZJKnRZdnPa",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131418515919740928/dfoeYMEK?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131418515919740928/dfoeYMEK?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "DarkSpyder",
+            "unwound_url": "https://x.com/i/broadcasts/2POnZJKnRZdnPa",
+            "url": "https://t.co/P3RSSECcl8"
+          }
+        ]
+      },
       "id": "2131418473012002847",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 0,
+        "impression_count": 18,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
@@ -387,124 +546,641 @@
       "url": "https://x.com/OGDarkSpyder/status/2131418473012002847"
     },
     {
-      "author_id": "1842411061586120704",
-      "created_at": "2026-12-11T14:18:35.000Z",
+      "author_id": "2002517143246774272",
+      "created_at": "2026-12-11T17:18:01.000Z",
       "edit_history_tweet_ids": [
-        "2131393209171312796"
+        "2131438368617882024"
       ],
-      "id": "2131393209171312796",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 23,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXolLqyNNMdO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131422764166746112/F_XgDNls?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131422764166746112/F_XgDNls?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 0,
+            "status": 200,
+            "title": "Reuters",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXolLqyNNMdO",
+            "url": "https://t.co/kzCQycSQH5"
+          }
+        ]
+      },
+      "id": "2131438368617882024",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 88,
-        "like_count": 3,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Christians Should Keep Law — Prove Me Wrong (LIVE DEBATE) https://t.co/1wh68RF3tW",
-      "url": "https://x.com/NazareneRemnant/status/2131393209171312796"
-    },
-    {
-      "author_id": "37026209",
-      "created_at": "2026-12-11T14:18:16.000Z",
-      "edit_history_tweet_ids": [
-        "2131393132482687253"
-      ],
-      "id": "2131393132482687253",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 902,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Jets Analysts Debate What's REALLY At Stake For Aaron Glenn Against The Broncos | @MattOLearyNY joins the @JakeAsmanShow presented by @PrizePicks https://t.co/z5qqNOWW2f",
-      "url": "https://x.com/JakeAsman/status/2131393132482687253"
-    },
-    {
-      "author_id": "70468535",
-      "created_at": "2026-12-11T14:58:57.000Z",
-      "edit_history_tweet_ids": [
-        "2131403370350928054"
-      ],
-      "id": "2131403370350928054",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1495,
-        "like_count": 13,
-        "quote_count": 0,
-        "reply_count": 4,
-        "retweet_count": 0
-      },
-      "text": "Trent Horn Bares All: Viral Debate, Family, and Catholic Answers | E376 Lila Rose Show https://t.co/rnhWev2HJG",
-      "url": "https://x.com/LilaGraceRose/status/2131403370350928054"
-    },
-    {
-      "author_id": "14437914",
-      "created_at": "2026-12-11T15:02:27.000Z",
-      "edit_history_tweet_ids": [
-        "2131404250726969362"
-      ],
-      "id": "2131404250726969362",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 2622,
+        "impression_count": 110,
         "like_count": 1,
         "quote_count": 0,
-        "reply_count": 1,
+        "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown https://t.co/BM2Hyr0PQj",
-      "url": "https://x.com/NewsHour/status/2131404250726969362"
+      "text": "https://t.co/kzCQycSQH5 LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+      "url": "https://x.com/MelgarPaolo96/status/2131438368617882024"
     },
     {
-      "author_id": "974995792380473345",
-      "created_at": "2026-12-11T15:03:18.000Z",
+      "author_id": "1652541",
+      "created_at": "2026-12-11T16:15:51.000Z",
       "edit_history_tweet_ids": [
-        "2131404463915053147"
+        "2131422721615565146"
       ],
-      "id": "2131404463915053147",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXolLqyNNMdO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131422764166746112/F_XgDNls?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131422764166746112/F_XgDNls?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "Reuters",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXolLqyNNMdO",
+            "url": "https://t.co/nQ42BpLXrD"
+          }
+        ]
+      },
+      "id": "2131422721615565146",
+      "public_metrics": {
+        "bookmark_count": 10,
+        "impression_count": 37572,
+        "like_count": 53,
+        "quote_count": 3,
+        "reply_count": 8,
+        "retweet_count": 12
+      },
+      "text": "LIVE: Senate expected to vote on continuing resolution to avoid shutdown https://t.co/nQ42BpLXrD",
+      "url": "https://x.com/Reuters/status/2131422721615565146"
+    },
+    {
+      "author_id": "987443890469957634",
+      "created_at": "2026-12-11T17:06:04.000Z",
+      "edit_history_tweet_ids": [
+        "2131435358562746407"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE | U.S. Senate/House of Representatives | Floor Activity (Fri. 12/11/26)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 100,
+            "expanded_url": "https://x.com/i/broadcasts/2OdnZypzAyLBLl",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131435401122353152/NCJrFyBZ?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131435401122353152/NCJrFyBZ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 77,
+            "status": 200,
+            "title": "Community Advocate Network of Michigan",
+            "unwound_url": "https://x.com/i/broadcasts/2OdnZypzAyLBLl",
+            "url": "https://t.co/k1ZMkQCfep"
+          }
+        ]
+      },
+      "id": "2131435358562746407",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 693,
+        "impression_count": 12,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Channel One TV LIVE! Parliamentary Proceedings: Lawmakers Debate Over Telecom Service Disruptions https://t.co/128QWbOyCF",
-      "url": "https://x.com/Channel1TVGHA/status/2131404463915053147"
+      "text": "LIVE | U.S. Senate/House of Representatives | Floor Activity (Fri. 12/11/26) https://t.co/k1ZMkQCfep",
+      "url": "https://x.com/can_michigan/status/2131435358562746407"
+    },
+    {
+      "author_id": "1726495919938670592",
+      "created_at": "2026-12-11T16:22:03.000Z",
+      "edit_history_tweet_ids": [
+        "2131424281318117526"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 102,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXolLqyNNMdO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131422764166746112/F_XgDNls?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131422764166746112/F_XgDNls?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 79,
+            "status": 200,
+            "title": "Reuters",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXolLqyNNMdO",
+            "url": "https://t.co/g2nmx0CR7V"
+          }
+        ]
+      },
+      "id": "2131424281318117526",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 499,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LATEST: Senate expected to vote on funding bill to avoid government shutdown.\n\nhttps://t.co/g2nmx0CR7V",
+      "url": "https://x.com/predyx_markets/status/2131424281318117526"
+    },
+    {
+      "author_id": "625908219",
+      "created_at": "2026-12-11T16:59:09.000Z",
+      "edit_history_tweet_ids": [
+        "2131433619130368262"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "China Ban Stalls in Senate, Don Andres and Jamie Goldberg | CBT Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 92,
+            "expanded_url": "https://x.com/i/broadcasts/2KoqZLoVLMYVKz",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2131426997821751297/rCE3b1f-?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131426997821751297/rCE3b1f-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 69,
+            "status": 200,
+            "title": "CBT News",
+            "unwound_url": "https://x.com/i/broadcasts/2KoqZLoVLMYVKz",
+            "url": "https://t.co/SklexVNh9e"
+          }
+        ]
+      },
+      "id": "2131433619130368262",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 44,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "China Ban Stalls in Senate, Don Andres and Jamie Goldberg | CBT Live https://t.co/SklexVNh9e",
+      "url": "https://x.com/CarBizToday/status/2131433619130368262"
+    },
+    {
+      "author_id": "2090913797502369792",
+      "created_at": "2026-12-11T16:23:11.000Z",
+      "edit_history_tweet_ids": [
+        "2131424569508429859"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 LIVE FROM WASHINGTON, D.C. | Senate Expected to Vote on Short-Term Funding Bill to Avert Government Shutdown",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 134,
+            "expanded_url": "https://x.com/i/broadcasts/2VNJZPgQlOykLb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131424571152625664/r-oeR8Fb?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131424571152625664/r-oeR8Fb?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 111,
+            "status": 200,
+            "title": "World Conflict Live 24/7",
+            "unwound_url": "https://x.com/i/broadcasts/2VNJZPgQlOykLb",
+            "url": "https://t.co/nDumdIl3WR"
+          }
+        ]
+      },
+      "id": "2131424569508429859",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1103,
+        "like_count": 4,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "🔴 LIVE FROM WASHINGTON, D.C. | Senate Expected to Vote on Short-Term Funding Bill to Avert Government Shutdown https://t.co/nDumdIl3WR",
+      "url": "https://x.com/WCLNews247/status/2131424569508429859"
+    },
+    {
+      "author_id": "1536845687878520833",
+      "created_at": "2026-12-11T17:16:01.000Z",
+      "edit_history_tweet_ids": [
+        "2131437863845724653"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Senate Expected to Vote on Short-Term Government Funding Bill to Avert a Shutdown",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 105,
+            "expanded_url": "https://x.com/i/broadcasts/2XynRdmgMNWQRq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131437906665394176/WrfNoxjB?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131437906665394176/WrfNoxjB?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 82,
+            "status": 200,
+            "title": "NTD",
+            "unwound_url": "https://x.com/i/broadcasts/2XynRdmgMNWQRq",
+            "url": "https://t.co/MqTeqpT4sw"
+          }
+        ]
+      },
+      "id": "2131437863845724653",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 362,
+        "like_count": 1,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Senate Expected to Vote on Short-Term Government Funding Bill to Avert a Shutdown https://t.co/MqTeqpT4sw",
+      "url": "https://x.com/NTD_Live/status/2131437863845724653"
+    },
+    {
+      "author_id": "1058520120",
+      "created_at": "2026-12-11T16:32:58.000Z",
+      "edit_history_tweet_ids": [
+        "2131427027513221401"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Duckworth Seeks Unanimous Consent to Hold Vote on Her Amendment to Cut Off Funding for Offensive Operations Against Iran",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 202,
+            "expanded_url": "https://x.com/i/broadcasts/2yblBYMoydLVyp",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131427070248919040/n_jpW62R?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131427070248919040/n_jpW62R?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 179,
+            "status": 200,
+            "title": "Tammy Duckworth",
+            "unwound_url": "https://x.com/i/broadcasts/2yblBYMoydLVyp",
+            "url": "https://t.co/MDCOHaJX9H"
+          }
+        ]
+      },
+      "id": "2131427027513221401",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 8296,
+        "like_count": 502,
+        "quote_count": 5,
+        "reply_count": 61,
+        "retweet_count": 124
+      },
+      "text": "Right now, I’m seeking unanimous consent that the Senate holds a vote on my simple amendment to protect our troops and cut off funding for Trump’s illegal war of choice.\n\nEnough. https://t.co/MDCOHaJX9H",
+      "url": "https://x.com/SenDuckworth/status/2131427027513221401"
+    },
+    {
+      "author_id": "2409251852",
+      "created_at": "2026-12-11T17:49:10.000Z",
+      "edit_history_tweet_ids": [
+        "2131446207637541329"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "THE LUO GIRLS PRESENT: THE JOURNAL OF AFRICAN HISTORY & POLITICS- SHILLUK TRADE & POLITICS PART 4",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 129,
+            "expanded_url": "https://x.com/i/broadcasts/2YReBAQJBvPbnW",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131446250092285952/Wm0hrYad?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131446250092285952/Wm0hrYad?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 106,
+            "status": 200,
+            "title": "Ouda George Ouda",
+            "unwound_url": "https://x.com/i/broadcasts/2YReBAQJBvPbnW",
+            "url": "https://t.co/4u8RQwRhwZ"
+          }
+        ]
+      },
+      "id": "2131446207637541329",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 21,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "THE LUO GIRLS PRESENT: THE JOURNAL OF AFRICAN HISTORY &amp; POLITICS- SHILLUK TRADE &amp; POLITICS PART 4 https://t.co/4u8RQwRhwZ",
+      "url": "https://x.com/GeorgeOuda/status/2131446207637541329"
+    },
+    {
+      "author_id": "1907697663581237251",
+      "created_at": "2026-12-11T17:03:25.000Z",
+      "edit_history_tweet_ids": [
+        "2131434692666687506"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 16,
+            "start": 0,
+            "tag": "YOURWEEKINBRIEF"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#YOURWEEKINBRIEF EDUCTION & POLITICS | SO HELB US ALL",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2QnQZBYmYpeMOR",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131434694734417920/bCpS8dx8?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131434694734417920/bCpS8dx8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "KOT FM Media",
+            "unwound_url": "https://x.com/i/broadcasts/2QnQZBYmYpeMOR",
+            "url": "https://t.co/9snK037fPf"
+          }
+        ]
+      },
+      "id": "2131434692666687506",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "#YOURWEEKINBRIEF  EDUCTION &amp; POLITICS | SO HELB US ALL https://t.co/9snK037fPf",
+      "url": "https://x.com/KotFM_KE/status/2131434692666687506"
+    },
+    {
+      "author_id": "125346858",
+      "created_at": "2026-12-11T17:59:31.000Z",
+      "edit_history_tweet_ids": [
+        "2131448809431429515"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Politics Today",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 38,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXoeaAkWKAvL",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131448853341577216/ai-QjTSs?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131448853341577216/ai-QjTSs?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 15,
+            "status": 200,
+            "title": "Channels Television",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXoeaAkWKAvL",
+            "url": "https://t.co/WJKt5P5pEY"
+          }
+        ]
+      },
+      "id": "2131448809431429515",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10728,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Politics Today https://t.co/WJKt5P5pEY",
+      "url": "https://x.com/channelstv/status/2131448809431429515"
+    },
+    {
+      "author_id": "981311369311129600",
+      "created_at": "2026-12-11T16:58:56.000Z",
+      "edit_history_tweet_ids": [
+        "2131433565032432041"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Womb To Tomb Politics Must END - Scrolling w/ Hayley (Ep. 440)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 86,
+            "expanded_url": "https://x.com/i/broadcasts/2onXoqMeoBgmQg",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131433607445274624/L6PNPkRh?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131433607445274624/L6PNPkRh?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 63,
+            "status": 200,
+            "title": "Hayley Caronia",
+            "unwound_url": "https://x.com/i/broadcasts/2onXoqMeoBgmQg",
+            "url": "https://t.co/r5ivQQW7IG"
+          }
+        ]
+      },
+      "id": "2131433565032432041",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 730,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "text": "Womb To Tomb Politics Must END - Scrolling w/ Hayley (Ep. 440) https://t.co/r5ivQQW7IG",
+      "url": "https://x.com/hayleycaronia/status/2131433565032432041"
+    },
+    {
+      "author_id": "164381844",
+      "created_at": "2026-12-11T16:15:22.000Z",
+      "edit_history_tweet_ids": [
+        "2131422602283364632"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "2026-12-11 - Coffee & Politics Greenville Edition",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2gqXokryAWgpom",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131422645195325440/3GwNcQsR?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131422645195325440/3GwNcQsR?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "Jeff Davis",
+            "unwound_url": "https://x.com/i/broadcasts/2gqXokryAWgpom",
+            "url": "https://t.co/8ZQjagqwAA"
+          }
+        ]
+      },
+      "id": "2131422602283364632",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 47,
+        "like_count": 1,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "2026-12-11 - Coffee &amp; Politics Greenville Edition https://t.co/8ZQjagqwAA",
+      "url": "https://x.com/JeffDavisTRUTH/status/2131422602283364632"
     }
   ],
   "users": [
     {
-      "id": "34613288",
-      "name": "Arsenal",
+      "id": "56443153",
+      "name": "Carolina Panthers",
       "public_metrics": {
-        "followers_count": 21656632,
-        "following_count": 68712,
-        "like_count": 7755,
-        "listed_count": 33211,
-        "media_count": 53981,
-        "tweet_count": 125995
+        "followers_count": 2803959,
+        "following_count": 6910,
+        "like_count": 101902,
+        "listed_count": 7245,
+        "media_count": 39986,
+        "tweet_count": 105808
       },
-      "username": "Arsenal",
+      "username": "Panthers",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "1053941908722991105",
-      "name": "MEAWW News",
+      "id": "19383279",
+      "name": "Tennessee Titans",
       "public_metrics": {
-        "followers_count": 274,
-        "following_count": 38,
-        "like_count": 13,
-        "listed_count": 1,
-        "media_count": 6526,
-        "tweet_count": 7142
+        "followers_count": 1046196,
+        "following_count": 1873,
+        "like_count": 26521,
+        "listed_count": 6629,
+        "media_count": 30679,
+        "tweet_count": 68997
       },
-      "username": "meawwcom",
+      "username": "Titans",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "19834403",
+      "name": "Mayor Zohran Kwame Mamdani",
+      "public_metrics": {
+        "followers_count": 2893002,
+        "following_count": 108,
+        "like_count": 1390,
+        "listed_count": 6805,
+        "media_count": 11996,
+        "tweet_count": 41498
+      },
+      "username": "NYCMayor",
       "verified": true,
       "verified_type": "blue"
     },
@@ -524,107 +1200,17 @@
       "verified_type": "blue"
     },
     {
-      "id": "1731447196455989248",
-      "name": "2WAY",
+      "id": "22455409",
+      "name": "Eric Deters",
       "public_metrics": {
-        "followers_count": 60498,
-        "following_count": 832,
-        "like_count": 1643,
-        "listed_count": 307,
-        "media_count": 2541,
-        "tweet_count": 5318
+        "followers_count": 27823,
+        "following_count": 3791,
+        "like_count": 7440,
+        "listed_count": 60,
+        "media_count": 23830,
+        "tweet_count": 71189
       },
-      "username": "2waytvapp",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1215781540073918465",
-      "name": "Walking Duck",
-      "public_metrics": {
-        "followers_count": 498,
-        "following_count": 1657,
-        "like_count": 453,
-        "listed_count": 5,
-        "media_count": 648,
-        "tweet_count": 2063
-      },
-      "username": "Walkingduckprod",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1572199491503022080",
-      "name": "GamingWade",
-      "public_metrics": {
-        "followers_count": 163,
-        "following_count": 66,
-        "like_count": 514,
-        "listed_count": 0,
-        "media_count": 2403,
-        "tweet_count": 3524
-      },
-      "username": "colludiumwolf",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2250858631",
-      "name": "Federal Network",
-      "public_metrics": {
-        "followers_count": 851,
-        "following_count": 718,
-        "like_count": 11,
-        "listed_count": 76,
-        "media_count": 4026,
-        "tweet_count": 30650
-      },
-      "username": "FedNet",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "356592761",
-      "name": "Ari Hoffman",
-      "public_metrics": {
-        "followers_count": 67700,
-        "following_count": 3600,
-        "like_count": 39596,
-        "listed_count": 326,
-        "media_count": 14750,
-        "tweet_count": 53324
-      },
-      "username": "thehoffather",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "17963831",
-      "name": "Dave Anderson",
-      "public_metrics": {
-        "followers_count": 8388,
-        "following_count": 7036,
-        "like_count": 6540,
-        "listed_count": 150,
-        "media_count": 1071,
-        "tweet_count": 39545
-      },
-      "username": "DaBusinessBully",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "14437914",
-      "name": "PBS News",
-      "public_metrics": {
-        "followers_count": 1224196,
-        "following_count": 79258,
-        "like_count": 18568,
-        "listed_count": 14194,
-        "media_count": 38561,
-        "tweet_count": 285341
-      },
-      "username": "NewsHour",
+      "username": "bulllaw",
       "verified": true,
       "verified_type": "blue"
     },
@@ -644,92 +1230,47 @@
       "verified_type": "none"
     },
     {
-      "id": "973080382991097857",
-      "name": "DD News Gujarati",
-      "public_metrics": {
-        "followers_count": 203335,
-        "following_count": 341,
-        "like_count": 5075,
-        "listed_count": 155,
-        "media_count": 181545,
-        "tweet_count": 221693
-      },
-      "username": "DDNewsGujarati",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "104872280",
-      "name": "CITI FM 97.3",
-      "public_metrics": {
-        "followers_count": 1734261,
-        "following_count": 527,
-        "like_count": 2927,
-        "listed_count": 712,
-        "media_count": 181727,
-        "tweet_count": 580430
-      },
-      "username": "Citi973",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "16892009",
-      "name": "Medscape",
-      "public_metrics": {
-        "followers_count": 292854,
-        "following_count": 34075,
-        "like_count": 3793,
-        "listed_count": 3086,
-        "media_count": 31693,
-        "tweet_count": 77514
-      },
-      "username": "Medscape",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "11435642",
       "name": "Jeff (Hot Type) Jarvis",
       "public_metrics": {
-        "followers_count": 165753,
+        "followers_count": 165750,
         "following_count": 5093,
-        "like_count": 40442,
+        "like_count": 40443,
         "listed_count": 10023,
         "media_count": 7643,
-        "tweet_count": 208750
+        "tweet_count": 208752
       },
       "username": "jeffjarvis",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "71065453",
-      "name": "Regular Joe",
+      "id": "1502201830255824899",
+      "name": "Donk Media ♻️™",
       "public_metrics": {
-        "followers_count": 2018,
-        "following_count": 1398,
-        "like_count": 3002,
-        "listed_count": 31,
-        "media_count": 2132,
-        "tweet_count": 8200
+        "followers_count": 142106,
+        "following_count": 57876,
+        "like_count": 380226,
+        "listed_count": 240,
+        "media_count": 135746,
+        "tweet_count": 171594
       },
-      "username": "RegJoeShow",
+      "username": "donkoclock",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1683908399258566656",
-      "name": "Sports 1440",
+      "id": "81901215",
+      "name": "Dr. Afshan Hashmi",
       "public_metrics": {
-        "followers_count": 6609,
-        "following_count": 359,
-        "like_count": 8388,
-        "listed_count": 25,
-        "media_count": 12997,
-        "tweet_count": 31687
+        "followers_count": 2435,
+        "following_count": 2893,
+        "like_count": 1547,
+        "listed_count": 33,
+        "media_count": 939,
+        "tweet_count": 5728
       },
-      "username": "Sports1440",
+      "username": "afshanhashmi",
       "verified": true,
       "verified_type": "blue"
     },
@@ -749,62 +1290,197 @@
       "verified_type": "blue"
     },
     {
-      "id": "1842411061586120704",
-      "name": "Nazarene Remnants",
+      "id": "2002517143246774272",
+      "name": "Sebastian Paolo Tamigi Melgar",
       "public_metrics": {
-        "followers_count": 107,
-        "following_count": 64,
-        "like_count": 260,
+        "followers_count": 56,
+        "following_count": 1301,
+        "like_count": 89423,
+        "listed_count": 2,
+        "media_count": 985,
+        "tweet_count": 38192
+      },
+      "username": "MelgarPaolo96",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1652541",
+      "name": "Reuters",
+      "public_metrics": {
+        "followers_count": 26456791,
+        "following_count": 1199,
+        "like_count": 669,
+        "listed_count": 138658,
+        "media_count": 1018040,
+        "tweet_count": 1416116
+      },
+      "username": "Reuters",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "987443890469957634",
+      "name": "Community Advocate Network of Michigan",
+      "public_metrics": {
+        "followers_count": 174,
+        "following_count": 873,
+        "like_count": 3067,
+        "listed_count": 0,
+        "media_count": 1161,
+        "tweet_count": 4801
+      },
+      "username": "can_michigan",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1726495919938670592",
+      "name": "PREDYX",
+      "public_metrics": {
+        "followers_count": 2455,
+        "following_count": 1597,
+        "like_count": 10220,
+        "listed_count": 21,
+        "media_count": 2831,
+        "tweet_count": 11297
+      },
+      "username": "predyx_markets",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "625908219",
+      "name": "CBT News",
+      "public_metrics": {
+        "followers_count": 7471,
+        "following_count": 1622,
+        "like_count": 4490,
+        "listed_count": 159,
+        "media_count": 13065,
+        "tweet_count": 24074
+      },
+      "username": "CarBizToday",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2090913797502369792",
+      "name": "World Conflict Live 24/7",
+      "public_metrics": {
+        "followers_count": 5745,
+        "following_count": 94,
+        "like_count": 2238,
+        "listed_count": 27,
+        "media_count": 1673,
+        "tweet_count": 3929
+      },
+      "username": "WCLNews247",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1536845687878520833",
+      "name": "NTD",
+      "public_metrics": {
+        "followers_count": 3963,
+        "following_count": 27,
+        "like_count": 19312,
+        "listed_count": 29,
+        "media_count": 8538,
+        "tweet_count": 24017
+      },
+      "username": "NTD_Live",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1058520120",
+      "name": "Tammy Duckworth",
+      "public_metrics": {
+        "followers_count": 656187,
+        "following_count": 6929,
+        "like_count": 1537,
+        "listed_count": 4576,
+        "media_count": 3117,
+        "tweet_count": 14498
+      },
+      "username": "SenDuckworth",
+      "verified": true,
+      "verified_type": "government"
+    },
+    {
+      "id": "2409251852",
+      "name": "Ouda George Ouda",
+      "public_metrics": {
+        "followers_count": 1161,
+        "following_count": 2383,
+        "like_count": 176,
+        "listed_count": 0,
+        "media_count": 154,
+        "tweet_count": 887
+      },
+      "username": "GeorgeOuda",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1907697663581237251",
+      "name": "KOT FM Media",
+      "public_metrics": {
+        "followers_count": 213,
+        "following_count": 91,
+        "like_count": 411,
         "listed_count": 1,
-        "media_count": 94,
-        "tweet_count": 601
+        "media_count": 3828,
+        "tweet_count": 4887
       },
-      "username": "NazareneRemnant",
+      "username": "KotFM_KE",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "37026209",
-      "name": "Jake Asman",
+      "id": "125346858",
+      "name": "Channels Television",
       "public_metrics": {
-        "followers_count": 25797,
-        "following_count": 2025,
-        "like_count": 90254,
-        "listed_count": 283,
-        "media_count": 10949,
-        "tweet_count": 68988
+        "followers_count": 7404069,
+        "following_count": 177,
+        "like_count": 4797,
+        "listed_count": 3895,
+        "media_count": 168585,
+        "tweet_count": 254385
       },
-      "username": "JakeAsman",
+      "username": "channelstv",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "70468535",
-      "name": "Lila Rose",
+      "id": "981311369311129600",
+      "name": "Hayley Caronia",
       "public_metrics": {
-        "followers_count": 422312,
-        "following_count": 1517,
-        "like_count": 16881,
-        "listed_count": 2022,
-        "media_count": 3179,
-        "tweet_count": 27523
+        "followers_count": 67136,
+        "following_count": 2002,
+        "like_count": 2784,
+        "listed_count": 114,
+        "media_count": 623,
+        "tweet_count": 4190
       },
-      "username": "LilaGraceRose",
+      "username": "hayleycaronia",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "974995792380473345",
-      "name": "ChannelOne TV",
+      "id": "164381844",
+      "name": "Jeff Davis",
       "public_metrics": {
-        "followers_count": 438601,
-        "following_count": 70,
-        "like_count": 1827,
-        "listed_count": 211,
-        "media_count": 62336,
-        "tweet_count": 157503
+        "followers_count": 546,
+        "following_count": 861,
+        "like_count": 6183,
+        "listed_count": 7,
+        "media_count": 154,
+        "tweet_count": 859
       },
-      "username": "Channel1TVGHA",
+      "username": "JeffDavisTRUTH",
       "verified": true,
       "verified_type": "blue"
     }
