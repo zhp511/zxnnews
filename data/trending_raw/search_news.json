@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T02:06:54Z",
+  "fetched_at": "2026-12-12T04:09:08Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -16,6 +16,75 @@
     ]
   },
   "data": [
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2131571326062149679"
+        },
+        {
+          "post_id": "2131571194885271786"
+        },
+        {
+          "post_id": "2131570434852495445"
+        },
+        {
+          "post_id": "2131589724707901942"
+        },
+        {
+          "post_id": "2131576239777349844"
+        },
+        {
+          "post_id": "2131574849806209218"
+        },
+        {
+          "post_id": "2131574447387636218"
+        },
+        {
+          "post_id": "2131571886207164482"
+        },
+        {
+          "post_id": "2131575284600279403"
+        },
+        {
+          "post_id": "2131583450713096388"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "Wall Street Journal Interview"
+          ],
+          "organizations": [
+            "Republican Party",
+            "Wall Street Journal"
+          ],
+          "people": [
+            "JD Vance",
+            "George W. Bush"
+          ],
+          "places": [
+            "Naval Observatory"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2131585554815045943",
+      "name": "Vice President JD Vance warns of revolution in Wall Street Journal interview if Republicans fail to embrace populism",
+      "summary": "In an interview with The Wall Street Journal at the Naval Observatory, Vice President JD Vance stated that the U.S. could face a revolution unless Republicans address everyday Americans' problems and offer alternatives to progressive Democratic policies. He advocated for continuing the Trump agenda over traditional conservatism.",
+      "updated_at": "2026-12-12T04:08:25.000Z",
+      "url": "https://x.com/i/trending/2131585554815045943"
+    },
     {
       "category": "News",
       "cluster_posts_results": [
@@ -86,25 +155,19 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2131435608551678103"
+          "post_id": "2131460987190493253"
         },
         {
-          "post_id": "2131431417615720828"
+          "post_id": "2131529948653404479"
         },
         {
           "post_id": "2131454685601321414"
         },
         {
-          "post_id": "2131485834633163093"
-        },
-        {
-          "post_id": "2131477297370996825"
-        },
-        {
           "post_id": "2131504955156574335"
         },
         {
-          "post_id": "2131436906562854941"
+          "post_id": "2131477297370996825"
         },
         {
           "post_id": "2131509746301583389"
@@ -113,27 +176,30 @@
           "post_id": "2131453288960692704"
         },
         {
-          "post_id": "2131511824348557692"
+          "post_id": "2131514803730727335"
+        },
+        {
+          "post_id": "2131510797352202546"
+        },
+        {
+          "post_id": "2131498856676237415"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "National Defense Authorization Act",
-            "farm bill"
+            "SAVE America Act"
           ],
           "organizations": [
-            "Senate",
-            "House"
+            "Senate Republicans"
           ],
           "people": [
+            "Byron Donalds",
             "John Thune",
-            "Donald Trump",
-            "Ron Johnson",
-            "Rick Scott"
+            "Donald Trump"
           ],
           "places": [
-            "Senate"
+            "Senate floor"
           ],
           "products": []
         },
@@ -144,81 +210,15 @@
           "teams": []
         },
         "topics": [
-          "News",
           "Politics"
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "id": "2131539823676551282",
-      "name": "Senate Majority Leader John Thune Faces Conservative Backlash for Failing to Confirm Trump Nominees and Pass Key Bills Before Lame-Duck Session Ends",
-      "summary": "Senate Majority Leader John Thune drew widespread conservative criticism after the House passed a narrow continuing resolution funding the government through March 19, preventing the Senate from confirming President Trump's remaining judicial and executive nominees or advancing bills like the National Defense Authorization Act and a five-year farm bill. Critics highlighted the 119th Congress passing only 150 of 5,886 introduced bills under Thune's leadership. They accused him of sabotaging Trump's agenda and demanded his removal as leader despite 23 days remaining before Democrats take control in January.",
-      "updated_at": "2026-12-12T01:51:02.000Z",
-      "url": "https://x.com/i/trending/2131539823676551282"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2131389776892711317"
-        },
-        {
-          "post_id": "2131426281728487722"
-        },
-        {
-          "post_id": "2131409054773772368"
-        },
-        {
-          "post_id": "2131400802778620409"
-        },
-        {
-          "post_id": "2131433193878495658"
-        },
-        {
-          "post_id": "2131426281728487722"
-        },
-        {
-          "post_id": "2131409054773772368"
-        },
-        {
-          "post_id": "2131448944333086880"
-        },
-        {
-          "post_id": "2131400802778620409"
-        },
-        {
-          "post_id": "2131411729536131461"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [],
-          "organizations": [
-            "New York Times"
-          ],
-          "people": [
-            "Rand Paul"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "News",
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Sen. Rand Paul has long raised alarms about America's mounting debt and endless foreign conflicts. Now, he's weighing another White House bid to push those issues within his own party.",
-      "id": "2131450133262856329",
-      "name": "Rand Paul Eyes 2028 Presidential Run to Challenge GOP on Spending and Wars",
-      "summary": "The Kentucky Republican outlined a potential 2028 platform focused on fiscal restraint, opposing forever wars, trade wars, and unchecked government spending. He highlighted Medicare and Social Security's looming shortfalls, the $2 trillion annual debt addition, and suggested eliminating paycheck tax withholding to make the burden visible, echoing economist Thomas Sowell's idea of post-Tax Day elections. Paul, who ran in 2016 and was the sole senator voting against a $5 trillion debt ceiling hike, said he'd only enter if victory seems realistic, amid Kentucky law hurdles and a competitive field.",
-      "updated_at": "2026-12-11T22:24:45.000Z",
-      "url": "https://x.com/i/trending/2131450133262856329"
+      "id": "2131573943719067805",
+      "name": "Rep. Byron Donalds Criticizes Senate Republicans for Failing to Advance SAVE America Act",
+      "summary": "Rep. Byron Donalds publicly condemned Senate Republicans, particularly Leader John Thune, for refusing to debate the SAVE America Act on the Senate floor. Criticism highlights the 119th Congress passing only 150 of 5,886 introduced bills under Thune's leadership. A former Thune staffer resigned, accusing Thune of privately opposing Trump priorities while collaborating with Democrats.",
+      "updated_at": "2026-12-12T02:54:02.000Z",
+      "url": "https://x.com/i/trending/2131573943719067805"
     },
     {
       "category": "News",
@@ -430,13 +430,83 @@
       "category": "News",
       "cluster_posts_results": [
         {
+          "post_id": "2131250700772340085"
+        },
+        {
+          "post_id": "2131474466328973332"
+        },
+        {
+          "post_id": "2131410837852287346"
+        },
+        {
+          "post_id": "2131469843627118717"
+        },
+        {
+          "post_id": "2131474466328973332"
+        },
+        {
+          "post_id": "2131516365500555606"
+        },
+        {
+          "post_id": "2131410837852287346"
+        },
+        {
+          "post_id": "2131425505811571040"
+        },
+        {
+          "post_id": "2131453237685592381"
+        },
+        {
+          "post_id": "2131512701247525119"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Trump Administration",
+            "Russia",
+            "Ukraine"
+          ],
+          "people": [
+            "Dan Quayle",
+            "Donald Trump"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "At a public ceremony in Texas, former Vice President Dan Quayle cut straight to the point on why Republicans suffered huge defeats: 'One word: Trump.' His candid words echoed the frustration many felt after the elections.",
+      "id": "2131466561198121372",
+      "name": "Dan Quayle Blames Trump for GOP's 2026 Midterm Losses",
+      "summary": "Speaking at the George H.W. Bush Award ceremony in College Station, Texas, Quayle dismissed excuses like the war in Iran or economic woes, instead pointing to Trump's tariffs, ties to Putin, and misplaced priorities amid family hardships. Democrats flipped Congress, won most state legislatures, and left 70 percent of Americans under Democratic governors, with Republicans losing over 600 state seats. Quayle, who served from 1989 to 1993 and advised Mike Pence during January 6, called the administration's Russia stance over Ukraine appalling, sparking online nods to his unexpected clarity.",
+      "updated_at": "2026-12-12T00:19:10.000Z",
+      "url": "https://x.com/i/trending/2131466561198121372"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
           "post_id": "2131459030287585623"
         },
         {
-          "post_id": "2131419679256109489"
+          "post_id": "2131428165402673364"
         },
         {
-          "post_id": "2131428165402673364"
+          "post_id": "2131397785249550539"
+        },
+        {
+          "post_id": "2131419679256109489"
         },
         {
           "post_id": "2131459030287585623"
@@ -455,9 +525,6 @@
         },
         {
           "post_id": "2131500343855112684"
-        },
-        {
-          "post_id": "2131431564685045946"
         }
       ],
       "contexts": {
@@ -484,55 +551,58 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Pat Moore, a retired State Farm worker from Monroe, and Chauna Banks, a former educator and council member, face tough challenges in Louisiana's reddest districts.",
+      "hook": "Today, Louisiana voters decide the final two U.S. House seats in runoffs that could make history for Black women candidates Pat Moore and Chauna Banks.",
       "id": "2131471821551632389",
-      "name": "Louisiana Voters Decide Final 2026 House Runoffs Saturday",
-      "summary": "Democratic state lawmakers Patricia “Pat” Moore and Chauna Banks take on Republican challengers Gabe Firment and Blake Miguez in runoff elections for Louisiana's 5th and 6th U.S. House districts on Saturday. Both districts lean heavily Republican, with Trump winning them by over 30 points in 2024, and nonpartisan analysts rate the seats as Likely Republican. Republicans are deploying poll watchers and volunteers, while Democrats push turnout through phone banks focused on economic issues; polls open at 7 a.m. and close at 8 p.m., settling the year's last undecided House races.",
-      "updated_at": "2026-12-12T01:23:44.000Z",
+      "name": "Louisiana House Runoffs Pit Democrats Against Trump-Backed Republicans",
+      "summary": "In the 5th District, Democrat Pat Moore from Monroe faces Republican Gabe Firment, endorsed by President Trump. The 6th District pits former Metro Council member Chauna Banks against state Sen. Blake Miguez, also Trump-backed. These deeply conservative areas favored Trump by 30-34 points in 2024, with analysts rating them Likely Republican despite Democratic hopes for upsets. Polls open at 7 a.m. and close at 8 p.m., with turnout key in the races stemming from November's jungle primary.",
+      "updated_at": "2026-12-12T04:06:03.000Z",
       "url": "https://x.com/i/trending/2131471821551632389"
     },
     {
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2131250700772340085"
+          "post_id": "2131435608551678103"
         },
         {
-          "post_id": "2131474466328973332"
+          "post_id": "2131529948653404479"
         },
         {
-          "post_id": "2131410837852287346"
+          "post_id": "2131485834633163093"
         },
         {
-          "post_id": "2131469843627118717"
+          "post_id": "2131504955156574335"
         },
         {
-          "post_id": "2131474466328973332"
+          "post_id": "2131454685601321414"
         },
         {
-          "post_id": "2131516365500555606"
+          "post_id": "2131557327991930892"
         },
         {
-          "post_id": "2131412466131173766"
+          "post_id": "2131509746301583389"
         },
         {
-          "post_id": "2131410837852287346"
+          "post_id": "2131477297370996825"
         },
         {
-          "post_id": "2131425505811571040"
+          "post_id": "2131436906562854941"
         },
         {
-          "post_id": "2131453237685592381"
+          "post_id": "2131511824348557692"
         }
       ],
       "contexts": {
         "entities": {
-          "events": [],
+          "events": [
+            "119th Congress"
+          ],
           "organizations": [
-            "Trump Administration"
+            "Senate"
           ],
           "people": [
-            "Dan Quayle",
+            "John Thune",
+            "Chuck Schumer",
             "Donald Trump"
           ],
           "places": [],
@@ -549,12 +619,11 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "At a public ceremony in Texas, former Vice President Dan Quayle cut straight to the point on why Republicans suffered huge defeats: 'One word: Trump.' His candid words echoed the frustration many felt after the elections.",
-      "id": "2131466561198121372",
-      "name": "Dan Quayle Blames Trump for GOP's 2026 Midterm Losses",
-      "summary": "Speaking at the George H.W. Bush Award ceremony in College Station, Texas, Quayle dismissed excuses like the war in Iran or economic woes, instead pointing to Trump's tariffs, ties to Putin, and misplaced priorities amid family hardships. Democrats flipped Congress, won most state legislatures, and left 70 percent of Americans under Democratic governors, with Republicans losing over 600 state seats. Quayle, who served from 1989 to 1993 and advised Mike Pence during January 6, called the administration's Russia stance over Ukraine appalling, sparking online nods to his unexpected clarity.",
-      "updated_at": "2026-12-12T00:19:10.000Z",
-      "url": "https://x.com/i/trending/2131466561198121372"
+      "id": "2131539823676551282",
+      "name": "Former Staffer of Senate Majority Leader John Thune Resigns and Accuses Him of Sabotaging Trump Agenda",
+      "summary": "A former staffer for Senate Majority Leader John Thune resigned and accused him of stonewalling Trump priorities, collaborating with Chuck Schumer, and making vulgar tirades against Trump behind closed doors. The allegations include failures to pass the SAVE America Act, codify DOGE cuts, confirm Trump nominees, eliminate the filibuster, and advance other key agenda items during Republican Senate control.",
+      "updated_at": "2026-12-12T04:08:29.000Z",
+      "url": "https://x.com/i/trending/2131539823676551282"
     },
     {
       "category": "News",
@@ -620,74 +689,6 @@
       "summary": "In a December 10 post linking to her Foreign Affairs op-ed, California Rep. Sara Jacobs argued the U.S. unipolar era has ended amid rising powers like China, India, Brazil, and Nigeria. She called for flexible coalitions, military restraint, and a 'do no harm' approach to avoid past mistakes of dominance. Critics slammed the idea as surrender to Russia and China, with responses like 'hard pass on American decline' and calls for primaries, while supporters see it as pragmatic adaptation.",
       "updated_at": "2026-12-11T21:12:11.000Z",
       "url": "https://x.com/i/trending/2131407430903038311"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2131177145758371891"
-        },
-        {
-          "post_id": "2131059028453113981"
-        },
-        {
-          "post_id": "2131042234661294160"
-        },
-        {
-          "post_id": "2131138006924874058"
-        },
-        {
-          "post_id": "2131138006924874058"
-        },
-        {
-          "post_id": "2131059028453113981"
-        },
-        {
-          "post_id": "2131042234661294160"
-        },
-        {
-          "post_id": "2131149458188726525"
-        },
-        {
-          "post_id": "2131055125548408949"
-        },
-        {
-          "post_id": "2131154498089341336"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "2022 midterm elections"
-          ],
-          "organizations": [
-            "Republican Party"
-          ],
-          "people": [
-            "JD Vance",
-            "Donald Trump",
-            "Sean Hannity"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "JD Vance didn't hold back on the UK's National Health Service, calling it one of the worst systems out there where doctors struggle and patients suffer.",
-      "id": "2131156154084671723",
-      "name": "JD Vance Critiques UK Health System in Hannity Interview",
-      "summary": "In a wide-ranging talk with Sean Hannity, Vice President JD Vance slammed Britain's government-run healthcare as unreformable and pushed Republican ideas like expanding telemedicine, empowering nurse practitioners, and boosting provider numbers to cut costs and improve access. He argued these market-focused steps could draw bipartisan support, steering clear of single-payer models that he says bring misery. The discussion highlighted U.S. medical debt affecting 56 million people versus none in Britain, amid data showing America lags peers in access and outcomes despite higher spending.",
-      "updated_at": "2026-12-11T07:27:33.000Z",
-      "url": "https://x.com/i/trending/2131156154084671723"
     }
   ]
 }
