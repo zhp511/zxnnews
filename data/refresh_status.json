@@ -2,35 +2,34 @@
  "x_failures": 0,
  "push_failures": 0,
  "last_error": null,
- "updated_at": "2026-12-12T10:00:38Z",
+ "updated_at": "2026-12-12T12:09:13Z",
  "last_x_check": {
-  "at": "2026-12-12T10:00:38Z",
+  "at": "2026-12-12T12:09:13Z",
   "new_posts": 1,
   "new_post_ids": [
-   "2131666040589345267"
+   "2131698780894278046"
   ],
-  "newest_id": "2131666040589345267",
-  "published": true,
+  "newest_id": "2131698780894278046",
+  "published": false,
   "refreshed": [
    "posts",
    "trending",
-   "xlive"
+   "xlive",
+   "tv"
   ],
   "skipped": {
-   "following": "featured_accounts empty",
-   "tv": "less than 3 hours old"
+   "following": "featured_accounts empty"
   },
   "notes": {
-   "posts": "1 new post(s) newer than 2131641951350923417",
+   "posts": "1 new post(s) newer than 2131666040589345267",
    "trending": "refreshed US politics news + US trends",
    "following": "skipped, featured_accounts empty",
-   "tv": "skipped, less than 3 hours old",
-   "xlive": "refreshed search fetched_at 2026-12-12T10:00:38Z",
-   "update": "update.py ok",
-   "publish": "pushed bebf245; pages=built http=200"
+   "tv": "refreshed",
+   "xlive": "refreshed search fetched_at 2026-12-12T12:09:13Z",
+   "update": "update.py ok"
   }
  },
- "last_publish": "2026-12-12T10:00:38Z",
- "note": "pushed bebf245; pages=built http=200",
+ "last_publish": null,
+ "note": "commit pending",
  "failure_streak": 0
 }
