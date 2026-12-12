@@ -1,14 +1,14 @@
 {
  "x_failures": 1,
  "push_failures": 0,
- "last_error": "trending: {\"detail\":\"The request did not finish within this endpoint's 5-second limit and was cancelled; nothing was changed. The same request may time out again: retry with a smaller max_results or narrower filters.\",\"status\":503,\"title\":\"Service Unavailable\",\"type\":\"about:blank\"}\nX reads left for this user: 28 of 30 this minute (resets at 2026-12-12T14:06:00.000Z), 965 of 1000 today (resets at 2026-12-13T00:00:00.000Z).",
+ "last_error": null,
  "updated_at": "2026-12-12T14:05:30Z",
  "last_x_check": {
   "at": "2026-12-12T14:05:30Z",
   "new_posts": 0,
   "new_post_ids": [],
   "newest_id": "2131698780894278046",
-  "published": false,
+  "published": true,
   "refreshed": [],
   "skipped": {
    "following": "featured_accounts empty",
@@ -20,10 +20,11 @@
    "following": "skipped, featured_accounts empty",
    "tv": "skipped, less than 3 hours old",
    "xlive": "kept existing; X error: {\"detail\":\"The request did not finish within this endpoint's 5-second limit and was cancelled; nothing was changed. The same request may time out again: retry with a smaller max_results or narrower filters.\",\"status\":503,\"title\":\"Service Unavailable\",\"type\":\"about:blank\"}\nX reads left for this user: 27 of 30 this minute (resets at 2026-12-12T14:06:00.000Z), 964 of 1000 today (resets at 2026-12-13T00:00:00.000Z).",
-   "update": "update.py ok"
+   "update": "update.py ok",
+   "publish": "pushed ba4fe47; pages=built http=200"
   }
  },
- "last_publish": null,
- "note": "commit pending",
+ "last_publish": "2026-12-12T14:05:30Z",
+ "note": "pushed ba4fe47; pages=built http=200",
  "failure_streak": 0
 }
