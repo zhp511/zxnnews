@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-12T16:02:56Z",
+  "fetched_at": "2026-12-12T18:00:55Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-12T13:02:56Z",
+    "start_time": "2026-12-12T15:00:55Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -30,17 +30,143 @@
       "edit_history_tweet_ids": [
         "2131774797805920642"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 103,
+            "start": 88,
+            "tag": "mamatabanerjee"
+          },
+          {
+            "end": 121,
+            "start": 104,
+            "tag": "abhishekbanerjee"
+          },
+          {
+            "end": 133,
+            "start": 122,
+            "tag": "westbengal"
+          },
+          {
+            "end": 149,
+            "start": 134,
+            "tag": "westbengalnews"
+          },
+          {
+            "end": 169,
+            "start": 150,
+            "tag": "westbengalpolitics"
+          },
+          {
+            "end": 175,
+            "start": 170,
+            "tag": "news"
+          },
+          {
+            "end": 181,
+            "start": 176,
+            "tag": "live"
+          },
+          {
+            "end": 186,
+            "start": 182,
+            "tag": "tmc"
+          },
+          {
+            "end": 191,
+            "start": 187,
+            "tag": "bjp"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Mamata, Abhishek Banerjee hold press conference after Convoy attack | BJP | TMC",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 215,
+            "expanded_url": "https://x.com/i/broadcasts/2zkWBPBblOengK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131774840478806016/ZGka1tdQ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131774840478806016/ZGka1tdQ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 192,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2zkWBPBblOengK",
+            "url": "https://t.co/dX2E8wCax1"
+          }
+        ]
+      },
       "id": "2131774797805920642",
       "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 14425,
-        "like_count": 16,
+        "bookmark_count": 6,
+        "impression_count": 18725,
+        "like_count": 75,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 5
+        "reply_count": 2,
+        "retweet_count": 16
       },
       "text": "LIVE: Mamata, Abhishek Banerjee hold press conference after Convoy attack | BJP | TMC \n\n#mamatabanerjee #abhishekbanerjee #westbengal #westbengalnews #westbengalpolitics #news #live #tmc #bjp https://t.co/dX2E8wCax1",
       "url": "https://x.com/ANI/status/2131774797805920642"
+    },
+    {
+      "author_id": "235827932",
+      "created_at": "2026-12-12T16:31:36.000Z",
+      "edit_history_tweet_ids": [
+        "2131789073081880927"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 11,
+            "start": 0,
+            "tag": "Livestream"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#Livestream: National Disaster Management Council Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 90,
+            "expanded_url": "https://x.com/i/broadcasts/2yblRQRYzzqkvR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131789074705022976/H_z9OInA?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131789074705022976/H_z9OInA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 67,
+            "status": 200,
+            "title": "The President's Office",
+            "unwound_url": "https://x.com/i/broadcasts/2yblRQRYzzqkvR",
+            "url": "https://t.co/Jbq0dgKHkx"
+          }
+        ]
+      },
+      "id": "2131789073081880927",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1760,
+        "like_count": 50,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 51
+      },
+      "text": "#Livestream: National Disaster Management Council Press Conference https://t.co/Jbq0dgKHkx",
+      "url": "https://x.com/presidencymv/status/2131789073081880927"
     },
     {
       "author_id": "220233994",
@@ -48,10 +174,37 @@
       "edit_history_tweet_ids": [
         "2131771112115577010"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Saturday News Breakdown — Leaked NSC Watch List Targets Tucker & Megyn Kelly, Pelosi Stock Ban Vote, Kash Patel vs Raskin & Warren, Pirro's Ilhan Omar Probe, Texas $500M Gold & White House Rundown",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 238,
+            "expanded_url": "https://x.com/i/broadcasts/2LPQnjpzEvEemj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131771154746515456/PoS9CjQu?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131771154746515456/PoS9CjQu?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 215,
+            "status": 200,
+            "title": "Gary Franchi",
+            "unwound_url": "https://x.com/i/broadcasts/2LPQnjpzEvEemj",
+            "url": "https://t.co/3zAGJ8CCkT"
+          }
+        ]
+      },
       "id": "2131771112115577010",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 91,
+        "impression_count": 113,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -61,48 +214,123 @@
       "url": "https://x.com/garyfranchi/status/2131771112115577010"
     },
     {
-      "author_id": "78452959",
-      "created_at": "2026-12-12T15:20:13.000Z",
+      "author_id": "2026120953206321152",
+      "created_at": "2026-12-12T17:00:07.000Z",
       "edit_history_tweet_ids": [
-        "2131771111310344503"
+        "2131796248734945689"
       ],
-      "id": "2131771111310344503",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 13130,
-        "like_count": 7,
-        "quote_count": 2,
-        "reply_count": 1,
-        "retweet_count": 4
+      "entities": {
+        "urls": [
+          {
+            "description": "TUCKER CARLSON & MEGYN KELLY TARGETED? What Is the White House Hiding?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 98,
+            "expanded_url": "https://x.com/i/broadcasts/2RenOLzLdzdWBy",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2131772824138178560/eFfr6Ab0?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131772824138178560/eFfr6Ab0?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "The Truth with John Gordon",
+            "unwound_url": "https://x.com/i/broadcasts/2RenOLzLdzdWBy",
+            "url": "https://t.co/bXHBWSpTyS"
+          }
+        ]
       },
-      "text": "LIVE: Leaked NSC Watch List Targets Tucker Carlson &amp; Megyn Kelly, Pelosi &amp; Jeffries Vote No on Stock Ban, Kash Patel Clashes With Raskin &amp; Warren, Pirro Expands Ilhan Omar Probe, Plus Today's White House Rundown https://t.co/WO1AqvOdDq",
-      "url": "https://x.com/nextnews/status/2131771111310344503"
-    },
-    {
-      "author_id": "1572199491503022080",
-      "created_at": "2026-12-12T14:12:15.000Z",
-      "edit_history_tweet_ids": [
-        "2131754005067882606"
-      ],
-      "id": "2131754005067882606",
+      "id": "2131796248734945689",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 3,
+        "impression_count": 7,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Breaking News🚨, Politics🙄, Internet Drama😡, &amp; Trending Clips😂 - Live🔴 https://t.co/sl9vMjRd6E",
-      "url": "https://x.com/colludiumwolf/status/2131754005067882606"
+      "text": "TUCKER CARLSON &amp; MEGYN KELLY TARGETED? What Is the White House Hiding? https://t.co/bXHBWSpTyS",
+      "url": "https://x.com/JohnGordonTV/status/2131796248734945689"
     },
     {
-      "author_id": "1480287717992849415",
-      "created_at": "2026-12-12T14:48:57.000Z",
+      "author_id": "78452959",
+      "created_at": "2026-12-12T15:20:13.000Z",
       "edit_history_tweet_ids": [
-        "2131763240698789983"
+        "2131771111310344503"
       ],
-      "id": "2131763240698789983",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Leaked NSC Watch List Targets Tucker Carlson & Megyn Kelly, Pelosi & Jeffries Vote No on Stock Ban, Kash Patel Clashes With Raskin & Warren, Pirro Expands Ilhan Omar Probe, Plus Today's White House Rundown",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 247,
+            "expanded_url": "https://x.com/i/broadcasts/2RenOmAkmeOYyV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131771154016636928/PgvybYpg?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131771154016636928/PgvybYpg?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 224,
+            "status": 200,
+            "title": "Next News Network",
+            "unwound_url": "https://x.com/i/broadcasts/2RenOmAkmeOYyV",
+            "url": "https://t.co/WO1AqvOdDq"
+          }
+        ]
+      },
+      "id": "2131771111310344503",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 21163,
+        "like_count": 12,
+        "quote_count": 2,
+        "reply_count": 1,
+        "retweet_count": 8
+      },
+      "text": "LIVE: Leaked NSC Watch List Targets Tucker Carlson &amp; Megyn Kelly, Pelosi &amp; Jeffries Vote No on Stock Ban, Kash Patel Clashes With Raskin &amp; Warren, Pirro Expands Ilhan Omar Probe, Plus Today's White House Rundown https://t.co/WO1AqvOdDq",
+      "url": "https://x.com/nextnews/status/2131771111310344503"
+    },
+    {
+      "author_id": "2129181140548300800",
+      "created_at": "2026-12-12T17:08:05.000Z",
+      "edit_history_tweet_ids": [
+        "2131798254237200882"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/broadcasts/1",
+            "end": 156,
+            "expanded_url": "https://x.com/i/broadcasts/1",
+            "start": 133,
+            "status": 404,
+            "unwound_url": "https://x.com/i/broadcasts/1",
+            "url": "https://t.co/4h0B64r3Qe"
+          },
+          {
+            "display_url": "pic.x.com/1fmJgzawyr",
+            "end": 181,
+            "expanded_url": "https://x.com/RJFK35/status/2131787461248331833/video/1",
+            "media_key": "13_2131787395985027072",
+            "start": 158,
+            "url": "https://t.co/1fmJgzawyr"
+          }
+        ]
+      },
+      "id": "2131798254237200882",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 1,
@@ -111,26 +339,317 @@
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech LIVE https://t.co/xcndm2SSOy",
-      "url": "https://x.com/ibrahimelmotaqi/status/2131763240698789983"
+      "text": "🚨BREAKING: President Trump: \"I believe my life was saved for a reason. I was saved by God to Make America Great Again.\"\n\nWATCH LIVE:\nhttps://t.co/4h0B64r3Qe… https://t.co/1fmJgzawyr",
+      "url": "https://x.com/AmericaTod1zlx/status/2131798254237200882"
     },
     {
-      "author_id": "1480287717992849415",
-      "created_at": "2026-12-12T14:38:57.000Z",
+      "author_id": "2128070179531960320",
+      "created_at": "2026-12-12T16:25:12.000Z",
       "edit_history_tweet_ids": [
-        "2131760725206946249"
+        "2131787461248331833"
       ],
-      "id": "2131760725206946249",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/broadcasts/1",
+            "end": 156,
+            "expanded_url": "https://x.com/i/broadcasts/1",
+            "start": 133,
+            "status": 404,
+            "unwound_url": "https://x.com/i/broadcasts/1",
+            "url": "https://t.co/9cSNhMocLs"
+          },
+          {
+            "display_url": "pic.x.com/yhj8j8saPD",
+            "end": 181,
+            "expanded_url": "https://x.com/RJFK35/status/2131787461248331833/video/1",
+            "media_key": "13_2131787395985027072",
+            "start": 158,
+            "url": "https://t.co/yhj8j8saPD"
+          }
+        ]
+      },
+      "id": "2131787461248331833",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 623,
+        "like_count": 45,
+        "quote_count": 2,
+        "reply_count": 4,
+        "retweet_count": 2
+      },
+      "text": "🚨BREAKING: President Trump: \"I believe my life was saved for a reason. I was saved by God to Make America Great Again.\"\n\nWATCH LIVE:\nhttps://t.co/9cSNhMocLs… https://t.co/yhj8j8saPD",
+      "url": "https://x.com/RJFK35/status/2131787461248331833"
+    },
+    {
+      "author_id": "1835652531826913280",
+      "created_at": "2026-12-12T16:14:28.000Z",
+      "edit_history_tweet_ids": [
+        "2131784762432135379"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting & Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 279,
+            "expanded_url": "https://x.com/i/broadcasts/2XynKEbOaLrmPq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131784776012996608/x51OX_Ln?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131784776012996608/x51OX_Ln?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 256,
+            "status": 200,
+            "title": "Alex Jones Network",
+            "unwound_url": "https://x.com/i/broadcasts/2XynKEbOaLrmPq",
+            "url": "https://t.co/o4Bkd0KJgl"
+          }
+        ]
+      },
+      "id": "2131784762432135379",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 6317,
+        "like_count": 54,
+        "quote_count": 4,
+        "reply_count": 4,
+        "retweet_count": 21
+      },
+      "text": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting &amp; Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!\nhttps://t.co/o4Bkd0KJgl",
+      "url": "https://x.com/AJNlive/status/2131784762432135379"
+    },
+    {
+      "author_id": "14505245",
+      "created_at": "2026-12-12T16:13:50.000Z",
+      "edit_history_tweet_ids": [
+        "2131784604134609342"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting & Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 279,
+            "expanded_url": "https://x.com/i/broadcasts/2POnkMJMvQLRqW",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131784646828433408/ArYw6p4y?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131784646828433408/ArYw6p4y?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 256,
+            "status": 200,
+            "title": "INFOWARS",
+            "unwound_url": "https://x.com/i/broadcasts/2POnkMJMvQLRqW",
+            "url": "https://t.co/yIY2Wotl7g"
+          }
+        ]
+      },
+      "id": "2131784604134609342",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 12317,
+        "like_count": 38,
+        "quote_count": 1,
+        "reply_count": 5,
+        "retweet_count": 12
+      },
+      "text": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting &amp; Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed! https://t.co/yIY2Wotl7g",
+      "url": "https://x.com/infowars/status/2131784604134609342"
+    },
+    {
+      "author_id": "109065990",
+      "created_at": "2026-12-12T16:13:09.000Z",
+      "edit_history_tweet_ids": [
+        "2131784429714506106"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Special Live Saturday Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting & Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 284,
+            "expanded_url": "https://x.com/i/broadcasts/2brveobJkYrEBX",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131784472332783616/tgD6AhkU?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131784472332783616/tgD6AhkU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 261,
+            "status": 200,
+            "title": "Alex Jones",
+            "unwound_url": "https://x.com/i/broadcasts/2brveobJkYrEBX",
+            "url": "https://t.co/PkVR3HAQwr"
+          }
+        ]
+      },
+      "id": "2131784429714506106",
+      "public_metrics": {
+        "bookmark_count": 23,
+        "impression_count": 33362,
+        "like_count": 139,
+        "quote_count": 7,
+        "reply_count": 12,
+        "retweet_count": 51
+      },
+      "text": "Special Live Saturday Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting &amp; Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed! https://t.co/PkVR3HAQwr",
+      "url": "https://x.com/RealAlexJones/status/2131784429714506106"
+    },
+    {
+      "author_id": "1835652531826913280",
+      "created_at": "2026-12-12T16:14:21.000Z",
+      "edit_history_tweet_ids": [
+        "2131784733239410725"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting & Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 279,
+            "expanded_url": "https://x.com/i/broadcasts/2XynKEbOaLrmPq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131784776012996608/x51OX_Ln?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131784776012996608/x51OX_Ln?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 256,
+            "status": 200,
+            "title": "Alex Jones Network",
+            "unwound_url": "https://x.com/i/broadcasts/2XynKEbOaLrmPq",
+            "url": "https://t.co/o4Bkd0KbqN"
+          }
+        ]
+      },
+      "id": "2131784733239410725",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 12907,
+        "like_count": 33,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 12
+      },
+      "text": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting &amp; Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed! https://t.co/o4Bkd0KbqN",
+      "url": "https://x.com/AJNlive/status/2131784733239410725"
+    },
+    {
+      "author_id": "109065990",
+      "created_at": "2026-12-12T16:13:28.000Z",
+      "edit_history_tweet_ids": [
+        "2131784511520133416"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Special Live Saturday Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting & Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 279,
+            "expanded_url": "https://x.com/i/broadcasts/2brveobJkYrEBX",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131784472332783616/tgD6AhkU?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131784472332783616/tgD6AhkU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 256,
+            "status": 200,
+            "title": "Alex Jones",
+            "unwound_url": "https://x.com/i/broadcasts/2brveobJkYrEBX",
+            "url": "https://t.co/PkVR3HAQwr"
+          }
+        ]
+      },
+      "id": "2131784511520133416",
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 60712,
+        "like_count": 108,
+        "quote_count": 18,
+        "reply_count": 41,
+        "retweet_count": 51
+      },
+      "text": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting &amp; Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!\nhttps://t.co/PkVR3HAQwr",
+      "url": "https://x.com/RealAlexJones/status/2131784511520133416"
+    },
+    {
+      "author_id": "14505245",
+      "created_at": "2026-12-12T16:14:04.000Z",
+      "edit_history_tweet_ids": [
+        "2131784660375998911"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting & Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 279,
+            "expanded_url": "https://x.com/i/broadcasts/2POnkMJMvQLRqW",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131784646828433408/ArYw6p4y?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131784646828433408/ArYw6p4y?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 256,
+            "status": 200,
+            "title": "INFOWARS",
+            "unwound_url": "https://x.com/i/broadcasts/2POnkMJMvQLRqW",
+            "url": "https://t.co/yIY2Wotl7g"
+          }
+        ]
+      },
+      "id": "2131784660375998911",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 3,
-        "like_count": 0,
+        "impression_count": 3671,
+        "like_count": 11,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 2,
+        "retweet_count": 6
       },
-      "text": "US NEWS LIVE: Trump Stuns Everyone With Urgent 24-Hour Announcement | Donald Trump Speech LIVE https://t.co/3gaGgNJvl1",
-      "url": "https://x.com/ibrahimelmotaqi/status/2131760725206946249"
+      "text": "Special Live SAT Show: Alex Jones To Break Down The Latest On The Milwaukee Mosque Shooting &amp; Debate Jake Lang Who Is Praising The Attack - Buckley Carlson, Jess Elofson, Join Jones In Studio To Cover All Of The Latest Insane News - Please Share Feed!\nhttps://t.co/yIY2Wotl7g",
+      "url": "https://x.com/infowars/status/2131784660375998911"
     },
     {
       "author_id": "2298962506",
@@ -138,14 +657,41 @@
       "edit_history_tweet_ids": [
         "2131777006110982601"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING NEWS FROM BRGIE PRIME MINISTER MAZI SIMON EKPA",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 79,
+            "expanded_url": "https://x.com/i/broadcasts/2zkWBNWpRneyMW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131776050883407874/0nTWer8r?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131776050883407874/0nTWer8r?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 56,
+            "status": 200,
+            "title": "Raphael Chiamaka Ajaere",
+            "unwound_url": "https://x.com/i/broadcasts/2zkWBNWpRneyMW",
+            "url": "https://t.co/hGSSpi2DCW"
+          }
+        ]
+      },
       "id": "2131777006110982601",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 254,
-        "like_count": 3,
+        "impression_count": 552,
+        "like_count": 7,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 2
       },
       "text": "BREAKING NEWS FROM BRGIE PRIME MINISTER MAZI SIMON EKPA https://t.co/hGSSpi2DCW",
       "url": "https://x.com/raphaelajaere/status/2131777006110982601"
@@ -156,17 +702,96 @@
       "edit_history_tweet_ids": [
         "2131777605347246304"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 100,
+            "start": 93,
+            "tag": "NXTTLC"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Countdown to NXT TLC: Dec. 12, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 125,
+            "expanded_url": "https://x.com/i/broadcasts/2BloXvgkqBgpVo",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2131777607838666752/GyjS7NR3?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131777607838666752/GyjS7NR3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 102,
+            "status": 200,
+            "title": "WWE",
+            "unwound_url": "https://x.com/i/broadcasts/2BloXvgkqBgpVo",
+            "url": "https://t.co/cJFAC6u3pi"
+          }
+        ]
+      },
       "id": "2131777605347246304",
       "public_metrics": {
-        "bookmark_count": 4,
-        "impression_count": 36033,
-        "like_count": 125,
+        "bookmark_count": 16,
+        "impression_count": 84816,
+        "like_count": 264,
         "quote_count": 1,
-        "reply_count": 3,
-        "retweet_count": 19
+        "reply_count": 6,
+        "retweet_count": 58
       },
       "text": "Get the latest breaking news, rivalry analysis from a panel of experts, and much more before #NXTTLC!\nhttps://t.co/cJFAC6u3pi",
       "url": "https://x.com/WWE/status/2131777605347246304"
+    },
+    {
+      "author_id": "1367531",
+      "created_at": "2026-12-12T17:29:52.000Z",
+      "edit_history_tweet_ids": [
+        "2131803736611619316"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: President Trump speaks to reporters",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 71,
+            "expanded_url": "https://x.com/i/broadcasts/2NgVBZadQAPjdg",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131803779053887488/A8Ljd4Fi?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131803779053887488/A8Ljd4Fi?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 48,
+            "status": 200,
+            "title": "Fox News",
+            "unwound_url": "https://x.com/i/broadcasts/2NgVBZadQAPjdg",
+            "url": "https://t.co/RpORZj9NOL"
+          }
+        ]
+      },
+      "id": "2131803736611619316",
+      "public_metrics": {
+        "bookmark_count": 13,
+        "impression_count": 24924,
+        "like_count": 72,
+        "quote_count": 2,
+        "reply_count": 26,
+        "retweet_count": 23
+      },
+      "text": "WATCH LIVE: President Trump speaks to reporters https://t.co/RpORZj9NOL",
+      "url": "https://x.com/FoxNews/status/2131803736611619316"
     },
     {
       "author_id": "1613685680244428801",
@@ -174,10 +799,37 @@
       "edit_history_tweet_ids": [
         "2131770731704754205"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Idolatry and Smashing Idols + Live Debate Open Panel | EP.255",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 85,
+            "expanded_url": "https://x.com/i/broadcasts/2aWEyJZYpyevYB",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131770774276976640/GG1SXf03?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131770774276976640/GG1SXf03?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 62,
+            "status": 200,
+            "title": "TheChristianKing",
+            "unwound_url": "https://x.com/i/broadcasts/2aWEyJZYpyevYB",
+            "url": "https://t.co/jBk8L2U5CQ"
+          }
+        ]
+      },
       "id": "2131770731704754205",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 6,
+        "impression_count": 9,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -187,52 +839,31 @@
       "url": "https://x.com/ChristianKingTV/status/2131770731704754205"
     },
     {
-      "author_id": "1989847805717073920",
-      "created_at": "2026-12-12T14:06:46.000Z",
-      "edit_history_tweet_ids": [
-        "2131752625976545583"
-      ],
-      "id": "2131752625976545583",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 5,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Reactions livestream #10, Top Stories, social media madness, The Debate, Thoughts https://t.co/wpFp8ijYkF",
-      "url": "https://x.com/H_00100z/status/2131752625976545583"
-    },
-    {
-      "author_id": "1989847805717073920",
-      "created_at": "2026-12-12T14:06:21.000Z",
-      "edit_history_tweet_ids": [
-        "2131752519168593930"
-      ],
-      "id": "2131752519168593930",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 5,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Reactions livestream #10, Top Stories, social media madness, The Debate, Thoughts https://t.co/FMhcV3kc0t",
-      "url": "https://x.com/H_00100z/status/2131752519168593930"
-    },
-    {
       "author_id": "1588596190022553600",
       "created_at": "2026-12-12T15:57:06.000Z",
       "edit_history_tweet_ids": [
         "2131780392143163757"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "AOC Sets Her Sights on the Senate | Strategy Session with Joel Payne & Joe Trippi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 109,
+            "expanded_url": "https://x.com/i/broadcasts/2zkWBaMEpdynzk",
+            "start": 86,
+            "status": 200,
+            "title": "Lincoln Square",
+            "unwound_url": "https://x.com/i/broadcasts/2zkWBaMEpdynzk",
+            "url": "https://t.co/kvk1eobeiZ"
+          }
+        ]
+      },
       "id": "2131780392143163757",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 157,
-        "like_count": 1,
+        "impression_count": 611,
+        "like_count": 5,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
@@ -241,15 +872,121 @@
       "url": "https://x.com/LincolnSquareHQ/status/2131780392143163757"
     },
     {
+      "author_id": "96399668",
+      "created_at": "2026-12-12T17:15:20.000Z",
+      "edit_history_tweet_ids": [
+        "2131800078452920446",
+        "2131807524433367451"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Jinnah Remark in Mathura: Congress Leader's Double Apology and BJP's Sharp Political Roast",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2peYLjbMJkgjAn",
+            "start": 91,
+            "status": 200,
+            "title": "तांडव आचार्य सुनील चौधरी",
+            "unwound_url": "https://x.com/i/broadcasts/2peYLjbMJkgjAn",
+            "url": "https://t.co/OoyTDLTrcO"
+          }
+        ]
+      },
+      "id": "2131800078452920446",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Jinnah Remark in Mathura: Congress Leader's Double Apology and BJP's Sharp Political Roast https://t.co/OoyTDLTrcO",
+      "url": "https://x.com/TandavAcharya/status/2131800078452920446"
+    },
+    {
+      "author_id": "16116288",
+      "created_at": "2026-12-12T18:00:06.000Z",
+      "edit_history_tweet_ids": [
+        "2131811344835875128"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Two Black Women Eye Congress in Louisiana, Baton Rouge GOTV Bus Banned, Historic 68-Member CBC",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2vyQeLNMMMrrzo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131811387345182720/XpL9bgI6?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131811387345182720/XpL9bgI6?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "rolandsmartin",
+            "unwound_url": "https://x.com/i/broadcasts/2vyQeLNMMMrrzo",
+            "url": "https://t.co/ACslCCctVn"
+          }
+        ]
+      },
+      "id": "2131811344835875128",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 236,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Two Black Women Eye Congress in Louisiana, Baton Rouge GOTV Bus Banned, Historic 68-Member CBC https://t.co/ACslCCctVn",
+      "url": "https://x.com/rolandsmartin/status/2131811344835875128"
+    },
+    {
       "author_id": "251047484",
       "created_at": "2026-12-12T15:21:46.000Z",
       "edit_history_tweet_ids": [
         "2131771498696257949"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "YAYA - SHINE FESTIVAL || RCCG HOLY GHOST CONGRESS 2026 || THE LORD OF HOSTS || SAT, 12TH DEC 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 121,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXvMRvEbdWmA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131771541377417216/k0vNm46F?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131771541377417216/k0vNm46F?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 98,
+            "status": 200,
+            "title": "Gbemi Dennis™",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXvMRvEbdWmA",
+            "url": "https://t.co/xzRAlMWgSz"
+          }
+        ]
+      },
       "id": "2131771498696257949",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 37,
+        "impression_count": 76,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -259,220 +996,226 @@
       "url": "https://x.com/GbemiDennis/status/2131771498696257949"
     },
     {
-      "author_id": "106972578",
-      "created_at": "2026-12-12T14:27:21.000Z",
+      "author_id": "251047484",
+      "created_at": "2026-12-12T17:09:40.000Z",
       "edit_history_tweet_ids": [
-        "2131757804860096928"
+        "2131798652255425017"
       ],
-      "id": "2131757804860096928",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 111,
+            "start": 106,
+            "tag": "RCCG"
+          },
+          {
+            "end": 124,
+            "start": 112,
+            "tag": "RCCGHGC2026"
+          },
+          {
+            "end": 140,
+            "start": 125,
+            "tag": "TheLordOfHosts"
+          },
+          {
+            "end": 162,
+            "start": 141,
+            "tag": "RCCGYouthExpressions"
+          },
+          {
+            "end": 177,
+            "start": 163,
+            "tag": "ShineFestival"
+          },
+          {
+            "end": 193,
+            "start": 178,
+            "tag": "RCCGYAYAGlobal"
+          },
+          {
+            "end": 202,
+            "start": 194,
+            "tag": "HGC2026"
+          },
+          {
+            "end": 219,
+            "start": 203,
+            "tag": "FathersBlessing"
+          }
+        ],
+        "urls": [
+          {
+            "description": "YAYA - EXPRESSION FINALE & FATHER”S BLESSING || RCCG HOLY GHOST CONGRESS 2026 || THE LORD OF HOSTS - #RCCG #RCCGHGC2026 #TheLordOfHosts #RCCGYouthExpressions #ShineFestival #RCCGYAYAGlobal #HGC2026 #FathersBlessing",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 243,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXebzvybWryg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131798694814941184/rHI7A1FH?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131798694814941184/rHI7A1FH?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 220,
+            "status": 200,
+            "title": "Gbemi Dennis™",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXebzvybWryg",
+            "url": "https://t.co/wq9l64P57l"
+          }
+        ]
+      },
+      "id": "2131798652255425017",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 262,
+        "impression_count": 50,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🔴News Sensex LIVE: BJP देगी Lalu Yadav को भारत रत्न ?    Top News | Latest News | 12 December 2026 | #NewsSensex   https://t.co/7hYobsHEyZ",
-      "url": "https://x.com/IBC24News/status/2131757804860096928"
+      "text": "YAYA - EXPRESSION FINALE &amp; FATHER”S BLESSING || RCCG HOLY GHOST CONGRESS 2026 || THE LORD OF HOSTS  - #RCCG #RCCGHGC2026 #TheLordOfHosts #RCCGYouthExpressions #ShineFestival #RCCGYAYAGlobal #HGC2026 #FathersBlessing https://t.co/wq9l64P57l",
+      "url": "https://x.com/GbemiDennis/status/2131798652255425017"
     },
     {
-      "author_id": "1866816245456162816",
-      "created_at": "2026-12-12T15:00:10.000Z",
+      "author_id": "2610725894",
+      "created_at": "2026-12-12T17:02:50.000Z",
       "edit_history_tweet_ids": [
-        "2131766064430162200"
+        "2131796933953888393"
       ],
-      "id": "2131766064430162200",
+      "entities": {
+        "urls": [
+          {
+            "description": "America Unplugged 12-12-26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 50,
+            "expanded_url": "https://x.com/i/broadcasts/2EmznXvmjglRoy",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131796977390092288/3sarFtGs?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131796977390092288/3sarFtGs?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 27,
+            "status": 200,
+            "title": "Billy Ray Valentine",
+            "unwound_url": "https://x.com/i/broadcasts/2EmznXvmjglRoy",
+            "url": "https://t.co/0ViONFoJmY"
+          }
+        ]
+      },
+      "id": "2131796933953888393",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 40,
+        "impression_count": 37,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "News Recap: The Continent’s Story. The Global Picture. Your News Recap with sharp highlights of key stories from Africa and international developments https://t.co/I7n1MIli0s",
-      "url": "https://x.com/poaenglish/status/2131766064430162200"
+      "text": "America Unplugged 12-12-26 https://t.co/0ViONFoJmY",
+      "url": "https://x.com/Obi1unome/status/2131796933953888393"
     },
     {
-      "author_id": "46724627",
-      "created_at": "2026-12-12T14:03:35.000Z",
+      "author_id": "386551109",
+      "created_at": "2026-12-12T17:02:50.000Z",
       "edit_history_tweet_ids": [
-        "2131751824675705285"
+        "2131796934796955985"
       ],
-      "id": "2131751824675705285",
+      "entities": {
+        "urls": [
+          {
+            "description": "America Unplugged 12-12-26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 50,
+            "expanded_url": "https://x.com/i/broadcasts/2lgXeLOgMMROAp",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2131796977163673600/IvPL-QUr?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131796977163673600/IvPL-QUr?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 27,
+            "status": 200,
+            "title": "Tony Arterburn",
+            "unwound_url": "https://x.com/i/broadcasts/2lgXeLOgMMROAp",
+            "url": "https://t.co/T4bfUAwPEp"
+          }
+        ]
+      },
+      "id": "2131796934796955985",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 194,
-        "like_count": 2,
+        "impression_count": 43,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "Racing Across America - Decemberr12th, 2026 https://t.co/QSJb0KTl1J",
-      "url": "https://x.com/capitalotb/status/2131751824675705285"
+      "text": "America Unplugged 12-12-26 https://t.co/T4bfUAwPEp",
+      "url": "https://x.com/TonyArterburn/status/2131796934796955985"
     },
     {
-      "author_id": "449850814",
-      "created_at": "2026-12-12T13:05:05.000Z",
+      "author_id": "790678418362884096",
+      "created_at": "2026-12-12T16:59:47.000Z",
       "edit_history_tweet_ids": [
-        "2131737101309776042"
+        "2131796166484378045"
       ],
-      "id": "2131737101309776042",
+      "entities": {
+        "urls": [
+          {
+            "description": "STAY AWAKE AMERICA TOUR 12.12.2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 58,
+            "expanded_url": "https://x.com/i/broadcasts/2EmznzVYVAyyly",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2131796209241067520/0yLK9rkY?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2131796209241067520/0yLK9rkY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 35,
+            "status": 200,
+            "title": "PENNY L.A. SHEPARD",
+            "unwound_url": "https://x.com/i/broadcasts/2EmznzVYVAyyly",
+            "url": "https://t.co/YfiWM8XYLR"
+          }
+        ]
+      },
+      "id": "2131796166484378045",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 391,
+        "impression_count": 59,
         "like_count": 1,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "reply_count": 1,
+        "retweet_count": 1
       },
-      "text": "The Right to Inspire: Human Trafficking in America https://t.co/5XreGSN38j",
-      "url": "https://x.com/jfradioshow/status/2131737101309776042"
-    },
-    {
-      "author_id": "48894006",
-      "created_at": "2026-12-12T15:01:34.000Z",
-      "edit_history_tweet_ids": [
-        "2131766416638394806"
-      ],
-      "id": "2131766416638394806",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 3,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "THE BOCC PRESENTS: “The Captured Community: Why So-Called Black America Must Return to God” https://t.co/ndNtLlBKw1",
-      "url": "https://x.com/thebocc/status/2131766416638394806"
-    },
-    {
-      "author_id": "1432300055290126343",
-      "created_at": "2026-12-12T13:31:49.000Z",
-      "edit_history_tweet_ids": [
-        "2131743830709879164"
-      ],
-      "id": "2131743830709879164",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 118,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "the  news  12/12/26 https://t.co/WnNmq3RHVP",
-      "url": "https://x.com/radioalginter/status/2131743830709879164"
-    },
-    {
-      "author_id": "1432300055290126343",
-      "created_at": "2026-12-12T13:31:34.000Z",
-      "edit_history_tweet_ids": [
-        "2131743766025208130"
-      ],
-      "id": "2131743766025208130",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 410,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "the  news  12/12/26 https://t.co/s3eMghQ46l",
-      "url": "https://x.com/radioalginter/status/2131743766025208130"
-    },
-    {
-      "author_id": "882505074",
-      "created_at": "2026-12-12T15:00:14.000Z",
-      "edit_history_tweet_ids": [
-        "2131766080276439409"
-      ],
-      "id": "2131766080276439409",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1508,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Live broadcast | English News Bulletin https://t.co/NHkpjacR70",
-      "url": "https://x.com/omantvnews/status/2131766080276439409"
-    },
-    {
-      "author_id": "15365744",
-      "created_at": "2026-12-12T15:28:25.000Z",
-      "edit_history_tweet_ids": [
-        "2131773172303196187"
-      ],
-      "id": "2131773172303196187",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 166,
-        "like_count": 9,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "OBDM1448 - The 10 Biggest Conspiracy Theories Ever | The Fauci Photos | Strange News https://t.co/6GiABEitUk",
-      "url": "https://x.com/obdmpod/status/2131773172303196187"
-    },
-    {
-      "author_id": "158903216",
-      "created_at": "2026-12-12T15:36:55.000Z",
-      "edit_history_tweet_ids": [
-        "2131775313986179428"
-      ],
-      "id": "2131775313986179428",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 37,
-        "like_count": 1,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Our Black News: The State of Education (MN and the USA) https://t.co/PHuPgWD5PX",
-      "url": "https://x.com/DonAllen02/status/2131775313986179428"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2026-12-12T14:27:53.000Z",
-      "edit_history_tweet_ids": [
-        "2131757938125730096"
-      ],
-      "id": "2131757938125730096",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2833,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "#LIVE || Take a look at the top news headlines #ITLivestream  https://t.co/JlVmgNJgyM",
-      "url": "https://x.com/IndiaToday/status/2131757938125730096"
-    },
-    {
-      "author_id": "43912989",
-      "created_at": "2026-12-12T15:30:09.000Z",
-      "edit_history_tweet_ids": [
-        "2131773610981212535"
-      ],
-      "id": "2131773610981212535",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 26,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Week 14 Running Back and Wide Receiver Start/Sit: Devonta Smith + Injury News https://t.co/g906zgzGIS",
-      "url": "https://x.com/Jamesonrulez/status/2131773610981212535"
+      "text": "STAY AWAKE AMERICA TOUR 12.12.2026 https://t.co/YfiWM8XYLR",
+      "url": "https://x.com/shepardout/status/2131796166484378045"
     }
   ],
   "users": [
@@ -480,16 +1223,31 @@
       "id": "355989081",
       "name": "ANI",
       "public_metrics": {
-        "followers_count": 9489338,
+        "followers_count": 9489359,
         "following_count": 0,
         "like_count": 71,
-        "listed_count": 7896,
-        "media_count": 772554,
-        "tweet_count": 1209825
+        "listed_count": 7897,
+        "media_count": 772605,
+        "tweet_count": 1209886
       },
       "username": "ANI",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "235827932",
+      "name": "The President's Office",
+      "public_metrics": {
+        "followers_count": 116871,
+        "following_count": 5,
+        "like_count": 22,
+        "listed_count": 315,
+        "media_count": 21176,
+        "tweet_count": 30183
+      },
+      "username": "presidencymv",
+      "verified": true,
+      "verified_type": "government"
     },
     {
       "id": "220233994",
@@ -507,47 +1265,107 @@
       "verified_type": "blue"
     },
     {
+      "id": "2026120953206321152",
+      "name": "The Truth with John Gordon",
+      "public_metrics": {
+        "followers_count": 3112,
+        "following_count": 3161,
+        "like_count": 134,
+        "listed_count": 1,
+        "media_count": 256,
+        "tweet_count": 986
+      },
+      "username": "JohnGordonTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "78452959",
       "name": "Next News Network",
       "public_metrics": {
-        "followers_count": 157743,
+        "followers_count": 157745,
         "following_count": 2000,
         "like_count": 5351,
         "listed_count": 457,
-        "media_count": 22986,
-        "tweet_count": 46660
+        "media_count": 22995,
+        "tweet_count": 46669
       },
       "username": "nextnews",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "1572199491503022080",
-      "name": "GamingWade",
+      "id": "2129181140548300800",
+      "name": "𝗣𝗮𝗿𝗼𝗱𝘆 𝗠𝗮𝗿𝘀 𝗣𝗿𝗼𝗷𝗲𝗰𝘁",
       "public_metrics": {
-        "followers_count": 163,
-        "following_count": 66,
-        "like_count": 514,
+        "followers_count": 5,
+        "following_count": 5,
+        "like_count": 65,
         "listed_count": 0,
-        "media_count": 2409,
-        "tweet_count": 3531
+        "media_count": 849,
+        "tweet_count": 1326
       },
-      "username": "colludiumwolf",
+      "username": "AmericaTod1zlx",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1480287717992849415",
-      "name": "Ibrahim El MouttaQi",
+      "id": "2128070179531960320",
+      "name": "John F. Kennedy II",
       "public_metrics": {
-        "followers_count": 10,
-        "following_count": 48,
-        "like_count": 21,
-        "listed_count": 1,
-        "media_count": 147,
-        "tweet_count": 259
+        "followers_count": 6073,
+        "following_count": 0,
+        "like_count": 0,
+        "listed_count": 2,
+        "media_count": 187,
+        "tweet_count": 188
       },
-      "username": "ibrahimelmotaqi",
+      "username": "RJFK35",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1835652531826913280",
+      "name": "Alex Jones Network",
+      "public_metrics": {
+        "followers_count": 374552,
+        "following_count": 373,
+        "like_count": 5498,
+        "listed_count": 605,
+        "media_count": 3133,
+        "tweet_count": 9080
+      },
+      "username": "AJNlive",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "14505245",
+      "name": "INFOWARS",
+      "public_metrics": {
+        "followers_count": 702031,
+        "following_count": 1589,
+        "like_count": 22700,
+        "listed_count": 2803,
+        "media_count": 13171,
+        "tweet_count": 78522
+      },
+      "username": "infowars",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "109065990",
+      "name": "Alex Jones",
+      "public_metrics": {
+        "followers_count": 4447367,
+        "following_count": 1143,
+        "like_count": 56075,
+        "listed_count": 12773,
+        "media_count": 26373,
+        "tweet_count": 98653
+      },
+      "username": "RealAlexJones",
       "verified": true,
       "verified_type": "blue"
     },
@@ -555,7 +1373,7 @@
       "id": "2298962506",
       "name": "Raphael Chiamaka Ajaere",
       "public_metrics": {
-        "followers_count": 33536,
+        "followers_count": 33539,
         "following_count": 682,
         "like_count": 2729,
         "listed_count": 11,
@@ -570,16 +1388,31 @@
       "id": "7517222",
       "name": "WWE",
       "public_metrics": {
-        "followers_count": 13216416,
+        "followers_count": 13216472,
         "following_count": 378,
         "like_count": 2088,
-        "listed_count": 17989,
-        "media_count": 159421,
-        "tweet_count": 373176
+        "listed_count": 17990,
+        "media_count": 159424,
+        "tweet_count": 373179
       },
       "username": "WWE",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "1367531",
+      "name": "Fox News",
+      "public_metrics": {
+        "followers_count": 29430517,
+        "following_count": 186,
+        "like_count": 38,
+        "listed_count": 80753,
+        "media_count": 188219,
+        "tweet_count": 711683
+      },
+      "username": "FoxNews",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "1613685680244428801",
@@ -597,32 +1430,47 @@
       "verified_type": "blue"
     },
     {
-      "id": "1989847805717073920",
-      "name": "H",
-      "public_metrics": {
-        "followers_count": 12,
-        "following_count": 213,
-        "like_count": 21486,
-        "listed_count": 0,
-        "media_count": 1,
-        "tweet_count": 13
-      },
-      "username": "H_00100z",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "1588596190022553600",
       "name": "Lincoln Square",
       "public_metrics": {
-        "followers_count": 48429,
+        "followers_count": 48428,
         "following_count": 3266,
         "like_count": 20315,
         "listed_count": 386,
         "media_count": 9335,
-        "tweet_count": 27466
+        "tweet_count": 27468
       },
       "username": "LincolnSquareHQ",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "96399668",
+      "name": "तांडव आचार्य सुनील चौधरी",
+      "public_metrics": {
+        "followers_count": 1301,
+        "following_count": 1182,
+        "like_count": 779,
+        "listed_count": 10,
+        "media_count": 5292,
+        "tweet_count": 24979
+      },
+      "username": "TandavAcharya",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "16116288",
+      "name": "rolandsmartin",
+      "public_metrics": {
+        "followers_count": 710738,
+        "following_count": 4223,
+        "like_count": 96601,
+        "listed_count": 4653,
+        "media_count": 34801,
+        "tweet_count": 703526
+      },
+      "username": "rolandsmartin",
       "verified": true,
       "verified_type": "blue"
     },
@@ -632,177 +1480,57 @@
       "public_metrics": {
         "followers_count": 57909,
         "following_count": 31473,
-        "like_count": 100363,
+        "like_count": 100362,
         "listed_count": 24,
         "media_count": 10495,
-        "tweet_count": 92617
+        "tweet_count": 92618
       },
       "username": "GbemiDennis",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "106972578",
-      "name": "IBC24 News",
+      "id": "2610725894",
+      "name": "Billy Ray Valentine",
       "public_metrics": {
-        "followers_count": 136574,
-        "following_count": 716,
-        "like_count": 1525,
-        "listed_count": 161,
-        "media_count": 284103,
-        "tweet_count": 619080
+        "followers_count": 2704,
+        "following_count": 848,
+        "like_count": 5140,
+        "listed_count": 11,
+        "media_count": 375,
+        "tweet_count": 5471
       },
-      "username": "IBC24News",
+      "username": "Obi1unome",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1866816245456162816",
-      "name": "Pulse of Africa - English",
+      "id": "386551109",
+      "name": "Tony Arterburn",
       "public_metrics": {
-        "followers_count": 2912,
-        "following_count": 0,
-        "like_count": 4,
-        "listed_count": 4,
-        "media_count": 5335,
-        "tweet_count": 5851
+        "followers_count": 5538,
+        "following_count": 3963,
+        "like_count": 9997,
+        "listed_count": 75,
+        "media_count": 64,
+        "tweet_count": 6242
       },
-      "username": "poaenglish",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "46724627",
-      "name": "Capital OTB",
-      "public_metrics": {
-        "followers_count": 4896,
-        "following_count": 2196,
-        "like_count": 29973,
-        "listed_count": 89,
-        "media_count": 15202,
-        "tweet_count": 68529
-      },
-      "username": "capitalotb",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "449850814",
-      "name": "John Fredericks",
-      "public_metrics": {
-        "followers_count": 58378,
-        "following_count": 25095,
-        "like_count": 9517,
-        "listed_count": 252,
-        "media_count": 17133,
-        "tweet_count": 64295
-      },
-      "username": "jfradioshow",
+      "username": "TonyArterburn",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "48894006",
-      "name": "The Body of Christ Church",
+      "id": "790678418362884096",
+      "name": "PENNY L.A. SHEPARD",
       "public_metrics": {
-        "followers_count": 86,
-        "following_count": 79,
-        "like_count": 132,
-        "listed_count": 0,
-        "media_count": 348,
-        "tweet_count": 1930
+        "followers_count": 19803,
+        "following_count": 19796,
+        "like_count": 85831,
+        "listed_count": 32,
+        "media_count": 8938,
+        "tweet_count": 121594
       },
-      "username": "thebocc",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1432300055290126343",
-      "name": "Radio Algeria international إذاعة الجزائر الدولية",
-      "public_metrics": {
-        "followers_count": 337192,
-        "following_count": 29,
-        "like_count": 194,
-        "listed_count": 238,
-        "media_count": 80357,
-        "tweet_count": 97964
-      },
-      "username": "radioalginter",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "882505074",
-      "name": "مركز الأخبار",
-      "public_metrics": {
-        "followers_count": 795244,
-        "following_count": 3,
-        "like_count": 300,
-        "listed_count": 633,
-        "media_count": 82686,
-        "tweet_count": 108791
-      },
-      "username": "omantvnews",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "15365744",
-      "name": "OBDM",
-      "public_metrics": {
-        "followers_count": 4727,
-        "following_count": 637,
-        "like_count": 2982,
-        "listed_count": 23,
-        "media_count": 1701,
-        "tweet_count": 9966
-      },
-      "username": "obdmpod",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "158903216",
-      "name": "Don Allen, Ed.D., Ed.S., M.A. Ed., MAT",
-      "public_metrics": {
-        "followers_count": 1395,
-        "following_count": 2990,
-        "like_count": 12110,
-        "listed_count": 22,
-        "media_count": 2905,
-        "tweet_count": 11288
-      },
-      "username": "DonAllen02",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19897138",
-      "name": "IndiaToday",
-      "public_metrics": {
-        "followers_count": 6281678,
-        "following_count": 79,
-        "like_count": 4431,
-        "listed_count": 7335,
-        "media_count": 593928,
-        "tweet_count": 1557340
-      },
-      "username": "IndiaToday",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "43912989",
-      "name": "Jameson Hutchison",
-      "public_metrics": {
-        "followers_count": 1132,
-        "following_count": 673,
-        "like_count": 45691,
-        "listed_count": 14,
-        "media_count": 5406,
-        "tweet_count": 24795
-      },
-      "username": "Jamesonrulez",
+      "username": "shepardout",
       "verified": true,
       "verified_type": "blue"
     }
