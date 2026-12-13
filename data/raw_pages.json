@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T14:06:44Z",
+ "fetched_at": "2026-12-13T20:06:20Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,64 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3659,
-   "following_count": 4533,
-   "like_count": 3444,
+   "followers_count": 3663,
+   "following_count": 4534,
+   "like_count": 3450,
    "listed_count": 2,
    "media_count": 960,
-   "tweet_count": 6901
+   "tweet_count": 6915
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "created_at": "2026-12-13T19:30:39.000Z",
+     "edit_history_tweet_ids": [
+      "2132196519344484842"
+     ],
+     "id": "2132196519344484842",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 17,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "ui new https://t.co/7nGc04n8xt",
+     "url": "https://x.com/zxnbluehandus/status/2132196519344484842"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3663,
+       "following_count": 4534,
+       "like_count": 3450,
+       "listed_count": 2,
+       "media_count": 960,
+       "tweet_count": 6915
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2132196519344484842",
+    "oldest_id": "2132196519344484842",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
