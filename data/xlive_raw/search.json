@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-13T08:03:23Z",
+  "fetched_at": "2026-12-13T10:08:10Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-13T05:03:23Z",
+    "start_time": "2026-12-13T07:08:10Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,15 +25,88 @@
   },
   "data": [
     {
+      "author_id": "355989081",
+      "created_at": "2026-12-13T08:54:30.000Z",
+      "edit_history_tweet_ids": [
+        "2132036428087583216",
+        "2132037092641566850"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: BJP Press Conference by Sudhanshu Trivedi | Congress | Rahul Gandhi | Delimitation Bill",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2YReNpnqenmKek",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132036470529789952/Oq3YcRsJ?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132036470529789952/Oq3YcRsJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2YReNpnqenmKek",
+            "url": "https://t.co/cHSQ8gfAP5"
+          }
+        ]
+      },
+      "id": "2132036428087583216",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11357,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "WATCH LIVE: BJP Press Conference by Sudhanshu Trivedi | Congress | Rahul Gandhi | Delimitation Bill https://t.co/cHSQ8gfAP5",
+      "url": "https://x.com/ANI/status/2132036428087583216"
+    },
+    {
       "author_id": "973080382991097857",
       "created_at": "2026-12-13T07:30:26.000Z",
       "edit_history_tweet_ids": [
         "2132015272433426608"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Breaking News | PM MODI | INDIA-CANADA | GUJ | GURUDWARA | WEATHER | 13-12-2026| MIDDAY NEWS",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 122,
+            "expanded_url": "https://x.com/i/broadcasts/2OdnYJQdlyPZKo",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132015315043414016/nwVvVPIM?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132015315043414016/nwVvVPIM?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 99,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2OdnYJQdlyPZKo",
+            "url": "https://t.co/N5cWlNzjqn"
+          }
+        ]
+      },
       "id": "2132015272433426608",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 369,
+        "impression_count": 431,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -43,94 +116,50 @@
       "url": "https://x.com/DDNewsGujarati/status/2132015272433426608"
     },
     {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-13T05:30:57.000Z",
+      "author_id": "355989081",
+      "created_at": "2026-12-13T08:57:08.000Z",
       "edit_history_tweet_ids": [
-        "2131985203279319388"
+        "2132036428087583216",
+        "2132037092641566850"
       ],
-      "id": "2131985203279319388",
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: BJP Press Conference by Sudhanshu Trivedi | Congress | Rahul Gandhi | Delimitation Bill",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 125,
+            "expanded_url": "https://x.com/i/broadcasts/2YReNpnqenmKek",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132036470529789952/Oq3YcRsJ?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132036470529789952/Oq3YcRsJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 102,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2YReNpnqenmKek",
+            "url": "https://t.co/cHSQ8gfAP5"
+          }
+        ]
+      },
+      "id": "2132037092641566850",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 400,
+        "bookmark_count": 1,
+        "impression_count": 11730,
         "like_count": 1,
         "quote_count": 0,
-        "reply_count": 0,
+        "reply_count": 1,
         "retweet_count": 0
       },
-      "text": "LIVE: Breaking News | PM MODI | INDIA-CANADA | GUJ | GURUDWARA | WEATHER | 13-12-2026| SAMACHAR https://t.co/iTPT9pwkjz",
-      "url": "https://x.com/DDNewsGujarati/status/2131985203279319388"
-    },
-    {
-      "author_id": "2131455460037300225",
-      "created_at": "2026-12-13T06:23:18.000Z",
-      "edit_history_tweet_ids": [
-        "2131998379337269463"
-      ],
-      "id": "2131998379337269463",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "SHUTDOWN SHOWDOWN: Is Trump Bringing Troops Home for Unrest in America? https://t.co/oajc11iaVV",
-      "url": "https://x.com/NinosCornertv_/status/2131998379337269463"
-    },
-    {
-      "author_id": "1478752562107068419",
-      "created_at": "2026-12-13T05:26:30.000Z",
-      "edit_history_tweet_ids": [
-        "2131984083253141631"
-      ],
-      "id": "2131984083253141631",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 4,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "DAY 2334: President Trump dropping Q signals. https://t.co/DmNlMYI6tV",
-      "url": "https://x.com/USArmy_FtBliss/status/2131984083253141631"
-    },
-    {
-      "author_id": "16116288",
-      "created_at": "2026-12-13T06:13:02.000Z",
-      "edit_history_tweet_ids": [
-        "2131995792244093288"
-      ],
-      "id": "2131995792244093288",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1024,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 3
-      },
-      "text": "Two Black Women Eye Congress in Louisiana, Baton Rouge GOTV Bus Banned, Historic 68-Member CBC https://t.co/EWZKSNvSFJ",
-      "url": "https://x.com/rolandsmartin/status/2131995792244093288"
-    },
-    {
-      "author_id": "251047484",
-      "created_at": "2026-12-13T06:56:59.000Z",
-      "edit_history_tweet_ids": [
-        "2132006854561579034"
-      ],
-      "id": "2132006854561579034",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 72,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "RCCG HOLY GHOST CONGRESS 2026 || THE LORD OF HOSTS || DAY 7 - THANKSGIVING SERVICE/FATHER’S BLESSING || PASTOR E. A. ADEBOYE- #RCCG #HGC2026 #TheLordOfHosts #RCCGHGC2026 #RCCGHolyGhostCongress2026 #PastorAdeboye #ThanksgivingService https://t.co/CJh5AhUdSM",
-      "url": "https://x.com/GbemiDennis/status/2132006854561579034"
+      "text": "LIVE: BJP Press Briefing by Sudhanshu Trivedi |India-Canada Trade Pact|CEPA |Congress |Rahul Gandhi \n\nhttps://t.co/cHSQ8gfAP5",
+      "url": "https://x.com/ANI/status/2132037092641566850"
     },
     {
       "author_id": "1866816245456162816",
@@ -138,10 +167,37 @@
       "edit_history_tweet_ids": [
         "2132022883765358762"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Eswatini-Born DJ WassaBee Eyes Global Breakthrough for African Hip Hop",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 182,
+            "expanded_url": "https://x.com/i/broadcasts/2rJRNAZjdgYybV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132022926475968512/oe7-IByY?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132022926475968512/oe7-IByY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 159,
+            "status": 200,
+            "title": "Pulse of Africa - English",
+            "unwound_url": "https://x.com/i/broadcasts/2rJRNAZjdgYybV",
+            "url": "https://t.co/LH0Kl7P5FC"
+          }
+        ]
+      },
       "id": "2132022883765358762",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 15,
+        "impression_count": 51,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -151,33 +207,42 @@
       "url": "https://x.com/poaenglish/status/2132022883765358762"
     },
     {
-      "author_id": "1339166129110065152",
-      "created_at": "2026-12-13T05:59:55.000Z",
-      "edit_history_tweet_ids": [
-        "2131992491230642591"
-      ],
-      "id": "2131992491230642591",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 4409,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 0
-      },
-      "text": "GB News https://t.co/Leo0vvFFgj",
-      "url": "https://x.com/GBNEWS/status/2131992491230642591"
-    },
-    {
       "author_id": "755967403",
       "created_at": "2026-12-13T07:08:41.000Z",
       "edit_history_tweet_ids": [
         "2132009798908395546"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Christmas 2026 News Incoming?!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 54,
+            "expanded_url": "https://x.com/i/broadcasts/2NgVAgQBXWaWkV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132009800791678976/whZbDqN2?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132009800791678976/whZbDqN2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 31,
+            "status": 200,
+            "title": "Tolovetrouble / Project Dechi Activated",
+            "unwound_url": "https://x.com/i/broadcasts/2NgVAgQBXWaWkV",
+            "url": "https://t.co/hpN9N0NnJy"
+          }
+        ]
+      },
       "id": "2132009798908395546",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 31,
+        "impression_count": 51,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -187,190 +252,367 @@
       "url": "https://x.com/tolovetrouble/status/2132009798908395546"
     },
     {
-      "author_id": "1691380072517664769",
-      "created_at": "2026-12-13T05:27:46.000Z",
+      "author_id": "19897138",
+      "created_at": "2026-12-13T08:30:44.000Z",
       "edit_history_tweet_ids": [
-        "2131984403400454539",
-        "2131984539430146552"
+        "2132030448088002986"
       ],
-      "id": "2131984403400454539",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 69,
+            "start": 56,
+            "tag": "ITLivestream"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 93,
+            "expanded_url": "https://x.com/i/broadcasts/2vyQbOWoamoodO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132030449241456640/OOkmTalE?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132030449241456640/OOkmTalE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 70,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2vyQbOWoamoodO",
+            "url": "https://t.co/jPx33uUhwh"
+          }
+        ]
+      },
+      "id": "2132030448088002986",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 15,
+        "impression_count": 808,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE NSC9 NEWS https://t.co/1Xfz3xSp1v",
-      "url": "https://x.com/nsc9news/status/2131984403400454539"
+      "text": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream https://t.co/jPx33uUhwh",
+      "url": "https://x.com/IndiaToday/status/2132030448088002986"
     },
     {
-      "author_id": "1691380072517664769",
-      "created_at": "2026-12-13T05:28:19.000Z",
+      "author_id": "1762191519019053056",
+      "created_at": "2026-12-13T09:42:04.000Z",
       "edit_history_tweet_ids": [
-        "2131984403400454539",
-        "2131984539430146552"
+        "2132048399604109686"
       ],
-      "id": "2131984539430146552",
+      "entities": {
+        "urls": [
+          {
+            "description": "DUGOUT NEWS _ The Dougie Show",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 53,
+            "expanded_url": "https://x.com/i/broadcasts/2WXneRqAZAmMZr",
+            "start": 30,
+            "status": 200,
+            "title": "TheSNLF",
+            "unwound_url": "https://x.com/i/broadcasts/2WXneRqAZAmMZr",
+            "url": "https://t.co/jcoxLW0fE3"
+          }
+        ]
+      },
+      "id": "2132048399604109686",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 36,
-        "like_count": 1,
+        "impression_count": 88,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE NSC9 NEWS 13-12-26 https://t.co/1Xfz3xSp1v",
-      "url": "https://x.com/nsc9news/status/2131984539430146552"
+      "text": "DUGOUT NEWS _ The Dougie Show https://t.co/jcoxLW0fE3",
+      "url": "https://x.com/TheSnlf/status/2132048399604109686"
+    },
+    {
+      "author_id": "1859586303886528512",
+      "created_at": "2026-12-13T09:42:04.000Z",
+      "edit_history_tweet_ids": [
+        "2132048399453020549"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "DUGOUT NEWS _ The Dougie Show",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 53,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXNEWlVOBpJL",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132050160544874496/8Xn0WgoX?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132050160544874496/8Xn0WgoX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 30,
+            "status": 200,
+            "title": "DugOut Diaries",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXNEWlVOBpJL",
+            "url": "https://t.co/nWrhhrl8vh"
+          }
+        ]
+      },
+      "id": "2132048399453020549",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 357,
+        "like_count": 8,
+        "quote_count": 3,
+        "reply_count": 0,
+        "retweet_count": 11
+      },
+      "text": "DUGOUT NEWS _ The Dougie Show https://t.co/nWrhhrl8vh",
+      "url": "https://x.com/thesnlfdod/status/2132048399453020549"
     },
     {
       "author_id": "19897138",
-      "created_at": "2026-12-13T06:44:47.000Z",
+      "created_at": "2026-12-13T08:14:57.000Z",
       "edit_history_tweet_ids": [
-        "2132003785274982650",
-        "2132004280077095275"
+        "2132026477004874162"
       ],
-      "id": "2132003785274982650",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 69,
+            "start": 56,
+            "tag": "ITLivestream"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 93,
+            "expanded_url": "https://x.com/i/broadcasts/2gqXNWROjpZaNo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132026519459631104/kQFs9klA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132026519459631104/kQFs9klA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 70,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2gqXNWROjpZaNo",
+            "url": "https://t.co/d1gOqzFCco"
+          }
+        ]
+      },
+      "id": "2132026477004874162",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 2261,
+        "impression_count": 965,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream https://t.co/pZm5QxrfM0",
-      "url": "https://x.com/IndiaToday/status/2132003785274982650"
+      "text": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream https://t.co/d1gOqzFCco",
+      "url": "https://x.com/IndiaToday/status/2132026477004874162"
     },
     {
-      "author_id": "974995792380473345",
-      "created_at": "2026-12-13T07:00:19.000Z",
+      "author_id": "935942321756966912",
+      "created_at": "2026-12-13T09:59:55.000Z",
       "edit_history_tweet_ids": [
-        "2132007692457705715"
+        "2132052889778741667"
       ],
-      "id": "2132007692457705715",
+      "entities": {
+        "urls": [
+          {
+            "description": "SECURING AMERICA WITH FRANK GAFFNEY",
+            "display_url": "x.com/i/broadcasts/1…",
+            "end": 59,
+            "expanded_url": "https://x.com/i/broadcasts/1lDGLBMVeDmxm",
+            "start": 36,
+            "status": 200,
+            "title": "Real America's Voice (RAV)",
+            "unwound_url": "https://x.com/i/broadcasts/1lDGLBMVeDmxm",
+            "url": "https://t.co/mRAyggQ7ZP"
+          }
+        ]
+      },
+      "id": "2132052889778741667",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 601,
-        "like_count": 1,
+        "impression_count": 1459,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Channel One TV LIVE! Sunday Breakfast | Latest News Updates from Ghana | 13th December, 2026 https://t.co/4pDLzSUM98",
-      "url": "https://x.com/Channel1TVGHA/status/2132007692457705715"
+      "text": "SECURING AMERICA WITH FRANK GAFFNEY https://t.co/mRAyggQ7ZP",
+      "url": "https://x.com/RealAmVoice/status/2132052889778741667"
     },
     {
-      "author_id": "2047851755644571648",
-      "created_at": "2026-12-13T05:40:51.000Z",
+      "author_id": "1039015705",
+      "created_at": "2026-12-13T10:01:38.000Z",
       "edit_history_tweet_ids": [
-        "2131987692879851539"
+        "2132053321762640220"
       ],
-      "id": "2131987692879851539",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 113,
+            "start": 100,
+            "tag": "breakingnews"
+          },
+          {
+            "end": 123,
+            "start": 114,
+            "tag": "livenews"
+          },
+          {
+            "end": 134,
+            "start": 124,
+            "tag": "hindinews"
+          },
+          {
+            "end": 142,
+            "start": 135,
+            "tag": "upnews"
+          },
+          {
+            "end": 154,
+            "start": 143,
+            "tag": "latestnews"
+          },
+          {
+            "end": 169,
+            "start": 155,
+            "tag": "politicalnews"
+          },
+          {
+            "end": 183,
+            "start": 170,
+            "tag": "electionnews"
+          },
+          {
+            "end": 195,
+            "start": 184,
+            "tag": "newsnation"
+          }
+        ],
+        "urls": [
+          {
+            "description": "News Nation Live TV",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 219,
+            "expanded_url": "https://x.com/i/broadcasts/2gqXNRaXWRmrMV",
+            "start": 196,
+            "status": 200,
+            "title": "News Nation",
+            "unwound_url": "https://x.com/i/broadcasts/2gqXNRaXWRmrMV",
+            "url": "https://t.co/AL7qHSJLwL"
+          }
+        ]
+      },
+      "id": "2132053321762640220",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 521,
-        "like_count": 26,
+        "impression_count": 304,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 22
+        "retweet_count": 0
       },
-      "text": "LIVE: TRS President Kalvakuntla Kavitha Press Meet https://t.co/KBIu2hUrHj",
-      "url": "https://x.com/TRSparty_HQ/status/2131987692879851539"
+      "text": "News Nation LIVE TV: Rahul Gandhi Mathura Visit | PM Modi Foregin Visit | UP Vidhansabha | CM Yogi\n\n#breakingnews #livenews #hindinews #upnews #latestnews #politicalnews #electionnews #newsnation https://t.co/AL7qHSJLwL",
+      "url": "https://x.com/NewsNationTV/status/2132053321762640220"
     },
     {
       "author_id": "1586216598956048384",
-      "created_at": "2026-12-13T07:24:05.000Z",
+      "created_at": "2026-12-13T09:24:03.000Z",
       "edit_history_tweet_ids": [
-        "2132013672553947139"
+        "2132043862910849378"
       ],
-      "id": "2132013672553947139",
+      "entities": {
+        "urls": [
+          {
+            "description": "Live with Democrats for Trump — Ask Me Anything",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 71,
+            "expanded_url": "https://x.com/i/broadcasts/2nQXNkLVYXKaYJ",
+            "start": 48,
+            "status": 200,
+            "title": "Democrats for Trump",
+            "unwound_url": "https://x.com/i/broadcasts/2nQXNkLVYXKaYJ",
+            "url": "https://t.co/oT0iJUrB3O"
+          }
+        ]
+      },
+      "id": "2132043862910849378",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 14,
+        "impression_count": 9,
         "like_count": 0,
         "quote_count": 0,
-        "reply_count": 1,
+        "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Live with Democrats for Trump — Ask Me Anything https://t.co/OKKHeBXPxt",
-      "url": "https://x.com/DemsFor_Trump/status/2132013672553947139"
+      "text": "Live with Democrats for Trump — Ask Me Anything https://t.co/oT0iJUrB3O",
+      "url": "https://x.com/DemsFor_Trump/status/2132043862910849378"
     }
   ],
   "users": [
     {
+      "id": "355989081",
+      "name": "ANI",
+      "public_metrics": {
+        "followers_count": 9489533,
+        "following_count": 0,
+        "like_count": 71,
+        "listed_count": 7895,
+        "media_count": 772924,
+        "tweet_count": 1210295
+      },
+      "username": "ANI",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
       "id": "973080382991097857",
       "name": "DD News Gujarati",
       "public_metrics": {
-        "followers_count": 203353,
+        "followers_count": 203352,
         "following_count": 341,
         "like_count": 5075,
         "listed_count": 155,
-        "media_count": 181686,
-        "tweet_count": 221868
+        "media_count": 181698,
+        "tweet_count": 221880
       },
       "username": "DDNewsGujarati",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2131455460037300225",
-      "name": "Ninos Corner Tv",
-      "public_metrics": {
-        "followers_count": 0,
-        "following_count": 8,
-        "like_count": 0,
-        "listed_count": 0,
-        "media_count": 33,
-        "tweet_count": 164
-      },
-      "username": "NinosCornertv_",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1478752562107068419",
-      "name": "FindRichardHalliday",
-      "public_metrics": {
-        "followers_count": 387,
-        "following_count": 91,
-        "like_count": 377,
-        "listed_count": 2,
-        "media_count": 2397,
-        "tweet_count": 5332
-      },
-      "username": "USArmy_FtBliss",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "16116288",
-      "name": "rolandsmartin",
-      "public_metrics": {
-        "followers_count": 710728,
-        "following_count": 4223,
-        "like_count": 96605,
-        "listed_count": 4653,
-        "media_count": 34804,
-        "tweet_count": 703502
-      },
-      "username": "rolandsmartin",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "251047484",
-      "name": "Gbemi Dennis™",
-      "public_metrics": {
-        "followers_count": 57909,
-        "following_count": 31473,
-        "like_count": 100366,
-        "listed_count": 24,
-        "media_count": 10495,
-        "tweet_count": 92617
-      },
-      "username": "GbemiDennis",
       "verified": true,
       "verified_type": "blue"
     },
@@ -378,7 +620,7 @@
       "id": "1866816245456162816",
       "name": "Pulse of Africa - English",
       "public_metrics": {
-        "followers_count": 2914,
+        "followers_count": 2913,
         "following_count": 0,
         "like_count": 4,
         "listed_count": 4,
@@ -390,47 +632,17 @@
       "verified_type": "none"
     },
     {
-      "id": "1339166129110065152",
-      "name": "GB News",
-      "public_metrics": {
-        "followers_count": 994830,
-        "following_count": 50,
-        "like_count": 0,
-        "listed_count": 2722,
-        "media_count": 172939,
-        "tweet_count": 335196
-      },
-      "username": "GBNEWS",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
       "id": "755967403",
       "name": "Tolovetrouble / Project Dechi Activated",
       "public_metrics": {
         "followers_count": 1448,
         "following_count": 5471,
-        "like_count": 128609,
+        "like_count": 128616,
         "listed_count": 23,
         "media_count": 4571,
-        "tweet_count": 50461
+        "tweet_count": 50463
       },
       "username": "tolovetrouble",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1691380072517664769",
-      "name": "NSC9 News",
-      "public_metrics": {
-        "followers_count": 688,
-        "following_count": 4,
-        "like_count": 1562,
-        "listed_count": 0,
-        "media_count": 24102,
-        "tweet_count": 36934
-      },
-      "username": "nsc9news",
       "verified": true,
       "verified_type": "blue"
     },
@@ -438,44 +650,74 @@
       "id": "19897138",
       "name": "IndiaToday",
       "public_metrics": {
-        "followers_count": 6281816,
+        "followers_count": 6281844,
         "following_count": 79,
         "like_count": 4431,
-        "listed_count": 7331,
-        "media_count": 594062,
-        "tweet_count": 1557494
+        "listed_count": 7330,
+        "media_count": 594096,
+        "tweet_count": 1557532
       },
       "username": "IndiaToday",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "974995792380473345",
-      "name": "ChannelOne TV",
+      "id": "1762191519019053056",
+      "name": "TheSNLF",
       "public_metrics": {
-        "followers_count": 438618,
-        "following_count": 70,
-        "like_count": 1827,
-        "listed_count": 211,
-        "media_count": 62401,
-        "tweet_count": 157615
+        "followers_count": 2139,
+        "following_count": 1911,
+        "like_count": 9112,
+        "listed_count": 10,
+        "media_count": 390,
+        "tweet_count": 18323
       },
-      "username": "Channel1TVGHA",
+      "username": "TheSnlf",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2047851755644571648",
-      "name": "Telangana Rakshana Sena",
+      "id": "1859586303886528512",
+      "name": "DugOut Diaries",
       "public_metrics": {
-        "followers_count": 1542,
-        "following_count": 1,
-        "like_count": 275,
-        "listed_count": 0,
-        "media_count": 1263,
-        "tweet_count": 1593
+        "followers_count": 2016,
+        "following_count": 2171,
+        "like_count": 15563,
+        "listed_count": 4,
+        "media_count": 851,
+        "tweet_count": 7165
       },
-      "username": "TRSparty_HQ",
+      "username": "thesnlfdod",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "935942321756966912",
+      "name": "Real America's Voice (RAV)",
+      "public_metrics": {
+        "followers_count": 577114,
+        "following_count": 1928,
+        "like_count": 12317,
+        "listed_count": 1603,
+        "media_count": 88772,
+        "tweet_count": 141102
+      },
+      "username": "RealAmVoice",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "1039015705",
+      "name": "News Nation",
+      "public_metrics": {
+        "followers_count": 397978,
+        "following_count": 17,
+        "like_count": 1955,
+        "listed_count": 769,
+        "media_count": 308330,
+        "tweet_count": 621580
+      },
+      "username": "NewsNationTV",
       "verified": true,
       "verified_type": "blue"
     },
@@ -485,10 +727,10 @@
       "public_metrics": {
         "followers_count": 504,
         "following_count": 235,
-        "like_count": 6273,
+        "like_count": 6274,
         "listed_count": 11,
         "media_count": 1009,
-        "tweet_count": 18334
+        "tweet_count": 18336
       },
       "username": "DemsFor_Trump",
       "verified": true,
