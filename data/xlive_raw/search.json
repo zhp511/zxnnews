@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-14T14:09:47Z",
+  "fetched_at": "2026-12-14T16:08:40Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-14T11:09:47Z",
+    "start_time": "2026-12-14T13:08:40Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,41 +25,94 @@
   },
   "data": [
     {
-      "author_id": "398537661",
-      "created_at": "2026-12-14T12:52:25.000Z",
+      "author_id": "19383279",
+      "created_at": "2026-12-14T14:10:14.000Z",
       "edit_history_tweet_ids": [
-        "2132458691878162507",
-        "2132462790329692339"
+        "2132478272466210978"
       ],
-      "id": "2132458691878162507",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1017,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "Live Press Conference: 8:15 AM CT: HC Robert Saleh",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 75,
+            "expanded_url": "https://x.com/i/broadcasts/2KoqPvvWLnElgQ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132478274735366144/LGu0HOF0?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132478274735366144/LGu0HOF0?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 52,
+            "status": 200,
+            "title": "Tennessee Titans",
+            "unwound_url": "https://x.com/i/broadcasts/2KoqPvvWLnElgQ",
+            "url": "https://t.co/OMVv38HaKT"
+          }
+        ]
       },
-      "text": "PRESS CONFERENCE | LAUNCH THE FESTIVE SEASON ROAD SAFETY ENFORCEMENT OPERATIONS https://t.co/i7gozUe1BR",
-      "url": "https://x.com/UgandaMediaCent/status/2132458691878162507"
+      "id": "2132478272466210978",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5648,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 7
+      },
+      "text": "Live Press Conference: 8:15 AM CT: HC Robert Saleh  https://t.co/OMVv38HaKT",
+      "url": "https://x.com/Titans/status/2132478272466210978"
     },
     {
-      "author_id": "1609327575200923654",
-      "created_at": "2026-12-14T12:57:23.000Z",
+      "author_id": "19834403",
+      "created_at": "2026-12-14T16:03:36.000Z",
       "edit_history_tweet_ids": [
-        "2132459939385762029"
+        "2132506802948301065"
       ],
-      "id": "2132459939385762029",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1868,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "Mayor Mamdani Holds Press Conference to Make Small Business Announcement",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqYLkbAyKyMO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132506845700841472/ni4OwcuC?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132506845700841472/ni4OwcuC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "Mayor Zohran Kwame Mamdani",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqYLkbAyKyMO",
+            "url": "https://t.co/YHM879QpaP"
+          }
+        ]
       },
-      "text": "LIVE - The White House Podcast  🏛️ 🔴 https://t.co/3tu3WVEgN1",
-      "url": "https://x.com/FreePeopleRadio/status/2132459939385762029"
+      "id": "2132506802948301065",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 6194,
+        "like_count": 67,
+        "quote_count": 0,
+        "reply_count": 18,
+        "retweet_count": 5
+      },
+      "text": "Mayor Mamdani Holds Press Conference to Make Small Business Announcement https://t.co/YHM879QpaP",
+      "url": "https://x.com/NYCMayor/status/2132506802948301065"
     },
     {
       "author_id": "1731447196455989248",
@@ -67,13 +120,40 @@
       "edit_history_tweet_ids": [
         "2132475093645218105"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump News, Democratic Politics & 2026 Election Updates | TMM S7E156",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXznVLRdoEMj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132475136229969920/U1-SBj_I?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132475136229969920/U1-SBj_I?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "2WAY",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXznVLRdoEMj",
+            "url": "https://t.co/QYHhOmH895"
+          }
+        ]
+      },
       "id": "2132475093645218105",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 603,
-        "like_count": 1,
+        "bookmark_count": 1,
+        "impression_count": 1727,
+        "like_count": 7,
         "quote_count": 0,
-        "reply_count": 1,
+        "reply_count": 2,
         "retweet_count": 0
       },
       "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E156 https://t.co/QYHhOmH895",
@@ -85,10 +165,37 @@
       "edit_history_tweet_ids": [
         "2132475092726583687"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump News, Democratic Politics & 2026 Election Updates | TMM S7E156",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 96,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXznVoedykNX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132475135324008448/0Ic_D2pe?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132475135324008448/0Ic_D2pe?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 73,
+            "status": 200,
+            "title": "Walking Duck",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXznVoedykNX",
+            "url": "https://t.co/tNC0jWFLyz"
+          }
+        ]
+      },
       "id": "2132475092726583687",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1,
+        "impression_count": 13,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -98,40 +205,133 @@
       "url": "https://x.com/Walkingduckprod/status/2132475092726583687"
     },
     {
-      "author_id": "1039015705",
-      "created_at": "2026-12-14T12:22:25.000Z",
+      "author_id": "2095092770046169089",
+      "created_at": "2026-12-14T15:10:37.000Z",
       "edit_history_tweet_ids": [
-        "2132451138847097319"
+        "2132493467515531317"
       ],
-      "id": "2132451138847097319",
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/broadcasts/1",
+            "end": 157,
+            "expanded_url": "https://x.com/i/broadcasts/1",
+            "start": 134,
+            "status": 404,
+            "unwound_url": "https://x.com/i/broadcasts/1",
+            "url": "https://t.co/hn9JqN6b44"
+          },
+          {
+            "display_url": "pic.x.com/Rt23vYvReU",
+            "end": 182,
+            "expanded_url": "https://x.com/RealAlexJones/status/1892385664143933737/video/1",
+            "media_key": "7_1892385521017507840",
+            "start": 159,
+            "url": "https://t.co/Rt23vYvReU"
+          }
+        ]
+      },
+      "id": "2132493467515531317",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 295,
+        "impression_count": 1,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "News Nation LIVE TV: Amit Shah | PM Modi US Visit | Indigo | UP Election 2027 | CM Yogi | Hindi News\n\n#hindinews #breakingnews #newsnation https://t.co/ZKYzkXM4t1",
-      "url": "https://x.com/NewsNationTV/status/2132451138847097319"
+      "text": "Breaking! Elon Musk Agrees With President Trump That Volodymyr Zelensky Is A Dangerous Dictator\n\nMore Breaking News and Reports Here:\nhttps://t.co/hn9JqN6b44… https://t.co/Rt23vYvReU",
+      "url": "https://x.com/Unknown4ptu/status/2132493467515531317"
     },
     {
-      "author_id": "104872280",
-      "created_at": "2026-12-14T12:00:23.000Z",
+      "author_id": "17963831",
+      "created_at": "2026-12-14T15:30:26.000Z",
       "edit_history_tweet_ids": [
-        "2132445595893743813"
+        "2132498457268990442"
       ],
-      "id": "2132445595893743813",
+      "entities": {
+        "urls": [
+          {
+            "description": "DAVE ANDERSON MORNING NEWS (D.A.M.N) 12.14.2026 | News • Culture • Politics • Roast • No B.S",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2kEXzeEmnMmoLE",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132498499769860096/DapbbRLU?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132498499769860096/DapbbRLU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 93,
+            "status": 200,
+            "title": "Dave Anderson",
+            "unwound_url": "https://x.com/i/broadcasts/2kEXzeEmnMmoLE",
+            "url": "https://t.co/1hxk4kckdw"
+          }
+        ]
+      },
+      "id": "2132498457268990442",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1594,
-        "like_count": 0,
+        "impression_count": 32,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
-      "text": "🚨 Citi FM LIVE!!! | Citi Prime News - Breaking News From Ghana | 14-12-26 | #CitiNewsroom https://t.co/vcvhGyDHLq",
-      "url": "https://x.com/Citi973/status/2132445595893743813"
+      "text": "DAVE ANDERSON MORNING NEWS (D.A.M.N) 12.14.2026 | News • Culture • Politics • Roast • No B.S https://t.co/1hxk4kckdw",
+      "url": "https://x.com/DaBusinessBully/status/2132498457268990442"
+    },
+    {
+      "author_id": "15212187",
+      "created_at": "2026-12-14T16:03:55.000Z",
+      "edit_history_tweet_ids": [
+        "2132506882363285715"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🚨BUCKLE-UP: GOP Shock Landslide Election Victory As Trump Declares Globalism DEAD At G20",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2aWZBKAgWAdmlN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132506973702606849/aeMSFpoV?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132506973702606849/aeMSFpoV?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "Benny Johnson",
+            "unwound_url": "https://x.com/i/broadcasts/2aWZBKAgWAdmlN",
+            "url": "https://t.co/MZmFRUjEZx"
+          }
+        ]
+      },
+      "id": "2132506882363285715",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 6452,
+        "like_count": 52,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 12
+      },
+      "text": "🚨BUCKLE-UP: GOP Shock Landslide Election Victory As Trump Declares Globalism DEAD At G20 https://t.co/MZmFRUjEZx",
+      "url": "https://x.com/bennyjohnson/status/2132506882363285715"
     },
     {
       "author_id": "1519009150042206208",
@@ -139,10 +339,37 @@
       "edit_history_tweet_ids": [
         "2132475731267420324"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Black Fatigue: America's Breaking Point | Secret America Live! - Episode 297",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 100,
+            "expanded_url": "https://x.com/i/broadcasts/2QnQrvmPkJEkZd",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132381092267048960/K4DAUQKi?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132381092267048960/K4DAUQKi?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 77,
+            "status": 200,
+            "title": "Talk Red",
+            "unwound_url": "https://x.com/i/broadcasts/2QnQrvmPkJEkZd",
+            "url": "https://t.co/dg8ReqpKJz"
+          }
+        ]
+      },
       "id": "2132475731267420324",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 85,
+        "impression_count": 203,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -152,246 +379,530 @@
       "url": "https://x.com/TalkRedOfficial/status/2132475731267420324"
     },
     {
-      "author_id": "1900375238548086788",
-      "created_at": "2026-12-14T12:55:31.000Z",
+      "author_id": "1572199491503022080",
+      "created_at": "2026-12-14T14:19:08.000Z",
       "edit_history_tweet_ids": [
-        "2132459470324199666"
+        "2132480510869840367"
       ],
-      "id": "2132459470324199666",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 540,
-        "like_count": 17,
-        "quote_count": 3,
-        "reply_count": 1,
-        "retweet_count": 12
+      "entities": {
+        "urls": [
+          {
+            "description": "Breaking News, Internet Drama, & Body Cam Reaction - Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 85,
+            "expanded_url": "https://x.com/i/broadcasts/2NgVeOoBjYNzeE",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132480553462964225/VRaRxCF7?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132480553462964225/VRaRxCF7?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 62,
+            "status": 200,
+            "title": "GamingWade",
+            "unwound_url": "https://x.com/i/broadcasts/2NgVeOoBjYNzeE",
+            "url": "https://t.co/7fpHuOtHPN"
+          }
+        ]
       },
-      "text": "🇺🇸 President Donald Trump Hosts G20 Summit at Doral Resort in Miami, Florida (Day 1) [LIVE] https://t.co/5zAR11jugp",
-      "url": "https://x.com/magnonewsworld/status/2132459470324199666"
-    },
-    {
-      "author_id": "1900375238548086788",
-      "created_at": "2026-12-14T12:18:49.000Z",
-      "edit_history_tweet_ids": [
-        "2132450234261197023"
-      ],
-      "id": "2132450234261197023",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1084,
-        "like_count": 17,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 11
-      },
-      "text": "🇺🇸 Heavy Security Surrounds President Trump G20 Summit at Doral Miami Florida [LIVE] https://t.co/KHBG8A2Jcg",
-      "url": "https://x.com/magnonewsworld/status/2132450234261197023"
-    },
-    {
-      "author_id": "355989081",
-      "created_at": "2026-12-14T14:07:21.000Z",
-      "edit_history_tweet_ids": [
-        "2132477545757257889"
-      ],
-      "id": "2132477545757257889",
+      "id": "2132480510869840367",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 7195,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "WATCH LIVE: President Trump Hosts World Leaders in Florida at G20 Summit I USA I Full Coverage https://t.co/kOvWF0hk9M",
-      "url": "https://x.com/ANI/status/2132477545757257889"
-    },
-    {
-      "author_id": "1900375238548086788",
-      "created_at": "2026-12-14T12:21:15.000Z",
-      "edit_history_tweet_ids": [
-        "2132450846902222908"
-      ],
-      "id": "2132450846902222908",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1006,
-        "like_count": 17,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 8
-      },
-      "text": "🇺🇸 Heavy Security Surrounds President Trump G20's Summit at Doral in Miami, Florida [LIVE] https://t.co/3bD71sHoQP",
-      "url": "https://x.com/magnonewsworld/status/2132450846902222908"
-    },
-    {
-      "author_id": "1796295960705822720",
-      "created_at": "2026-12-14T13:58:26.000Z",
-      "edit_history_tweet_ids": [
-        "2132475302093746368"
-      ],
-      "id": "2132475302093746368",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 61,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "text": "Looksmaxxer DESTORYS Women In Debate https://t.co/lzlFHxmeC6",
-      "url": "https://x.com/JackNapierNot/status/2132475302093746368"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2026-12-14T12:25:10.000Z",
-      "edit_history_tweet_ids": [
-        "2132451834149458198"
-      ],
-      "id": "2132451834149458198",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2549,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "#LIVE | Did TVK boycott Congress huddle? Watch the top stories from South on #Super6 with @Akshita_N #ITLivestream https://t.co/WIdzOGq3DY",
-      "url": "https://x.com/IndiaToday/status/2132451834149458198"
-    },
-    {
-      "author_id": "1975340139812429824",
-      "created_at": "2026-12-14T12:59:44.000Z",
-      "edit_history_tweet_ids": [
-        "2132460529201340883"
-      ],
-      "id": "2132460529201340883",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 167,
-        "like_count": 9,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 5
-      },
-      "text": "\"Dunhee's Dail News\" https://t.co/wIm6zYJPKO",
-      "url": "https://x.com/Conspiracy1717/status/2132460529201340883"
-    },
-    {
-      "author_id": "1602267348068597760",
-      "created_at": "2026-12-14T13:29:17.000Z",
-      "edit_history_tweet_ids": [
-        "2132467965626871919"
-      ],
-      "id": "2132467965626871919",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 9,
+        "impression_count": 8,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Monday Mourning- News Hangover?? https://t.co/SZfy7uJHgn",
-      "url": "https://x.com/trixieinthemix2/status/2132467965626871919"
+      "text": "Breaking News, Internet Drama, &amp; Body Cam Reaction - Live https://t.co/7fpHuOtHPN",
+      "url": "https://x.com/colludiumwolf/status/2132480510869840367"
     },
     {
-      "author_id": "85814753",
-      "created_at": "2026-12-14T11:11:19.000Z",
+      "author_id": "4041824789",
+      "created_at": "2026-12-14T14:32:19.000Z",
       "edit_history_tweet_ids": [
-        "2132433246248145285"
+        "2132483828786565161"
       ],
-      "id": "2132433246248145285",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 357,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "RSBN 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "url": "https://t.co/3aINH2mQoA"
+          }
+        ]
       },
-      "text": "Sandesh News https://t.co/WoQpGT2xpc",
-      "url": "https://x.com/sandeshnews/status/2132433246248145285"
-    },
-    {
-      "author_id": "37242574",
-      "created_at": "2026-12-14T14:05:45.000Z",
-      "edit_history_tweet_ids": [
-        "2132477145398034942"
-      ],
-      "id": "2132477145398034942",
+      "id": "2132483828786565161",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 5,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+        "bookmark_count": 23,
+        "impression_count": 15348,
+        "like_count": 201,
+        "quote_count": 14,
+        "reply_count": 9,
+        "retweet_count": 72
       },
-      "text": "Waivers, Fantasy News &amp; Risers/Fallers- WEEK 14 REACTIONS https://t.co/d2d4s8fx8E",
-      "url": "https://x.com/BirdmanFF/status/2132477145398034942"
+      "text": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26 https://t.co/3aINH2mQoA",
+      "url": "https://x.com/RSBNetwork/status/2132483828786565161"
     },
     {
-      "author_id": "1672975050222321665",
-      "created_at": "2026-12-14T12:30:16.000Z",
+      "author_id": "61011257",
+      "created_at": "2026-12-14T15:00:02.000Z",
       "edit_history_tweet_ids": [
-        "2132453114032660742"
+        "2132490807038857334"
       ],
-      "id": "2132453114032660742",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 5,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 113,
+            "expanded_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 90,
+            "status": 200,
+            "title": "RSBN 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "url": "https://t.co/F2HNijPUun"
+          }
+        ]
       },
-      "text": "12/14/2026 | Daily AI News from GAI Insights https://t.co/mK4EVxtqz6",
-      "url": "https://x.com/GaIinsights/status/2132453114032660742"
-    },
-    {
-      "author_id": "1705649608964091904",
-      "created_at": "2026-12-14T12:30:15.000Z",
-      "edit_history_tweet_ids": [
-        "2132453110786212180"
-      ],
-      "id": "2132453110786212180",
+      "id": "2132490807038857334",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 43,
-        "like_count": 1,
+        "impression_count": 27,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "🎙️ UNFILTERED VISION NEWS | MONDAY RECAP!!! https://t.co/iHoPKOujcz",
-      "url": "https://x.com/itsourturnrp/status/2132453110786212180"
+      "text": "🚨LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26 https://t.co/F2HNijPUun",
+      "url": "https://x.com/realjamesrossi/status/2132490807038857334"
     },
     {
-      "author_id": "15555396",
-      "created_at": "2026-12-14T13:05:56.000Z",
+      "author_id": "2002517143246774272",
+      "created_at": "2026-12-14T15:39:07.000Z",
       "edit_history_tweet_ids": [
-        "2132462092854685861"
+        "2132500639561248850"
       ],
-      "id": "2132462092854685861",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 23,
+            "expanded_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 0,
+            "status": 200,
+            "title": "RSBN 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "url": "https://t.co/diaiO42OnX"
+          }
+        ]
+      },
+      "id": "2132500639561248850",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 114,
-        "like_count": 3,
+        "impression_count": 28,
+        "like_count": 0,
         "quote_count": 0,
-        "reply_count": 1,
+        "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "The Valley's Morning News 12/014/2026 https://t.co/9moTaPZp24",
-      "url": "https://x.com/710KURV/status/2132462092854685861"
+      "text": "https://t.co/diaiO42OnX LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+      "url": "https://x.com/MelgarPaolo96/status/2132500639561248850"
     },
     {
-      "author_id": "1705649608964091904",
-      "created_at": "2026-12-14T12:30:31.000Z",
+      "author_id": "1577338277857841152",
+      "created_at": "2026-12-14T14:44:23.000Z",
       "edit_history_tweet_ids": [
-        "2132453177807262114"
+        "2132486865450418448"
       ],
-      "id": "2132453177807262114",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 113,
+            "expanded_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 90,
+            "status": 200,
+            "title": "RSBN 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "url": "https://t.co/MeHN2euCc7"
+          }
+        ]
+      },
+      "id": "2132486865450418448",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 553,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26\n\nhttps://t.co/MeHN2euCc7",
+      "url": "https://x.com/realBruceSnyder/status/2132486865450418448"
+    },
+    {
+      "author_id": "1884415074489503744",
+      "created_at": "2026-12-14T14:53:04.000Z",
+      "edit_history_tweet_ids": [
+        "2132489051030663223"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 141,
+            "expanded_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 118,
+            "status": 200,
+            "title": "RSBN 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "url": "https://t.co/51bh8NimU8"
+          },
+          {
+            "description": "Join RSBN LIVE for complete coverage of the G20 Summit at Trump National Doral, where President Trump will serve as Summit Chair. Tune in at 9:30 AM EST on December 14, 2026. 10% Off Everything at All",
+            "display_url": "rumble.com/v7jwgek-live-p…",
+            "end": 166,
+            "expanded_url": "https://rumble.com/v7jwgek-live-president-trump-hosts-g20-leaders-summit-at-trump-national-in-doral-fl.html?e9s=src_v1_mfp%2Csrc_v1_mfp_a",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132489052788084738/YpDtXIGH?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132489052788084738/YpDtXIGH?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 143,
+            "status": 200,
+            "title": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "unwound_url": "https://rumble.com/v7jwgek-live-president-trump-hosts-g20-leaders-summit-at-trump-national-in-doral-fl.html?e9s=src_v1_mfp%2Csrc_v1_mfp_a",
+            "url": "https://t.co/V9cAase0Fa"
+          },
+          {
+            "display_url": "pic.x.com/RxTqjSfJwk",
+            "end": 190,
+            "expanded_url": "https://x.com/Scramblepad/status/2132489051030663223/photo/1",
+            "media_key": "3_2132488488859709440",
+            "start": 167,
+            "url": "https://t.co/RxTqjSfJwk"
+          }
+        ]
+      },
+      "id": "2132489051030663223",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE AND REPLAY : \n\nPresident Trump Hosts G20 Leaders Summit at Trump National in Doral, FL\nMONDAY 14 DECEMBER 2026 \n\nhttps://t.co/51bh8NimU8\n\nhttps://t.co/V9cAase0Fa https://t.co/RxTqjSfJwk",
+      "url": "https://x.com/Scramblepad/status/2132489051030663223"
+    },
+    {
+      "author_id": "1884415074489503744",
+      "created_at": "2026-12-14T15:03:14.000Z",
+      "edit_history_tweet_ids": [
+        "2132491609312817164"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 141,
+            "expanded_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132483830413996032/KXNQZVEX?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 118,
+            "status": 200,
+            "title": "RSBN 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2POnNbbEMybaog",
+            "url": "https://t.co/51bh8NimU8"
+          },
+          {
+            "description": "Join RSBN LIVE for complete coverage of the G20 Summit at Trump National Doral, where President Trump will serve as Summit Chair. Tune in at 9:30 AM EST on December 14, 2026. 10% Off Everything at All",
+            "display_url": "rumble.com/v7jwgek-live-p…",
+            "end": 165,
+            "expanded_url": "https://rumble.com/v7jwgek-live-president-trump-hosts-g20-leaders-summit-at-trump-national-in-doral-fl.html?e9s=src_v1_mfp%2Csrc_v1_mfp_a",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132489052788084738/YpDtXIGH?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132489052788084738/YpDtXIGH?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 142,
+            "status": 200,
+            "title": "LIVE: President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL - 12/14/26",
+            "unwound_url": "https://rumble.com/v7jwgek-live-president-trump-hosts-g20-leaders-summit-at-trump-national-in-doral-fl.html?e9s=src_v1_mfp%2Csrc_v1_mfp_a",
+            "url": "https://t.co/V9cAase0Fa"
+          },
+          {
+            "display_url": "pic.x.com/B7DwcAWHMe",
+            "end": 189,
+            "expanded_url": "https://x.com/Scramblepad/status/2132491609312817164/photo/1",
+            "media_key": "3_2132491592111996928",
+            "start": 166,
+            "url": "https://t.co/B7DwcAWHMe"
+          },
+          {
+            "display_url": "pic.x.com/B7DwcAWHMe",
+            "end": 189,
+            "expanded_url": "https://x.com/Scramblepad/status/2132491609312817164/photo/2",
+            "media_key": "3_2132491592107749376",
+            "start": 166,
+            "url": "https://t.co/B7DwcAWHMe"
+          },
+          {
+            "display_url": "pic.x.com/B7DwcAWHMe",
+            "end": 189,
+            "expanded_url": "https://x.com/Scramblepad/status/2132491609312817164/photo/3",
+            "media_key": "3_2132491592120295424",
+            "start": 166,
+            "url": "https://t.co/B7DwcAWHMe"
+          },
+          {
+            "display_url": "pic.x.com/B7DwcAWHMe",
+            "end": 189,
+            "expanded_url": "https://x.com/Scramblepad/status/2132491609312817164/photo/4",
+            "media_key": "3_2132491592124551168",
+            "start": 166,
+            "url": "https://t.co/B7DwcAWHMe"
+          }
+        ]
+      },
+      "id": "2132491609312817164",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "LIVE AND REPLAY :   President Trump Hosts G20 Leaders Summit at Trump National in Doral, FL MONDAY 14 DECEMBER 2026   https://t.co/51bh8NimU8 https://t.co/V9cAase0Fa https://t.co/B7DwcAWHMe",
+      "url": "https://x.com/Scramblepad/status/2132491609312817164"
+    },
+    {
+      "author_id": "1879644163769335808",
+      "created_at": "2026-12-14T16:04:53.000Z",
+      "edit_history_tweet_ids": [
+        "2132507127696507059"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Participates in a G20 Plenary Session",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2JQJkYAdXQoNjy",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132507170260324352/cmB7A3UI?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132507170260324352/cmB7A3UI?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2JQJkYAdXQoNjy",
+            "url": "https://t.co/Yc3vN7cDsD"
+          }
+        ]
+      },
+      "id": "2132507127696507059",
+      "public_metrics": {
+        "bookmark_count": 8,
+        "impression_count": 24636,
+        "like_count": 152,
+        "quote_count": 3,
+        "reply_count": 22,
+        "retweet_count": 52
+      },
+      "text": "President Trump Participates in a G20 Plenary Session https://t.co/Yc3vN7cDsD",
+      "url": "https://x.com/WhiteHouse/status/2132507127696507059"
+    },
+    {
+      "author_id": "1053941908722991105",
+      "created_at": "2026-12-14T15:57:23.000Z",
+      "edit_history_tweet_ids": [
+        "2132505238573654241"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Donald Trump Hosts First G20 Plenary Session on Growth and Deregulation in Miami",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2LPNaWOVorERmb",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132505280982257664/DlwysKRh?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132505280982257664/DlwysKRh?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 91,
+            "status": 200,
+            "title": "MEAWW News",
+            "unwound_url": "https://x.com/i/broadcasts/2LPNaWOVorERmb",
+            "url": "https://t.co/XgEN23yEhz"
+          }
+        ]
+      },
+      "id": "2132505238573654241",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 23,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "President Donald Trump Hosts First G20 Plenary Session on Growth and Deregulation in Miami https://t.co/XgEN23yEhz",
+      "url": "https://x.com/meawwcom/status/2132505238573654241"
+    },
+    {
+      "author_id": "2002517143246774272",
+      "created_at": "2026-12-14T15:41:46.000Z",
+      "edit_history_tweet_ids": [
+        "2132501308007473200"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🇺🇸 Heavy Security Surrounds President Trump G20's Summit at Doral in Miami, Florida [LIVE]",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 23,
+            "expanded_url": "https://x.com/i/broadcasts/2BloyMPnlyQLNk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132450848521216000/KtGqXVrL?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132450848521216000/KtGqXVrL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 0,
+            "status": 200,
+            "title": "MAGNO NEWS WORLD",
+            "unwound_url": "https://x.com/i/broadcasts/2BloyMPnlyQLNk",
+            "url": "https://t.co/zOTYuZaDTt"
+          }
+        ]
+      },
+      "id": "2132501308007473200",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 29,
@@ -400,111 +911,353 @@
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🎙️ UNFILTERED VISION NEWS | MONDAY RECAP!!! https://t.co/Wir3k0PoFH",
-      "url": "https://x.com/itsourturnrp/status/2132453177807262114"
+      "text": "https://t.co/zOTYuZaDTt 🇺🇸 Heavy Security Surrounds President Trump G20's Summit at Doral in Miami, Florida [LIVE]",
+      "url": "https://x.com/MelgarPaolo96/status/2132501308007473200"
     },
     {
-      "author_id": "14117196",
-      "created_at": "2026-12-14T12:30:15.000Z",
+      "author_id": "1367531",
+      "created_at": "2026-12-14T15:54:57.000Z",
       "edit_history_tweet_ids": [
-        "2132453113550307492"
+        "2132504624129257569"
       ],
-      "id": "2132453113550307492",
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: President Trump meets with world leaders at the G20 summit",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2kEgdpQjNprEXo",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132504240035627008/CGs8j9ja?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132504240035627008/CGs8j9ja?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "Fox News",
+            "unwound_url": "https://x.com/i/broadcasts/2kEgdpQjNprEXo",
+            "url": "https://t.co/W1fm4H9NB3"
+          }
+        ]
+      },
+      "id": "2132504624129257569",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 31257,
+        "like_count": 65,
+        "quote_count": 3,
+        "reply_count": 18,
+        "retweet_count": 18
+      },
+      "text": "WATCH LIVE: President Trump meets with world leaders at the G20 summit\nhttps://t.co/W1fm4H9NB3",
+      "url": "https://x.com/FoxNews/status/2132504624129257569"
+    },
+    {
+      "author_id": "1585667220591345674",
+      "created_at": "2026-12-14T14:45:07.000Z",
+      "edit_history_tweet_ids": [
+        "2132487051945582925"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Badlands Coverage: President Trump and World Leaders at the G20",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 87,
+            "expanded_url": "https://x.com/i/broadcasts/2YRevWbnBKYpPM",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132487094408802304/6_72Cpdh?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132487094408802304/6_72Cpdh?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 64,
+            "status": 200,
+            "title": "Badlands Media",
+            "unwound_url": "https://x.com/i/broadcasts/2YRevWbnBKYpPM",
+            "url": "https://t.co/UkNDM4QWVX"
+          }
+        ]
+      },
+      "id": "2132487051945582925",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 538,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Badlands Coverage: President Trump and World Leaders at the G20 https://t.co/UkNDM4QWVX",
+      "url": "https://x.com/BadlandsMedia_/status/2132487051945582925"
+    },
+    {
+      "author_id": "951102264",
+      "created_at": "2026-12-14T15:53:05.000Z",
+      "edit_history_tweet_ids": [
+        "2132504158141837816"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "U.S. President Donald Trump Chairs Opening G20 Plenary Session on Growth & Deregulation",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 115,
+            "expanded_url": "https://x.com/i/broadcasts/2JQJkMYBzgpXjn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132504160754950144/Bz1lxfi8?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132504160754950144/Bz1lxfi8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 92,
+            "status": 200,
+            "title": "McGill Media",
+            "unwound_url": "https://x.com/i/broadcasts/2JQJkMYBzgpXjn",
+            "url": "https://t.co/KJcKvBdyCm"
+          }
+        ]
+      },
+      "id": "2132504158141837816",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
+        "impression_count": 43,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "12/14/2026 | Daily AI News from GAI Insights https://t.co/VqPSSc2Yj5",
-      "url": "https://x.com/jjsviokla/status/2132453113550307492"
+      "text": "U.S. President Donald Trump Chairs Opening G20 Plenary Session on Growth &amp; Deregulation https://t.co/KJcKvBdyCm",
+      "url": "https://x.com/GoMcGillMedia/status/2132504158141837816"
     },
     {
-      "author_id": "91966685",
-      "created_at": "2026-12-14T12:01:57.000Z",
+      "author_id": "1420014400744927245",
+      "created_at": "2026-12-14T15:25:35.000Z",
       "edit_history_tweet_ids": [
-        "2132445989407527262",
-        "2132446100166492271"
+        "2132497236986597678"
       ],
-      "id": "2132445989407527262",
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: President Trump Hosts G20 Summit in Florida",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 79,
+            "expanded_url": "https://x.com/i/broadcasts/2BloypPeXElrRL",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132497279441334272/K50dSxOQ?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132497279441334272/K50dSxOQ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 56,
+            "status": 200,
+            "title": "Off The Press",
+            "unwound_url": "https://x.com/i/broadcasts/2BloypPeXElrRL",
+            "url": "https://t.co/A7g2DZG2G3"
+          }
+        ]
+      },
+      "id": "2132497236986597678",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 919,
+        "impression_count": 140,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "WATCH LIVE: President Trump Hosts G20 Summit in Florida https://t.co/A7g2DZG2G3",
+      "url": "https://x.com/OffThePress1/status/2132497236986597678"
+    },
+    {
+      "author_id": "2002517143246774272",
+      "created_at": "2026-12-14T15:38:38.000Z",
+      "edit_history_tweet_ids": [
+        "2132500521025986871"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "WATCH LIVE: President Trump Hosts World Leaders in Florida at G20 Summit I USA I Full Coverage",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 23,
+            "expanded_url": "https://x.com/i/broadcasts/2KoqPvXOrWvjYe",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132477588513914880/Hn9fvl3X?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132477588513914880/Hn9fvl3X?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 0,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2KoqPvXOrWvjYe",
+            "url": "https://t.co/07FBXGzjXq"
+          }
+        ]
+      },
+      "id": "2132500521025986871",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 44,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Midday News with Maame Esi Nyamekye Thompson | Monday, December 14, 2026 https://t.co/ax3vdvHHD2",
-      "url": "https://x.com/Joy997FM/status/2132445989407527262"
+      "text": "https://t.co/07FBXGzjXq WATCH LIVE: President Trump Hosts World Leaders in Florida at G20 Summit I USA I Full Coverage",
+      "url": "https://x.com/MelgarPaolo96/status/2132500521025986871"
     },
     {
-      "author_id": "2530363285",
-      "created_at": "2026-12-14T12:06:22.000Z",
+      "author_id": "1053941908722991105",
+      "created_at": "2026-12-14T15:53:06.000Z",
       "edit_history_tweet_ids": [
-        "2132447102269616633"
+        "2132504159018525159"
       ],
-      "id": "2132447102269616633",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 3180,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
+      "entities": {
+        "urls": [
+          {
+            "description": "President Donald Trump Hosts First G20 Plenary Session on Growth and Deregulation in Miami",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYjPbgNQALbm",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132504161535062016/mXYqomf2?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132504161535062016/mXYqomf2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 91,
+            "status": 200,
+            "title": "MEAWW News",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYjPbgNQALbm",
+            "url": "https://t.co/dqkm1O1Bs5"
+          }
+        ]
       },
-      "text": "LIVE: News Central; Oti Boateng SHS Teacher Faces Sexual Abuse Probe || 14-12-2026 https://t.co/LCPH3BNCdK",
-      "url": "https://x.com/tv3_ghana/status/2132447102269616633"
-    },
-    {
-      "author_id": "327419019",
-      "created_at": "2026-12-14T12:30:15.000Z",
-      "edit_history_tweet_ids": [
-        "2132453113546096682"
-      ],
-      "id": "2132453113546096682",
+      "id": "2132504159018525159",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 3,
+        "impression_count": 15,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "12/14/2026 | Daily AI News from GAI Insights https://t.co/NMdMsLCyfV",
-      "url": "https://x.com/amhrtech/status/2132453113546096682"
+      "text": "President Donald Trump Hosts First G20 Plenary Session on Growth and Deregulation in Miami https://t.co/dqkm1O1Bs5",
+      "url": "https://x.com/meawwcom/status/2132504159018525159"
+    },
+    {
+      "author_id": "951102264",
+      "created_at": "2026-12-14T15:57:23.000Z",
+      "edit_history_tweet_ids": [
+        "2132505239014044048"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "U.S. President Donald Trump Chairs Opening G20 Plenary Session on Growth & Deregulation",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 115,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYjPRddYRMgQ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132505281422610433/uwa4_lu2?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132505281422610433/uwa4_lu2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 92,
+            "status": 200,
+            "title": "McGill Media",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYjPRddYRMgQ",
+            "url": "https://t.co/LBxpBhN0ve"
+          }
+        ]
+      },
+      "id": "2132505239014044048",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "U.S. President Donald Trump Chairs Opening G20 Plenary Session on Growth &amp; Deregulation https://t.co/LBxpBhN0ve",
+      "url": "https://x.com/GoMcGillMedia/status/2132505239014044048"
     }
   ],
   "users": [
     {
-      "id": "398537661",
-      "name": "Uganda Media Centre",
+      "id": "19383279",
+      "name": "Tennessee Titans",
       "public_metrics": {
-        "followers_count": 619794,
-        "following_count": 184,
-        "like_count": 1354,
-        "listed_count": 464,
-        "media_count": 23479,
-        "tweet_count": 57113
+        "followers_count": 1046474,
+        "following_count": 1874,
+        "like_count": 26524,
+        "listed_count": 6629,
+        "media_count": 30716,
+        "tweet_count": 69049
       },
-      "username": "UgandaMediaCent",
+      "username": "Titans",
       "verified": true,
-      "verified_type": "government"
+      "verified_type": "business"
     },
     {
-      "id": "1609327575200923654",
-      "name": "Free People Radio",
+      "id": "19834403",
+      "name": "Mayor Zohran Kwame Mamdani",
       "public_metrics": {
-        "followers_count": 1368,
-        "following_count": 4,
-        "like_count": 12,
-        "listed_count": 0,
-        "media_count": 77,
-        "tweet_count": 323
+        "followers_count": 2895023,
+        "following_count": 108,
+        "like_count": 1390,
+        "listed_count": 6827,
+        "media_count": 11997,
+        "tweet_count": 41505
       },
-      "username": "FreePeopleRadio",
+      "username": "NYCMayor",
       "verified": true,
       "verified_type": "blue"
     },
@@ -514,10 +1267,10 @@
       "public_metrics": {
         "followers_count": 60484,
         "following_count": 832,
-        "like_count": 1648,
+        "like_count": 1650,
         "listed_count": 307,
         "media_count": 2544,
-        "tweet_count": 5327
+        "tweet_count": 5329
       },
       "username": "2waytvapp",
       "verified": true,
@@ -539,32 +1292,47 @@
       "verified_type": "blue"
     },
     {
-      "id": "1039015705",
-      "name": "News Nation",
+      "id": "2095092770046169089",
+      "name": "Unknown",
       "public_metrics": {
-        "followers_count": 397982,
-        "following_count": 17,
-        "like_count": 1955,
-        "listed_count": 769,
-        "media_count": 308510,
-        "tweet_count": 621763
+        "followers_count": 0,
+        "following_count": 27,
+        "like_count": 391,
+        "listed_count": 0,
+        "media_count": 50,
+        "tweet_count": 52
       },
-      "username": "NewsNationTV",
+      "username": "Unknown4ptu",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "17963831",
+      "name": "Dave Anderson",
+      "public_metrics": {
+        "followers_count": 8394,
+        "following_count": 7036,
+        "like_count": 6540,
+        "listed_count": 150,
+        "media_count": 1071,
+        "tweet_count": 39549
+      },
+      "username": "DaBusinessBully",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "104872280",
-      "name": "CITI FM 97.3",
+      "id": "15212187",
+      "name": "Benny Johnson",
       "public_metrics": {
-        "followers_count": 1734418,
-        "following_count": 527,
-        "like_count": 2930,
-        "listed_count": 712,
-        "media_count": 181882,
-        "tweet_count": 580744
+        "followers_count": 4140219,
+        "following_count": 4358,
+        "like_count": 31403,
+        "listed_count": 11420,
+        "media_count": 53008,
+        "tweet_count": 126862
       },
-      "username": "Citi973",
+      "username": "bennyjohnson",
       "verified": true,
       "verified_type": "blue"
     },
@@ -572,239 +1340,194 @@
       "id": "1519009150042206208",
       "name": "Talk Red",
       "public_metrics": {
-        "followers_count": 47128,
+        "followers_count": 47126,
         "following_count": 716,
         "like_count": 36892,
         "listed_count": 185,
-        "media_count": 7487,
-        "tweet_count": 39810
+        "media_count": 7488,
+        "tweet_count": 39812
       },
       "username": "TalkRedOfficial",
       "verified": false,
       "verified_type": "none"
     },
     {
-      "id": "1900375238548086788",
-      "name": "MAGNO NEWS WORLD",
+      "id": "1572199491503022080",
+      "name": "GamingWade",
       "public_metrics": {
-        "followers_count": 2734,
-        "following_count": 278,
-        "like_count": 29,
-        "listed_count": 16,
-        "media_count": 48,
-        "tweet_count": 2349
-      },
-      "username": "magnonewsworld",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "355989081",
-      "name": "ANI",
-      "public_metrics": {
-        "followers_count": 9490061,
-        "following_count": 0,
-        "like_count": 71,
-        "listed_count": 7896,
-        "media_count": 773528,
-        "tweet_count": 1211036
-      },
-      "username": "ANI",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "1796295960705822720",
-      "name": "Jack Napier",
-      "public_metrics": {
-        "followers_count": 13827,
-        "following_count": 95,
-        "like_count": 75273,
-        "listed_count": 48,
-        "media_count": 4624,
-        "tweet_count": 45870
-      },
-      "username": "JackNapierNot",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19897138",
-      "name": "IndiaToday",
-      "public_metrics": {
-        "followers_count": 6282113,
-        "following_count": 79,
-        "like_count": 4431,
-        "listed_count": 7333,
-        "media_count": 594397,
-        "tweet_count": 1557879
-      },
-      "username": "IndiaToday",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1975340139812429824",
-      "name": "Conspiracy Therapist",
-      "public_metrics": {
-        "followers_count": 1608,
-        "following_count": 1345,
-        "like_count": 2604,
-        "listed_count": 6,
-        "media_count": 568,
-        "tweet_count": 2013
-      },
-      "username": "Conspiracy1717",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1602267348068597760",
-      "name": "trixieinthemix2",
-      "public_metrics": {
-        "followers_count": 628,
-        "following_count": 1667,
-        "like_count": 4672,
+        "followers_count": 164,
+        "following_count": 66,
+        "like_count": 514,
         "listed_count": 0,
-        "media_count": 120,
-        "tweet_count": 2015
+        "media_count": 2417,
+        "tweet_count": 3541
       },
-      "username": "trixieinthemix2",
+      "username": "colludiumwolf",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "85814753",
-      "name": "Sandesh",
+      "id": "4041824789",
+      "name": "RSBN 🇺🇸",
       "public_metrics": {
-        "followers_count": 520009,
-        "following_count": 2,
-        "like_count": 1748,
-        "listed_count": 375,
-        "media_count": 230901,
-        "tweet_count": 471347
+        "followers_count": 1159951,
+        "following_count": 977,
+        "like_count": 12409,
+        "listed_count": 2969,
+        "media_count": 17610,
+        "tweet_count": 50917
       },
-      "username": "sandeshnews",
+      "username": "RSBNetwork",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "37242574",
-      "name": "Chris Lemke",
+      "id": "61011257",
+      "name": "James Rossi 🇺🇸",
       "public_metrics": {
-        "followers_count": 641,
-        "following_count": 1872,
-        "like_count": 7304,
+        "followers_count": 5600,
+        "following_count": 7358,
+        "like_count": 227463,
+        "listed_count": 12,
+        "media_count": 9329,
+        "tweet_count": 299536
+      },
+      "username": "realjamesrossi",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2002517143246774272",
+      "name": "Sebastian Paolo Tamigi Melgar",
+      "public_metrics": {
+        "followers_count": 57,
+        "following_count": 1313,
+        "like_count": 90218,
         "listed_count": 2,
-        "media_count": 371,
-        "tweet_count": 4173
+        "media_count": 1008,
+        "tweet_count": 38734
       },
-      "username": "BirdmanFF",
+      "username": "MelgarPaolo96",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1577338277857841152",
+      "name": "Bruce Snyder",
+      "public_metrics": {
+        "followers_count": 13713,
+        "following_count": 2577,
+        "like_count": 6737,
+        "listed_count": 41,
+        "media_count": 23154,
+        "tweet_count": 39949
+      },
+      "username": "realBruceSnyder",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1672975050222321665",
-      "name": "GAI Insights",
+      "id": "1884415074489503744",
+      "name": "\" SCRAMBLEPAD \"",
       "public_metrics": {
-        "followers_count": 150,
-        "following_count": 105,
-        "like_count": 106,
-        "listed_count": 5,
-        "media_count": 1016,
-        "tweet_count": 1787
+        "followers_count": 5,
+        "following_count": 75,
+        "like_count": 934,
+        "listed_count": 0,
+        "media_count": 442,
+        "tweet_count": 863
       },
-      "username": "GaIinsights",
+      "username": "Scramblepad",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1879644163769335808",
+      "name": "The White House",
+      "public_metrics": {
+        "followers_count": 5367061,
+        "following_count": 5,
+        "like_count": 274,
+        "listed_count": 9616,
+        "media_count": 7682,
+        "tweet_count": 21432
+      },
+      "username": "WhiteHouse",
+      "verified": true,
+      "verified_type": "government"
+    },
+    {
+      "id": "1053941908722991105",
+      "name": "MEAWW News",
+      "public_metrics": {
+        "followers_count": 277,
+        "following_count": 38,
+        "like_count": 13,
+        "listed_count": 1,
+        "media_count": 6744,
+        "tweet_count": 7364
+      },
+      "username": "meawwcom",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1705649608964091904",
-      "name": "Founder Redemption Party",
+      "id": "1367531",
+      "name": "Fox News",
       "public_metrics": {
-        "followers_count": 2678,
-        "following_count": 2782,
-        "like_count": 7123,
-        "listed_count": 5,
-        "media_count": 1287,
-        "tweet_count": 14787
+        "followers_count": 29431988,
+        "following_count": 186,
+        "like_count": 38,
+        "listed_count": 80753,
+        "media_count": 188278,
+        "tweet_count": 711751
       },
-      "username": "itsourturnrp",
+      "username": "FoxNews",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "15555396",
-      "name": "710 KURV",
+      "id": "1585667220591345674",
+      "name": "Badlands Media",
       "public_metrics": {
-        "followers_count": 5340,
-        "following_count": 152,
-        "like_count": 104,
-        "listed_count": 104,
-        "media_count": 21297,
-        "tweet_count": 67057
+        "followers_count": 47533,
+        "following_count": 49,
+        "like_count": 3337,
+        "listed_count": 138,
+        "media_count": 3640,
+        "tweet_count": 31184
       },
-      "username": "710KURV",
+      "username": "BadlandsMedia_",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "14117196",
-      "name": "John Sviokla",
+      "id": "951102264",
+      "name": "McGill Media",
       "public_metrics": {
-        "followers_count": 4075,
-        "following_count": 2247,
-        "like_count": 100,
-        "listed_count": 229,
-        "media_count": 119,
-        "tweet_count": 6240
+        "followers_count": 20671,
+        "following_count": 556,
+        "like_count": 20567,
+        "listed_count": 328,
+        "media_count": 29039,
+        "tweet_count": 78165
       },
-      "username": "jjsviokla",
+      "username": "GoMcGillMedia",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "91966685",
-      "name": "Joy 99.7 FM",
+      "id": "1420014400744927245",
+      "name": "Off The Press",
       "public_metrics": {
-        "followers_count": 2082825,
-        "following_count": 122,
-        "like_count": 41155,
-        "listed_count": 736,
-        "media_count": 145109,
-        "tweet_count": 620363
+        "followers_count": 19492,
+        "following_count": 1931,
+        "like_count": 992,
+        "listed_count": 140,
+        "media_count": 41602,
+        "tweet_count": 123102
       },
-      "username": "Joy997FM",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2530363285",
-      "name": "#TV3GH",
-      "public_metrics": {
-        "followers_count": 2938821,
-        "following_count": 122,
-        "like_count": 16432,
-        "listed_count": 641,
-        "media_count": 138932,
-        "tweet_count": 334389
-      },
-      "username": "tv3_ghana",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "327419019",
-      "name": "Ankaj Mohindroo",
-      "public_metrics": {
-        "followers_count": 138,
-        "following_count": 2032,
-        "like_count": 528,
-        "listed_count": 4,
-        "media_count": 41,
-        "tweet_count": 1118
-      },
-      "username": "amhrtech",
+      "username": "OffThePress1",
       "verified": true,
       "verified_type": "blue"
     }
