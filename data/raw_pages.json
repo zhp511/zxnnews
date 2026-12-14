@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T00:08:50Z",
+ "fetched_at": "2026-12-14T12:04:27Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,130 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3664,
-   "following_count": 4535,
-   "like_count": 3455,
+   "followers_count": 3667,
+   "following_count": 4536,
+   "like_count": 3459,
    "listed_count": 2,
    "media_count": 961,
-   "tweet_count": 6924
+   "tweet_count": 6931
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2132438618601881651",
+     "created_at": "2026-12-14T11:32:40.000Z",
+     "edit_history_tweet_ids": [
+      "2132438618601881651"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 4,
+        "start": 0,
+        "tag": "ZXN"
+       },
+       {
+        "end": 11,
+        "start": 5,
+        "tag": "xlive"
+       },
+       {
+        "end": 27,
+        "start": 12,
+        "tag": "wearethepeople"
+       },
+       {
+        "end": 37,
+        "start": 28,
+        "tag": "bluehand"
+       },
+       {
+        "end": 43,
+        "start": 39,
+        "tag": "PON"
+       },
+       {
+        "end": 60,
+        "start": 44,
+        "tag": "tellmeyourstory"
+       },
+       {
+        "end": 68,
+        "start": 61,
+        "tag": "wweraw"
+       }
+      ],
+      "urls": [
+       {
+        "description": "#ZXN #xlive #wearethepeople #bluehand #PON #tellmeyourstory #wweraw part one",
+        "display_url": "x.com/i/broadcasts/2…",
+        "end": 101,
+        "expanded_url": "https://x.com/i/broadcasts/2YReoKmlqJBXRV",
+        "images": [
+         {
+          "height": 675,
+          "url": "https://pbs.twimg.com/news_img/2132239780083552256/zYQeUKqU?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2132239780083552256/zYQeUKqU?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 78,
+        "status": 200,
+        "title": "ZXN “ we are bluehand ” AND patriot one network",
+        "unwound_url": "https://x.com/i/broadcasts/2YReoKmlqJBXRV",
+        "url": "https://t.co/cmDiEDv6m3"
+       }
+      ]
+     },
+     "id": "2132438618601881651",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 46,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "#ZXN #xlive #wearethepeople #bluehand  #PON #tellmeyourstory #wweraw part one https://t.co/cmDiEDv6m3",
+     "url": "https://x.com/zxnbluehandus/status/2132438618601881651"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3667,
+       "following_count": 4536,
+       "like_count": 3459,
+       "listed_count": 2,
+       "media_count": 961,
+       "tweet_count": 6931
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2132438618601881651",
+    "oldest_id": "2132438618601881651",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
