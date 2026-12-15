@@ -1,825 +1,735 @@
 {
-  "fetched_at": "2026-12-15T14:10:57Z",
-  "tool": "x.search_posts_all",
-  "args": {
-    "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-15T11:10:57Z",
-    "max_results": 25,
-    "sort_order": "relevancy",
-    "post.fields": [
-      "created_at",
-      "public_metrics",
-      "entities",
-      "text"
-    ],
-    "expansions": [
-      "author_id"
-    ],
-    "user.fields": [
-      "name",
-      "username",
-      "verified",
-      "verified_type",
-      "public_metrics"
-    ]
-  },
-  "data": [
-    {
-      "author_id": "1433262826043293696",
-      "created_at": "2026-12-15T13:35:05.000Z",
-      "edit_history_tweet_ids": [
-        "2132831813143777362"
-      ],
-      "id": "2132831813143777362",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 15,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LFC press conference &amp; QF Carabao up preview https://t.co/JOAgwjq0Gt",
-      "url": "https://x.com/TheReds12thMan/status/2132831813143777362"
-    },
-    {
-      "author_id": "1831357479768211457",
-      "created_at": "2026-12-15T14:06:43.000Z",
-      "edit_history_tweet_ids": [
-        "2132839774084071537"
-      ],
-      "id": "2132839774084071537",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 4,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Press conference on the eve of the FIFA Intercontinental Cup final 🎙️ https://t.co/fFgfU8GXB8",
-      "url": "https://x.com/KING_4CL/status/2132839774084071537"
-    },
-    {
-      "author_id": "355989081",
-      "created_at": "2026-12-15T13:37:23.000Z",
-      "edit_history_tweet_ids": [
-        "2132832395225395298"
-      ],
-      "id": "2132832395225395298",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 13758,
-        "like_count": 9,
-        "quote_count": 9,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "LIVE: German Chancellor Merz addresses press conference after attending G20 Summit | USA | Miami https://t.co/vm0CESamIP",
-      "url": "https://x.com/ANI/status/2132832395225395298"
-    },
-    {
-      "author_id": "355989081",
-      "created_at": "2026-12-15T12:15:37.000Z",
-      "edit_history_tweet_ids": [
-        "2132811814815842561"
-      ],
-      "id": "2132811814815842561",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 16532,
-        "like_count": 60,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 7
-      },
-      "text": "LIVE: Commerce Secretary Rajesh Agrawal Holds Press Conference I India – US Trade Deal https://t.co/B1c5sRXInr",
-      "url": "https://x.com/ANI/status/2132811814815842561"
-    },
-    {
-      "author_id": "45940281",
-      "created_at": "2026-12-15T14:03:47.000Z",
-      "edit_history_tweet_ids": [
-        "2132839036687396935"
-      ],
-      "id": "2132839036687396935",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 309,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "Talk of Champions: The most revealing Pete Golding press conference yet? https://t.co/5UchljJ3HI",
-      "url": "https://x.com/SpiritBen/status/2132839036687396935"
-    },
-    {
-      "author_id": "3001704118",
-      "created_at": "2026-12-15T13:57:58.000Z",
-      "edit_history_tweet_ids": [
-        "2132837573014008071"
-      ],
-      "id": "2132837573014008071",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 4107,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Press conference on the eve of the FIFA Intercontinental Cup final 🎙️ \n\nhttps://t.co/FM3ltuZe11",
-      "url": "https://x.com/PSG_English/status/2132837573014008071"
-    },
-    {
-      "author_id": "225012752",
-      "created_at": "2026-12-15T12:22:52.000Z",
-      "edit_history_tweet_ids": [
-        "2132813640894148639"
-      ],
-      "id": "2132813640894148639",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 4702,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Commerce Secretary @RajeshAgrawal94 holds Press Conference on the INDIA-US Trade Deal\n\nhttps://t.co/d4ZpR3lzmG",
-      "url": "https://x.com/ETNOWlive/status/2132813640894148639"
-    },
-    {
-      "author_id": "225012752",
-      "created_at": "2026-12-15T12:21:59.000Z",
-      "edit_history_tweet_ids": [
-        "2132813417069371502"
-      ],
-      "id": "2132813417069371502",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 4251,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE | Commerce Secretary Rajesh Agrawal holds Press Conference on the INDIA-US Trade Deal https://t.co/d4ZpR3lzmG",
-      "url": "https://x.com/ETNOWlive/status/2132813417069371502"
-    },
-    {
-      "author_id": "191910024",
-      "created_at": "2026-12-15T11:15:58.000Z",
-      "edit_history_tweet_ids": [
-        "2132796807180620287"
-      ],
-      "id": "2132796807180620287",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 13,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "913a: Megyn Kelly - Trump Hosts High Stakes G20, Grenell Cleared By White House, Killer Tiger https://t.co/JK3zS2ObvT",
-      "url": "https://x.com/Mur_Tech/status/2132796807180620287"
-    },
-    {
-      "author_id": "1609327575200923654",
-      "created_at": "2026-12-15T12:59:37.000Z",
-      "edit_history_tweet_ids": [
-        "2132822889992761543"
-      ],
-      "id": "2132822889992761543",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1888,
-        "like_count": 6,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "LIVE - The White House Podcast  🏛️ 🔴 https://t.co/zkyRAqkdyL",
-      "url": "https://x.com/FreePeopleRadio/status/2132822889992761543"
-    },
-    {
-      "author_id": "1731447196455989248",
-      "created_at": "2026-12-15T13:57:53.000Z",
-      "edit_history_tweet_ids": [
-        "2132837553166266669"
-      ],
-      "id": "2132837553166266669",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 471,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E157 https://t.co/oRrX80r7s0",
-      "url": "https://x.com/2waytvapp/status/2132837553166266669"
-    },
-    {
-      "author_id": "1215781540073918465",
-      "created_at": "2026-12-15T13:57:53.000Z",
-      "edit_history_tweet_ids": [
-        "2132837553304678751"
-      ],
-      "id": "2132837553304678751",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 6,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump News, Democratic Politics &amp; 2026 Election Updates | TMM S7E157 https://t.co/NkYS1BBbl9",
-      "url": "https://x.com/Walkingduckprod/status/2132837553304678751"
-    },
-    {
-      "author_id": "1039015705",
-      "created_at": "2026-12-15T12:34:26.000Z",
-      "edit_history_tweet_ids": [
-        "2132816551841873924"
-      ],
-      "id": "2132816551841873924",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1215,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 1
-      },
-      "text": "News Nation LIVE TV: Amit Shah | PM Modi US Visit | Indigo | UP Election 2027 | CM Yogi | Hindi News\n\n#newsnation #amitshah #pmmodi #modiusvisit #newsnation https://t.co/SP6ULWZ6Yn",
-      "url": "https://x.com/NewsNationTV/status/2132816551841873924"
-    },
-    {
-      "author_id": "18719880",
-      "created_at": "2026-12-15T11:59:42.000Z",
-      "edit_history_tweet_ids": [
-        "2132807809901175069"
-      ],
-      "id": "2132807809901175069",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 421,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "A Special Election, Security at Places of Worship, Latest from G20 Summit | Wisconsin's Morning News 12/15/26 https://t.co/OjrMcvzi2J",
-      "url": "https://x.com/620wtmj/status/2132807809901175069"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2026-12-15T11:25:50.000Z",
-      "edit_history_tweet_ids": [
-        "2132799289197994094"
-      ],
-      "id": "2132799289197994094",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1606,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "#LIVE | India's mega US trade breakthrough. Made in India now eyeing America. Catch the top news stories with @Sonal_MK on #5Live #ITLivestream https://t.co/e4cEAmTxrz",
-      "url": "https://x.com/IndiaToday/status/2132799289197994094"
-    },
-    {
-      "author_id": "1260105217082875905",
-      "created_at": "2026-12-15T12:58:11.000Z",
-      "edit_history_tweet_ids": [
-        "2132822528729186366"
-      ],
-      "id": "2132822528729186366",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 106,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "JMD NEWS LIVE | UP News | Breaking News | CM Yogi | Akhilesh Yadav | Uttar Pradesh https://t.co/XXfoDwxATn",
-      "url": "https://x.com/jmdnewsflash/status/2132822528729186366"
-    },
-    {
-      "author_id": "104872280",
-      "created_at": "2026-12-15T12:00:09.000Z",
-      "edit_history_tweet_ids": [
-        "2132807926247027089"
-      ],
-      "id": "2132807926247027089",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1867,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "🚨 Citi FM LIVE!!! | Citi Prime News - Breaking News From Ghana | 15-12-26 | #CitiNewsroom https://t.co/KBRPDGofG2",
-      "url": "https://x.com/Citi973/status/2132807926247027089"
-    },
-    {
-      "author_id": "1879644163769335808",
-      "created_at": "2026-12-15T13:53:53.000Z",
-      "edit_history_tweet_ids": [
-        "2132836547779088621"
-      ],
-      "id": "2132836547779088621",
-      "public_metrics": {
-        "bookmark_count": 22,
-        "impression_count": 38111,
-        "like_count": 312,
-        "quote_count": 6,
-        "reply_count": 65,
-        "retweet_count": 108
-      },
-      "text": "President Trump Participates in a Multilateral Signing Ceremony https://t.co/0HdKIB1k79",
-      "url": "https://x.com/WhiteHouse/status/2132836547779088621"
-    },
-    {
-      "author_id": "1900375238548086788",
-      "created_at": "2026-12-15T13:20:18.000Z",
-      "edit_history_tweet_ids": [
-        "2132828096831131993"
-      ],
-      "id": "2132828096831131993",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 387,
-        "like_count": 12,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 6
-      },
-      "text": "🇺🇸 President Donald Trump Hosts G20 Summit in Miami, Florida (Day 2) [LIVE] https://t.co/Zb36iMkYMK",
-      "url": "https://x.com/magnonewsworld/status/2132828096831131993"
-    },
-    {
-      "author_id": "4041824789",
-      "created_at": "2026-12-15T13:43:19.000Z",
-      "edit_history_tweet_ids": [
-        "2132833888099606619"
-      ],
-      "id": "2132833888099606619",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 4160,
-        "like_count": 29,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 15
-      },
-      "text": "LIVE: President Trump Holds Multilateral Signing &amp; Attends G20 Plenary Session - 12/15/26 https://t.co/acKPtXaz76",
-      "url": "https://x.com/RSBNetwork/status/2132833888099606619"
-    },
-    {
-      "author_id": "1680732979465781248",
-      "created_at": "2026-12-15T13:56:31.000Z",
-      "edit_history_tweet_ids": [
-        "2132837210848428135"
-      ],
-      "id": "2132837210848428135",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: President Trump Participates in a Multilateral Signing Ceremony \nhttps://t.co/P96rupmpnb",
-      "url": "https://x.com/JohnParson35771/status/2132837210848428135"
-    },
-    {
-      "author_id": "2029725690371903488",
-      "created_at": "2026-12-15T13:38:02.000Z",
-      "edit_history_tweet_ids": [
-        "2132832556987163088"
-      ],
-      "id": "2132832556987163088",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 15,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🇺🇸 President Donald Trump Hosts G20 Summit in Miami, Florida (Day 2) [LIVE]\n🇺🇲👇👀\nhttps://t.co/WikFZt2hEE",
-      "url": "https://x.com/asaonofriend/status/2132832556987163088"
-    },
-    {
-      "author_id": "1585667220591345674",
-      "created_at": "2026-12-15T13:55:02.000Z",
-      "edit_history_tweet_ids": [
-        "2132836835432755635"
-      ],
-      "id": "2132836835432755635",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 289,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Badlands Coverage: President Trump and World Leaders at the G20 - Day 2 https://t.co/ViGuzwaiNx",
-      "url": "https://x.com/BadlandsMedia_/status/2132836835432755635"
-    },
-    {
-      "author_id": "1896622439196762112",
-      "created_at": "2026-12-15T12:27:45.000Z",
-      "edit_history_tweet_ids": [
-        "2132814868826759579"
-      ],
-      "id": "2132814868826759579",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 13,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "$500 Billion Deal: What Does India Gain? | Farmers’ Concerns Explained | Trade Deal Debate LIVE https://t.co/zOfMl5Ua2Y",
-      "url": "https://x.com/Rashtra_TV/status/2132814868826759579"
-    },
-    {
-      "author_id": "21657697",
-      "created_at": "2026-12-15T13:06:09.000Z",
-      "edit_history_tweet_ids": [
-        "2132824533811827033"
-      ],
-      "id": "2132824533811827033",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 249,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 3
-      },
-      "text": "HowThe Republican Congress Killed MAHA! https://t.co/tuec1AAKfV",
-      "url": "https://x.com/TheKingDude/status/2132824533811827033"
-    }
+ "fetched_at": "2026-12-15T16:03:38Z",
+ "tool": "x.search_posts_all",
+ "args": {
+  "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
+  "start_time": "2026-12-15T13:03:00Z",
+  "max_results": 25,
+  "sort_order": "relevancy",
+  "post.fields": [
+   "created_at",
+   "public_metrics",
+   "entities",
+   "text"
   ],
-  "users": [
-    {
-      "id": "1433262826043293696",
-      "name": "Liverpool 12th Man",
-      "public_metrics": {
-        "followers_count": 240,
-        "following_count": 256,
-        "like_count": 1302,
-        "listed_count": 1,
-        "media_count": 45,
-        "tweet_count": 2104
-      },
-      "username": "TheReds12thMan",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1831357479768211457",
-      "name": "Baby🇨🇦✨",
-      "public_metrics": {
-        "followers_count": 2004,
-        "following_count": 1680,
-        "like_count": 32390,
-        "listed_count": 0,
-        "media_count": 13727,
-        "tweet_count": 37022
-      },
-      "username": "KING_4CL",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "355989081",
-      "name": "ANI",
-      "public_metrics": {
-        "followers_count": 9490375,
-        "following_count": 0,
-        "like_count": 71,
-        "listed_count": 7902,
-        "media_count": 774071,
-        "tweet_count": 1211736
-      },
-      "username": "ANI",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "45940281",
-      "name": "Ben Garrett",
-      "public_metrics": {
-        "followers_count": 35927,
-        "following_count": 388,
-        "like_count": 12126,
-        "listed_count": 314,
-        "media_count": 5173,
-        "tweet_count": 62713
-      },
-      "username": "SpiritBen",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "3001704118",
-      "name": "Paris Saint-Germain",
-      "public_metrics": {
-        "followers_count": 5431678,
-        "following_count": 326,
-        "like_count": 927,
-        "listed_count": 3296,
-        "media_count": 34547,
-        "tweet_count": 54704
-      },
-      "username": "PSG_English",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "225012752",
-      "name": "ET NOW",
-      "public_metrics": {
-        "followers_count": 869110,
-        "following_count": 66,
-        "like_count": 17,
-        "listed_count": 3014,
-        "media_count": 335684,
-        "tweet_count": 802020
-      },
-      "username": "ETNOWlive",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "191910024",
-      "name": "John R. Murphy",
-      "public_metrics": {
-        "followers_count": 187,
-        "following_count": 155,
-        "like_count": 3071,
-        "listed_count": 0,
-        "media_count": 773,
-        "tweet_count": 8888
-      },
-      "username": "Mur_Tech",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1609327575200923654",
-      "name": "Free People Radio",
-      "public_metrics": {
-        "followers_count": 1370,
-        "following_count": 4,
-        "like_count": 12,
-        "listed_count": 0,
-        "media_count": 77,
-        "tweet_count": 324
-      },
-      "username": "FreePeopleRadio",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1731447196455989248",
-      "name": "2WAY",
-      "public_metrics": {
-        "followers_count": 60478,
-        "following_count": 833,
-        "like_count": 1652,
-        "listed_count": 306,
-        "media_count": 2546,
-        "tweet_count": 5335
-      },
-      "username": "2waytvapp",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1215781540073918465",
-      "name": "Walking Duck",
-      "public_metrics": {
-        "followers_count": 497,
-        "following_count": 1657,
-        "like_count": 453,
-        "listed_count": 5,
-        "media_count": 649,
-        "tweet_count": 2066
-      },
-      "username": "Walkingduckprod",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1039015705",
-      "name": "News Nation",
-      "public_metrics": {
-        "followers_count": 397982,
-        "following_count": 17,
-        "like_count": 1955,
-        "listed_count": 769,
-        "media_count": 308655,
-        "tweet_count": 621916
-      },
-      "username": "NewsNationTV",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "18719880",
-      "name": "620 WTMJ",
-      "public_metrics": {
-        "followers_count": 29172,
-        "following_count": 671,
-        "like_count": 3121,
-        "listed_count": 622,
-        "media_count": 39387,
-        "tweet_count": 147596
-      },
-      "username": "620wtmj",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19897138",
-      "name": "IndiaToday",
-      "public_metrics": {
-        "followers_count": 6282389,
-        "following_count": 79,
-        "like_count": 4431,
-        "listed_count": 7334,
-        "media_count": 594792,
-        "tweet_count": 1558339
-      },
-      "username": "IndiaToday",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1260105217082875905",
-      "name": "JMD NEWS",
-      "public_metrics": {
-        "followers_count": 7009,
-        "following_count": 1,
-        "like_count": 11010,
-        "listed_count": 18,
-        "media_count": 127150,
-        "tweet_count": 139445
-      },
-      "username": "jmdnewsflash",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "104872280",
-      "name": "CITI FM 97.3",
-      "public_metrics": {
-        "followers_count": 1734448,
-        "following_count": 527,
-        "like_count": 2931,
-        "listed_count": 712,
-        "media_count": 181969,
-        "tweet_count": 580904
-      },
-      "username": "Citi973",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1879644163769335808",
-      "name": "The White House",
-      "public_metrics": {
-        "followers_count": 5368641,
-        "following_count": 5,
-        "like_count": 274,
-        "listed_count": 9626,
-        "media_count": 7695,
-        "tweet_count": 21473
-      },
-      "username": "WhiteHouse",
-      "verified": true,
-      "verified_type": "government"
-    },
-    {
-      "id": "1900375238548086788",
-      "name": "MAGNO NEWS WORLD",
-      "public_metrics": {
-        "followers_count": 2923,
-        "following_count": 278,
-        "like_count": 29,
-        "listed_count": 16,
-        "media_count": 48,
-        "tweet_count": 2353
-      },
-      "username": "magnonewsworld",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "4041824789",
-      "name": "RSBN 🇺🇸",
-      "public_metrics": {
-        "followers_count": 1161773,
-        "following_count": 977,
-        "like_count": 12409,
-        "listed_count": 2969,
-        "media_count": 17644,
-        "tweet_count": 50962
-      },
-      "username": "RSBNetwork",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1680732979465781248",
-      "name": "John Parsons",
-      "public_metrics": {
-        "followers_count": 1409,
-        "following_count": 1641,
-        "like_count": 25410,
-        "listed_count": 10,
-        "media_count": 3960,
-        "tweet_count": 35015
-      },
-      "username": "JohnParson35771",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2029725690371903488",
-      "name": "Asao_no_Friend🇯🇵🇺🇸🇬🇧",
-      "public_metrics": {
-        "followers_count": 46,
-        "following_count": 378,
-        "like_count": 291,
-        "listed_count": 1,
-        "media_count": 603,
-        "tweet_count": 10920
-      },
-      "username": "asaonofriend",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1585667220591345674",
-      "name": "Badlands Media",
-      "public_metrics": {
-        "followers_count": 47531,
-        "following_count": 49,
-        "like_count": 3342,
-        "listed_count": 137,
-        "media_count": 3641,
-        "tweet_count": 31211
-      },
-      "username": "BadlandsMedia_",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1896622439196762112",
-      "name": "Rashtra TV",
-      "public_metrics": {
-        "followers_count": 261,
-        "following_count": 0,
-        "like_count": 426,
-        "listed_count": 1,
-        "media_count": 19480,
-        "tweet_count": 20846
-      },
-      "username": "Rashtra_TV",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "21657697",
-      "name": "Mike \"The KingDude\" Church, Talk Radio Host/Author",
-      "public_metrics": {
-        "followers_count": 20490,
-        "following_count": 3078,
-        "like_count": 7622,
-        "listed_count": 334,
-        "media_count": 6539,
-        "tweet_count": 76790
-      },
-      "username": "TheKingDude",
-      "verified": true,
-      "verified_type": "blue"
-    }
+  "expansions": [
+   "author_id"
+  ],
+  "user.fields": [
+   "name",
+   "username",
+   "verified",
+   "verified_type",
+   "public_metrics"
   ]
+ },
+ "data": [
+  {
+   "author_id": "52273696",
+   "created_at": "2026-12-15T15:00:49.000Z",
+   "edit_history_tweet_ids": [
+    "2132853390648483931"
+   ],
+   "id": "2132853390648483931",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 212,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "LIVE - Mayor's Weekly Press Conference 12-15-2026 https://t.co/lXbkr9nhGM",
+   "url": "https://x.com/LouisvilleMayor/status/2132853390648483931"
+  },
+  {
+   "author_id": "1433262826043293696",
+   "created_at": "2026-12-15T13:35:05.000Z",
+   "edit_history_tweet_ids": [
+    "2132831813143777362"
+   ],
+   "id": "2132831813143777362",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 64,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LFC press conference &amp; QF Carabao up preview https://t.co/JOAgwjq0Gt",
+   "url": "https://x.com/TheReds12thMan/status/2132831813143777362"
+  },
+  {
+   "author_id": "43963249",
+   "created_at": "2026-12-15T15:56:27.000Z",
+   "edit_history_tweet_ids": [
+    "2132867389226201293"
+   ],
+   "id": "2132867389226201293",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 968,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "text": "12.15.26 Press Conference https://t.co/2L7bhiT1lX",
+   "url": "https://x.com/HouseDemocrats/status/2132867389226201293"
+  },
+  {
+   "author_id": "1040031845889466368",
+   "created_at": "2026-12-15T14:30:40.000Z",
+   "edit_history_tweet_ids": [
+    "2132845801898455078"
+   ],
+   "id": "2132845801898455078",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 255,
+    "like_count": 26,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 9
+   },
+   "text": "AKA Holds Press Conference in DC 12.15.26 https://t.co/TX1ZIHZhGQ",
+   "url": "https://x.com/misteaz79/status/2132845801898455078"
+  },
+  {
+   "author_id": "1473339053575708682",
+   "created_at": "2026-12-15T15:00:49.000Z",
+   "edit_history_tweet_ids": [
+    "2132853390602322103"
+   ],
+   "id": "2132853390602322103",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 23,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE - Mayor's Weekly Press Conference 12-15-2026 https://t.co/3LSJ23Lozs",
+   "url": "https://x.com/LouMetroTV/status/2132853390602322103"
+  },
+  {
+   "author_id": "15207668",
+   "created_at": "2026-12-15T14:49:49.000Z",
+   "edit_history_tweet_ids": [
+    "2132850624261673136"
+   ],
+   "id": "2132850624261673136",
+   "public_metrics": {
+    "bookmark_count": 2,
+    "impression_count": 3243,
+    "like_count": 14,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 4
+   },
+   "text": "🚨LIVE: House Republican Press Conference https://t.co/h5snf7wm1t",
+   "url": "https://x.com/HouseGOP/status/2132850624261673136"
+  },
+  {
+   "author_id": "1652541",
+   "created_at": "2026-12-15T15:36:02.000Z",
+   "edit_history_tweet_ids": [
+    "2132862254315934054"
+   ],
+   "id": "2132862254315934054",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 21086,
+    "like_count": 3,
+    "quote_count": 1,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "text": "International Olympic Committee press conference https://t.co/ZX2muSFPd8",
+   "url": "https://x.com/Reuters/status/2132862254315934054"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T14:10:50.000Z",
+   "edit_history_tweet_ids": [
+    "2132840810395890025"
+   ],
+   "id": "2132840810395890025",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"\n\nTUESDAY 15 DECEMBER 2026\n\nPresident Trump Participates in a Multilateral Signing Ceremony https://t.co/05YUoq20BV https://t.co/kDk9Csobuz https://t.co/Y2dwrC4QMM https://t.co/gH9Ey8lGZQ",
+   "url": "https://x.com/Scramblepad/status/2132840810395890025"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T15:03:55.000Z",
+   "edit_history_tweet_ids": [
+    "2132854169195143512"
+   ],
+   "id": "2132854169195143512",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"  \n\n   TUESDAY 15 DECEMBER 2026      \n\nPresident Trump Participates in a Multilateral Signing Ceremony    \n\nhttps://t.co/05YUoq1sMn https://t.co/kDk9CsnDF1 https://t.co/wAHuOdLXdr https://t.co/aTX7PQqxuk",
+   "url": "https://x.com/Scramblepad/status/2132854169195143512"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T14:59:15.000Z",
+   "edit_history_tweet_ids": [
+    "2132852994483839266"
+   ],
+   "id": "2132852994483839266",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"   \n\nTUESDAY 15 DECEMBER 2026  \n\n  President Trump Participates in a Multilateral Signing Ceremony  \n\nhttps://t.co/05YUoq1sMn https://t.co/kDk9CsnDF1 https://t.co/wAHuOdLXdr https://t.co/3ioO8hY5LM",
+   "url": "https://x.com/Scramblepad/status/2132852994483839266"
+  },
+  {
+   "author_id": "73412535",
+   "created_at": "2026-12-15T15:30:17.000Z",
+   "edit_history_tweet_ids": [
+    "2132860808207933694"
+   ],
+   "id": "2132860808207933694",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 1930,
+    "like_count": 15,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "Welcome Brian Priske​: Toronto FC's New Head Coach Press Conference https://t.co/6opIIojFCm",
+   "url": "https://x.com/TorontoFC/status/2132860808207933694"
+  },
+  {
+   "author_id": "1617188725879889922",
+   "created_at": "2026-12-15T14:30:35.000Z",
+   "edit_history_tweet_ids": [
+    "2132845784072700245"
+   ],
+   "id": "2132845784072700245",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 95,
+    "like_count": 8,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 3
+   },
+   "text": "AKA Holds Press Conference in DC 12.15.26 https://t.co/VJ5Wtrysms",
+   "url": "https://x.com/JennTheWinn/status/2132845784072700245"
+  },
+  {
+   "author_id": "2295041216",
+   "created_at": "2026-12-15T14:59:17.000Z",
+   "edit_history_tweet_ids": [
+    "2132853005418471484"
+   ],
+   "id": "2132853005418471484",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 4018,
+    "like_count": 19,
+    "quote_count": 2,
+    "reply_count": 15,
+    "retweet_count": 1
+   },
+   "text": "Head Coach Pat Kelsey press conference, Presented by @NeilHuffman 12-15-2026 https://t.co/eOSAUzwz5b",
+   "url": "https://x.com/LouisvilleMBB/status/2132853005418471484"
+  },
+  {
+   "author_id": "16560137",
+   "created_at": "2026-12-15T14:14:05.000Z",
+   "edit_history_tweet_ids": [
+    "2132841631543919007"
+   ],
+   "id": "2132841631543919007",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 2072,
+    "like_count": 9,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "BlueSky Live: Golding self-scouts during press conference https://t.co/v4czXjVMpv",
+   "url": "https://x.com/ChaseParham/status/2132841631543919007"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T15:16:51.000Z",
+   "edit_history_tweet_ids": [
+    "2132857426655232163"
+   ],
+   "id": "2132857426655232163",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"     \n\n    TUESDAY 15 DECEMBER 2026     \n\n    President Trump Participates in a Multilateral Signing Ceremony      \n\n https://t.co/05YUoq1sMn \nhttps://t.co/kDk9CsnDF1 \nhttps://t.co/wAHuOdLXdr https://t.co/J62PjiT0Ba",
+   "url": "https://x.com/Scramblepad/status/2132857426655232163"
+  },
+  {
+   "author_id": "45940281",
+   "created_at": "2026-12-15T14:03:47.000Z",
+   "edit_history_tweet_ids": [
+    "2132839036687396935"
+   ],
+   "id": "2132839036687396935",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 2701,
+    "like_count": 20,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 4
+   },
+   "text": "Talk of Champions: The most revealing Pete Golding press conference yet? https://t.co/5UchljJ3HI",
+   "url": "https://x.com/SpiritBen/status/2132839036687396935"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T15:14:23.000Z",
+   "edit_history_tweet_ids": [
+    "2132856805575524402"
+   ],
+   "id": "2132856805575524402",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"    \n\n   TUESDAY 15 DECEMBER 2026    \n    President Trump Participates in a Multilateral Signing Ceremony      \nhttps://t.co/05YUoq20BV \nhttps://t.co/kDk9Csobuz \nhttps://t.co/wAHuOdMv2Z https://t.co/RQwzqHMlZY",
+   "url": "https://x.com/Scramblepad/status/2132856805575524402"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T15:22:10.000Z",
+   "edit_history_tweet_ids": [
+    "2132858762302304533"
+   ],
+   "id": "2132858762302304533",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"       \n    TUESDAY 15 DECEMBER 2026           \nPresident Trump Participates in a Multilateral Signing Ceremony        \n https://t.co/05YUoq20BV \n\nhttps://t.co/kDk9Csobuz \nhttps://t.co/wAHuOdMv2Z https://t.co/LithO3jdJm",
+   "url": "https://x.com/Scramblepad/status/2132858762302304533"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T15:08:47.000Z",
+   "edit_history_tweet_ids": [
+    "2132855393906729076"
+   ],
+   "id": "2132855393906729076",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"  \n\n   TUESDAY 15 DECEMBER 2026      \n\nPresident Trump Participates in a Multilateral Signing Ceremony    \n\nhttps://t.co/05YUoq1sMn https://t.co/kDk9CsnDF1 https://t.co/wAHuOdLXdr https://t.co/cl2AugerXY",
+   "url": "https://x.com/Scramblepad/status/2132855393906729076"
+  },
+  {
+   "author_id": "1831357479768211457",
+   "created_at": "2026-12-15T14:06:43.000Z",
+   "edit_history_tweet_ids": [
+    "2132839774084071537"
+   ],
+   "id": "2132839774084071537",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 7,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Press conference on the eve of the FIFA Intercontinental Cup final 🎙️ https://t.co/fFgfU8GXB8",
+   "url": "https://x.com/KING_4CL/status/2132839774084071537"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T15:29:40.000Z",
+   "edit_history_tweet_ids": [
+    "2132860652641305027"
+   ],
+   "id": "2132860652641305027",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"          \n  TUESDAY 15 DECEMBER 2026    \n        President Trump Participates in a Multilateral Signing Ceremony        \n  https://t.co/05YUoq1sMn https://t.co/kDk9CsnDF1 https://t.co/wAHuOdLXdr https://t.co/VJDPYEGN47",
+   "url": "https://x.com/Scramblepad/status/2132860652641305027"
+  },
+  {
+   "author_id": "1900375238548086788",
+   "created_at": "2026-12-15T15:28:20.000Z",
+   "edit_history_tweet_ids": [
+    "2132860316908229040"
+   ],
+   "id": "2132860316908229040",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 109,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "🇺🇸 Speaker Mike Johnson and House Republicans Press Conference on Capitol Hill [LIVE] https://t.co/O2BbHg95yN",
+   "url": "https://x.com/magnonewsworld/status/2132860316908229040"
+  },
+  {
+   "author_id": "355989081",
+   "created_at": "2026-12-15T13:37:23.000Z",
+   "edit_history_tweet_ids": [
+    "2132832395225395298"
+   ],
+   "id": "2132832395225395298",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 15868,
+    "like_count": 17,
+    "quote_count": 10,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "text": "LIVE: German Chancellor Merz addresses press conference after attending G20 Summit | USA | Miami https://t.co/vm0CESamIP",
+   "url": "https://x.com/ANI/status/2132832395225395298"
+  },
+  {
+   "author_id": "1884415074489503744",
+   "created_at": "2026-12-15T14:49:34.000Z",
+   "edit_history_tweet_ids": [
+    "2132850559921365323"
+   ],
+   "id": "2132850559921365323",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "LIVE : \" THE WHITE HOUSE \"   TUESDAY 15 DECEMBER 2026   9:46 am eastern President Trump Participates in a Multilateral Signing Ceremony  https://t.co/05YUoq20BV https://t.co/kDk9Csobuz https://t.co/wAHuOdMv2Z https://t.co/iC4mv9uOff",
+   "url": "https://x.com/Scramblepad/status/2132850559921365323"
+  },
+  {
+   "author_id": "3001704118",
+   "created_at": "2026-12-15T13:57:58.000Z",
+   "edit_history_tweet_ids": [
+    "2132837573014008071"
+   ],
+   "id": "2132837573014008071",
+   "public_metrics": {
+    "bookmark_count": 3,
+    "impression_count": 8025,
+    "like_count": 18,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 7
+   },
+   "text": "Press conference on the eve of the FIFA Intercontinental Cup final 🎙️ \n\nhttps://t.co/FM3ltuZe11",
+   "url": "https://x.com/PSG_English/status/2132837573014008071"
+  }
+ ],
+ "users": [
+  {
+   "id": "52273696",
+   "name": "Mayor Craig Greenberg",
+   "public_metrics": {
+    "followers_count": 11649,
+    "following_count": 1258,
+    "like_count": 2655,
+    "listed_count": 88,
+    "media_count": 4921,
+    "tweet_count": 8457
+   },
+   "username": "LouisvilleMayor",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "1433262826043293696",
+   "name": "Liverpool 12th Man",
+   "public_metrics": {
+    "followers_count": 240,
+    "following_count": 256,
+    "like_count": 1302,
+    "listed_count": 1,
+    "media_count": 45,
+    "tweet_count": 2104
+   },
+   "username": "TheReds12thMan",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "43963249",
+   "name": "House Democrats",
+   "public_metrics": {
+    "followers_count": 1262049,
+    "following_count": 677,
+    "like_count": 8051,
+    "listed_count": 8180,
+    "media_count": 3006,
+    "tweet_count": 24301
+   },
+   "username": "HouseDemocrats",
+   "verified": true,
+   "verified_type": "government"
+  },
+  {
+   "id": "1040031845889466368",
+   "name": "ThaTeaBishhh♥️💋💨",
+   "public_metrics": {
+    "followers_count": 2090,
+    "following_count": 788,
+    "like_count": 17784,
+    "listed_count": 2,
+    "media_count": 4971,
+    "tweet_count": 19994
+   },
+   "username": "misteaz79",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "1473339053575708682",
+   "name": "Louisville MetroTV",
+   "public_metrics": {
+    "followers_count": 422,
+    "following_count": 513,
+    "like_count": 611,
+    "listed_count": 9,
+    "media_count": 2664,
+    "tweet_count": 3238
+   },
+   "username": "LouMetroTV",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "15207668",
+   "name": "House Republicans",
+   "public_metrics": {
+    "followers_count": 1769256,
+    "following_count": 673,
+    "like_count": 12071,
+    "listed_count": 9374,
+    "media_count": 9532,
+    "tweet_count": 70776
+   },
+   "username": "HouseGOP",
+   "verified": true,
+   "verified_type": "government"
+  },
+  {
+   "id": "1652541",
+   "name": "Reuters",
+   "public_metrics": {
+    "followers_count": 26459755,
+    "following_count": 1198,
+    "like_count": 669,
+    "listed_count": 138701,
+    "media_count": 1018204,
+    "tweet_count": 1417051
+   },
+   "username": "Reuters",
+   "verified": true,
+   "verified_type": "business"
+  },
+  {
+   "id": "1884415074489503744",
+   "name": "\" SCRAMBLEPAD \"",
+   "public_metrics": {
+    "followers_count": 5,
+    "following_count": 75,
+    "like_count": 934,
+    "listed_count": 0,
+    "media_count": 457,
+    "tweet_count": 879
+   },
+   "username": "Scramblepad",
+   "verified": false,
+   "verified_type": "none"
+  },
+  {
+   "id": "73412535",
+   "name": "Toronto FC",
+   "public_metrics": {
+    "followers_count": 370420,
+    "following_count": 7059,
+    "like_count": 6323,
+    "listed_count": 2524,
+    "media_count": 31202,
+    "tweet_count": 76981
+   },
+   "username": "TorontoFC",
+   "verified": true,
+   "verified_type": "business"
+  },
+  {
+   "id": "1617188725879889922",
+   "name": "🍃🍵 Jennifer 🍃🍵",
+   "public_metrics": {
+    "followers_count": 798,
+    "following_count": 425,
+    "like_count": 14410,
+    "listed_count": 0,
+    "media_count": 690,
+    "tweet_count": 7757
+   },
+   "username": "JennTheWinn",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "2295041216",
+   "name": "Louisville Men's Basketball",
+   "public_metrics": {
+    "followers_count": 109728,
+    "following_count": 163,
+    "like_count": 1670,
+    "listed_count": 445,
+    "media_count": 9730,
+    "tweet_count": 13872
+   },
+   "username": "LouisvilleMBB",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "16560137",
+   "name": "Chase Parham",
+   "public_metrics": {
+    "followers_count": 26253,
+    "following_count": 827,
+    "like_count": 3257,
+    "listed_count": 237,
+    "media_count": 2642,
+    "tweet_count": 41564
+   },
+   "username": "ChaseParham",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "45940281",
+   "name": "Ben Garrett",
+   "public_metrics": {
+    "followers_count": 35928,
+    "following_count": 388,
+    "like_count": 12126,
+    "listed_count": 314,
+    "media_count": 5173,
+    "tweet_count": 62713
+   },
+   "username": "SpiritBen",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "1831357479768211457",
+   "name": "Baby🇨🇦✨",
+   "public_metrics": {
+    "followers_count": 2005,
+    "following_count": 1680,
+    "like_count": 32390,
+    "listed_count": 0,
+    "media_count": 13727,
+    "tweet_count": 37022
+   },
+   "username": "KING_4CL",
+   "verified": false,
+   "verified_type": "none"
+  },
+  {
+   "id": "1900375238548086788",
+   "name": "MAGNO NEWS WORLD",
+   "public_metrics": {
+    "followers_count": 2924,
+    "following_count": 278,
+    "like_count": 29,
+    "listed_count": 16,
+    "media_count": 48,
+    "tweet_count": 2354
+   },
+   "username": "magnonewsworld",
+   "verified": true,
+   "verified_type": "blue"
+  },
+  {
+   "id": "355989081",
+   "name": "ANI",
+   "public_metrics": {
+    "followers_count": 9490439,
+    "following_count": 0,
+    "like_count": 71,
+    "listed_count": 7902,
+    "media_count": 774128,
+    "tweet_count": 1211798
+   },
+   "username": "ANI",
+   "verified": true,
+   "verified_type": "business"
+  },
+  {
+   "id": "3001704118",
+   "name": "Paris Saint-Germain",
+   "public_metrics": {
+    "followers_count": 5431685,
+    "following_count": 326,
+    "like_count": 927,
+    "listed_count": 3296,
+    "media_count": 34547,
+    "tweet_count": 54705
+   },
+   "username": "PSG_English",
+   "verified": true,
+   "verified_type": "business"
+  }
+ ]
 }
