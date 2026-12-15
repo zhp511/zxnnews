@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-15T20:05:41Z",
+  "fetched_at": "2026-12-15T22:07:13Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-15T17:05:41Z",
+    "start_time": "2026-12-15T19:07:13Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -24,6 +24,88 @@
     ]
   },
   "data": [
+    {
+      "author_id": "348163612",
+      "created_at": "2026-12-15T22:06:55.000Z",
+      "edit_history_tweet_ids": [
+        "2132960620219633770"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 15,
+            "start": 10,
+            "tag": "LIVE"
+          },
+          {
+            "end": 56,
+            "start": 52,
+            "tag": "G20"
+          },
+          {
+            "end": 78,
+            "start": 65,
+            "tag": "G20Miami2026"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 64,
+            "id": "925441731331543040",
+            "start": 57,
+            "username": "g20org"
+          },
+          {
+            "end": 85,
+            "id": "1879650942410481666",
+            "start": 79,
+            "username": "POTUS"
+          },
+          {
+            "end": 102,
+            "id": "25073877",
+            "start": 86,
+            "username": "realDonaldTrump"
+          }
+        ],
+        "urls": [
+          {
+            "description": "President Trump Hosts a Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 129,
+            "expanded_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 106,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "url": "https://t.co/FrVHQ0o9mb"
+          }
+        ]
+      },
+      "id": "2132960620219633770",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "BREAKING: #LIVE President Trump Press Conference at #G20 @g20org #G20Miami2026 @POTUS @realDonaldTrump 🇺🇸 https://t.co/FrVHQ0o9mb",
+      "url": "https://x.com/CITYsidewalker/status/2132960620219633770"
+    },
     {
       "author_id": "14336645",
       "created_at": "2026-12-15T19:59:53.000Z",
@@ -60,59 +142,824 @@
       "id": "2132928655282122759",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 404,
-        "like_count": 6,
+        "impression_count": 1080,
+        "like_count": 35,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
+        "reply_count": 1,
+        "retweet_count": 11
       },
       "text": "Trump Hosts G20 Press Conference | And More G20 News! https://t.co/yCNqtCnmXz",
       "url": "https://x.com/barrycunningham/status/2132928655282122759"
     },
     {
-      "author_id": "227342532",
-      "created_at": "2026-12-15T18:01:56.000Z",
+      "author_id": "16544735",
+      "created_at": "2026-12-15T21:24:15.000Z",
       "edit_history_tweet_ids": [
-        "2132898972196831702"
+        "2132949883527025094"
       ],
       "entities": {
         "urls": [
           {
-            "description": "Football Press Conference",
+            "description": "President Trump Hosts a Press Conference",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 49,
-            "expanded_url": "https://x.com/i/broadcasts/2rJgqnajOjqBKe",
+            "end": 66,
+            "expanded_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
             "images": [
               {
                 "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132899014832009216/lt8k60N0?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=orig",
                 "width": 1920
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132899014832009216/lt8k60N0?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 26,
+            "start": 43,
             "status": 200,
-            "title": "Virginia Tech Football",
-            "unwound_url": "https://x.com/i/broadcasts/2rJgqnajOjqBKe",
-            "url": "https://t.co/6dDfkX0BZN"
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "url": "https://t.co/QUjYhKqt58"
           }
         ]
       },
-      "id": "2132898972196831702",
+      "id": "2132949883527025094",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 53,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "live • President Trump • Press Conference  https://t.co/QUjYhKqt58",
+      "url": "https://x.com/Marylandfreedom/status/2132949883527025094"
+    },
+    {
+      "author_id": "61011257",
+      "created_at": "2026-12-15T22:03:11.000Z",
+      "edit_history_tweet_ids": [
+        "2132959684315217969"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Hosts a Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 64,
+            "expanded_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 41,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "url": "https://t.co/TmEq2mrWJn"
+          }
+        ]
+      },
+      "id": "2132959684315217969",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "President Trump Hosts a Press Conference https://t.co/TmEq2mrWJn",
+      "url": "https://x.com/realjamesrossi/status/2132959684315217969"
+    },
+    {
+      "author_id": "1680732979465781248",
+      "created_at": "2026-12-15T21:15:23.000Z",
+      "edit_history_tweet_ids": [
+        "2132947652115648527"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Hosts a Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 67,
+            "expanded_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 44,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "url": "https://t.co/cVX6EkX92p"
+          }
+        ]
+      },
+      "id": "2132947652115648527",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "President Trump Holds G20 Press Conference \nhttps://t.co/cVX6EkX92p",
+      "url": "https://x.com/JohnParson35771/status/2132947652115648527"
+    },
+    {
+      "author_id": "1879644163769335808",
+      "created_at": "2026-12-15T21:06:57.000Z",
+      "edit_history_tweet_ids": [
+        "2132945530011484575"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Hosts a Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 64,
+            "expanded_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 41,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "url": "https://t.co/S3KM3wDhIX"
+          }
+        ]
+      },
+      "id": "2132945530011484575",
+      "public_metrics": {
+        "bookmark_count": 73,
+        "impression_count": 81369,
+        "like_count": 910,
+        "quote_count": 16,
+        "reply_count": 175,
+        "retweet_count": 279
+      },
+      "text": "President Trump Hosts a Press Conference https://t.co/S3KM3wDhIX",
+      "url": "https://x.com/WhiteHouse/status/2132945530011484575"
+    },
+    {
+      "author_id": "1428076295007703043",
+      "created_at": "2026-12-15T21:52:34.000Z",
+      "edit_history_tweet_ids": [
+        "2132957010891047174"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: PRESIDENT TRUMP HOLDS A PRESS CONFERENCE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 70,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqbRKaWVPWKZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132957053442211840/okxdQxkE?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132957053442211840/okxdQxkE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 47,
+            "status": 200,
+            "title": "LindellTV",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqbRKaWVPWKZ",
+            "url": "https://t.co/EIditSSSPW"
+          }
+        ]
+      },
+      "id": "2132957010891047174",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 3649,
-        "like_count": 34,
+        "impression_count": 555,
+        "like_count": 6,
         "quote_count": 0,
-        "reply_count": 4,
+        "reply_count": 0,
         "retweet_count": 3
       },
-      "text": "Football Press Conference https://t.co/6dDfkX0BZN",
-      "url": "https://x.com/HokiesFB/status/2132898972196831702"
+      "text": "LIVE: PRESIDENT TRUMP HOLDS A PRESS CONFERENCE https://t.co/EIditSSSPW",
+      "url": "https://x.com/RealLindellTV/status/2132957010891047174"
+    },
+    {
+      "author_id": "940430173517811714",
+      "created_at": "2026-12-15T21:16:01.000Z",
+      "edit_history_tweet_ids": [
+        "2132947811901858302"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Hosts a Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 64,
+            "expanded_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 41,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "url": "https://t.co/6p9AXJmQi6"
+          }
+        ]
+      },
+      "id": "2132947811901858302",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 747,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "President Trump Hosts a Press Conference https://t.co/6p9AXJmQi6",
+      "url": "https://x.com/intheMatrixxx/status/2132947811901858302"
+    },
+    {
+      "author_id": "88535125",
+      "created_at": "2026-12-15T21:51:35.000Z",
+      "edit_history_tweet_ids": [
+        "2132956762529526060"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: President Trump Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 62,
+            "expanded_url": "https://x.com/i/broadcasts/2JQJPZrqqpzaWQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132956805294706688/E3uUQdl3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132956805294706688/E3uUQdl3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 39,
+            "status": 200,
+            "title": "JeffMAC",
+            "unwound_url": "https://x.com/i/broadcasts/2JQJPZrqqpzaWQ",
+            "url": "https://t.co/XdDS9DADJw"
+          }
+        ]
+      },
+      "id": "2132956762529526060",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 25,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "LIVE: President Trump Press Conference https://t.co/XdDS9DADJw",
+      "url": "https://x.com/TheGreatJeffMAC/status/2132956762529526060"
+    },
+    {
+      "author_id": "42958829",
+      "created_at": "2026-12-15T21:51:58.000Z",
+      "edit_history_tweet_ids": [
+        "2132956860680441924"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "SPECIAL REPORT: President Trump hosts press conference following G20 summit in Miami.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2jPgOJZWJZXLOZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132956903202254848/BGyrPxe3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132956903202254848/BGyrPxe3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "CBS Evening News with Tony Dokoupil",
+            "unwound_url": "https://x.com/i/broadcasts/2jPgOJZWJZXLOZ",
+            "url": "https://t.co/hYERyJKplL"
+          }
+        ]
+      },
+      "id": "2132956860680441924",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 709,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "SPECIAL REPORT: President Trump hosts press conference following G20 summit in Miami.  https://t.co/hYERyJKplL",
+      "url": "https://x.com/CBSEveningNews/status/2132956860680441924"
+    },
+    {
+      "author_id": "2207129125",
+      "created_at": "2026-12-15T21:51:17.000Z",
+      "edit_history_tweet_ids": [
+        "2132956688525254925"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 LIVE: President Donald Trump holds a press conference at the G20 summit",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2jPgOJJAYBlvEW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132956731336531969/NmwyS6Mf?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132956731336531969/NmwyS6Mf?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 74,
+            "status": 200,
+            "title": "Cointelegraph",
+            "unwound_url": "https://x.com/i/broadcasts/2jPgOJJAYBlvEW",
+            "url": "https://t.co/9X0uEoLgYq"
+          }
+        ]
+      },
+      "id": "2132956688525254925",
+      "public_metrics": {
+        "bookmark_count": 6,
+        "impression_count": 16111,
+        "like_count": 40,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 6
+      },
+      "text": "🔴 LIVE: President Donald Trump holds a press conference at the G20 summit https://t.co/9X0uEoLgYq",
+      "url": "https://x.com/Cointelegraph/status/2132956688525254925"
+    },
+    {
+      "author_id": "1585667220591345674",
+      "created_at": "2026-12-15T20:59:21.000Z",
+      "edit_history_tweet_ids": [
+        "2132943616951669228"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Badlands Coverage: President Trump Holds Press Conference from the G20 in Miami",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 103,
+            "expanded_url": "https://x.com/i/broadcasts/2ongzVAYyJRqrK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132943659423105024/Wrvd4oHS?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132943659423105024/Wrvd4oHS?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 80,
+            "status": 200,
+            "title": "Badlands Media",
+            "unwound_url": "https://x.com/i/broadcasts/2ongzVAYyJRqrK",
+            "url": "https://t.co/jkLUguJbxn"
+          }
+        ]
+      },
+      "id": "2132943616951669228",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 498,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Badlands Coverage: President Trump Holds Press Conference from the G20 in Miami https://t.co/jkLUguJbxn",
+      "url": "https://x.com/BadlandsMedia_/status/2132943616951669228"
+    },
+    {
+      "author_id": "15012486",
+      "created_at": "2026-12-15T21:51:57.000Z",
+      "edit_history_tweet_ids": [
+        "2132956856083472865"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "SPECIAL REPORT: President Trump hosts press conference following G20 summit in Miami.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2ybJoBZEBOokrn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132956898575937536/fifxi16K?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132956898575937536/fifxi16K?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "CBS News",
+            "unwound_url": "https://x.com/i/broadcasts/2ybJoBZEBOokrn",
+            "url": "https://t.co/qoXS5NSDxS"
+          }
+        ]
+      },
+      "id": "2132956856083472865",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 4855,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 4
+      },
+      "text": "SPECIAL REPORT: President Trump hosts press conference following G20 summit in Miami.  https://t.co/qoXS5NSDxS",
+      "url": "https://x.com/CBSNews/status/2132956856083472865"
+    },
+    {
+      "author_id": "951102264",
+      "created_at": "2026-12-15T21:51:25.000Z",
+      "edit_history_tweet_ids": [
+        "2132956720683004193"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "U.S. President Donald Trump Holds Closing Press Conference at G20 Summit in Florida",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 107,
+            "expanded_url": "https://x.com/i/broadcasts/2JQJPZjoWLQJrk",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132956763057975296/7qhUihJY?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132956763057975296/7qhUihJY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 84,
+            "status": 200,
+            "title": "McGill Media",
+            "unwound_url": "https://x.com/i/broadcasts/2JQJPZjoWLQJrk",
+            "url": "https://t.co/bZHCH37IiE"
+          }
+        ]
+      },
+      "id": "2132956720683004193",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 58,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "U.S. President Donald Trump Holds Closing Press Conference at G20 Summit in Florida https://t.co/bZHCH37IiE",
+      "url": "https://x.com/GoMcGillMedia/status/2132956720683004193"
+    },
+    {
+      "author_id": "1851987647712870400",
+      "created_at": "2026-12-15T21:54:23.000Z",
+      "edit_history_tweet_ids": [
+        "2132957466728206790"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "President Trump Hosts a Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 47,
+            "expanded_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132945572566798336/D2NzdKCJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 24,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2QnqYyeYJgYvYX",
+            "url": "https://t.co/Kpa9qh2C2n"
+          }
+        ]
+      },
+      "id": "2132957466728206790",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 7,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🚨Trump Press Conference https://t.co/Kpa9qh2C2n",
+      "url": "https://x.com/EA4092280699645/status/2132957466728206790"
+    },
+    {
+      "author_id": "1832972046785228801",
+      "created_at": "2026-12-15T21:56:26.000Z",
+      "edit_history_tweet_ids": [
+        "2132957984825201101"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump Press Conference | Dec 15",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 55,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYNWNLAXOnME",
+            "images": [
+              {
+                "height": 1440,
+                "url": "https://pbs.twimg.com/news_img/2132958029179940864/6KdmN7u7?format=jpg&name=orig",
+                "width": 2560
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132958029179940864/6KdmN7u7?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 32,
+            "status": 200,
+            "title": "Rep America",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYNWNLAXOnME",
+            "url": "https://t.co/3rnXSAhvwa"
+          }
+        ]
+      },
+      "id": "2132957984825201101",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 13,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Trump Press Conference | Dec 15 https://t.co/3rnXSAhvwa",
+      "url": "https://x.com/RepAmericaTV/status/2132957984825201101"
+    },
+    {
+      "author_id": "1209936918",
+      "created_at": "2026-12-15T21:53:20.000Z",
+      "edit_history_tweet_ids": [
+        "2132957202474287160"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Pres. Trump Hold Press Conference Wrapping up G20 Summit",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 86,
+            "expanded_url": "https://x.com/i/broadcasts/2jPgOJNyqYJAMR",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132957205431222272/cLd5Il9H?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132957205431222272/cLd5Il9H?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 63,
+            "status": 200,
+            "title": "One America News",
+            "unwound_url": "https://x.com/i/broadcasts/2jPgOJNyqYJAMR",
+            "url": "https://t.co/RveoYR9Ufo"
+          }
+        ]
+      },
+      "id": "2132957202474287160",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3721,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "text": "LIVE: Pres. Trump Hold Press Conference Wrapping up G20 Summit https://t.co/RveoYR9Ufo",
+      "url": "https://x.com/OANN/status/2132957202474287160"
+    },
+    {
+      "author_id": "18728203",
+      "created_at": "2026-12-15T21:51:07.000Z",
+      "edit_history_tweet_ids": [
+        "2132956645470691723"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump holds press conference at conclusion of G20 summit in Doral",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 89,
+            "expanded_url": "https://x.com/i/broadcasts/2jPgOJyjLEjXkB",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2132956688198090752/6hmY6oMe?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132956688198090752/6hmY6oMe?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 66,
+            "status": 200,
+            "title": "WPLG Local 10 News",
+            "unwound_url": "https://x.com/i/broadcasts/2jPgOJyjLEjXkB",
+            "url": "https://t.co/N3f3WspAaK"
+          }
+        ]
+      },
+      "id": "2132956645470691723",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 384,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Trump holds press conference at conclusion of G20 summit in Doral https://t.co/N3f3WspAaK",
+      "url": "https://x.com/WPLGLocal10/status/2132956645470691723"
+    },
+    {
+      "author_id": "15212187",
+      "created_at": "2026-12-15T21:15:15.000Z",
+      "edit_history_tweet_ids": [
+        "2132947620607738051"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🚨Trump Speaking LIVE Now at Emergency G20 Press Conference After Power Move That STUNNED World…",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 120,
+            "expanded_url": "https://x.com/i/broadcasts/2POYrpYNOKjzNn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132947663205101568/p3sUQVik?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132947663205101568/p3sUQVik?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 97,
+            "status": 200,
+            "title": "Benny Johnson",
+            "unwound_url": "https://x.com/i/broadcasts/2POYrpYNOKjzNn",
+            "url": "https://t.co/DOBFFC9NXG"
+          }
+        ]
+      },
+      "id": "2132947620607738051",
+      "public_metrics": {
+        "bookmark_count": 35,
+        "impression_count": 32996,
+        "like_count": 230,
+        "quote_count": 0,
+        "reply_count": 14,
+        "retweet_count": 49
+      },
+      "text": "🚨Trump Speaking LIVE Now at Emergency G20 Press Conference After  Power Move That STUNNED World… https://t.co/DOBFFC9NXG",
+      "url": "https://x.com/bennyjohnson/status/2132947620607738051"
+    },
+    {
+      "author_id": "1531232196",
+      "created_at": "2026-12-15T22:00:02.000Z",
+      "edit_history_tweet_ids": [
+        "2132958890027372651"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Razorbacks CEO Donnie King Introductory Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 80,
+            "expanded_url": "https://x.com/i/broadcasts/2gqYkEjZprRVLP",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132958932855308288/4UmndFyF?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132958932855308288/4UmndFyF?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 57,
+            "status": 200,
+            "title": "Pig Trail Nation",
+            "unwound_url": "https://x.com/i/broadcasts/2gqYkEjZprRVLP",
+            "url": "https://t.co/ozW89X6lbW"
+          }
+        ]
+      },
+      "id": "2132958890027372651",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 366,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Razorbacks CEO Donnie King Introductory Press Conference https://t.co/ozW89X6lbW",
+      "url": "https://x.com/PigTrailNation/status/2132958890027372651"
     },
     {
       "author_id": "1874221699253616640",
@@ -127,6 +974,18 @@
             "display_url": "x.com/i/broadcasts/2…",
             "end": 65,
             "expanded_url": "https://x.com/i/broadcasts/2LPNLqkrWvvpWY",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132928707375570944/QlD9iPf7?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132928707375570944/QlD9iPf7?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
             "start": 42,
             "status": 200,
             "title": "Sheri Biggs",
@@ -137,150 +996,15 @@
       },
       "id": "2132928664845393949",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 126,
-        "like_count": 2,
-        "quote_count": 1,
-        "reply_count": 1,
-        "retweet_count": 1
+        "bookmark_count": 2,
+        "impression_count": 1924,
+        "like_count": 10,
+        "quote_count": 5,
+        "reply_count": 14,
+        "retweet_count": 4
       },
       "text": "Press Conference: Cracking Down on Kratom https://t.co/QAiqzdajmI",
       "url": "https://x.com/RepSheriBiggs/status/2132928664845393949"
-    },
-    {
-      "author_id": "224511378",
-      "created_at": "2026-12-15T18:57:28.000Z",
-      "edit_history_tweet_ids": [
-        "2132912945268961293"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "UW Football Press Conference: December 15, 2026",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 71,
-            "expanded_url": "https://x.com/i/broadcasts/2lgLybPEQnjBMR",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132912987778215936/H1URsZNY?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132912987778215936/H1URsZNY?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 48,
-            "status": 200,
-            "title": "Washington Football",
-            "unwound_url": "https://x.com/i/broadcasts/2lgLybPEQnjBMR",
-            "url": "https://t.co/8zNTajZH8B"
-          }
-        ]
-      },
-      "id": "2132912945268961293",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 3046,
-        "like_count": 21,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "UW Football Press Conference: December 15, 2026 https://t.co/8zNTajZH8B",
-      "url": "https://x.com/UW_Football/status/2132912945268961293"
-    },
-    {
-      "author_id": "23642374",
-      "created_at": "2026-12-15T18:47:06.000Z",
-      "edit_history_tweet_ids": [
-        "2132910337418739890"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Seahawks Press Conference - December 15, 2026",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 69,
-            "expanded_url": "https://x.com/i/broadcasts/2ybJAneovNdNzk",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132910379818950656/Z2cIWjMI?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132910379818950656/Z2cIWjMI?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 46,
-            "status": 200,
-            "title": "Seattle Seahawks",
-            "unwound_url": "https://x.com/i/broadcasts/2ybJAneovNdNzk",
-            "url": "https://t.co/9blfqHrMV7"
-          }
-        ]
-      },
-      "id": "2132910337418739890",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 8071,
-        "like_count": 49,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 5
-      },
-      "text": "Seahawks Press Conference - December 15, 2026 https://t.co/9blfqHrMV7",
-      "url": "https://x.com/Seahawks/status/2132910337418739890"
-    },
-    {
-      "author_id": "34262462",
-      "created_at": "2026-12-15T18:07:52.000Z",
-      "edit_history_tweet_ids": [
-        "2132900462776967483"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Russian FM Lavrov holds press conference following G20 summit in Miami",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 94,
-            "expanded_url": "https://x.com/i/broadcasts/2zkJAgPzELOlye",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132900505315651584/Leqz8mLw?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132900505315651584/Leqz8mLw?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 71,
-            "status": 200,
-            "title": "Sputnik",
-            "unwound_url": "https://x.com/i/broadcasts/2zkJAgPzELOlye",
-            "url": "https://t.co/oBUOsrEOXK"
-          }
-        ]
-      },
-      "id": "2132900462776967483",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 1262,
-        "like_count": 31,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 12
-      },
-      "text": "Russian FM Lavrov holds press conference following G20 summit in Miami https://t.co/oBUOsrEOXK",
-      "url": "https://x.com/SputnikInt/status/2132900462776967483"
     },
     {
       "author_id": "15750898",
@@ -318,14 +1042,76 @@
       "id": "2132921395227041918",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 699,
-        "like_count": 1,
+        "impression_count": 2033,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
       "text": "Highlands County Sheriff Paul Blackman is holding a press conference scheduled for 2:30 p.m. Tuesday following the death of a 4-month-old girl who was attacked by a pet raccoon at a home daycare in Avon Park Monday. https://t.co/MfZCDIPBwp",
       "url": "https://x.com/FOX13News/status/2132921395227041918"
+    },
+    {
+      "author_id": "1644862752819740672",
+      "created_at": "2026-12-15T21:08:06.000Z",
+      "edit_history_tweet_ids": [
+        "2132945819905274086"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 222,
+            "start": 213,
+            "tag": "G20Miami"
+          },
+          {
+            "end": 238,
+            "start": 223,
+            "tag": "PresidentTrump"
+          },
+          {
+            "end": 252,
+            "start": 239,
+            "tag": "December2026"
+          }
+        ],
+        "urls": [
+          {
+            "description": "President Trump Participates in a G20 Plenary Session",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 276,
+            "expanded_url": "https://x.com/i/broadcasts/2JQJkYAdXQoNjy",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2132507170260324352/cmB7A3UI?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132507170260324352/cmB7A3UI?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 253,
+            "status": 200,
+            "title": "The White House",
+            "unwound_url": "https://x.com/i/broadcasts/2JQJkYAdXQoNjy",
+            "url": "https://t.co/hDc0MeZ0Ns"
+          }
+        ]
+      },
+      "id": "2132945819905274086",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "VIDEO BELOW—12/14/26 Full 2026 G20 Summit 🇺🇸 Over 3 hours of world leaders speaking\n\n🗓️ Monday, December 14, 2026\n\n📍 Trump National Doral Miami (4400 NW 87th Ave, Doral, FL 33178) Doral, FL\n\nSource 🔗 White House\n\n#G20Miami #PresidentTrump #December2026\nhttps://t.co/hDc0MeZ0Ns",
+      "url": "https://x.com/JosharyMiami/status/2132945819905274086"
     },
     {
       "author_id": "592730371",
@@ -362,802 +1148,83 @@
       },
       "id": "2132920506571706390",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 7672,
-        "like_count": 27,
+        "bookmark_count": 2,
+        "impression_count": 10923,
+        "like_count": 34,
         "quote_count": 0,
-        "reply_count": 5,
-        "retweet_count": 5
+        "reply_count": 6,
+        "retweet_count": 7
       },
       "text": "BREAKING: AMERICA IS AT THE LEAD AS TRUMP BRINGS THE WORLD FORWARD TOWARDS A PEACE DEAL WITH RUSSIA AND CHINA \n\nhttps://t.co/aT18uotdjv",
       "url": "https://x.com/JackPosobiec/status/2132920506571706390"
     },
     {
-      "author_id": "851985789072408576",
-      "created_at": "2026-12-15T19:29:35.000Z",
+      "author_id": "1053941908722991105",
+      "created_at": "2026-12-15T21:51:25.000Z",
       "edit_history_tweet_ids": [
-        "2132921029462753504"
+        "2132956720892670412"
       ],
       "entities": {
-        "mentions": [
+        "urls": [
           {
+            "description": "President Donald Trump Holds News Conference at End of G20 Leaders' Summit in Doral",
+            "display_url": "x.com/i/broadcasts/2…",
             "end": 107,
-            "id": "233737858",
-            "start": 93,
-            "username": "SenRonJohnson"
-          },
-          {
-            "end": 162,
-            "id": "1465347964252180493",
-            "start": 147,
-            "username": "P_McCulloughMD"
-          },
-          {
-            "end": 179,
-            "id": "2163723997",
-            "start": 168,
-            "username": "PierreKory"
-          },
-          {
-            "end": 195,
-            "id": "1409194073471164416",
-            "start": 184,
-            "username": "React19org"
-          }
-        ],
-        "urls": [
-          {
-            "description": "🚨 LIVE | How did America lose its medical freedom, and what will it take to reclaim it? Sen. @SenRonJohnson chairs today’s senate hearing with Dr. @P_McCulloughMD, Dr. @PierreKory and @React19org’s Brianne Dressen. Watch live 👇",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 251,
-            "expanded_url": "https://x.com/i/broadcasts/2EmXrmyAXQNmOW",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132921072093700096/UsC2u40_?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132921072093700096/UsC2u40_?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 228,
-            "status": 200,
-            "title": "The HighWire",
-            "unwound_url": "https://x.com/i/broadcasts/2EmXrmyAXQNmOW",
-            "url": "https://t.co/dtikLlpB0L"
-          }
-        ]
-      },
-      "id": "2132921029462753504",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 1118,
-        "like_count": 10,
-        "quote_count": 1,
-        "reply_count": 2,
-        "retweet_count": 6
-      },
-      "text": "🚨 LIVE | How did America lose its medical freedom, and what will it take to reclaim it? Sen. @SenRonJohnson chairs today’s senate hearing with Dr. @P_McCulloughMD, Dr. @PierreKory and @React19org’s Brianne Dressen. Watch live 👇 https://t.co/dtikLlpB0L",
-      "url": "https://x.com/HighWireTalk/status/2132921029462753504"
-    },
-    {
-      "author_id": "18719880",
-      "created_at": "2026-12-15T18:03:35.000Z",
-      "edit_history_tweet_ids": [
-        "2132899385256116421"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Funeral for man killed in attack on Milwaukee mosque and a special election in Waukesha County | Wisconsin's Midday News",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 145,
-            "expanded_url": "https://x.com/i/broadcasts/2kEgvngYRQBNan",
+            "expanded_url": "https://x.com/i/broadcasts/2nQgJoEVlbvqOp",
             "images": [
               {
                 "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132899427748605954/zb04e0Be?format=jpg&name=orig",
+                "url": "https://pbs.twimg.com/news_img/2132956763288657920/X1EAnCXy?format=jpg&name=orig",
                 "width": 1280
               },
               {
                 "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132899427748605954/zb04e0Be?format=jpg&name=150x150",
+                "url": "https://pbs.twimg.com/news_img/2132956763288657920/X1EAnCXy?format=jpg&name=150x150",
                 "width": 150
               }
             ],
-            "start": 122,
-            "status": 200,
-            "title": "620 WTMJ",
-            "unwound_url": "https://x.com/i/broadcasts/2kEgvngYRQBNan",
-            "url": "https://t.co/bcfcwLfP6B"
-          }
-        ]
-      },
-      "id": "2132899385256116421",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 269,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Funeral for man killed in attack on Milwaukee mosque and a special election in Waukesha County  | Wisconsin's Midday News https://t.co/bcfcwLfP6B",
-      "url": "https://x.com/620wtmj/status/2132899385256116421"
-    },
-    {
-      "author_id": "1315529823918477314",
-      "created_at": "2026-12-15T18:01:09.000Z",
-      "edit_history_tweet_ids": [
-        "2132898773441397044"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "BREAKING NEWS! SANTA IS AI....",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 54,
-            "expanded_url": "https://x.com/i/broadcasts/2NgYmpPJepBmdo",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132898815925530624/K4KX9Wls?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132898815925530624/K4KX9Wls?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 31,
-            "status": 200,
-            "title": "Fordenad",
-            "unwound_url": "https://x.com/i/broadcasts/2NgYmpPJepBmdo",
-            "url": "https://t.co/DZMQ1t3rwV"
-          }
-        ]
-      },
-      "id": "2132898773441397044",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 167,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 3
-      },
-      "text": "BREAKING NEWS! SANTA IS AI.... https://t.co/DZMQ1t3rwV",
-      "url": "https://x.com/fordenad/status/2132898773441397044"
-    },
-    {
-      "author_id": "72334903",
-      "created_at": "2026-12-15T17:58:57.000Z",
-      "edit_history_tweet_ids": [
-        "2132898220132937991"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Trump Embarrasses America Again With His G20 Grift",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 74,
-            "expanded_url": "https://x.com/i/broadcasts/2kEgvLBoybBqBm",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132898262638071809/YGwJlDwY?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132898262638071809/YGwJlDwY?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 51,
-            "status": 200,
-            "title": "Tara Devlin 🇺🇦❤️💪",
-            "unwound_url": "https://x.com/i/broadcasts/2kEgvLBoybBqBm",
-            "url": "https://t.co/0Y4zWzja4g"
-          }
-        ]
-      },
-      "id": "2132898220132937991",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 23,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump Embarrasses America Again With His G20 Grift https://t.co/0Y4zWzja4g",
-      "url": "https://x.com/REALTaraDevlin/status/2132898220132937991"
-    },
-    {
-      "author_id": "15320603",
-      "created_at": "2026-12-15T20:03:53.000Z",
-      "edit_history_tweet_ids": [
-        "2132929660111458557"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "America Today: What Freedom Means Under Surviellance, AI Use and ICE Abuse and Love in The Time of Trump",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 128,
-            "expanded_url": "https://x.com/i/broadcasts/2gqYkzXzZyoeKm",
-            "start": 105,
-            "status": 200,
-            "title": "Nick Valencia",
-            "unwound_url": "https://x.com/i/broadcasts/2gqYkzXzZyoeKm",
-            "url": "https://t.co/Iu9323lDNG"
-          }
-        ]
-      },
-      "id": "2132929660111458557",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 35,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "America Today: What Freedom Means Under Surviellance, AI Use and ICE Abuse and Love in The Time of Trump https://t.co/Iu9323lDNG",
-      "url": "https://x.com/nickvalencianew/status/2132929660111458557"
-    },
-    {
-      "author_id": "592730371",
-      "created_at": "2026-12-15T19:01:36.000Z",
-      "edit_history_tweet_ids": [
-        "2132913984198094925"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "BIGGEST PRISONER SWAP BEGINS, SCULPTOR HONORS HEROES | HUMAN EVENTS WITH JACK POSOBIEC",
-            "display_url": "x.com/i/broadcasts/1…",
-            "end": 116,
-            "expanded_url": "https://x.com/i/broadcasts/1OwGWezobnRxQ",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132913607952510976/hpaSlzG-?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132913607952510976/hpaSlzG-?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 93,
-            "status": 200,
-            "title": "Real America's Voice (RAV)",
-            "unwound_url": "https://x.com/i/broadcasts/1OwGWezobnRxQ",
-            "url": "https://t.co/aT18uosFtX"
-          }
-        ]
-      },
-      "id": "2132913984198094925",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 10227,
-        "like_count": 97,
-        "quote_count": 0,
-        "reply_count": 6,
-        "retweet_count": 21
-      },
-      "text": "BREAKING: TRUMP LEADS THE WAY AT G20 AS MASSIVE PRISONER EXCHANGE BEGINS AT UKRAINE BORDER \n\nhttps://t.co/aT18uosFtX",
-      "url": "https://x.com/JackPosobiec/status/2132913984198094925"
-    },
-    {
-      "author_id": "1879644163769335808",
-      "created_at": "2026-12-15T17:51:25.000Z",
-      "edit_history_tweet_ids": [
-        "2132896322273395168"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Participates in a G20 Plenary Session and Working Lunch",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 95,
-            "expanded_url": "https://x.com/i/broadcasts/2mdYRoWLdWyLWV",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132896323594514432/MVe2YgqR?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132896323594514432/MVe2YgqR?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 72,
-            "status": 200,
-            "title": "The White House",
-            "unwound_url": "https://x.com/i/broadcasts/2mdYRoWLdWyLWV",
-            "url": "https://t.co/p5Z4mKicUy"
-          }
-        ]
-      },
-      "id": "2132896322273395168",
-      "public_metrics": {
-        "bookmark_count": 54,
-        "impression_count": 71194,
-        "like_count": 727,
-        "quote_count": 13,
-        "reply_count": 213,
-        "retweet_count": 244
-      },
-      "text": "President Trump Participates in a G20 Plenary Session and Working Lunch https://t.co/p5Z4mKicUy",
-      "url": "https://x.com/WhiteHouse/status/2132896322273395168"
-    },
-    {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-15T18:24:41.000Z",
-      "edit_history_tweet_ids": [
-        "2132904695710515687"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Donald Trump Delivers Opening Remarks at G20 'Innovation' Plenary in Doral",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 108,
-            "expanded_url": "https://x.com/i/broadcasts/2LPNXnQvLMYPBK",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132904738131750912/kE1jPQkY?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132904738131750912/kE1jPQkY?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 85,
+            "start": 84,
             "status": 200,
             "title": "MEAWW News",
-            "unwound_url": "https://x.com/i/broadcasts/2LPNXnQvLMYPBK",
-            "url": "https://t.co/ANd9SHap0q"
+            "unwound_url": "https://x.com/i/broadcasts/2nQgJoEVlbvqOp",
+            "url": "https://t.co/G6UmjgHVYb"
           }
         ]
       },
-      "id": "2132904695710515687",
+      "id": "2132956720892670412",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 18,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Donald Trump Delivers Opening Remarks at G20 'Innovation' Plenary in Doral https://t.co/ANd9SHap0q",
-      "url": "https://x.com/meawwcom/status/2132904695710515687"
-    },
-    {
-      "author_id": "42548887",
-      "created_at": "2026-12-15T19:38:42.000Z",
-      "edit_history_tweet_ids": [
-        "2132923324061589547"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Participates in a G20 Plenary Session and Working Lunch",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 95,
-            "expanded_url": "https://x.com/i/broadcasts/2AMZWvrZZBgnoN",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132923366763851776/n-19lVcT?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132923366763851776/n-19lVcT?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 72,
-            "status": 200,
-            "title": "Diya TV",
-            "unwound_url": "https://x.com/i/broadcasts/2AMZWvrZZBgnoN",
-            "url": "https://t.co/mf7j6X8s9w"
-          }
-        ]
-      },
-      "id": "2132923324061589547",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 18,
+        "impression_count": 7,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "President Trump Participates in a G20 Plenary Session and Working Lunch https://t.co/mf7j6X8s9w",
-      "url": "https://x.com/DiyaTV/status/2132923324061589547"
-    },
-    {
-      "author_id": "38425596",
-      "created_at": "2026-12-15T19:03:09.000Z",
-      "edit_history_tweet_ids": [
-        "2132914374205694011"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Participates in a G20 Plenary Session and Working Lunch",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 104,
-            "expanded_url": "https://x.com/i/broadcasts/2mdYRoWLdWyLWV",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132896323594514432/MVe2YgqR?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132896323594514432/MVe2YgqR?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 81,
-            "status": 200,
-            "title": "The White House",
-            "unwound_url": "https://x.com/i/broadcasts/2mdYRoWLdWyLWV",
-            "url": "https://t.co/DB3wNGFfAL"
-          }
-        ]
-      },
-      "id": "2132914374205694011",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 44,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: 🇺🇸 President Trump Participates in a G20 Plenary Session and Working Lunch https://t.co/DB3wNGFfAL",
-      "url": "https://x.com/AsenjoX/status/2132914374205694011"
-    },
-    {
-      "author_id": "951102264",
-      "created_at": "2026-12-15T18:06:20.000Z",
-      "edit_history_tweet_ids": [
-        "2132900078801014851"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "U.S. President Donald Trump Answers Media Questions Ahead of G20 Plenary in Doral, Florida",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 114,
-            "expanded_url": "https://x.com/i/broadcasts/2aWZLeNVmdJpjP",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132900080294264832/LIQpAcQU?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132900080294264832/LIQpAcQU?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 91,
-            "status": 200,
-            "title": "McGill Media",
-            "unwound_url": "https://x.com/i/broadcasts/2aWZLeNVmdJpjP",
-            "url": "https://t.co/1TTHEDF3PF"
-          }
-        ]
-      },
-      "id": "2132900078801014851",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 164,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "text": "U.S. President Donald Trump Answers Media Questions Ahead of G20 Plenary in Doral, Florida https://t.co/1TTHEDF3PF",
-      "url": "https://x.com/GoMcGillMedia/status/2132900078801014851"
-    },
-    {
-      "author_id": "951102264",
-      "created_at": "2026-12-15T18:24:41.000Z",
-      "edit_history_tweet_ids": [
-        "2132904696679444771"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "U.S. President Donald Trump Opens G20 'Innovation' Plenary Session in Doral, Florida",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 108,
-            "expanded_url": "https://x.com/i/broadcasts/2ReqMOnEyqJvXZ",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132904700525633536/kvMV9Hg2?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132904700525633536/kvMV9Hg2?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 85,
-            "status": 200,
-            "title": "McGill Media",
-            "unwound_url": "https://x.com/i/broadcasts/2ReqMOnEyqJvXZ",
-            "url": "https://t.co/DYvEicT1co"
-          }
-        ]
-      },
-      "id": "2132904696679444771",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 95,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "U.S. President Donald Trump Opens G20 'Innovation' Plenary Session in Doral, Florida https://t.co/DYvEicT1co",
-      "url": "https://x.com/GoMcGillMedia/status/2132904696679444771"
-    },
-    {
-      "author_id": "1644072341104672774",
-      "created_at": "2026-12-15T18:54:59.000Z",
-      "edit_history_tweet_ids": [
-        "2132912321873813935"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Participates in a G20 Plenary Session and Working Lunch",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 101,
-            "expanded_url": "https://x.com/i/broadcasts/2mdYRoWLdWyLWV",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132896323594514432/MVe2YgqR?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132896323594514432/MVe2YgqR?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 78,
-            "status": 200,
-            "title": "The White House",
-            "unwound_url": "https://x.com/i/broadcasts/2mdYRoWLdWyLWV",
-            "url": "https://t.co/lqUJaAXG5s"
-          }
-        ]
-      },
-      "id": "2132912321873813935",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 36,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Trump Participates in a G20 Plenary Session and Working Lunch 🔴LIVE https://t.co/lqUJaAXG5s",
-      "url": "https://x.com/RosanneMil3145/status/2132912321873813935"
-    },
-    {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-15T18:06:20.000Z",
-      "edit_history_tweet_ids": [
-        "2132900078624915573"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Donald Trump Holds Press Gaggle Ahead of G20 Plenary Session in Doral",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 103,
-            "expanded_url": "https://x.com/i/broadcasts/2QnqloPWqJArJL",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132900079673507840/FyPy8nCz?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132900079673507840/FyPy8nCz?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 80,
-            "status": 200,
-            "title": "MEAWW News",
-            "unwound_url": "https://x.com/i/broadcasts/2QnqloPWqJArJL",
-            "url": "https://t.co/QFSE5RAaq2"
-          }
-        ]
-      },
-      "id": "2132900078624915573",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 22,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Donald Trump Holds Press Gaggle Ahead of G20 Plenary Session in Doral https://t.co/QFSE5RAaq2",
-      "url": "https://x.com/meawwcom/status/2132900078624915573"
-    },
-    {
-      "author_id": "42548887",
-      "created_at": "2026-12-15T17:13:58.000Z",
-      "edit_history_tweet_ids": [
-        "2132886900767670310"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 92,
-            "expanded_url": "https://x.com/i/broadcasts/2ongbKgNBMOgPJ",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132886943419490304/iyAYnr3m?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132886943419490304/iyAYnr3m?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 69,
-            "status": 200,
-            "title": "Diya TV",
-            "unwound_url": "https://x.com/i/broadcasts/2ongbKgNBMOgPJ",
-            "url": "https://t.co/6p1Ks3ad73"
-          }
-        ]
-      },
-      "id": "2132886900767670310",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 30,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Trump Participates in a G20 Plenary Session, Dec. 15, 2026 https://t.co/6p1Ks3ad73",
-      "url": "https://x.com/DiyaTV/status/2132886900767670310"
-    },
-    {
-      "author_id": "1900375238548086788",
-      "created_at": "2026-12-15T19:52:33.000Z",
-      "edit_history_tweet_ids": [
-        "2132926809381441675"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "🇺🇸 President Trump Briefs Press as G20 Summit at Doral in Miami, Florida Comes to an End [LIVE]",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 119,
-            "expanded_url": "https://x.com/i/broadcasts/2gqYvlndARMqPR",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2132926851941101569/KRCeXKE7?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132926851941101569/KRCeXKE7?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 96,
-            "status": 200,
-            "title": "MAGNO NEWS WORLD",
-            "unwound_url": "https://x.com/i/broadcasts/2gqYvlndARMqPR",
-            "url": "https://t.co/k5M3n8ykkL"
-          }
-        ]
-      },
-      "id": "2132926809381441675",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 121,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "🇺🇸 President Trump Briefs Press as G20 Summit at Doral in Miami, Florida Comes to an End [LIVE] https://t.co/k5M3n8ykkL",
-      "url": "https://x.com/magnonewsworld/status/2132926809381441675"
-    },
-    {
-      "author_id": "68927460",
-      "created_at": "2026-12-15T19:22:27.000Z",
-      "edit_history_tweet_ids": [
-        "2132919234573537609"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "WATCH LIVE: Trump participates in a G20 working session",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 159,
-            "expanded_url": "https://x.com/i/broadcasts/2evJWaqORNXMWp",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2132872829481656321/v9D8etxI?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2132872829481656321/v9D8etxI?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 136,
-            "status": 200,
-            "title": "Fox News",
-            "unwound_url": "https://x.com/i/broadcasts/2evJWaqORNXMWp",
-            "url": "https://t.co/u7AUumJcOJ"
-          }
-        ]
-      },
-      "id": "2132919234573537609",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 16,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Brazil seem to be so angry that climate change scam was not discussed in this G20.  hmm I hope President Trump can comment on Brazil.. \nhttps://t.co/u7AUumJcOJ",
-      "url": "https://x.com/AndieLau69/status/2132919234573537609"
+      "text": "President Donald Trump Holds News Conference at End of G20 Leaders' Summit in Doral https://t.co/G6UmjgHVYb",
+      "url": "https://x.com/meawwcom/status/2132956720892670412"
     }
   ],
   "users": [
     {
+      "id": "348163612",
+      "name": "CITYsidewalker🚶🏻",
+      "public_metrics": {
+        "followers_count": 160,
+        "following_count": 1219,
+        "like_count": 3049,
+        "listed_count": 7,
+        "media_count": 369,
+        "tweet_count": 6447
+      },
+      "username": "CITYsidewalker",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
       "id": "14336645",
       "name": "Barry Cunningham",
       "public_metrics": {
-        "followers_count": 77166,
+        "followers_count": 77165,
         "following_count": 15267,
         "like_count": 199749,
         "listed_count": 757,
@@ -1169,17 +1236,272 @@
       "verified_type": "blue"
     },
     {
-      "id": "227342532",
-      "name": "Virginia Tech Football",
+      "id": "16544735",
+      "name": "Free Maryland 🦀",
       "public_metrics": {
-        "followers_count": 260509,
-        "following_count": 567,
-        "like_count": 20216,
-        "listed_count": 1165,
-        "media_count": 31063,
-        "tweet_count": 58869
+        "followers_count": 2786,
+        "following_count": 2289,
+        "like_count": 423816,
+        "listed_count": 9,
+        "media_count": 3913,
+        "tweet_count": 46542
       },
-      "username": "HokiesFB",
+      "username": "Marylandfreedom",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "61011257",
+      "name": "James Rossi 🇺🇸",
+      "public_metrics": {
+        "followers_count": 5631,
+        "following_count": 7361,
+        "like_count": 227758,
+        "listed_count": 12,
+        "media_count": 9356,
+        "tweet_count": 299907
+      },
+      "username": "realjamesrossi",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1680732979465781248",
+      "name": "John Parsons",
+      "public_metrics": {
+        "followers_count": 1409,
+        "following_count": 1642,
+        "like_count": 25415,
+        "listed_count": 10,
+        "media_count": 3963,
+        "tweet_count": 35033
+      },
+      "username": "JohnParson35771",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1879644163769335808",
+      "name": "The White House",
+      "public_metrics": {
+        "followers_count": 5369016,
+        "following_count": 5,
+        "like_count": 274,
+        "listed_count": 9634,
+        "media_count": 7707,
+        "tweet_count": 21512
+      },
+      "username": "WhiteHouse",
+      "verified": true,
+      "verified_type": "government"
+    },
+    {
+      "id": "1428076295007703043",
+      "name": "LindellTV",
+      "public_metrics": {
+        "followers_count": 128863,
+        "following_count": 294,
+        "like_count": 3779,
+        "listed_count": 314,
+        "media_count": 6113,
+        "tweet_count": 23996
+      },
+      "username": "RealLindellTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "940430173517811714",
+      "name": "Jeffrey Pedersen",
+      "public_metrics": {
+        "followers_count": 182257,
+        "following_count": 42544,
+        "like_count": 344756,
+        "listed_count": 699,
+        "media_count": 52906,
+        "tweet_count": 149115
+      },
+      "username": "intheMatrixxx",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "88535125",
+      "name": "JeffMAC",
+      "public_metrics": {
+        "followers_count": 10371,
+        "following_count": 688,
+        "like_count": 63442,
+        "listed_count": 63,
+        "media_count": 3017,
+        "tweet_count": 43530
+      },
+      "username": "TheGreatJeffMAC",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "42958829",
+      "name": "CBS Evening News with Tony Dokoupil",
+      "public_metrics": {
+        "followers_count": 477479,
+        "following_count": 1616,
+        "like_count": 2609,
+        "listed_count": 4663,
+        "media_count": 101961,
+        "tweet_count": 191789
+      },
+      "username": "CBSEveningNews",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "2207129125",
+      "name": "Cointelegraph",
+      "public_metrics": {
+        "followers_count": 2924293,
+        "following_count": 1985,
+        "like_count": 24882,
+        "listed_count": 20980,
+        "media_count": 56471,
+        "tweet_count": 196932
+      },
+      "username": "Cointelegraph",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "1585667220591345674",
+      "name": "Badlands Media",
+      "public_metrics": {
+        "followers_count": 47537,
+        "following_count": 49,
+        "like_count": 3345,
+        "listed_count": 137,
+        "media_count": 3642,
+        "tweet_count": 31225
+      },
+      "username": "BadlandsMedia_",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "15012486",
+      "name": "CBS News",
+      "public_metrics": {
+        "followers_count": 9862584,
+        "following_count": 651,
+        "like_count": 385,
+        "listed_count": 56678,
+        "media_count": 209269,
+        "tweet_count": 482047
+      },
+      "username": "CBSNews",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "951102264",
+      "name": "McGill Media",
+      "public_metrics": {
+        "followers_count": 22571,
+        "following_count": 556,
+        "like_count": 20567,
+        "listed_count": 329,
+        "media_count": 29140,
+        "tweet_count": 78288
+      },
+      "username": "GoMcGillMedia",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1851987647712870400",
+      "name": "EA",
+      "public_metrics": {
+        "followers_count": 109,
+        "following_count": 481,
+        "like_count": 22928,
+        "listed_count": 0,
+        "media_count": 2405,
+        "tweet_count": 11182
+      },
+      "username": "EA4092280699645",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1832972046785228801",
+      "name": "Rep America",
+      "public_metrics": {
+        "followers_count": 197,
+        "following_count": 186,
+        "like_count": 375,
+        "listed_count": 1,
+        "media_count": 243,
+        "tweet_count": 526
+      },
+      "username": "RepAmericaTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1209936918",
+      "name": "One America News",
+      "public_metrics": {
+        "followers_count": 2315384,
+        "following_count": 109,
+        "like_count": 9830,
+        "listed_count": 7641,
+        "media_count": 66433,
+        "tweet_count": 210235
+      },
+      "username": "OANN",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "18728203",
+      "name": "WPLG Local 10 News",
+      "public_metrics": {
+        "followers_count": 293750,
+        "following_count": 1505,
+        "like_count": 3795,
+        "listed_count": 2065,
+        "media_count": 62386,
+        "tweet_count": 216819
+      },
+      "username": "WPLGLocal10",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "15212187",
+      "name": "Benny Johnson",
+      "public_metrics": {
+        "followers_count": 4140635,
+        "following_count": 4360,
+        "like_count": 31423,
+        "listed_count": 11418,
+        "media_count": 53048,
+        "tweet_count": 126915
+      },
+      "username": "bennyjohnson",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1531232196",
+      "name": "Pig Trail Nation",
+      "public_metrics": {
+        "followers_count": 89236,
+        "following_count": 1928,
+        "like_count": 13046,
+        "listed_count": 367,
+        "media_count": 14330,
+        "tweet_count": 101454
+      },
+      "username": "PigTrailNation",
       "verified": true,
       "verified_type": "blue"
     },
@@ -1187,7 +1509,7 @@
       "id": "1874221699253616640",
       "name": "Sheri Biggs",
       "public_metrics": {
-        "followers_count": 3301,
+        "followers_count": 3304,
         "following_count": 79,
         "like_count": 16,
         "listed_count": 113,
@@ -1199,201 +1521,49 @@
       "verified_type": "government"
     },
     {
-      "id": "224511378",
-      "name": "Washington Football",
-      "public_metrics": {
-        "followers_count": 225493,
-        "following_count": 951,
-        "like_count": 14031,
-        "listed_count": 1231,
-        "media_count": 15854,
-        "tweet_count": 37802
-      },
-      "username": "UW_Football",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "23642374",
-      "name": "Seattle Seahawks",
-      "public_metrics": {
-        "followers_count": 2421981,
-        "following_count": 1021,
-        "like_count": 25273,
-        "listed_count": 10026,
-        "media_count": 36407,
-        "tweet_count": 104973
-      },
-      "username": "Seahawks",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "34262462",
-      "name": "Sputnik",
-      "public_metrics": {
-        "followers_count": 504226,
-        "following_count": 164,
-        "like_count": 1094,
-        "listed_count": 7568,
-        "media_count": 86546,
-        "tweet_count": 280980
-      },
-      "username": "SputnikInt",
-      "verified": true,
-      "verified_type": "blue",
-      "withheld": {
-        "country_codes": [
-          "AT",
-          "BE",
-          "BG",
-          "CY",
-          "CZ",
-          "DE",
-          "DK",
-          "EE",
-          "ES",
-          "FI",
-          "FR",
-          "GB",
-          "GR",
-          "HR",
-          "HU",
-          "IE",
-          "IT",
-          "LT",
-          "LU",
-          "LV",
-          "MT",
-          "NL",
-          "PL",
-          "PT",
-          "RO",
-          "SE",
-          "SI",
-          "SK"
-        ]
-      }
-    },
-    {
       "id": "15750898",
       "name": "FOX 13 Tampa Bay",
       "public_metrics": {
-        "followers_count": 410947,
+        "followers_count": 410944,
         "following_count": 4264,
         "like_count": 3212,
         "listed_count": 1929,
         "media_count": 30877,
-        "tweet_count": 290005
+        "tweet_count": 290009
       },
       "username": "FOX13News",
       "verified": true,
       "verified_type": "blue"
     },
     {
+      "id": "1644862752819740672",
+      "name": "Joshary",
+      "public_metrics": {
+        "followers_count": 199,
+        "following_count": 13,
+        "like_count": 17525,
+        "listed_count": 0,
+        "media_count": 547,
+        "tweet_count": 9118
+      },
+      "username": "JosharyMiami",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
       "id": "592730371",
       "name": "Jolly Jack Posobiec 🌲",
       "public_metrics": {
-        "followers_count": 3243036,
+        "followers_count": 3243008,
         "following_count": 988,
-        "like_count": 200240,
-        "listed_count": 13571,
-        "media_count": 37415,
-        "tweet_count": 343449
+        "like_count": 200265,
+        "listed_count": 13573,
+        "media_count": 37417,
+        "tweet_count": 343479
       },
       "username": "JackPosobiec",
       "verified": true,
       "verified_type": "blue"
-    },
-    {
-      "id": "851985789072408576",
-      "name": "The HighWire",
-      "public_metrics": {
-        "followers_count": 256179,
-        "following_count": 820,
-        "like_count": 1676,
-        "listed_count": 878,
-        "media_count": 2443,
-        "tweet_count": 10140
-      },
-      "username": "HighWireTalk",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "18719880",
-      "name": "620 WTMJ",
-      "public_metrics": {
-        "followers_count": 29172,
-        "following_count": 671,
-        "like_count": 3121,
-        "listed_count": 622,
-        "media_count": 39391,
-        "tweet_count": 147607
-      },
-      "username": "620wtmj",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1315529823918477314",
-      "name": "Fordenad",
-      "public_metrics": {
-        "followers_count": 7730,
-        "following_count": 2161,
-        "like_count": 51673,
-        "listed_count": 50,
-        "media_count": 4079,
-        "tweet_count": 27497
-      },
-      "username": "fordenad",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "72334903",
-      "name": "Tara Devlin 🇺🇦❤️💪",
-      "public_metrics": {
-        "followers_count": 5412,
-        "following_count": 4649,
-        "like_count": 1907,
-        "listed_count": 84,
-        "media_count": 2956,
-        "tweet_count": 22367
-      },
-      "username": "REALTaraDevlin",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "15320603",
-      "name": "Nick Valencia",
-      "public_metrics": {
-        "followers_count": 25540,
-        "following_count": 5622,
-        "like_count": 12355,
-        "listed_count": 850,
-        "media_count": 1559,
-        "tweet_count": 43935
-      },
-      "username": "nickvalencianew",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1879644163769335808",
-      "name": "The White House",
-      "public_metrics": {
-        "followers_count": 5368913,
-        "following_count": 5,
-        "like_count": 274,
-        "listed_count": 9631,
-        "media_count": 7704,
-        "tweet_count": 21502
-      },
-      "username": "WhiteHouse",
-      "verified": true,
-      "verified_type": "government"
     },
     {
       "id": "1053941908722991105",
@@ -1403,100 +1573,10 @@
         "following_count": 38,
         "like_count": 13,
         "listed_count": 1,
-        "media_count": 6852,
-        "tweet_count": 7482
+        "media_count": 6859,
+        "tweet_count": 7490
       },
       "username": "meawwcom",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "42548887",
-      "name": "Diya TV",
-      "public_metrics": {
-        "followers_count": 2552,
-        "following_count": 2046,
-        "like_count": 2771,
-        "listed_count": 79,
-        "media_count": 3569,
-        "tweet_count": 18405
-      },
-      "username": "DiyaTV",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "38425596",
-      "name": "Jose Asenjo",
-      "public_metrics": {
-        "followers_count": 1207,
-        "following_count": 900,
-        "like_count": 136925,
-        "listed_count": 6,
-        "media_count": 4397,
-        "tweet_count": 38731
-      },
-      "username": "AsenjoX",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "951102264",
-      "name": "McGill Media",
-      "public_metrics": {
-        "followers_count": 22488,
-        "following_count": 556,
-        "like_count": 20567,
-        "listed_count": 329,
-        "media_count": 29124,
-        "tweet_count": 78269
-      },
-      "username": "GoMcGillMedia",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1644072341104672774",
-      "name": "Rosanne Miller",
-      "public_metrics": {
-        "followers_count": 3928,
-        "following_count": 3403,
-        "like_count": 184885,
-        "listed_count": 24,
-        "media_count": 9074,
-        "tweet_count": 223061
-      },
-      "username": "RosanneMil3145",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1900375238548086788",
-      "name": "MAGNO NEWS WORLD",
-      "public_metrics": {
-        "followers_count": 2928,
-        "following_count": 278,
-        "like_count": 29,
-        "listed_count": 16,
-        "media_count": 48,
-        "tweet_count": 2357
-      },
-      "username": "magnonewsworld",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "68927460",
-      "name": "Andy",
-      "public_metrics": {
-        "followers_count": 645,
-        "following_count": 504,
-        "like_count": 10987,
-        "listed_count": 2,
-        "media_count": 448,
-        "tweet_count": 11075
-      },
-      "username": "AndieLau69",
       "verified": true,
       "verified_type": "blue"
     }
