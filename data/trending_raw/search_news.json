@@ -1,671 +1,647 @@
 {
- "fetched_at": "2026-12-15T16:03:38Z",
- "tool": "x.search_news",
- "args": {
-  "query": "US politics",
-  "max_results": 10,
-  "max_age_hours": 24,
-  "news.fields": [
-   "name",
-   "summary",
-   "hook",
-   "category",
-   "updated_at",
-   "contexts",
-   "cluster_posts_results"
+  "fetched_at": "2026-12-15T18:04:37Z",
+  "tool": "x.search_news",
+  "args": {
+    "query": "US politics",
+    "max_results": 10,
+    "max_age_hours": 24,
+    "news.fields": [
+      "name",
+      "summary",
+      "hook",
+      "category",
+      "updated_at",
+      "contexts",
+      "cluster_posts_results"
+    ]
+  },
+  "data": [
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132527262092112170"
+        },
+        {
+          "post_id": "2132572161843835349"
+        },
+        {
+          "post_id": "2132556126621220909"
+        },
+        {
+          "post_id": "2132562134336688532"
+        },
+        {
+          "post_id": "2132527262092112170"
+        },
+        {
+          "post_id": "2132572161843835349"
+        },
+        {
+          "post_id": "2132556126621220909"
+        },
+        {
+          "post_id": "2132562134336688532"
+        },
+        {
+          "post_id": "2132630691338760511"
+        },
+        {
+          "post_id": "2132534241162592682"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Communist Party USA",
+            "American Communist Party"
+          ],
+          "people": [
+            "Briahna Joy Gray"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Briahna Joy Gray sat down with Communist Party USA leaders to tackle accusations of being too cozy with Democrats. Tensions flared over abortion rights, language, and electoral strategy.",
+      "id": "2132561924667916348",
+      "name": "Briahna Joy Gray Hosts CPUSA Leaders on Bad Faith Podcast",
+      "summary": "Gray's episode features CPUSA National Co-Chair Joe Sims, People's World editor Chauncey Robinson, and National Committee member Brooklyn Crawford responding to claims from the rival American Communist Party that CPUSA is overly reformist. Gray pressed on topics like Biden's role in reproductive rights setbacks and the power of words in activism, highlighting splits in leftist approaches. The discussion, born from a 2024 CPUSA fracture, underscores debates on independence from major parties and building opposition, with clips drawing thousands of views.",
+      "updated_at": "2026-12-15T03:51:54.000Z",
+      "url": "https://x.com/i/trending/2132561924667916348"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132621063171330063"
+        },
+        {
+          "post_id": "2132647327483490720"
+        },
+        {
+          "post_id": "2132581585568534537"
+        },
+        {
+          "post_id": "2132637363595821474"
+        },
+        {
+          "post_id": "2132645236170232202"
+        },
+        {
+          "post_id": "2132584950063100376"
+        },
+        {
+          "post_id": "2132583550579003639"
+        },
+        {
+          "post_id": "2132576992503726148"
+        },
+        {
+          "post_id": "2132629705769787424"
+        },
+        {
+          "post_id": "2132597458555605237"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Republican Party"
+          ],
+          "people": [
+            "Thom Tillis",
+            "Ronald Reagan",
+            "JD Vance"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2132652883623461306",
+      "name": "Senator Thom Tillis advises Republican Party to resurrect 1980s Reagan strategies",
+      "summary": "Outgoing Senator Thom Tillis suggested that Republicans return to 1980s policies under Ronald Reagan to better resonate with voters. The advice drew backlash from MAGA supporters and supporters of Vice President JD Vance. Critics described Reagan's free market and federalism approaches as outdated given demographic and societal changes since the 1980s.",
+      "updated_at": "2026-12-15T01:50:14.000Z",
+      "url": "https://x.com/i/trending/2132652883623461306"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132583486565527585"
+        },
+        {
+          "post_id": "2132548568817025102"
+        },
+        {
+          "post_id": "2132613810540466537"
+        },
+        {
+          "post_id": "2132576116997050829"
+        },
+        {
+          "post_id": "2132551340522135754"
+        },
+        {
+          "post_id": "2132557292860035495"
+        },
+        {
+          "post_id": "2132608382016336185"
+        },
+        {
+          "post_id": "2132551480851009608"
+        },
+        {
+          "post_id": "2132592039011488204"
+        },
+        {
+          "post_id": "2132596523657568701"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [],
+          "people": [
+            "Elissa Slotkin"
+          ],
+          "places": [
+            "Michigan"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2132621436070318265",
+      "name": "U.S. Senator Elissa Slotkin Calls on Americans to Consider How Their Words and Actions Contribute to Political Division and Hate",
+      "summary": "U.S. Senator Elissa Slotkin, D-Michigan, urged Americans to reflect on how their words and actions, including on social media, fuel political division and hate.",
+      "updated_at": "2026-12-14T23:45:46.000Z",
+      "url": "https://x.com/i/trending/2132621436070318265"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132173873210679657"
+        },
+        {
+          "post_id": "2132149583409299957"
+        },
+        {
+          "post_id": "2132628990825583047"
+        },
+        {
+          "post_id": "2132173457269961206"
+        },
+        {
+          "post_id": "2132663951011844156"
+        },
+        {
+          "post_id": "2132173873210679657"
+        },
+        {
+          "post_id": "2132660389615976952"
+        },
+        {
+          "post_id": "2132628990825583047"
+        },
+        {
+          "post_id": "2132685436577611883"
+        },
+        {
+          "post_id": "2132149583409299957"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Democratic Party",
+            "Republican Party",
+            "AP-NORC",
+            "Reuters/Ipsos"
+          ],
+          "people": [
+            "Donald Trump"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Multiple polls show President Trump's approval dipping to as low as 30 percent, with disapproval reaching 69 percent in one survey. That's the lowest in AP-NORC's tracking across both his terms.",
+      "id": "2132184674911109287",
+      "name": "Trump's Approval Hits Record Lows in Second Term Polls",
+      "summary": "Recent surveys from NBC, AP-NORC, and Reuters/Ipsos reveal consistent public dissatisfaction, with approval ratings between 30 and 36 percent and disapproval in the mid-60s or higher. One poll found just 11 percent strongly approving, while many Americans oppose his tariffs, express foreign policy concerns like Ukraine support, and worry about the economy and corruption. The numbers, drawing comparisons to past lows like post-January 6, come as Democrats control Congress after midterms, highlighting deep national divisions where 52 percent see the country as more divided than united.",
+      "updated_at": "2026-12-15T10:03:58.000Z",
+      "url": "https://x.com/i/trending/2132184674911109287"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132294342752477460"
+        },
+        {
+          "post_id": "2132235988848238929"
+        },
+        {
+          "post_id": "2132274866761949534"
+        },
+        {
+          "post_id": "2132202175682281562"
+        },
+        {
+          "post_id": "2132246413320851706"
+        },
+        {
+          "post_id": "2132235988848238929"
+        },
+        {
+          "post_id": "2132274866761949534"
+        },
+        {
+          "post_id": "2132488683450204658"
+        },
+        {
+          "post_id": "2132294342752477460"
+        },
+        {
+          "post_id": "2132246413320851706"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [],
+          "people": [
+            "Thom Tillis",
+            "Trump"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "As he prepares to leave the Senate, North Carolina's Thom Tillis shared a candid call for Republicans to channel Ronald Reagan's era of free markets and small government.",
+      "id": "2132315845707878498",
+      "name": "Retiring Sen. Tillis Urges GOP to Revive Reagan Principles Over Trump Copycats",
+      "summary": "On NBC's 'Meet the Press,' retiring Sen. Thom Tillis pushed the GOP to return to Reagan's focus on free markets, federalism, and small government, warning that copying Donald Trump's unique success would look bad and prove impossible. He criticized VP JD Vance's MAGA-like proposals and urged party humility after midterm losses, while slamming Trump for leaving room for Russia amid Putin's Ukraine atrocities. Online responses highlighted how demographic shifts since the 1980s, including those from immigration policies Tillis backed, make a Reagan repeat unlikely in today's electorate.",
+      "updated_at": "2026-12-14T22:28:48.000Z",
+      "url": "https://x.com/i/trending/2132315845707878498"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132612875848200497"
+        },
+        {
+          "post_id": "2132567730893042018"
+        },
+        {
+          "post_id": "2132587096359506405"
+        },
+        {
+          "post_id": "2132565814226149562"
+        },
+        {
+          "post_id": "2132567730893042018"
+        },
+        {
+          "post_id": "2132619773834154085"
+        },
+        {
+          "post_id": "2132612875848200497"
+        },
+        {
+          "post_id": "2132593981842215061"
+        },
+        {
+          "post_id": "2132640638982394132"
+        },
+        {
+          "post_id": "2132554521171689492"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "2030 elections"
+          ],
+          "organizations": [
+            "Diario Financiero"
+          ],
+          "people": [
+            "José Antonio Kast"
+          ],
+          "places": [
+            "Chile"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A barefoot man in dirty shorts stands on government steps, asking President Kast if things will improve soon. Pink Panther memes with slang and laughing emojis capture the public's raw frustration.",
+      "id": "2132630903243305250",
+      "name": "Chilean Memes Mock Kast One Year After Election Win",
+      "summary": "One year after José Antonio Kast's December 2025 election victory with 58 percent of the vote, Chilean social media fills with memes highlighting economic woes and unemployment near 10 percent. Kast, facing approval ratings of 19 to 22 percent, acknowledged public tiredness during a December 14 cabinet meeting, admitted errors amid fuel price spikes, and outlined priorities like job creation, faster housing, and new employment measures next week. While he pushes for ruling party unity toward 2030, online reactions feature clown emojis, resignation calls via #KastDebeSerDestituido, and sharp disapproval reflecting the gap between promises and daily struggles.",
+      "updated_at": "2026-12-15T05:22:57.000Z",
+      "url": "https://x.com/i/trending/2132630903243305250"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132481736957436373"
+        },
+        {
+          "post_id": "2132483266414322111"
+        },
+        {
+          "post_id": "2132497608140878211"
+        },
+        {
+          "post_id": "2132481736957436373"
+        },
+        {
+          "post_id": "2132491731056652579"
+        },
+        {
+          "post_id": "2132497608140878211"
+        },
+        {
+          "post_id": "2132483266414322111"
+        },
+        {
+          "post_id": "2132489096518127917"
+        },
+        {
+          "post_id": "2132512494535270891"
+        },
+        {
+          "post_id": "2132454038935572673"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [],
+          "people": [
+            "Tom Nichols",
+            "Peter Wehner",
+            "Donald Trump"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Religion",
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Evangelical figures like Tony Perkins and Al Mohler once backed Trump through scandals, but now they're calling out a culture that excuses moral wrongs for political gain.",
+      "id": "2132519163843498229",
+      "name": "Evangelical Leaders Critique Trump's Moral Defenses as Influence Fades",
+      "summary": "Peter Wehner's Atlantic article examines how leaders from the Family Research Council and Southern Baptist Theological Seminary expressed alarm on Washington Watch over judging people by 'perceived usefulness' rather than consistent standards. Their comments followed Trump's defense of Nvidia CEO Jensen Huang's reinstatement amid reports of extramarital affairs, including one with a subordinate and another tied to an alleged Chinese spy. Wehner notes this shift coincides with Trump's lame-duck status after Republican midterm losses, contrasting past support like Perkins' 'mulligan' for Trump's scandals. Observers point to tensions between faith principles and political pragmatism.",
+      "updated_at": "2026-12-14T21:47:46.000Z",
+      "url": "https://x.com/i/trending/2132519163843498229"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132622830424756298"
+        },
+        {
+          "post_id": "2132641142260760686"
+        },
+        {
+          "post_id": "2132671629058822273"
+        },
+        {
+          "post_id": "2132831574139998336"
+        },
+        {
+          "post_id": "2132610537947099187"
+        },
+        {
+          "post_id": "2132810150821933484"
+        },
+        {
+          "post_id": "2132856058762629310"
+        },
+        {
+          "post_id": "2132633467896631440"
+        },
+        {
+          "post_id": "2132877241344549096"
+        },
+        {
+          "post_id": "2132819062015021478"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "YouGov"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "News",
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A fresh YouGov poll reveals most Americans back mass deportations, prompting users to call it the moderate mainstream view.",
+      "id": "2132679947080843432",
+      "name": "Poll Shows Majority American Support for Mass Deportations",
+      "summary": "The survey, highlighted by Leading Report, drew thousands of likes and shares as many agreed it's time to act on public sentiment tied to recent elections. While support runs high for removing criminals, opinions divide on long-term residents with jobs and families, where some favor amnesty. Republicans show stronger backing than Democrats or independents, fueling debate on aligning policy with these views.",
+      "updated_at": "2026-12-15T08:41:04.000Z",
+      "url": "https://x.com/i/trending/2132679947080843432"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132838086770049112"
+        },
+        {
+          "post_id": "2132828543906189821"
+        },
+        {
+          "post_id": "2132825142036160910"
+        },
+        {
+          "post_id": "2132830030728233243"
+        },
+        {
+          "post_id": "2132872112419344392"
+        },
+        {
+          "post_id": "2132847232286106031"
+        },
+        {
+          "post_id": "2132828072432803868"
+        },
+        {
+          "post_id": "2132851621075824907"
+        },
+        {
+          "post_id": "2132877613920080146"
+        },
+        {
+          "post_id": "2132820517975433429"
+        }
+      ],
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2132896847891239408",
+      "name": "US Vice President JD Vance Criticizes UK's National Health Service",
+      "summary": "US Vice President JD Vance made negative comments about the UK's National Health Service (NHS). The remarks prompted widespread backlash from British users defending the NHS's achievements and role despite funding challenges.",
+      "updated_at": "2026-12-15T18:03:04.000Z",
+      "url": "https://x.com/i/trending/2132896847891239408"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2132588686021718338"
+        },
+        {
+          "post_id": "2132640828673655164"
+        },
+        {
+          "post_id": "2132643493294075940"
+        },
+        {
+          "post_id": "2132608157293633990"
+        },
+        {
+          "post_id": "2132630295987851639"
+        },
+        {
+          "post_id": "2132588686021718338"
+        },
+        {
+          "post_id": "2132640828673655164"
+        },
+        {
+          "post_id": "2132643493294075940"
+        },
+        {
+          "post_id": "2132608157293633990"
+        },
+        {
+          "post_id": "2132630295987851639"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "2026 midterm elections"
+          ],
+          "organizations": [
+            "Bush Institute"
+          ],
+          "people": [
+            "Marco Rubio",
+            "Paul Ryan"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "The George W. Bush Institute released 2027 immigration recommendations on December 10, urging permanent solutions for long-term workers like Dreamers. Conservatives online fired back hard, with one calling for the Bush family to face prison.",
+      "id": "2132661009550872916",
+      "name": "Bush Institute Immigration Proposals Draw Conservative Backlash",
+      "summary": "The institute called for Congress to offer lawful status to foreign-born workers long in the U.S., including Dreamers and some on Temporary Protected Status, while boosting employment green cards and refugee acceptance. Former Speaker Paul Ryan described 2026 midterms as a green light for such economic-focused reforms. Critics like Mark Krikorian accused the push of endless amnesty efforts, and others like Ryan Selkis vented strong hatred toward the Bush family, highlighting a conservative divide between enforcement priorities and comprehensive changes. Institute director Laura Collins framed the ideas as balancing security with human dignity.",
+      "updated_at": "2026-12-15T03:56:42.000Z",
+      "url": "https://x.com/i/trending/2132661009550872916"
+    }
   ]
- },
- "data": [
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132527262092112170"
-    },
-    {
-     "post_id": "2132572161843835349"
-    },
-    {
-     "post_id": "2132556126621220909"
-    },
-    {
-     "post_id": "2132562134336688532"
-    },
-    {
-     "post_id": "2132527262092112170"
-    },
-    {
-     "post_id": "2132572161843835349"
-    },
-    {
-     "post_id": "2132556126621220909"
-    },
-    {
-     "post_id": "2132562134336688532"
-    },
-    {
-     "post_id": "2132630691338760511"
-    },
-    {
-     "post_id": "2132534241162592682"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [],
-     "organizations": [
-      "Communist Party USA",
-      "American Communist Party"
-     ],
-     "people": [
-      "Briahna Joy Gray"
-     ],
-     "places": [],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "Briahna Joy Gray sat down with Communist Party USA leaders to tackle accusations of being too cozy with Democrats. Tensions flared over abortion rights, language, and electoral strategy.",
-   "id": "2132561924667916348",
-   "name": "Briahna Joy Gray Hosts CPUSA Leaders on Bad Faith Podcast",
-   "summary": "Gray's episode features CPUSA National Co-Chair Joe Sims, People's World editor Chauncey Robinson, and National Committee member Brooklyn Crawford responding to claims from the rival American Communist Party that CPUSA is overly reformist. Gray pressed on topics like Biden's role in reproductive rights setbacks and the power of words in activism, highlighting splits in leftist approaches. The discussion, born from a 2024 CPUSA fracture, underscores debates on independence from major parties and building opposition, with clips drawing thousands of views.",
-   "updated_at": "2026-12-15T03:51:54.000Z",
-   "url": "https://x.com/i/trending/2132561924667916348"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132621063171330063"
-    },
-    {
-     "post_id": "2132647327483490720"
-    },
-    {
-     "post_id": "2132581585568534537"
-    },
-    {
-     "post_id": "2132637363595821474"
-    },
-    {
-     "post_id": "2132645236170232202"
-    },
-    {
-     "post_id": "2132584950063100376"
-    },
-    {
-     "post_id": "2132583550579003639"
-    },
-    {
-     "post_id": "2132576992503726148"
-    },
-    {
-     "post_id": "2132629705769787424"
-    },
-    {
-     "post_id": "2132597458555605237"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [],
-     "organizations": [
-      "Republican Party"
-     ],
-     "people": [
-      "Thom Tillis",
-      "Ronald Reagan",
-      "JD Vance"
-     ],
-     "places": [],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "id": "2132652883623461306",
-   "name": "Senator Thom Tillis advises Republican Party to resurrect 1980s Reagan strategies",
-   "summary": "Outgoing Senator Thom Tillis suggested that Republicans return to 1980s policies under Ronald Reagan to better resonate with voters. The advice drew backlash from MAGA supporters and supporters of Vice President JD Vance. Critics described Reagan's free market and federalism approaches as outdated given demographic and societal changes since the 1980s.",
-   "updated_at": "2026-12-15T01:50:14.000Z",
-   "url": "https://x.com/i/trending/2132652883623461306"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132583486565527585"
-    },
-    {
-     "post_id": "2132548568817025102"
-    },
-    {
-     "post_id": "2132613810540466537"
-    },
-    {
-     "post_id": "2132576116997050829"
-    },
-    {
-     "post_id": "2132551340522135754"
-    },
-    {
-     "post_id": "2132557292860035495"
-    },
-    {
-     "post_id": "2132608382016336185"
-    },
-    {
-     "post_id": "2132551480851009608"
-    },
-    {
-     "post_id": "2132592039011488204"
-    },
-    {
-     "post_id": "2132596523657568701"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [],
-     "organizations": [],
-     "people": [
-      "Elissa Slotkin"
-     ],
-     "places": [
-      "Michigan"
-     ],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "id": "2132621436070318265",
-   "name": "U.S. Senator Elissa Slotkin Calls on Americans to Consider How Their Words and Actions Contribute to Political Division and Hate",
-   "summary": "U.S. Senator Elissa Slotkin, D-Michigan, urged Americans to reflect on how their words and actions, including on social media, fuel political division and hate.",
-   "updated_at": "2026-12-14T23:45:46.000Z",
-   "url": "https://x.com/i/trending/2132621436070318265"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132294342752477460"
-    },
-    {
-     "post_id": "2132235988848238929"
-    },
-    {
-     "post_id": "2132274866761949534"
-    },
-    {
-     "post_id": "2132202175682281562"
-    },
-    {
-     "post_id": "2132246413320851706"
-    },
-    {
-     "post_id": "2132235988848238929"
-    },
-    {
-     "post_id": "2132274866761949534"
-    },
-    {
-     "post_id": "2132488683450204658"
-    },
-    {
-     "post_id": "2132294342752477460"
-    },
-    {
-     "post_id": "2132246413320851706"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [],
-     "organizations": [],
-     "people": [
-      "Thom Tillis",
-      "Trump"
-     ],
-     "places": [],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "As he prepares to leave the Senate, North Carolina's Thom Tillis shared a candid call for Republicans to channel Ronald Reagan's era of free markets and small government.",
-   "id": "2132315845707878498",
-   "name": "Retiring Sen. Tillis Urges GOP to Revive Reagan Principles Over Trump Copycats",
-   "summary": "On NBC's 'Meet the Press,' retiring Sen. Thom Tillis pushed the GOP to return to Reagan's focus on free markets, federalism, and small government, warning that copying Donald Trump's unique success would look bad and prove impossible. He criticized VP JD Vance's MAGA-like proposals and urged party humility after midterm losses, while slamming Trump for leaving room for Russia amid Putin's Ukraine atrocities. Online responses highlighted how demographic shifts since the 1980s, including those from immigration policies Tillis backed, make a Reagan repeat unlikely in today's electorate.",
-   "updated_at": "2026-12-14T22:28:48.000Z",
-   "url": "https://x.com/i/trending/2132315845707878498"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132622830424756298"
-    },
-    {
-     "post_id": "2132641142260760686"
-    },
-    {
-     "post_id": "2132671629058822273"
-    },
-    {
-     "post_id": "2132610537947099187"
-    },
-    {
-     "post_id": "2132633467896631440"
-    },
-    {
-     "post_id": "2132661514524033231"
-    },
-    {
-     "post_id": "2132655241606971454"
-    },
-    {
-     "post_id": "2132625488715657511"
-    },
-    {
-     "post_id": "2132639067049201665"
-    },
-    {
-     "post_id": "2132646741283365063"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [],
-     "organizations": [
-      "YouGov"
-     ],
-     "people": [],
-     "places": [],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "A fresh YouGov poll reveals most Americans back mass deportations, prompting users to call it the moderate mainstream view.",
-   "id": "2132679947080843432",
-   "name": "Poll Shows Majority American Support for Mass Deportations",
-   "summary": "The survey, highlighted by Leading Report, drew thousands of likes and shares as many agreed it's time to act on public sentiment tied to recent elections. While support runs high for removing criminals, opinions divide on long-term residents with jobs and families, where some favor amnesty. Republicans show stronger backing than Democrats or independents, fueling debate on aligning policy with these views.",
-   "updated_at": "2026-12-15T08:41:04.000Z",
-   "url": "https://x.com/i/trending/2132679947080843432"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132612875848200497"
-    },
-    {
-     "post_id": "2132567730893042018"
-    },
-    {
-     "post_id": "2132587096359506405"
-    },
-    {
-     "post_id": "2132565814226149562"
-    },
-    {
-     "post_id": "2132567730893042018"
-    },
-    {
-     "post_id": "2132619773834154085"
-    },
-    {
-     "post_id": "2132612875848200497"
-    },
-    {
-     "post_id": "2132593981842215061"
-    },
-    {
-     "post_id": "2132640638982394132"
-    },
-    {
-     "post_id": "2132554521171689492"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [
-      "2030 elections"
-     ],
-     "organizations": [
-      "Diario Financiero"
-     ],
-     "people": [
-      "José Antonio Kast"
-     ],
-     "places": [
-      "Chile"
-     ],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "A barefoot man in dirty shorts stands on government steps, asking President Kast if things will improve soon. Pink Panther memes with slang and laughing emojis capture the public's raw frustration.",
-   "id": "2132630903243305250",
-   "name": "Chilean Memes Mock Kast One Year After Election Win",
-   "summary": "One year after José Antonio Kast's December 2025 election victory with 58 percent of the vote, Chilean social media fills with memes highlighting economic woes and unemployment near 10 percent. Kast, facing approval ratings of 19 to 22 percent, acknowledged public tiredness during a December 14 cabinet meeting, admitted errors amid fuel price spikes, and outlined priorities like job creation, faster housing, and new employment measures next week. While he pushes for ruling party unity toward 2030, online reactions feature clown emojis, resignation calls via #KastDebeSerDestituido, and sharp disapproval reflecting the gap between promises and daily struggles.",
-   "updated_at": "2026-12-15T05:22:57.000Z",
-   "url": "https://x.com/i/trending/2132630903243305250"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132481736957436373"
-    },
-    {
-     "post_id": "2132483266414322111"
-    },
-    {
-     "post_id": "2132497608140878211"
-    },
-    {
-     "post_id": "2132481736957436373"
-    },
-    {
-     "post_id": "2132491731056652579"
-    },
-    {
-     "post_id": "2132497608140878211"
-    },
-    {
-     "post_id": "2132483266414322111"
-    },
-    {
-     "post_id": "2132489096518127917"
-    },
-    {
-     "post_id": "2132512494535270891"
-    },
-    {
-     "post_id": "2132454038935572673"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [],
-     "organizations": [],
-     "people": [
-      "Tom Nichols",
-      "Peter Wehner",
-      "Donald Trump"
-     ],
-     "places": [],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Religion",
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "Evangelical figures like Tony Perkins and Al Mohler once backed Trump through scandals, but now they're calling out a culture that excuses moral wrongs for political gain.",
-   "id": "2132519163843498229",
-   "name": "Evangelical Leaders Critique Trump's Moral Defenses as Influence Fades",
-   "summary": "Peter Wehner's Atlantic article examines how leaders from the Family Research Council and Southern Baptist Theological Seminary expressed alarm on Washington Watch over judging people by 'perceived usefulness' rather than consistent standards. Their comments followed Trump's defense of Nvidia CEO Jensen Huang's reinstatement amid reports of extramarital affairs, including one with a subordinate and another tied to an alleged Chinese spy. Wehner notes this shift coincides with Trump's lame-duck status after Republican midterm losses, contrasting past support like Perkins' 'mulligan' for Trump's scandals. Observers point to tensions between faith principles and political pragmatism.",
-   "updated_at": "2026-12-14T21:47:46.000Z",
-   "url": "https://x.com/i/trending/2132519163843498229"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132173873210679657"
-    },
-    {
-     "post_id": "2132149583409299957"
-    },
-    {
-     "post_id": "2132628990825583047"
-    },
-    {
-     "post_id": "2132173457269961206"
-    },
-    {
-     "post_id": "2132663951011844156"
-    },
-    {
-     "post_id": "2132173873210679657"
-    },
-    {
-     "post_id": "2132660389615976952"
-    },
-    {
-     "post_id": "2132628990825583047"
-    },
-    {
-     "post_id": "2132106522201051346"
-    },
-    {
-     "post_id": "2132685436577611883"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [],
-     "organizations": [
-      "AP-NORC",
-      "Reuters/Ipsos"
-     ],
-     "people": [
-      "Donald Trump"
-     ],
-     "places": [],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "Multiple polls show President Trump's approval dipping to as low as 30 percent, with disapproval reaching 69 percent in one survey. That's the lowest in AP-NORC's tracking across both his terms.",
-   "id": "2132184674911109287",
-   "name": "Trump's Approval Hits Record Lows in Second Term Polls",
-   "summary": "Recent surveys from NBC, AP-NORC, and Reuters/Ipsos reveal consistent public dissatisfaction, with approval ratings between 30 and 36 percent and disapproval in the mid-60s or higher. One poll found just 11 percent strongly approving, while many Americans oppose his tariffs, express foreign policy concerns like Ukraine support, and worry about the economy and corruption. The numbers, drawing comparisons to past lows like post-January 6, come as Democrats control Congress after midterms, highlighting deep national divisions where 52 percent see the country as more divided than united.",
-   "updated_at": "2026-12-15T10:03:58.000Z",
-   "url": "https://x.com/i/trending/2132184674911109287"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132588686021718338"
-    },
-    {
-     "post_id": "2132640828673655164"
-    },
-    {
-     "post_id": "2132643493294075940"
-    },
-    {
-     "post_id": "2132608157293633990"
-    },
-    {
-     "post_id": "2132630295987851639"
-    },
-    {
-     "post_id": "2132588686021718338"
-    },
-    {
-     "post_id": "2132640828673655164"
-    },
-    {
-     "post_id": "2132643493294075940"
-    },
-    {
-     "post_id": "2132608157293633990"
-    },
-    {
-     "post_id": "2132630295987851639"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [
-      "2026 midterm elections"
-     ],
-     "organizations": [
-      "Bush Institute"
-     ],
-     "people": [
-      "Marco Rubio",
-      "Paul Ryan"
-     ],
-     "places": [],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "The George W. Bush Institute released 2027 immigration recommendations on December 10, urging permanent solutions for long-term workers like Dreamers. Conservatives online fired back hard, with one calling for the Bush family to face prison.",
-   "id": "2132661009550872916",
-   "name": "Bush Institute Immigration Proposals Draw Conservative Backlash",
-   "summary": "The institute called for Congress to offer lawful status to foreign-born workers long in the U.S., including Dreamers and some on Temporary Protected Status, while boosting employment green cards and refugee acceptance. Former Speaker Paul Ryan described 2026 midterms as a green light for such economic-focused reforms. Critics like Mark Krikorian accused the push of endless amnesty efforts, and others like Ryan Selkis vented strong hatred toward the Bush family, highlighting a conservative divide between enforcement priorities and comprehensive changes. Institute director Laura Collins framed the ideas as balancing security with human dignity.",
-   "updated_at": "2026-12-15T03:56:42.000Z",
-   "url": "https://x.com/i/trending/2132661009550872916"
-  },
-  {
-   "category": "News",
-   "cluster_posts_results": [
-    {
-     "post_id": "2132591494741512218"
-    },
-    {
-     "post_id": "2132598930613608786"
-    },
-    {
-     "post_id": "2132509197405151694"
-    },
-    {
-     "post_id": "2132591962763178198"
-    },
-    {
-     "post_id": "2132506263820886193"
-    },
-    {
-     "post_id": "2132509197405151694"
-    },
-    {
-     "post_id": "2132591494741512218"
-    },
-    {
-     "post_id": "2132591962763178198"
-    },
-    {
-     "post_id": "2132598930613608786"
-    },
-    {
-     "post_id": "2132506263820886193"
-    }
-   ],
-   "contexts": {
-    "entities": {
-     "events": [
-      "government shutdown"
-     ],
-     "organizations": [
-      "U.S. Congress"
-     ],
-     "people": [
-      "Donald Trump"
-     ],
-     "places": [
-      "United States"
-     ],
-     "products": []
-    },
-    "finance": {
-     "tickers": []
-    },
-    "sports": {
-     "teams": []
-    },
-    "topics": [
-     "Politics"
-    ]
-   },
-   "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-   "hook": "Federal workers and veterans can breathe easier after Congress passed a funding bill just hours before a midnight deadline. President Trump signed it Saturday, ensuring no shutdown over the holidays.",
-   "id": "2132582011294687359",
-   "name": "Congress Passes Stopgap Bill, Averting Government Shutdown Until March",
-   "summary": "The Republican-led Congress approved a stopgap measure that President Trump signed into law, keeping most federal agencies operating through March 19, 2027. It delivers full-year funding for the Department of Veterans Affairs, military construction, and the legislative branch, while providing temporary support for other operations. Rep. Marie Gluesenkamp Perez expressed relief at avoiding missed paychecks but criticized the short-term fix, saying Congress needs to pass funding bills on time. With Democrats taking control in January, key unfinished items like the farm bill and defense authorization remain.",
-   "updated_at": "2026-12-15T03:51:39.000Z",
-   "url": "https://x.com/i/trending/2132582011294687359"
-  }
- ]
 }
