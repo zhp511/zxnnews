@@ -2,32 +2,35 @@
  "x_failures": 0,
  "push_failures": 0,
  "last_error": null,
- "updated_at": "2026-12-15T14:10:57Z",
+ "updated_at": "2026-12-15T16:03:38Z",
  "last_x_check": {
-  "at": "2026-12-15T14:10:57Z",
-  "new_posts": 0,
-  "new_post_ids": [],
-  "newest_id": "2132674051802108017",
+  "at": "2026-12-15T16:03:38Z",
+  "new_posts": 1,
+  "new_post_ids": [
+   "2132861822176743459"
+  ],
+  "newest_id": "2132861822176743459",
   "published": true,
   "refreshed": [
+   "posts",
    "trending",
+   "tv",
    "xlive"
   ],
   "skipped": {
-   "following": "featured_accounts empty",
-   "tv": "less than 3 hours old"
+   "following": "featured_accounts empty"
   },
   "notes": {
-   "posts": "no new posts",
+   "posts": "1 new post: 'Going to dr appointment'",
    "trending": "refreshed US politics news + US trends",
    "following": "skipped, featured_accounts empty",
-   "tv": "skipped, less than 3 hours old",
-   "xlive": "refreshed search fetched_at 2026-12-15T14:10:57Z",
-   "update": "update.py ok",
-   "publish": "pushed a4826c5; pages=built http=200"
+   "tv": "refreshed, older than 3 hours",
+   "xlive": "refreshed search fetched_at 2026-12-15T16:03:38Z",
+   "update": "update.py ok; 'Snowman Inc' (Oct 15) lost its local image under the 60-day image policy",
+   "publish": "pushed 6e05612; pages=built http=200"
   }
  },
- "last_publish": "2026-12-15T14:10:57Z",
- "note": "pushed a4826c5; pages=built http=200",
+ "last_publish": "2026-12-15T16:04:57Z",
+ "note": "pushed 6e05612; pages=built http=200",
  "failure_streak": 0
 }
