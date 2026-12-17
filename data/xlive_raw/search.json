@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-17T20:03:02Z",
+  "fetched_at": "2026-12-17T22:04:24Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-17T17:03:02Z",
+    "start_time": "2026-12-17T19:04:24Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,94 +25,218 @@
   },
   "data": [
     {
-      "author_id": "349782011",
-      "created_at": "2026-12-17T18:12:00.000Z",
+      "author_id": "42548887",
+      "created_at": "2026-12-17T21:29:27.000Z",
       "edit_history_tweet_ids": [
-        "2133626277982585136"
+        "2133675969370095936"
       ],
-      "id": "2133626277982585136",
+      "entities": {
+        "urls": [
+          {
+            "description": "Speaker-Designate Hakeem Jeffries holds a press conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2dKJzrkdnpXRZl",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133676012076421120/ivsrt4N3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133676012076421120/ivsrt4N3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "Diya TV",
+            "unwound_url": "https://x.com/i/broadcasts/2dKJzrkdnpXRZl",
+            "url": "https://t.co/a4p2a6OF1n"
+          }
+        ]
+      },
+      "id": "2133675969370095936",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 35,
+        "impression_count": 32,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Speaker-Designate Hakeem Jeffries holds a press conference https://t.co/a4p2a6OF1n",
+      "url": "https://x.com/DiyaTV/status/2133675969370095936"
+    },
+    {
+      "author_id": "23642374",
+      "created_at": "2026-12-17T21:29:21.000Z",
+      "edit_history_tweet_ids": [
+        "2133675943579550127"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Mike Macdonald Press Conference - December 17, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 75,
+            "expanded_url": "https://x.com/i/broadcasts/2JQJWaegmzBlWX",
+            "start": 52,
+            "status": 200,
+            "title": "Seattle Seahawks",
+            "unwound_url": "https://x.com/i/broadcasts/2JQJWaegmzBlWX",
+            "url": "https://t.co/o2PytmzEVv"
+          }
+        ]
+      },
+      "id": "2133675943579550127",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6595,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 4
+      },
+      "text": "Mike Macdonald Press Conference - December 17, 2026 https://t.co/o2PytmzEVv",
+      "url": "https://x.com/Seahawks/status/2133675943579550127"
+    },
+    {
+      "author_id": "737964408354287616",
+      "created_at": "2026-12-17T21:59:56.000Z",
+      "edit_history_tweet_ids": [
+        "2133683641763168706"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Devin Haney vs. Liam Paro Press Conference Livestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2XynmKLNZWQrpJ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133683684251443200/bNYcVlOV?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133683684251443200/bNYcVlOV?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "DAZN Boxing",
+            "unwound_url": "https://x.com/i/broadcasts/2XynmKLNZWQrpJ",
+            "url": "https://t.co/oZWkpSLb7r"
+          }
+        ]
+      },
+      "id": "2133683641763168706",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1712,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Press Conference: Mosque and Community Safety https://t.co/A0pVkLuM8d",
-      "url": "https://x.com/CAIRMN/status/2133626277982585136"
+      "text": "Devin Haney vs. Liam Paro Press Conference Livestream https://t.co/oZWkpSLb7r",
+      "url": "https://x.com/DAZNBoxing/status/2133683641763168706"
     },
     {
-      "author_id": "499300332",
-      "created_at": "2026-12-17T18:12:00.000Z",
+      "author_id": "24179879",
+      "created_at": "2026-12-17T20:12:53.000Z",
       "edit_history_tweet_ids": [
-        "2133626277672190373"
+        "2133656700930388461",
+        "2133656898318553462"
       ],
-      "id": "2133626277672190373",
+      "entities": {
+        "urls": [
+          {
+            "description": "Ja’Marr Chase Press Conference - December 17",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 68,
+            "expanded_url": "https://x.com/i/broadcasts/2AMZygdeQVemnY",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133656743771054080/Duvsiepj?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133656743771054080/Duvsiepj?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 45,
+            "status": 200,
+            "title": "Cincinnati Bengals",
+            "unwound_url": "https://x.com/i/broadcasts/2AMZygdeQVemnY",
+            "url": "https://t.co/FNKmACqBa8"
+          }
+        ]
+      },
+      "id": "2133656700930388461",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
-        "like_count": 0,
+        "impression_count": 6272,
+        "like_count": 5,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Press Conference: Mosque and Community Safety https://t.co/9wc3VIh5vT",
-      "url": "https://x.com/Jaylanihussein/status/2133626277672190373"
+      "text": "Ja’Marr Chase Press Conference - December 17 https://t.co/FNKmACqBa8",
+      "url": "https://x.com/Bengals/status/2133656700930388461"
     },
     {
-      "author_id": "1970590221977653248",
-      "created_at": "2026-12-17T17:29:51.000Z",
+      "author_id": "8795772",
+      "created_at": "2026-12-17T20:45:44.000Z",
       "edit_history_tweet_ids": [
-        "2133615669941846145"
+        "2133664969598104012"
       ],
-      "id": "2133615669941846145",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 1201,
-        "like_count": 23,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 3
+      "entities": {
+        "urls": [
+          {
+            "description": "Did Jake Dickert win the press conference in Michigan football introduction?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 100,
+            "expanded_url": "https://x.com/i/broadcasts/2MEgKmByQNeAYl",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133665012048625664/o9_YyzEF?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133665012048625664/o9_YyzEF?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 77,
+            "status": 200,
+            "title": "Detroit Free Press",
+            "unwound_url": "https://x.com/i/broadcasts/2MEgKmByQNeAYl",
+            "url": "https://t.co/Sgi52KAheb"
+          }
+        ]
       },
-      "text": "LIVE | Head Coach Bev Yanez Introductory Press Conference https://t.co/21J0ccNMkB",
-      "url": "https://x.com/atlctyfc/status/2133615669941846145"
-    },
-    {
-      "author_id": "2651190312",
-      "created_at": "2026-12-17T17:14:35.000Z",
-      "edit_history_tweet_ids": [
-        "2133611831239335956"
-      ],
-      "id": "2133611831239335956",
+      "id": "2133664969598104012",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 2950,
-        "like_count": 46,
+        "bookmark_count": 0,
+        "impression_count": 880,
+        "like_count": 1,
         "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 12
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "Tune into the FCC's regularly scheduled press conference: https://t.co/2FnSvDQRqX",
-      "url": "https://x.com/BrendanCarrFCC/status/2133611831239335956"
-    },
-    {
-      "author_id": "78452959",
-      "created_at": "2026-12-17T18:54:22.000Z",
-      "edit_history_tweet_ids": [
-        "2133636941895643476"
-      ],
-      "id": "2133636941895643476",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 18796,
-        "like_count": 17,
-        "quote_count": 2,
-        "reply_count": 3,
-        "retweet_count": 8
-      },
-      "text": "House overrides Trump's Epstein Files veto, sending H.R. 185 to the Senate — plus FISA 702, Navarro vs the Fed &amp; White House Rundown https://t.co/qfYMMMAUd5",
-      "url": "https://x.com/nextnews/status/2133636941895643476"
+      "text": "Did Jake Dickert win the press conference in Michigan football introduction? https://t.co/Sgi52KAheb",
+      "url": "https://x.com/freep/status/2133664969598104012"
     },
     {
       "author_id": "1919675710802952193",
@@ -120,14 +244,41 @@
       "edit_history_tweet_ids": [
         "2133639575041900690"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Trump Veto of Epstein EFTA II | House & Senate Vote",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 89,
+            "expanded_url": "https://x.com/i/broadcasts/2LPNKBPrKLVBpX",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133639617500868608/-GChyUlv?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133639617500868608/-GChyUlv?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 66,
+            "status": 200,
+            "title": "Gabriel Speaks",
+            "unwound_url": "https://x.com/i/broadcasts/2LPNKBPrKLVBpX",
+            "url": "https://t.co/r6qu96XWIE"
+          }
+        ]
+      },
       "id": "2133639575041900690",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 67,
-        "like_count": 1,
+        "impression_count": 100,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 2
       },
       "text": "BREAKING: Trump Veto of Epstein EFTA II | House &amp; Senate Vote https://t.co/r6qu96XWIE",
       "url": "https://x.com/GSpeaksShow/status/2133639575041900690"
@@ -139,125 +290,322 @@
         "2133644028285497688",
         "2133647153256124554"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Live on the Senate Floor",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 204,
+            "expanded_url": "https://x.com/i/broadcasts/2LPNKdNWLjNkAv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133644071033774080/FJmB5yC-?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133644071033774080/FJmB5yC-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 181,
+            "status": 200,
+            "title": "Senator Peter Welch",
+            "unwound_url": "https://x.com/i/broadcasts/2LPNKdNWLjNkAv",
+            "url": "https://t.co/IzAAHwGx9s"
+          }
+        ]
+      },
       "id": "2133647153256124554",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 400,
-        "like_count": 10,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 3
+        "impression_count": 1409,
+        "like_count": 57,
+        "quote_count": 3,
+        "reply_count": 20,
+        "retweet_count": 21
       },
       "text": "In recent days, the Trump Administration and President Trump himself have hinted that the U.S. is on the verge of invading Cuba.\n\nWe can’t drag America into another war of choice.\n\nhttps://t.co/IzAAHwGx9s",
       "url": "https://x.com/SenPeterWelch/status/2133647153256124554"
     },
     {
-      "author_id": "2055327282600808448",
-      "created_at": "2026-12-17T18:58:54.000Z",
+      "author_id": "1326462342679441409",
+      "created_at": "2026-12-17T21:11:40.000Z",
       "edit_history_tweet_ids": [
-        "2133638081227968793"
+        "2133671492596412765"
       ],
-      "id": "2133638081227968793",
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: US SENATE MOVES 98–1: TRUMP’S EPSTEIN VETO CRUSHED - w/ Larry Johnson",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 103,
+            "expanded_url": "https://x.com/i/broadcasts/2ReqoPBeZgkgyy",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133671535147638784/txHLHLZI?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133671535147638784/txHLHLZI?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 80,
+            "status": 200,
+            "title": "Dialogue works",
+            "unwound_url": "https://x.com/i/broadcasts/2ReqoPBeZgkgyy",
+            "url": "https://t.co/TCUjiBd8ZM"
+          }
+        ]
+      },
+      "id": "2133671492596412765",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 713,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 6
+      },
+      "text": "BREAKING: US SENATE MOVES 98–1: TRUMP’S EPSTEIN VETO CRUSHED - w/ Larry Johnson https://t.co/TCUjiBd8ZM",
+      "url": "https://x.com/Dialogue_NRA/status/2133671492596412765"
+    },
+    {
+      "author_id": "7917922",
+      "created_at": "2026-12-17T21:02:03.000Z",
+      "edit_history_tweet_ids": [
+        "2133669073657508265"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 77,
+            "id": "57917441",
+            "start": 64,
+            "username": "lizzwinstead"
+          },
+          {
+            "end": 108,
+            "id": "16035350",
+            "start": 97,
+            "username": "bloisolson"
+          },
+          {
+            "end": 207,
+            "id": "22996281",
+            "start": 194,
+            "username": "AdamDuininck"
+          }
+        ],
+        "urls": [
+          {
+            "description": "BREAKING: Congress Says Release the Epstein Files. PLUS: 3:35 @LizzWinstead's holiday show. 4p @bloisolson sees a tell from Klobo on the Next Senator from MN, 4:35p EATS: So much Italian; 5p @adamduininck City Center $1mill sale - is this rock bottom?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 278,
+            "expanded_url": "https://x.com/i/broadcasts/2pegZlgnpbekzn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133669116301000705/TG_GTXey?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133669116301000705/TG_GTXey?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 255,
+            "status": 200,
+            "title": "Jason DeRusha",
+            "unwound_url": "https://x.com/i/broadcasts/2pegZlgnpbekzn",
+            "url": "https://t.co/mzstG6xIOL"
+          }
+        ]
+      },
+      "id": "2133669073657508265",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 2,
+        "impression_count": 626,
         "like_count": 0,
         "quote_count": 0,
-        "reply_count": 0,
+        "reply_count": 3,
         "retweet_count": 0
       },
-      "text": "(17-12-26) Peter Obi Is The Next President | No Matter What, APC Can NEVER Rig 2027  Election | https://t.co/XWWauM2AaC",
-      "url": "https://x.com/NAIJAWATCHMD/status/2133638081227968793"
+      "text": "BREAKING: Congress Says Release the Epstein Files.  PLUS:  3:35 @LizzWinstead's holiday show. 4p @bloisolson sees a tell from Klobo on the Next Senator from MN, 4:35p EATS: So much Italian; 5p  @adamduininck City Center $1mill sale - is this rock bottom? https://t.co/mzstG6xIOL",
+      "url": "https://x.com/DeRushaJ/status/2133669073657508265"
     },
     {
-      "author_id": "42958829",
-      "created_at": "2026-12-17T18:46:03.000Z",
+      "author_id": "2047753911281573888",
+      "created_at": "2026-12-17T20:04:36.000Z",
       "edit_history_tweet_ids": [
-        "2133634849999122739"
+        "2133654615954530321"
       ],
-      "id": "2133634849999122739",
+      "entities": {
+        "urls": [
+          {
+            "description": "PASSIVE AGGRESSIVE COFFEE WARS!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 87,
+            "expanded_url": "https://x.com/i/broadcasts/2MEgvLpqemedAg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133621528117882881/vqHAccPc?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133621528117882881/vqHAccPc?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 64,
+            "status": 200,
+            "title": "MistyMochii",
+            "unwound_url": "https://x.com/i/broadcasts/2MEgvLpqemedAg",
+            "url": "https://t.co/VMobekC638"
+          }
+        ]
+      },
+      "id": "2133654615954530321",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1593,
-        "like_count": 19,
-        "quote_count": 1,
-        "reply_count": 1,
-        "retweet_count": 8
-      },
-      "text": "WATCH LIVE: Senate votes to override President Trump's veto of Epstein bill  https://t.co/0AT8QMfKXE",
-      "url": "https://x.com/CBSEveningNews/status/2133634849999122739"
-    },
-    {
-      "author_id": "951102264",
-      "created_at": "2026-12-17T17:39:53.000Z",
-      "edit_history_tweet_ids": [
-        "2133618198331236577"
-      ],
-      "id": "2133618198331236577",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 351,
-        "like_count": 12,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 3
-      },
-      "text": "U.S. Senate Votes to Override President Trump's Veto of H.R. 185 Epstein Bill https://t.co/OLuBNvlrT6",
-      "url": "https://x.com/GoMcGillMedia/status/2133618198331236577"
-    },
-    {
-      "author_id": "15012486",
-      "created_at": "2026-12-17T18:46:02.000Z",
-      "edit_history_tweet_ids": [
-        "2133634845511155841"
-      ],
-      "id": "2133634845511155841",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 14397,
-        "like_count": 112,
-        "quote_count": 2,
-        "reply_count": 7,
-        "retweet_count": 27
-      },
-      "text": "WATCH LIVE: Senate votes to override President Trump's veto of Epstein bill  https://t.co/yJpIlgT0Fz",
-      "url": "https://x.com/CBSNews/status/2133634845511155841"
-    },
-    {
-      "author_id": "898762021",
-      "created_at": "2026-12-17T17:15:51.000Z",
-      "edit_history_tweet_ids": [
-        "2133612150266450028"
-      ],
-      "id": "2133612150266450028",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 132,
-        "like_count": 0,
+        "impression_count": 312,
+        "like_count": 13,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 6
       },
-      "text": "Breaking News NOW - Year in Review and Looking to 2027 https://t.co/CmWq9N0Nry",
-      "url": "https://x.com/ScottWLuton/status/2133612150266450028"
+      "text": "BREAKING NEWS FROM AMFEST &amp; PASSIVE AGGRESSIVE COFFEE WARS! https://t.co/VMobekC638",
+      "url": "https://x.com/MistyxMochii/status/2133654615954530321"
     },
     {
-      "author_id": "903316311517921280",
-      "created_at": "2026-12-17T17:15:51.000Z",
+      "author_id": "1900375238548086788",
+      "created_at": "2026-12-17T21:41:41.000Z",
       "edit_history_tweet_ids": [
-        "2133612150161539159"
+        "2133679048022687783"
       ],
-      "id": "2133612150161539159",
+      "entities": {
+        "urls": [
+          {
+            "description": "🇺🇸|🇦🇷 President of Argentina Javier Milei joins America Business Forum 2026 in Miami, Florida [LIVE]",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2BlJRoybYnrYzv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133679090615877632/12164-qW?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133679090615877632/12164-qW?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 101,
+            "status": 200,
+            "title": "MAGNO NEWS WORLD",
+            "unwound_url": "https://x.com/i/broadcasts/2BlJRoybYnrYzv",
+            "url": "https://t.co/mVqsUYmpB0"
+          }
+        ]
+      },
+      "id": "2133679048022687783",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 244,
-        "like_count": 2,
-        "quote_count": 1,
+        "impression_count": 74,
+        "like_count": 1,
+        "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Breaking News NOW - Year in Review and Looking to 2027 https://t.co/cvb5Go8s9v",
-      "url": "https://x.com/_supplychainnow/status/2133612150161539159"
+      "text": "🇺🇸|🇦🇷 President of Argentina Javier Milei joins America Business Forum 2026 in Miami, Florida [LIVE] https://t.co/mVqsUYmpB0",
+      "url": "https://x.com/magnonewsworld/status/2133679048022687783"
+    },
+    {
+      "author_id": "19738104",
+      "created_at": "2026-12-17T21:31:49.000Z",
+      "edit_history_tweet_ids": [
+        "2133676564424360417"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Advent Light? Trump Vetoe's Epstein Bill, Congress overrides",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 84,
+            "expanded_url": "https://x.com/i/broadcasts/2qVgZRmEOylWJz",
+            "start": 61,
+            "status": 200,
+            "title": "Dr Taylor Marshall™️",
+            "unwound_url": "https://x.com/i/broadcasts/2qVgZRmEOylWJz",
+            "url": "https://t.co/aAxxdXfWof"
+          }
+        ]
+      },
+      "id": "2133676564424360417",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 832,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Advent Light? Trump Vetoe's Epstein Bill, Congress overrides https://t.co/aAxxdXfWof",
+      "url": "https://x.com/TaylorRMarshall/status/2133676564424360417"
+    },
+    {
+      "author_id": "1428076295007703043",
+      "created_at": "2026-12-17T19:59:11.000Z",
+      "edit_history_tweet_ids": [
+        "2133653251375440327"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "DC DISPATCH - TRUMP VETOED THE EPSTEIN FILES — CONGRESS JUST OVERRULED HIM",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 98,
+            "expanded_url": "https://x.com/i/broadcasts/2POYzWzLpBWaME",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133653294010482688/QUXbr1_4?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133653294010482688/QUXbr1_4?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "LindellTV",
+            "unwound_url": "https://x.com/i/broadcasts/2POYzWzLpBWaME",
+            "url": "https://t.co/GggaLb0BNW"
+          }
+        ]
+      },
+      "id": "2133653251375440327",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1135,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "DC DISPATCH - TRUMP VETOED THE EPSTEIN FILES — CONGRESS JUST OVERRULED HIM https://t.co/GggaLb0BNW",
+      "url": "https://x.com/RealLindellTV/status/2133653251375440327"
     },
     {
       "author_id": "759829996009558016",
@@ -265,6 +613,33 @@
       "edit_history_tweet_ids": [
         "2133650846361555425"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump vs. Congress: The Battle Over Releasing the Epstein Files",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 87,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYpojvoAALeB",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133645161267683328/NeqILLhu?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133645161267683328/NeqILLhu?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 64,
+            "status": 200,
+            "title": "Rony Ron",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYpojvoAALeB",
+            "url": "https://t.co/DtiZnS7H6O"
+          }
+        ]
+      },
       "id": "2133650846361555425",
       "public_metrics": {
         "bookmark_count": 0,
@@ -278,69 +653,30 @@
       "url": "https://x.com/RonyRon305/status/2133650846361555425"
     },
     {
-      "author_id": "1428076295007703043",
-      "created_at": "2026-12-17T19:59:11.000Z",
-      "edit_history_tweet_ids": [
-        "2133653251375440327"
-      ],
-      "id": "2133653251375440327",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 351,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "DC DISPATCH - TRUMP VETOED THE EPSTEIN FILES — CONGRESS JUST OVERRULED HIM https://t.co/GggaLb0BNW",
-      "url": "https://x.com/RealLindellTV/status/2133653251375440327"
-    },
-    {
-      "author_id": "980700316134916097",
-      "created_at": "2026-12-17T18:07:08.000Z",
-      "edit_history_tweet_ids": [
-        "2133625055053591023"
-      ],
-      "id": "2133625055053591023",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 560,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 2
-      },
-      "text": "Senate Vote to Override Trump Veto of Epstein Bill https://t.co/2CZKKkWyCx",
-      "url": "https://x.com/ThePortlandAndy/status/2133625055053591023"
-    },
-    {
-      "author_id": "1652541",
-      "created_at": "2026-12-17T18:05:56.000Z",
-      "edit_history_tweet_ids": [
-        "2133624753797652690"
-      ],
-      "id": "2133624753797652690",
-      "public_metrics": {
-        "bookmark_count": 52,
-        "impression_count": 131894,
-        "like_count": 565,
-        "quote_count": 22,
-        "reply_count": 30,
-        "retweet_count": 136
-      },
-      "text": "US Senate votes after House overrides Trump veto of Epstein bill https://t.co/bfuliLwvZa",
-      "url": "https://x.com/Reuters/status/2133624753797652690"
-    },
-    {
       "author_id": "22455409",
       "created_at": "2026-12-17T19:44:04.000Z",
       "edit_history_tweet_ids": [
         "2133649448634851684"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump’s Epstein Veto Sparks Bipartisan Backlash | Eric Deters Show National #ericdetersshow#trump#donaldtrump#epsteinfiles#epsteinveto#jeffreyepstein#congress#bipartisan#vetooverride",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 206,
+            "expanded_url": "https://x.com/i/broadcasts/2ZBJgBmXNLWKXB",
+            "start": 183,
+            "status": 200,
+            "title": "Eric Deters",
+            "unwound_url": "https://x.com/i/broadcasts/2ZBJgBmXNLWKXB",
+            "url": "https://t.co/sXHs6GsHX5"
+          }
+        ]
+      },
       "id": "2133649448634851684",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 109,
+        "impression_count": 177,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -355,11 +691,38 @@
       "edit_history_tweet_ids": [
         "2133645294583550281"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Congress VS Trump on Epstein Files, AI WARS & NEW $1M Math Problem",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2lgLnEvWVPaMde",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133645337109692416/e33VbyQZ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133645337109692416/e33VbyQZ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "19keys",
+            "unwound_url": "https://x.com/i/broadcasts/2lgLnEvWVPaMde",
+            "url": "https://t.co/s0X99azKis"
+          }
+        ]
+      },
       "id": "2133645294583550281",
       "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 598,
-        "like_count": 8,
+        "bookmark_count": 3,
+        "impression_count": 1092,
+        "like_count": 15,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 3
@@ -368,76 +731,229 @@
       "url": "https://x.com/19keys_/status/2133645294583550281"
     },
     {
-      "author_id": "1628481937559162880",
-      "created_at": "2026-12-17T17:32:13.000Z",
+      "author_id": "1835652531826913280",
+      "created_at": "2026-12-17T20:58:27.000Z",
       "edit_history_tweet_ids": [
-        "2133616269056209085"
+        "2133668165762871332"
       ],
-      "id": "2133616269056209085",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 892,
-        "like_count": 14,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "State Of Emergency Declared As Troops Mobilize For Incoming Mass Cyberattacks, Trump Blocks Release Of Epstein Files Enraging The American People, Automatic Military Draft Registration Starts Tomorrow - This Is A Must-Watch/Share Broadcast!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 274,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqgbbydXjQNZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133608085381902337/wAmoTu4c?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133608085381902337/wAmoTu4c?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 251,
+            "status": 200,
+            "title": "Alex Jones Network",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqgbbydXjQNZ",
+            "url": "https://t.co/BTXGWLaaGK"
+          }
+        ]
       },
-      "text": "Trump VETOES Epstein Bill, Hindu Art at the Vatican, The End of a GOP Congress - Catholic Champion https://t.co/8scgSe1wye",
-      "url": "https://x.com/CforCatholics/status/2133616269056209085"
-    },
-    {
-      "author_id": "1917731",
-      "created_at": "2026-12-17T17:56:45.000Z",
-      "edit_history_tweet_ids": [
-        "2133622442580947132"
-      ],
-      "id": "2133622442580947132",
+      "id": "2133668165762871332",
       "public_metrics": {
-        "bookmark_count": 12,
-        "impression_count": 14643,
-        "like_count": 68,
-        "quote_count": 3,
-        "reply_count": 9,
-        "retweet_count": 17
+        "bookmark_count": 0,
+        "impression_count": 6959,
+        "like_count": 22,
+        "quote_count": 2,
+        "reply_count": 3,
+        "retweet_count": 8
       },
-      "text": "Watch live: Senate weighs in after House votes to override Trump veto on Epstein bill https://t.co/WsvSaV5vgL",
-      "url": "https://x.com/thehill/status/2133622442580947132"
+      "text": "✰✰✰✰✰ War Room Live: Trump Responds To Congress Passing Epstein Files Transparency Act II, Automatic Military Draft Registration Begins Friday, Massive Cyberattacks Hit DOJ &amp; Critical Infrastructure Across Europe – Must-Watch/Share Transmission!  https://t.co/BTXGWLaaGK",
+      "url": "https://x.com/AJNlive/status/2133668165762871332"
     },
     {
       "author_id": "14505245",
-      "created_at": "2026-12-17T17:17:39.000Z",
+      "created_at": "2026-12-17T20:57:49.000Z",
       "edit_history_tweet_ids": [
-        "2133612600089018526"
+        "2133668006572229037"
       ],
-      "id": "2133612600089018526",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 4519,
-        "like_count": 20,
-        "quote_count": 1,
-        "reply_count": 3,
-        "retweet_count": 14
+      "entities": {
+        "urls": [
+          {
+            "description": "ALEX JONES LIVE: State Of Emergency Declared As Troops Mobilize For Incoming Mass Cyberattacks, Trump Blocks Release Of Epstein Files Enraging The American People, Automatic Military Draft Registration Starts Tomorrow - This Is A Must-Watch/Share Broadcast!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 274,
+            "expanded_url": "https://x.com/i/broadcasts/2zkJXVrmONYVNe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133608255297359872/UNXcen2S?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133608255297359872/UNXcen2S?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 251,
+            "status": 200,
+            "title": "INFOWARS",
+            "unwound_url": "https://x.com/i/broadcasts/2zkJXVrmONYVNe",
+            "url": "https://t.co/q4dlo8U1AF"
+          }
+        ]
       },
-      "text": "LIVE NOW: Congress Passes Epstein Files Transparency Act II, Trump Vetoes It! Alex Jones Delivers His Reaction To The Bombshell Decision! \n\nhttps://t.co/q4dlo8U1AF",
-      "url": "https://x.com/infowars/status/2133612600089018526"
-    },
-    {
-      "author_id": "1476449188770729984",
-      "created_at": "2026-12-17T18:00:00.000Z",
-      "edit_history_tweet_ids": [
-        "2133623260717699467"
-      ],
-      "id": "2133623260717699467",
+      "id": "2133668006572229037",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1490,
+        "impression_count": 3020,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 3
+      },
+      "text": "✰✰✰✰✰ War Room Live: Trump Responds To Congress Passing Epstein Files Transparency Act II, Automatic Military Draft Registration Begins Friday, Massive Cyberattacks Hit DOJ &amp; Critical Infrastructure Across Europe -- Must-Watch/Share Transmission! https://t.co/q4dlo8U1AF",
+      "url": "https://x.com/infowars/status/2133668006572229037"
+    },
+    {
+      "author_id": "890980517855866881",
+      "created_at": "2026-12-17T20:59:22.000Z",
+      "edit_history_tweet_ids": [
+        "2133668399976747220"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "State Of Emergency Declared As Troops Mobilize For Incoming Mass Cyberattacks, Trump Blocks Release Of Epstein Files Enraging The American People, Automatic Military Draft Registration Starts Tomorrow - This Is A Must-Watch/Share Broadcast!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 261,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqgbbydXjQNZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133608085381902337/wAmoTu4c?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133608085381902337/wAmoTu4c?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 238,
+            "status": 200,
+            "title": "Alex Jones Network",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqgbbydXjQNZ",
+            "url": "https://t.co/dzCE5nGNQd"
+          }
+        ]
+      },
+      "id": "2133668399976747220",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 446,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "✰✰✰✰✰ WAR ROOM LIVE: Trump Responds To Congress Passing Epstein Files Transparency Act II, Automatic Military Draft Registration Begins Friday, Massive Cyberattacks Hit DOJ &amp; Critical Infrastructure Across Europe – Must-Watch/Share!  https://t.co/dzCE5nGNQd",
+      "url": "https://x.com/WarRoomShow/status/2133668399976747220"
+    },
+    {
+      "author_id": "109065990",
+      "created_at": "2026-12-17T20:59:00.000Z",
+      "edit_history_tweet_ids": [
+        "2133668307538710701"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "State Of Emergency Declared As Troops Mobilize For Incoming Mass Cyberattacks, Trump Blocks Release Of Epstein Files Enraging The American People, Automatic Military Draft Registration Starts Tomorrow - This Is A Must-Watch/Share Broadcast!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 274,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqgbbydXjQNZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133608085381902337/wAmoTu4c?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133608085381902337/wAmoTu4c?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 251,
+            "status": 200,
+            "title": "Alex Jones Network",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqgbbydXjQNZ",
+            "url": "https://t.co/Ei1vlEasHd"
+          }
+        ]
+      },
+      "id": "2133668307538710701",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 18515,
+        "like_count": 35,
+        "quote_count": 1,
+        "reply_count": 15,
+        "retweet_count": 14
+      },
+      "text": "✰✰✰✰✰ WAR ROOM LIVE: Trump Responds To Congress Passing Epstein Files Transparency Act II, Automatic Military Draft Registration Begins Friday, Massive Cyberattacks Hit DOJ &amp; Critical Infrastructure Across Europe – Must-Watch/Share Transmission!  https://t.co/Ei1vlEasHd",
+      "url": "https://x.com/RealAlexJones/status/2133668307538710701"
+    },
+    {
+      "author_id": "1917340261",
+      "created_at": "2026-12-17T21:16:39.000Z",
+      "edit_history_tweet_ids": [
+        "2133672747905520004"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "1 Democrat vs 10 Republicans ft. Adam Mockler | Is Trump Failing America?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2evJojrNygmBNg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133672790351921152/Y69XPJqG?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133672790351921152/Y69XPJqG?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 74,
+            "status": 200,
+            "title": "Sean Mike Kelly",
+            "unwound_url": "https://x.com/i/broadcasts/2evJojrNygmBNg",
+            "url": "https://t.co/0iHBhKQ5Q0"
+          }
+        ]
+      },
+      "id": "2133672747905520004",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 133,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "NewsForce is LIVE!\n\nTrump just vetoed the Epstein files, Lutnick is under fire in Congress, and the UK drops its massive 10-year strategy.\n\nJump in for the full breakdown! 👇\nhttps://t.co/E7gYRDKE2m",
-      "url": "https://x.com/Newsforce/status/2133623260717699467"
+      "text": "1 Democrat vs 10 Republicans ft. Adam Mockler | Is Trump Failing America? https://t.co/0iHBhKQ5Q0",
+      "url": "https://x.com/seankelly25/status/2133672747905520004"
     },
     {
       "author_id": "15320603",
@@ -445,10 +961,37 @@
       "edit_history_tweet_ids": [
         "2133653484549312522"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "America Today: Trump Vetoes Epstein Act, ICE Support, New COVID Variant, AI, Tech and Water",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 115,
+            "expanded_url": "https://x.com/i/broadcasts/2mdYnaWPmqJBeJ",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2133653527209672704/2EUELoXY?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133653527209672704/2EUELoXY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 92,
+            "status": 200,
+            "title": "Nick Valencia",
+            "unwound_url": "https://x.com/i/broadcasts/2mdYnaWPmqJBeJ",
+            "url": "https://t.co/j04AV2LnJt"
+          }
+        ]
+      },
       "id": "2133653484549312522",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 37,
+        "impression_count": 142,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -458,106 +1001,238 @@
       "url": "https://x.com/nickvalencianew/status/2133653484549312522"
     },
     {
-      "author_id": "1232749891522310144",
-      "created_at": "2026-12-17T17:58:12.000Z",
+      "author_id": "968889962354696192",
+      "created_at": "2026-12-17T21:19:09.000Z",
       "edit_history_tweet_ids": [
-        "2133622806499721364"
+        "2133673377621577757"
       ],
-      "id": "2133622806499721364",
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Trump Threatens to SUE to Block Epstein Files Bill",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 84,
+            "expanded_url": "https://x.com/i/broadcasts/2rJgZYjNplYvzn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133673420160106496/HfrPBjDI?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133673420160106496/HfrPBjDI?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 61,
+            "status": 200,
+            "title": "Status Coup News",
+            "unwound_url": "https://x.com/i/broadcasts/2rJgZYjNplYvzn",
+            "url": "https://t.co/CIE9Bpvpcq"
+          }
+        ]
+      },
+      "id": "2133673377621577757",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 277,
-        "like_count": 1,
+        "bookmark_count": 1,
+        "impression_count": 706,
+        "like_count": 9,
         "quote_count": 0,
-        "reply_count": 0,
+        "reply_count": 2,
+        "retweet_count": 5
+      },
+      "text": "BREAKING: Trump Threatens to SUE to Block Epstein Files Bill https://t.co/CIE9Bpvpcq",
+      "url": "https://x.com/StatusCoup/status/2133673377621577757"
+    },
+    {
+      "author_id": "20545835",
+      "created_at": "2026-12-17T20:01:08.000Z",
+      "edit_history_tweet_ids": [
+        "2133652710998048977",
+        "2133653742679421352"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 41,
+            "id": "246500501",
+            "start": 27,
+            "username": "GeraldoRivera"
+          },
+          {
+            "end": 60,
+            "id": "16031927",
+            "start": 54,
+            "username": "greta"
+          }
+        ],
+        "urls": [
+          {
+            "description": "GRETA WIRE: ICYMI: Geraldo Rivera on Trump: Could They Ever Be Friends Again?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 239,
+            "expanded_url": "https://x.com/i/broadcasts/2jPgYbqmaVEbYg",
+            "images": [
+              {
+                "height": 480,
+                "url": "https://pbs.twimg.com/news_img/2133653785989783552/dGoiOvKi?format=jpg&name=orig",
+                "width": 854
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133653785989783552/dGoiOvKi?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 216,
+            "status": 200,
+            "title": "NEWSMAX",
+            "unwound_url": "https://x.com/i/broadcasts/2jPgYbqmaVEbYg",
+            "url": "https://t.co/ovREYlhBwF"
+          }
+        ]
+      },
+      "id": "2133653742679421352",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 10068,
+        "like_count": 15,
+        "quote_count": 1,
+        "reply_count": 10,
         "retweet_count": 0
       },
-      "text": "Join me live at 10:30pm GMT as we break down the Trump Epstein veto, today's biggest UK and world news, and get into it with the chat.\nhttps://t.co/1nwvBz9zZ2",
-      "url": "https://x.com/DANNYUNFILTERED/status/2133622806499721364"
+      "text": "TRUMP FRIENDSHIP REVEALED: @GeraldoRivera opens up to @Greta about his falling-out with President Trump. \"I really do love him.\"\n\nCould they ever reconcile? \nWatch today's Best Of \"Greta Wire\" podcast to find out. \n\nhttps://t.co/ovREYlhBwF",
+      "url": "https://x.com/NEWSMAX/status/2133653742679421352"
+    },
+    {
+      "author_id": "1334300969266507782",
+      "created_at": "2026-12-17T21:30:45.000Z",
+      "edit_history_tweet_ids": [
+        "2133676294550569157"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "2026 Election Results",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 45,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYvLLBzRmANZ",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2133676177248407552/AX6j64nm?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133676177248407552/AX6j64nm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 22,
+            "status": 200,
+            "title": "Bobby Piton",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYvLLBzRmANZ",
+            "url": "https://t.co/2OY6Xgn6K1"
+          }
+        ]
+      },
+      "id": "2133676294550569157",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 354,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "2026 Election Results https://t.co/2OY6Xgn6K1",
+      "url": "https://x.com/BobbyPiton3/status/2133676294550569157"
     }
   ],
   "users": [
     {
-      "id": "349782011",
-      "name": "CAIR MN",
+      "id": "42548887",
+      "name": "Diya TV",
       "public_metrics": {
-        "followers_count": 3890,
-        "following_count": 1260,
-        "like_count": 1503,
-        "listed_count": 99,
-        "media_count": 3102,
-        "tweet_count": 8869
+        "followers_count": 2552,
+        "following_count": 2046,
+        "like_count": 2771,
+        "listed_count": 79,
+        "media_count": 3569,
+        "tweet_count": 18422
       },
-      "username": "CAIRMN",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "499300332",
-      "name": "Jaylani",
-      "public_metrics": {
-        "followers_count": 1996,
-        "following_count": 652,
-        "like_count": 1390,
-        "listed_count": 24,
-        "media_count": 641,
-        "tweet_count": 2743
-      },
-      "username": "Jaylanihussein",
+      "username": "DiyaTV",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1970590221977653248",
-      "name": "Atlanta City FC",
+      "id": "23642374",
+      "name": "Seattle Seahawks",
       "public_metrics": {
-        "followers_count": 3455,
-        "following_count": 58,
-        "like_count": 131,
-        "listed_count": 26,
-        "media_count": 179,
-        "tweet_count": 249
+        "followers_count": 2422006,
+        "following_count": 1020,
+        "like_count": 25273,
+        "listed_count": 10026,
+        "media_count": 36431,
+        "tweet_count": 105003
       },
-      "username": "atlctyfc",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2651190312",
-      "name": "Brendan Carr",
-      "public_metrics": {
-        "followers_count": 196731,
-        "following_count": 3570,
-        "like_count": 22238,
-        "listed_count": 1401,
-        "media_count": 3579,
-        "tweet_count": 10789
-      },
-      "username": "BrendanCarrFCC",
-      "verified": true,
-      "verified_type": "government"
-    },
-    {
-      "id": "78452959",
-      "name": "Next News Network",
-      "public_metrics": {
-        "followers_count": 157708,
-        "following_count": 2005,
-        "like_count": 5352,
-        "listed_count": 457,
-        "media_count": 23213,
-        "tweet_count": 46931
-      },
-      "username": "nextnews",
+      "username": "Seahawks",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "737964408354287616",
+      "name": "DAZN Boxing",
+      "public_metrics": {
+        "followers_count": 877359,
+        "following_count": 1080,
+        "like_count": 19520,
+        "listed_count": 1857,
+        "media_count": 57821,
+        "tweet_count": 76954
+      },
+      "username": "DAZNBoxing",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "24179879",
+      "name": "Cincinnati Bengals",
+      "public_metrics": {
+        "followers_count": 1646125,
+        "following_count": 188,
+        "like_count": 3268,
+        "listed_count": 7292,
+        "media_count": 23038,
+        "tweet_count": 43839
+      },
+      "username": "Bengals",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "8795772",
+      "name": "Detroit Free Press",
+      "public_metrics": {
+        "followers_count": 493900,
+        "following_count": 3046,
+        "like_count": 4961,
+        "listed_count": 4348,
+        "media_count": 21545,
+        "tweet_count": 383309
+      },
+      "username": "freep",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "1919675710802952193",
       "name": "Gabriel Speaks",
       "public_metrics": {
-        "followers_count": 1060,
-        "following_count": 1881,
+        "followers_count": 1061,
+        "following_count": 1882,
         "like_count": 2404,
         "listed_count": 2,
         "media_count": 767,
@@ -571,7 +1246,7 @@
       "id": "1410590874",
       "name": "Senator Peter Welch",
       "public_metrics": {
-        "followers_count": 56585,
+        "followers_count": 56592,
         "following_count": 1413,
         "like_count": 401,
         "listed_count": 1588,
@@ -583,107 +1258,77 @@
       "verified_type": "government"
     },
     {
-      "id": "2055327282600808448",
-      "name": "NAIJA WATCH MEDIA",
+      "id": "1326462342679441409",
+      "name": "Dialogue works",
       "public_metrics": {
-        "followers_count": 15,
-        "following_count": 29,
-        "like_count": 1,
-        "listed_count": 0,
-        "media_count": 57,
-        "tweet_count": 284
+        "followers_count": 20108,
+        "following_count": 85,
+        "like_count": 1185,
+        "listed_count": 169,
+        "media_count": 3328,
+        "tweet_count": 6895
       },
-      "username": "NAIJAWATCHMD",
+      "username": "Dialogue_NRA",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "42958829",
-      "name": "CBS Evening News with Tony Dokoupil",
+      "id": "7917922",
+      "name": "Jason DeRusha",
       "public_metrics": {
-        "followers_count": 477681,
-        "following_count": 1616,
-        "like_count": 2609,
-        "listed_count": 4664,
-        "media_count": 101989,
-        "tweet_count": 191837
+        "followers_count": 95383,
+        "following_count": 13991,
+        "like_count": 118557,
+        "listed_count": 1048,
+        "media_count": 13335,
+        "tweet_count": 140882
       },
-      "username": "CBSEveningNews",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "951102264",
-      "name": "McGill Media",
-      "public_metrics": {
-        "followers_count": 25265,
-        "following_count": 556,
-        "like_count": 20567,
-        "listed_count": 338,
-        "media_count": 29308,
-        "tweet_count": 78480
-      },
-      "username": "GoMcGillMedia",
+      "username": "DeRushaJ",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "15012486",
-      "name": "CBS News",
+      "id": "2047753911281573888",
+      "name": "MistyMochii",
       "public_metrics": {
-        "followers_count": 9863951,
-        "following_count": 651,
-        "like_count": 385,
-        "listed_count": 56690,
-        "media_count": 209355,
-        "tweet_count": 482241
+        "followers_count": 822,
+        "following_count": 109,
+        "like_count": 2263,
+        "listed_count": 3,
+        "media_count": 166,
+        "tweet_count": 980
       },
-      "username": "CBSNews",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "898762021",
-      "name": "Scott W. Luton",
-      "public_metrics": {
-        "followers_count": 40827,
-        "following_count": 22437,
-        "like_count": 68390,
-        "listed_count": 386,
-        "media_count": 7122,
-        "tweet_count": 76990
-      },
-      "username": "ScottWLuton",
+      "username": "MistyxMochii",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "903316311517921280",
-      "name": "Supply Chain Now",
+      "id": "1900375238548086788",
+      "name": "MAGNO NEWS WORLD",
       "public_metrics": {
-        "followers_count": 24232,
-        "following_count": 10972,
-        "like_count": 8153,
-        "listed_count": 205,
-        "media_count": 11670,
-        "tweet_count": 31377
+        "followers_count": 2942,
+        "following_count": 278,
+        "like_count": 29,
+        "listed_count": 16,
+        "media_count": 48,
+        "tweet_count": 2366
       },
-      "username": "_supplychainnow",
+      "username": "magnonewsworld",
       "verified": true,
-      "verified_type": "business"
+      "verified_type": "blue"
     },
     {
-      "id": "759829996009558016",
-      "name": "Rony Ron",
+      "id": "19738104",
+      "name": "Dr Taylor Marshall™️",
       "public_metrics": {
-        "followers_count": 143,
-        "following_count": 499,
-        "like_count": 1324,
-        "listed_count": 1,
-        "media_count": 3250,
-        "tweet_count": 4405
+        "followers_count": 235244,
+        "following_count": 395,
+        "like_count": 116933,
+        "listed_count": 1193,
+        "media_count": 6211,
+        "tweet_count": 30780
       },
-      "username": "RonyRon305",
+      "username": "TaylorRMarshall",
       "verified": true,
       "verified_type": "blue"
     },
@@ -691,57 +1336,42 @@
       "id": "1428076295007703043",
       "name": "LindellTV",
       "public_metrics": {
-        "followers_count": 129259,
+        "followers_count": 129476,
         "following_count": 294,
-        "like_count": 3796,
+        "like_count": 3797,
         "listed_count": 314,
-        "media_count": 6138,
-        "tweet_count": 24065
+        "media_count": 6142,
+        "tweet_count": 24070
       },
       "username": "RealLindellTV",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "980700316134916097",
-      "name": "Portland Andy",
+      "id": "759829996009558016",
+      "name": "Rony Ron",
       "public_metrics": {
-        "followers_count": 10584,
-        "following_count": 113,
-        "like_count": 777,
-        "listed_count": 33,
-        "media_count": 661,
-        "tweet_count": 3331
+        "followers_count": 143,
+        "following_count": 500,
+        "like_count": 1324,
+        "listed_count": 1,
+        "media_count": 3255,
+        "tweet_count": 4410
       },
-      "username": "ThePortlandAndy",
+      "username": "RonyRon305",
       "verified": true,
       "verified_type": "blue"
-    },
-    {
-      "id": "1652541",
-      "name": "Reuters",
-      "public_metrics": {
-        "followers_count": 26461423,
-        "following_count": 1198,
-        "like_count": 669,
-        "listed_count": 138759,
-        "media_count": 1018347,
-        "tweet_count": 1417687
-      },
-      "username": "Reuters",
-      "verified": true,
-      "verified_type": "business"
     },
     {
       "id": "22455409",
       "name": "Eric Deters",
       "public_metrics": {
-        "followers_count": 27806,
+        "followers_count": 27805,
         "following_count": 3787,
         "like_count": 7442,
         "listed_count": 60,
-        "media_count": 23891,
-        "tweet_count": 71277
+        "media_count": 23899,
+        "tweet_count": 71286
       },
       "username": "bulllaw",
       "verified": true,
@@ -751,7 +1381,7 @@
       "id": "95606513",
       "name": "19keys",
       "public_metrics": {
-        "followers_count": 126817,
+        "followers_count": 126821,
         "following_count": 395,
         "like_count": 3614,
         "listed_count": 271,
@@ -763,32 +1393,17 @@
       "verified_type": "blue"
     },
     {
-      "id": "1628481937559162880",
-      "name": "Catholics for Catholics 🇺🇲",
+      "id": "1835652531826913280",
+      "name": "Alex Jones Network",
       "public_metrics": {
-        "followers_count": 74530,
-        "following_count": 304,
-        "like_count": 11851,
-        "listed_count": 195,
-        "media_count": 3778,
-        "tweet_count": 7562
+        "followers_count": 374520,
+        "following_count": 377,
+        "like_count": 5578,
+        "listed_count": 606,
+        "media_count": 3208,
+        "tweet_count": 9221
       },
-      "username": "CforCatholics",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1917731",
-      "name": "The Hill",
-      "public_metrics": {
-        "followers_count": 4189539,
-        "following_count": 355,
-        "like_count": 267,
-        "listed_count": 28315,
-        "media_count": 1041553,
-        "tweet_count": 1255956
-      },
-      "username": "thehill",
+      "username": "AJNlive",
       "verified": true,
       "verified_type": "blue"
     },
@@ -796,37 +1411,67 @@
       "id": "14505245",
       "name": "INFOWARS",
       "public_metrics": {
-        "followers_count": 701692,
+        "followers_count": 701694,
         "following_count": 1596,
         "like_count": 22755,
-        "listed_count": 2805,
-        "media_count": 13217,
-        "tweet_count": 78627
+        "listed_count": 2806,
+        "media_count": 13218,
+        "tweet_count": 78629
       },
       "username": "infowars",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1476449188770729984",
-      "name": "NewsForce",
+      "id": "890980517855866881",
+      "name": "War Room Live",
       "public_metrics": {
-        "followers_count": 670488,
-        "following_count": 1971,
-        "like_count": 10460,
-        "listed_count": 1083,
-        "media_count": 108653,
-        "tweet_count": 138222
+        "followers_count": 54293,
+        "following_count": 564,
+        "like_count": 7634,
+        "listed_count": 194,
+        "media_count": 2618,
+        "tweet_count": 13314
       },
-      "username": "Newsforce",
+      "username": "WarRoomShow",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "109065990",
+      "name": "Alex Jones",
+      "public_metrics": {
+        "followers_count": 4445023,
+        "following_count": 1145,
+        "like_count": 56312,
+        "listed_count": 12770,
+        "media_count": 26521,
+        "tweet_count": 98922
+      },
+      "username": "RealAlexJones",
       "verified": true,
-      "verified_type": "business"
+      "verified_type": "blue"
+    },
+    {
+      "id": "1917340261",
+      "name": "Sean Mike Kelly",
+      "public_metrics": {
+        "followers_count": 81356,
+        "following_count": 3267,
+        "like_count": 65057,
+        "listed_count": 231,
+        "media_count": 7266,
+        "tweet_count": 9910
+      },
+      "username": "seankelly25",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "15320603",
       "name": "Nick Valencia",
       "public_metrics": {
-        "followers_count": 25536,
+        "followers_count": 25537,
         "following_count": 5621,
         "like_count": 12355,
         "listed_count": 850,
@@ -838,17 +1483,47 @@
       "verified_type": "blue"
     },
     {
-      "id": "1232749891522310144",
-      "name": "Danny Roscoe 🟣",
+      "id": "968889962354696192",
+      "name": "Status Coup News",
       "public_metrics": {
-        "followers_count": 46451,
-        "following_count": 1833,
-        "like_count": 22857,
-        "listed_count": 116,
-        "media_count": 6493,
-        "tweet_count": 40797
+        "followers_count": 106602,
+        "following_count": 2189,
+        "like_count": 3254,
+        "listed_count": 700,
+        "media_count": 8061,
+        "tweet_count": 19672
       },
-      "username": "DANNYUNFILTERED",
+      "username": "StatusCoup",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "20545835",
+      "name": "NEWSMAX",
+      "public_metrics": {
+        "followers_count": 3674231,
+        "following_count": 853,
+        "like_count": 8121,
+        "listed_count": 8720,
+        "media_count": 90124,
+        "tweet_count": 283829
+      },
+      "username": "NEWSMAX",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "1334300969266507782",
+      "name": "Bobby Piton",
+      "public_metrics": {
+        "followers_count": 83686,
+        "following_count": 1006,
+        "like_count": 6243,
+        "listed_count": 201,
+        "media_count": 2245,
+        "tweet_count": 14727
+      },
+      "username": "BobbyPiton3",
       "verified": true,
       "verified_type": "blue"
     }
