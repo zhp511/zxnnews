@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-16T22:02:27Z",
+  "fetched_at": "2026-12-17T00:10:14Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-16T19:02:27Z",
+    "start_time": "2026-12-16T21:10:14Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,167 +25,49 @@
   },
   "data": [
     {
-      "author_id": "56443153",
-      "created_at": "2026-12-16T20:28:43.000Z",
-      "edit_history_tweet_ids": [
-        "2133298295728452068"
-      ],
-      "id": "2133298295728452068",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 9136,
-        "like_count": 100,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 12
-      },
-      "text": "Jaycee Horn Live Press Conference https://t.co/QVl3HjXHCG",
-      "url": "https://x.com/Panthers/status/2133298295728452068"
-    },
-    {
-      "author_id": "56443153",
-      "created_at": "2026-12-16T19:36:42.000Z",
-      "edit_history_tweet_ids": [
-        "2133285207876788672"
-      ],
-      "id": "2133285207876788672",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 9874,
-        "like_count": 73,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 13
-      },
-      "text": "Dave Canales Live Press Conference https://t.co/ZJ9zATFT9O",
-      "url": "https://x.com/Panthers/status/2133285207876788672"
-    },
-    {
-      "author_id": "259893105",
-      "created_at": "2026-12-16T19:07:12.000Z",
-      "edit_history_tweet_ids": [
-        "2133277782847176861"
-      ],
-      "id": "2133277782847176861",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 559,
-        "like_count": 5,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 5
-      },
-      "text": "LIVE Press Conference | Murder Arrest https://t.co/I9R1snq8RY",
-      "url": "https://x.com/FlaglerSheriff/status/2133277782847176861"
-    },
-    {
-      "author_id": "24179879",
-      "created_at": "2026-12-16T19:45:49.000Z",
-      "edit_history_tweet_ids": [
-        "2133287502899257843",
-        "2133287685066219573"
-      ],
-      "id": "2133287502899257843",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7628,
-        "like_count": 5,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Joe Burrow Press Conference - December 16 https://t.co/3JFR6uink5",
-      "url": "https://x.com/Bengals/status/2133287502899257843"
-    },
-    {
-      "author_id": "56443153",
-      "created_at": "2026-12-16T20:09:36.000Z",
-      "edit_history_tweet_ids": [
-        "2133293485406949387"
-      ],
-      "id": "2133293485406949387",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 8447,
-        "like_count": 65,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 9
-      },
-      "text": "Bryce Young Live Press Conference https://t.co/2zSRlRtIXR",
-      "url": "https://x.com/Panthers/status/2133293485406949387"
-    },
-    {
       "author_id": "31126587",
       "created_at": "2026-12-16T21:13:59.000Z",
       "edit_history_tweet_ids": [
         "2133309689978876099"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Tommy DeVito Press Conference 12/16",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 65,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqqMJBAnYmZk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133309732647559168/srQIdWMj?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133309732647559168/srQIdWMj?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 42,
+            "status": 200,
+            "title": "New England Patriots",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqqMJBAnYmZk",
+            "url": "https://t.co/dLHU2vmb34"
+          }
+        ]
+      },
       "id": "2133309689978876099",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 12011,
-        "like_count": 33,
+        "bookmark_count": 2,
+        "impression_count": 18742,
+        "like_count": 46,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 6
+        "retweet_count": 8
       },
       "text": "LIVE: Tommy DeVito Press Conference 12/16 https://t.co/dLHU2vmb34",
       "url": "https://x.com/Patriots/status/2133309689978876099"
-    },
-    {
-      "author_id": "23642374",
-      "created_at": "2026-12-16T20:11:25.000Z",
-      "edit_history_tweet_ids": [
-        "2133293942603153546"
-      ],
-      "id": "2133293942603153546",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 10249,
-        "like_count": 60,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 7
-      },
-      "text": "Seahawks Press Conference - December 16, 2026 https://t.co/q6LkQiqJ0k",
-      "url": "https://x.com/Seahawks/status/2133293942603153546"
-    },
-    {
-      "author_id": "271705018",
-      "created_at": "2026-12-16T19:33:45.000Z",
-      "edit_history_tweet_ids": [
-        "2133284465363316899"
-      ],
-      "id": "2133284465363316899",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1080,
-        "like_count": 13,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 7
-      },
-      "text": "Introductory Press Conference of New Louisiana CEO of Athletics Heath Schroyer https://t.co/VzPNzYudfv",
-      "url": "https://x.com/beinthekneaux/status/2133284465363316899"
-    },
-    {
-      "author_id": "950428121655857154",
-      "created_at": "2026-12-16T19:48:16.000Z",
-      "edit_history_tweet_ids": [
-        "2133288117083754922"
-      ],
-      "id": "2133288117083754922",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 251,
-        "like_count": 3,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BENGALS PRESS CONFERENCE WEDNESDAY! Zac Taylor REWATCH + Joe Burrow LIVE? 🐅 https://t.co/9U9eeErKfU",
-      "url": "https://x.com/JeffATrennepohl/status/2133288117083754922"
     },
     {
       "author_id": "355989081",
@@ -193,10 +75,37 @@
       "edit_history_tweet_ids": [
         "2133309610832576925"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: MEA holds Press Conference from Brussels after India-EU finalise landmark Trade Deal | FTA",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 120,
+            "expanded_url": "https://x.com/i/broadcasts/2onggyMJbENqgm",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133309656890216448/v046VFJu?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133309656890216448/v046VFJu?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 97,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2onggyMJbENqgm",
+            "url": "https://t.co/grjk60JjJ6"
+          }
+        ]
+      },
       "id": "2133309610832576925",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 6355,
+        "bookmark_count": 2,
+        "impression_count": 6925,
         "like_count": 7,
         "quote_count": 0,
         "reply_count": 0,
@@ -206,256 +115,496 @@
       "url": "https://x.com/ANI/status/2133309610832576925"
     },
     {
-      "author_id": "3305543211",
-      "created_at": "2026-12-16T19:06:14.000Z",
+      "author_id": "1761697828655480832",
+      "created_at": "2026-12-17T00:05:48.000Z",
       "edit_history_tweet_ids": [
-        "2133277539988578518"
+        "2133352927297163386"
       ],
-      "id": "2133277539988578518",
+      "entities": {
+        "mentions": [
+          {
+            "end": 55,
+            "id": "1642818407920992256",
+            "start": 41,
+            "username": "J_UNSKRIPTED1"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Your America Rising News for 12/16/26 w/ @JohnnyQ 9 PM ET America Rising Media Website: americarising.media We're excited to partner with Atmosphera: • Esthetician formulated skincare • Spa-grade • Curated for the environment you live in • High quality, clean ingredients • For men & women of all ages ⭐️ Use code: ARM for 10 % off (one use per customer) 🎄Order by Dec. 16th for Christmas delivery ❄️ Winter Shop products available until sold out 🎁 Mini-Climate Bundles are now available! Shop here: atmospherabeauty.us/arm Winter shop: atmospherabeauty.us/category/wint.. Check out the banned ingredients here: atmospherabeauty.us/banned-ingred..",
+            "display_url": "pilled.net/topic-detail/1…",
+            "end": 152,
+            "expanded_url": "https://pilled.net/topic-detail/1616115",
+            "images": [
+              {
+                "height": 225,
+                "url": "https://pbs.twimg.com/news_img/2133352927624359936/FoBDJhAN?format=jpg&name=orig",
+                "width": 400
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133352927624359936/FoBDJhAN?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 129,
+            "status": 200,
+            "title": "America Rising News",
+            "unwound_url": "https://pilled.net/topic-detail/1616115",
+            "url": "https://t.co/SIx7adsVFz"
+          },
+          {
+            "description": "Your America Rising News for 12/16/26 w/ Johnny 9 PM ET America Rising Media Website: https://www.americarising.media We're excited to partner with Atmosphera: • Esthetician formulated skincare • Spa-",
+            "display_url": "rumble.com/v7k1saq-americ…",
+            "end": 184,
+            "expanded_url": "https://rumble.com/v7k1saq-america-rising-news.html",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133352928798806016/I7cMaYlP?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133352928798806016/I7cMaYlP?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 161,
+            "status": 200,
+            "title": "America Rising News",
+            "unwound_url": "https://rumble.com/v7k1saq-america-rising-news.html",
+            "url": "https://t.co/tW0A3HXaD1"
+          },
+          {
+            "description": "America Rising News - 12/16/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 211,
+            "expanded_url": "https://x.com/i/broadcasts/2POYRjKjXzKLRz",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2133352928593186816/LJEaDdWx?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133352928593186816/LJEaDdWx?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 188,
+            "status": 200,
+            "title": "America Rising Media",
+            "unwound_url": "https://x.com/i/broadcasts/2POYRjKjXzKLRz",
+            "url": "https://t.co/8i4Dl6obYI"
+          }
+        ]
+      },
+      "id": "2133352927297163386",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1121,
-        "like_count": 5,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Reacting to UGA’s 2027 SEC schedule release | Breaking News https://t.co/a00bx3WIVU",
-      "url": "https://x.com/DawgNation/status/2133277539988578518"
-    },
-    {
-      "author_id": "1605344804686237698",
-      "created_at": "2026-12-16T21:00:05.000Z",
-      "edit_history_tweet_ids": [
-        "2133306192436793446"
-      ],
-      "id": "2133306192436793446",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 0,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "WATCH: GLOBAL POLITICS: FOCUS ON BRICS (1) https://t.co/2XN7WpVl04",
-      "url": "https://x.com/BishopColPaul/status/2133306192436793446"
-    },
-    {
-      "author_id": "14437914",
-      "created_at": "2026-12-16T19:32:56.000Z",
-      "edit_history_tweet_ids": [
-        "2133284257665577093"
-      ],
-      "id": "2133284257665577093",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 3764,
-        "like_count": 5,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "WATCH LIVE: Portrait of longtime Senate Leader Mitch McConnell unveiled https://t.co/kgZzJ1m4xW",
-      "url": "https://x.com/NewsHour/status/2133284257665577093"
-    },
-    {
-      "author_id": "951102264",
-      "created_at": "2026-12-16T19:56:01.000Z",
-      "edit_history_tweet_ids": [
-        "2133290067288334670"
-      ],
-      "id": "2133290067288334670",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 102,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "text": "U.S. Senate Unveils Official Portrait of Retiring Sen. Mitch McConnell in Washington, D.C. https://t.co/GEZgH8QVOU",
-      "url": "https://x.com/GoMcGillMedia/status/2133290067288334670"
-    },
-    {
-      "author_id": "1711789027437768704",
-      "created_at": "2026-12-16T19:20:35.000Z",
-      "edit_history_tweet_ids": [
-        "2133281149984100643"
-      ],
-      "id": "2133281149984100643",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 14,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "UMINGLE LIVE DEBATE 16/12/2026 https://t.co/Jzpk7StUT0",
-      "url": "https://x.com/avihuunfiltered/status/2133281149984100643"
-    },
-    {
-      "author_id": "4735593621",
-      "created_at": "2026-12-16T21:00:04.000Z",
-      "edit_history_tweet_ids": [
-        "2133306186279625021"
-      ],
-      "id": "2133306186279625021",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 25,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "HEATED DEBATE: 2 Christians vs 2 Muslims?! THEY ARE EXPOSED!  (Overtime) https://t.co/yI5kWtC197",
-      "url": "https://x.com/EricEIEIO/status/2133306186279625021"
-    },
-    {
-      "author_id": "1217198127591186437",
-      "created_at": "2026-12-16T21:00:09.000Z",
-      "edit_history_tweet_ids": [
-        "2133306208006074791"
-      ],
-      "id": "2133306208006074791",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1969,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "text": "Harris 2028: Do voters still want her to run? | Prove It! Debate Batya Ungar-Sargon https://t.co/YspnEROpnT",
-      "url": "https://x.com/NewsNation/status/2133306208006074791"
-    },
-    {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-16T19:56:01.000Z",
-      "edit_history_tweet_ids": [
-        "2133290067711934649"
-      ],
-      "id": "2133290067711934649",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 57,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "U.S. Senate Holds Portrait Unveiling Ceremony Honoring Sen. Mitch McConnell at Capitol https://t.co/yyoHz89zyo",
-      "url": "https://x.com/meawwcom/status/2133290067711934649"
-    },
-    {
-      "author_id": "7917922",
-      "created_at": "2026-12-16T21:02:05.000Z",
-      "edit_history_tweet_ids": [
-        "2133306693165420586"
-      ],
-      "id": "2133306693165420586",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 939,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 3
-      },
-      "text": "SNOW: Why Is traffic so bad right now? PLUS: @partray on Christmas Regifting 3:35; @yoadri_n 4:05 on Getting Over Your Partner Cheating; Mpls Still Doesn't Want Cops 4:35; Should Ilhan Run for Senate; ENOUGH!! @wccoradio https://t.co/1AZ2mRY3Hn",
-      "url": "https://x.com/DeRushaJ/status/2133306693165420586"
-    },
-    {
-      "author_id": "1310610871236915200",
-      "created_at": "2026-12-16T20:00:29.000Z",
-      "edit_history_tweet_ids": [
-        "2133291190489375094"
-      ],
-      "id": "2133291190489375094",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 90,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Congress has addressed some prediction-market concerns, but major questions about sports contracts and federal authority remain unresolved.\n\nWhat should Congress do, if anything?\n\nLiberty Lens LIVE at 8 PM.\n\nhttps://t.co/E9Y9aNO0gc",
-      "url": "https://x.com/miketermaat_/status/2133291190489375094"
-    },
-    {
-      "author_id": "219030055",
-      "created_at": "2026-12-16T20:03:48.000Z",
-      "edit_history_tweet_ids": [
-        "2133292028045787419"
-      ],
-      "id": "2133292028045787419",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 847,
-        "like_count": 2,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Louisville PK left TRIMBLE-ING after loss of Star, Congress to Rescue? | The Round Table @JStreble82 https://t.co/sUNGIZzXq2",
-      "url": "https://x.com/ESPN680/status/2133292028045787419"
-    },
-    {
-      "author_id": "22771961",
-      "created_at": "2026-12-16T20:59:49.000Z",
-      "edit_history_tweet_ids": [
-        "2133306123767677314"
-      ],
-      "id": "2133306123767677314",
-      "public_metrics": {
-        "bookmark_count": 5,
-        "impression_count": 10019,
-        "like_count": 189,
-        "quote_count": 0,
-        "reply_count": 4,
-        "retweet_count": 53
-      },
-      "text": "LIVE NOW: Jensen Huang reportedly didn't tell Congress everything, and now NY's AG has subpoenaed Nvidia. @gtconway3d tells me what happens next. Plus @BilldeBlasio's warning to Democrats about Trump's warrantless spying plan. https://t.co/Mzo0FzSUJi",
-      "url": "https://x.com/Acosta/status/2133306123767677314"
-    },
-    {
-      "author_id": "2092127433809952768",
-      "created_at": "2026-12-16T20:01:18.000Z",
-      "edit_history_tweet_ids": [
-        "2133291398765900207"
-      ],
-      "id": "2133291398765900207",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7,
+        "impression_count": 17,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "SHOCKING: Muslims HATE America And Want To FORCE YOU To SUBMIT https://t.co/ERExL1Bg80",
-      "url": "https://x.com/BtwnCapitals/status/2133291398765900207"
+      "text": "Your America Rising News for 12/16/26\nw/ @J_UNSKRIPTED1 at 9 PM ET\n\nJoin us in the chats and let us know your thoughts!\n\nPilled: https://t.co/SIx7adsVFz\nRumble: https://t.co/tW0A3HXaD1\nX: https://t.co/8i4Dl6obYI",
+      "url": "https://x.com/_ARMedia/status/2133352927297163386"
     },
     {
-      "author_id": "4526895039",
-      "created_at": "2026-12-16T20:00:15.000Z",
+      "author_id": "189305014",
+      "created_at": "2026-12-16T23:31:40.000Z",
       "edit_history_tweet_ids": [
-        "2133291131597095084"
+        "2133344337681334360"
       ],
-      "id": "2133291131597095084",
+      "entities": {
+        "urls": [
+          {
+            "description": "Epstein files deadline, UN peacekeepers killed by Israeli shelling | LIVE Breaking News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2POYYlqMRALkrj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133344481986457600/R60FaU6H?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133344481986457600/R60FaU6H?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 88,
+            "status": 200,
+            "title": "BNO News",
+            "unwound_url": "https://x.com/i/broadcasts/2POYYlqMRALkrj",
+            "url": "https://t.co/FWaANmUESc"
+          }
+        ]
+      },
+      "id": "2133344337681334360",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 12605,
+        "like_count": 27,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 8
+      },
+      "text": "Epstein files deadline, UN peacekeepers killed by Israeli shelling | LIVE Breaking News https://t.co/FWaANmUESc",
+      "url": "https://x.com/BNONews/status/2133344337681334360"
+    },
+    {
+      "author_id": "1373742910957514752",
+      "created_at": "2026-12-16T23:04:07.000Z",
+      "edit_history_tweet_ids": [
+        "2133337406363291704"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Ethan Muse and I Debate the Live Chat",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 61,
+            "expanded_url": "https://x.com/i/broadcasts/2onggambyeOPba",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133337449090699264/sA9xkTPA?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133337449090699264/sA9xkTPA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 38,
+            "status": 200,
+            "title": "Christian B. Wagner 🔫🐒",
+            "unwound_url": "https://x.com/i/broadcasts/2onggambyeOPba",
+            "url": "https://t.co/kzO5a1bC4S"
+          }
+        ]
+      },
+      "id": "2133337406363291704",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 142,
+        "impression_count": 513,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Ethan Muse and I Debate the Live Chat https://t.co/kzO5a1bC4S",
+      "url": "https://x.com/WalmartThomist/status/2133337406363291704"
+    },
+    {
+      "author_id": "882380500098105344",
+      "created_at": "2026-12-17T00:00:12.000Z",
+      "edit_history_tweet_ids": [
+        "2133351519562985723"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Election Integrity Call - Dec 16, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 62,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqqjlYLQpykd",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2133348216791842816/uW8-kISC?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133348216791842816/uW8-kISC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 39,
+            "status": 200,
+            "title": "Orlando Munguia",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqqjlYLQpykd",
+            "url": "https://t.co/QDSAcx0cMG"
+          }
+        ]
+      },
+      "id": "2133351519562985723",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 21,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Election Integrity Call - Dec 16, 2026 https://t.co/QDSAcx0cMG",
+      "url": "https://x.com/tiresumcash/status/2133351519562985723"
+    },
+    {
+      "author_id": "169485963",
+      "created_at": "2026-12-16T22:57:28.000Z",
+      "edit_history_tweet_ids": [
+        "2133335732609544293"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Will the Senate ruin college sports for the foreseeable future? Can Herbert 2.0 pull the upset tonight?",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 127,
+            "expanded_url": "https://x.com/i/broadcasts/2jPgglRmonLQZZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133335775177494529/hpbB8Svk?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133335775177494529/hpbB8Svk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 104,
+            "status": 200,
+            "title": "ESPN 1100/100.9 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2jPgglRmonLQZZ",
+            "url": "https://t.co/BUJUir6pCU"
+          }
+        ]
+      },
+      "id": "2133335732609544293",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 125,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Will the Senate ruin college sports for the foreseeable future? Can Herbert 2.0 pull the upset tonight? https://t.co/BUJUir6pCU",
+      "url": "https://x.com/ESPNLasVegas/status/2133335732609544293"
+    },
+    {
+      "author_id": "29535572",
+      "created_at": "2026-12-17T00:00:12.000Z",
+      "edit_history_tweet_ids": [
+        "2133351517440614595"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Election Integrity Call - Dec 16, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 62,
+            "expanded_url": "https://x.com/i/broadcasts/2dKJJogadolmdz",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2133348215764209664/mKT84Lap?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133348215764209664/mKT84Lap?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 39,
+            "status": 200,
+            "title": "N𝐈Ğ𝕙丅 𝓸𝓦ｌ ⓝ€𝕎ş Archives 🐸",
+            "unwound_url": "https://x.com/i/broadcasts/2dKJJogadolmdz",
+            "url": "https://t.co/xt6AY6xBok"
+          }
+        ]
+      },
+      "id": "2133351517440614595",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Election Integrity Call - Dec 16, 2026 https://t.co/xt6AY6xBok",
+      "url": "https://x.com/DeeStevensvoice/status/2133351517440614595"
+    },
+    {
+      "author_id": "1987595847794823168",
+      "created_at": "2026-12-16T22:37:11.000Z",
+      "edit_history_tweet_ids": [
+        "2133330625515962547"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 34,
+            "start": 27,
+            "tag": "Racism"
+          },
+          {
+            "end": 99,
+            "start": 91,
+            "tag": "Negroes"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Ep-3/America was build off #Racism by Non Melanin Human Beings-America Stole Birthright of #Negroes",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2dKJJbKVZYryeN",
+            "start": 100,
+            "status": 200,
+            "title": "Who Did You Boycott Today(Negro Descendant)",
+            "unwound_url": "https://x.com/i/broadcasts/2dKJJbKVZYryeN",
+            "url": "https://t.co/IHm7N6Lbg5"
+          }
+        ]
+      },
+      "id": "2133330625515962547",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 15,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Ep-3/America was build off #Racism by Non Melanin Human Beings-America Stole Birthright of #Negroes https://t.co/IHm7N6Lbg5",
+      "url": "https://x.com/whodidUboycott/status/2133330625515962547"
+    },
+    {
+      "author_id": "2711059713",
+      "created_at": "2026-12-17T00:02:36.000Z",
+      "edit_history_tweet_ids": [
+        "2133352122066358435"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "XBOX Has a Serious News Coverage Problem and Some Industry Insiders Are Taking Notice!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2kEggzeXOrzPbn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133352164567207937/RYNoXeHo?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133352164567207937/RYNoXeHo?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "💥Boom💥",
+            "unwound_url": "https://x.com/i/broadcasts/2kEggzeXOrzPbn",
+            "url": "https://t.co/FBPSNQC66I"
+          }
+        ]
+      },
+      "id": "2133352122066358435",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 117,
         "like_count": 3,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 0
       },
-      "text": "Jazz Foundation of America presents: John Boutté Christmas Special https://t.co/00ApADUID9",
-      "url": "https://x.com/nolajazzmuseum/status/2133291131597095084"
+      "text": "XBOX Has a Serious News Coverage Problem and Some Industry Insiders Are Taking Notice! https://t.co/FBPSNQC66I",
+      "url": "https://x.com/MrboomstickXL/status/2133352122066358435"
+    },
+    {
+      "author_id": "2079977829572501504",
+      "created_at": "2026-12-17T00:00:09.000Z",
+      "edit_history_tweet_ids": [
+        "2133351504211788050"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "CLIFF COLLINS | Hidden History, Information Warfare & the Search for Truth | On Tap News | 12.16.26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 127,
+            "expanded_url": "https://x.com/i/broadcasts/2WXLLWbAEeZAXr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133351546591031296/AxKaazB7?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133351546591031296/AxKaazB7?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 104,
+            "status": 200,
+            "title": "On Tap News",
+            "unwound_url": "https://x.com/i/broadcasts/2WXLLWbAEeZAXr",
+            "url": "https://t.co/FQEULhstdQ"
+          }
+        ]
+      },
+      "id": "2133351504211788050",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 30,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "CLIFF COLLINS | Hidden History, Information Warfare &amp; the Search for Truth | On Tap News | 12.16.26 https://t.co/FQEULhstdQ",
+      "url": "https://x.com/OnTapNewsShow/status/2133351504211788050"
+    },
+    {
+      "author_id": "2050677654211227649",
+      "created_at": "2026-12-17T00:00:43.000Z",
+      "edit_history_tweet_ids": [
+        "2133351649620213773"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "HypeTrade Live: X News Update (Evening)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 63,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYYMdkknvQoZ",
+            "start": 40,
+            "status": 200,
+            "title": "HypeTradeIO",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYYMdkknvQoZ",
+            "url": "https://t.co/Wmi40QPoXJ"
+          }
+        ]
+      },
+      "id": "2133351649620213773",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "HypeTrade Live: X News Update (Evening) https://t.co/Wmi40QPoXJ",
+      "url": "https://x.com/HypeTradeIO/status/2133351649620213773"
     },
     {
       "author_id": "1491925236",
@@ -463,6 +612,33 @@
       "edit_history_tweet_ids": [
         "2133320186388451655"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Wednesday LIVE: Stock Market Continues To Sink As AI Bubble Collapse Accelerates! Tune In Now As Alex Jones Breaks Down Latest Developments & Predicts What Comes Next! Trump Tells Zelensky To Resign & Faces Epstein Deadline TONIGHT! Please Watch & Share Feed!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 67,
+            "expanded_url": "https://x.com/i/broadcasts/2vyJQAYjVrMBAr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133245679807954944/RPZ7xuxN?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133245679807954944/RPZ7xuxN?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 44,
+            "status": 200,
+            "title": "Alex Jones",
+            "unwound_url": "https://x.com/i/broadcasts/2vyJQAYjVrMBAr",
+            "url": "https://t.co/Ks9YDstzCK"
+          }
+        ]
+      },
       "id": "2133320186388451655",
       "public_metrics": {
         "bookmark_count": 0,
@@ -474,63 +650,546 @@
       },
       "text": "MASS MIGRATION DISASTER DESTROYING AMERICA!\nhttps://t.co/Ks9YDstzCK",
       "url": "https://x.com/christar_777/status/2133320186388451655"
+    },
+    {
+      "author_id": "1696626078591164416",
+      "created_at": "2026-12-16T23:15:05.000Z",
+      "edit_history_tweet_ids": [
+        "2133340163627520303"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Feds, Banksters, and Big Tech Say America Will Be Attacked Within 60 Days - The Based Report",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2ZBJJljznJAKgm",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133340206140964864/aZR3Nzfy?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133340206140964864/aZR3Nzfy?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 93,
+            "status": 200,
+            "title": "Frankie Stockes",
+            "unwound_url": "https://x.com/i/broadcasts/2ZBJJljznJAKgm",
+            "url": "https://t.co/cew3jMhvXI"
+          }
+        ]
+      },
+      "id": "2133340163627520303",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 378,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 9
+      },
+      "text": "Feds, Banksters, and Big Tech Say America Will Be Attacked Within 60 Days - The Based Report https://t.co/cew3jMhvXI",
+      "url": "https://x.com/realStockes/status/2133340163627520303"
+    },
+    {
+      "author_id": "1874956079630794752",
+      "created_at": "2026-12-16T23:15:05.000Z",
+      "edit_history_tweet_ids": [
+        "2133340164063727743"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Feds, Banksters, and Big Tech Say America Will Be Attacked Within 60 Days - The Based Report",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2lgLLJQrLRkLza",
+            "start": 93,
+            "status": 200,
+            "title": "Stew Peters Network",
+            "unwound_url": "https://x.com/i/broadcasts/2lgLLJQrLRkLza",
+            "url": "https://t.co/qPh3QkqLet"
+          }
+        ]
+      },
+      "id": "2133340164063727743",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 659,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 5
+      },
+      "text": "Feds, Banksters, and Big Tech Say America Will Be Attacked Within 60 Days - The Based Report https://t.co/qPh3QkqLet",
+      "url": "https://x.com/StewPetersNet/status/2133340164063727743"
+    },
+    {
+      "author_id": "547830568",
+      "created_at": "2026-12-17T00:00:23.000Z",
+      "edit_history_tweet_ids": [
+        "2133351565670986214"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "How to Sell on Amazon FBA Q&A + Amazon Seller News | Ask Us Anything!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2ReqqZABeQaPvJ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133351608448659457/SedrQMe8?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133351608448659457/SedrQMe8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 74,
+            "status": 200,
+            "title": "Chris Racic",
+            "unwound_url": "https://x.com/i/broadcasts/2ReqqZABeQaPvJ",
+            "url": "https://t.co/rFs7YWX8m9"
+          }
+        ]
+      },
+      "id": "2133351565670986214",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "How to Sell on Amazon FBA Q&amp;A + Amazon Seller News | Ask Us Anything! https://t.co/rFs7YWX8m9",
+      "url": "https://x.com/ChrisRacic/status/2133351565670986214"
+    },
+    {
+      "author_id": "1216793092134723586",
+      "created_at": "2026-12-17T00:00:07.000Z",
+      "edit_history_tweet_ids": [
+        "2133351498650353765"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Just the News, No Noise | Wednesday December 16, 2026 | LIVE 7pm",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 88,
+            "expanded_url": "https://x.com/i/broadcasts/2LPNQROkdvMaMq",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133351541000335360/1ILPJKb0?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133351541000335360/1ILPJKb0?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 65,
+            "status": 200,
+            "title": "Just the News",
+            "unwound_url": "https://x.com/i/broadcasts/2LPNQROkdvMaMq",
+            "url": "https://t.co/OuwK0yPhPP"
+          }
+        ]
+      },
+      "id": "2133351498650353765",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 876,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Just the News, No Noise | Wednesday December 16, 2026 | LIVE 7pm https://t.co/OuwK0yPhPP",
+      "url": "https://x.com/JustTheNews/status/2133351498650353765"
+    },
+    {
+      "author_id": "941379774500474881",
+      "created_at": "2026-12-17T00:00:23.000Z",
+      "edit_history_tweet_ids": [
+        "2133351565427724732"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "How to Sell on Amazon FBA Q&A + Amazon Seller News | Ask Us Anything!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2AMZZYbAABVdmj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133351608243154944/PWtFQ5fS?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133351608243154944/PWtFQ5fS?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 74,
+            "status": 200,
+            "title": "Chris",
+            "unwound_url": "https://x.com/i/broadcasts/2AMZZYbAABVdmj",
+            "url": "https://t.co/JsbQO9ssgW"
+          }
+        ]
+      },
+      "id": "2133351565427724732",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 81,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "How to Sell on Amazon FBA Q&amp;A + Amazon Seller News | Ask Us Anything! https://t.co/JsbQO9ssgW",
+      "url": "https://x.com/cleartheshelf/status/2133351565427724732"
+    },
+    {
+      "author_id": "26014321",
+      "created_at": "2026-12-16T23:00:44.000Z",
+      "edit_history_tweet_ids": [
+        "2133336553132839043"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "7PM NEWS",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 32,
+            "expanded_url": "https://x.com/i/broadcasts/2onggablrdjRzr",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133336595637981184/TGLott4T?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133336595637981184/TGLott4T?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 9,
+            "status": 200,
+            "title": "CNC3TV",
+            "unwound_url": "https://x.com/i/broadcasts/2onggablrdjRzr",
+            "url": "https://t.co/ZFxDL6sPs0"
+          }
+        ]
+      },
+      "id": "2133336553132839043",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 298,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "7PM NEWS https://t.co/ZFxDL6sPs0",
+      "url": "https://x.com/CNC3TV/status/2133336553132839043"
+    },
+    {
+      "author_id": "845097667877318656",
+      "created_at": "2026-12-17T00:00:29.000Z",
+      "edit_history_tweet_ids": [
+        "2133351589523915192"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Bank of America Pregame Show December 16 vs NY Rangers",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 78,
+            "expanded_url": "https://x.com/i/broadcasts/2ybJJmLoYeWVen",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133351632070987776/239zqDMK?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133351632070987776/239zqDMK?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 55,
+            "status": 200,
+            "title": "Flyers Broadcast Network",
+            "unwound_url": "https://x.com/i/broadcasts/2ybJJmLoYeWVen",
+            "url": "https://t.co/hLWjfaahBb"
+          }
+        ]
+      },
+      "id": "2133351589523915192",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 71,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Bank of America Pregame Show December 16 vs NY Rangers https://t.co/hLWjfaahBb",
+      "url": "https://x.com/FlyersBroadcast/status/2133351589523915192"
+    },
+    {
+      "author_id": "1783593837052465152",
+      "created_at": "2026-12-17T00:00:09.000Z",
+      "edit_history_tweet_ids": [
+        "2133351506988470429"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Secret America Live's 300th Episode!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 60,
+            "expanded_url": "https://x.com/i/broadcasts/2YRJJvjQXngKqJ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133351549380231168/mK3cCryy?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133351549380231168/mK3cCryy?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 37,
+            "status": 200,
+            "title": "Secret America Live!",
+            "unwound_url": "https://x.com/i/broadcasts/2YRJJvjQXngKqJ",
+            "url": "https://t.co/P8XKxLZ2CP"
+          }
+        ]
+      },
+      "id": "2133351506988470429",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 193,
+        "like_count": 9,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 13
+      },
+      "text": "Secret America Live's 300th Episode! https://t.co/P8XKxLZ2CP",
+      "url": "https://x.com/SecretAmericaTV/status/2133351506988470429"
+    },
+    {
+      "author_id": "714377713",
+      "created_at": "2026-12-16T22:14:53.000Z",
+      "edit_history_tweet_ids": [
+        "2133325014187270150"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LATE NEWS DISCUSSION 16/12/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 55,
+            "expanded_url": "https://x.com/i/broadcasts/2WXLLgMZdoaVaq",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133325056583270400/YghWS_Vf?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133325056583270400/YghWS_Vf?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 32,
+            "status": 200,
+            "title": "UTV Ghana",
+            "unwound_url": "https://x.com/i/broadcasts/2WXLLgMZdoaVaq",
+            "url": "https://t.co/4oHa7HbqjQ"
+          }
+        ]
+      },
+      "id": "2133325014187270150",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 374,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LATE NEWS DISCUSSION 16/12/2026 https://t.co/4oHa7HbqjQ",
+      "url": "https://x.com/utvghana/status/2133325014187270150"
+    },
+    {
+      "author_id": "3214466631",
+      "created_at": "2026-12-16T22:04:43.000Z",
+      "edit_history_tweet_ids": [
+        "2133322458170007840"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Know More News LIVE w/ Adam Green",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 57,
+            "expanded_url": "https://x.com/i/broadcasts/2vyJJEMzWkBkWW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133322500935159808/Dd67rvMr?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133322500935159808/Dd67rvMr?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 34,
+            "status": 200,
+            "title": "Adam Green - Know More News",
+            "unwound_url": "https://x.com/i/broadcasts/2vyJJEMzWkBkWW",
+            "url": "https://t.co/W9KZK0lnZb"
+          }
+        ]
+      },
+      "id": "2133322458170007840",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 602,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "Know More News LIVE w/ Adam Green https://t.co/W9KZK0lnZb",
+      "url": "https://x.com/Know_More_News/status/2133322458170007840"
+    },
+    {
+      "author_id": "714377713",
+      "created_at": "2026-12-16T22:02:51.000Z",
+      "edit_history_tweet_ids": [
+        "2133321987434926489"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LATE NEWS DISCUSSION 16/12/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 55,
+            "expanded_url": "https://x.com/i/broadcasts/2peggEBLkPzjzj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133322029856063488/XuI5bgp6?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133322029856063488/XuI5bgp6?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 32,
+            "status": 200,
+            "title": "UTV Ghana",
+            "unwound_url": "https://x.com/i/broadcasts/2peggEBLkPzjzj",
+            "url": "https://t.co/JchPWj3rXp"
+          }
+        ]
+      },
+      "id": "2133321987434926489",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1594,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LATE NEWS DISCUSSION 16/12/2026 https://t.co/JchPWj3rXp",
+      "url": "https://x.com/utvghana/status/2133321987434926489"
+    },
+    {
+      "author_id": "1039050981239967746",
+      "created_at": "2026-12-16T23:00:57.000Z",
+      "edit_history_tweet_ids": [
+        "2133336608728289670"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Avengers Doomsday ROASTED! Dune 3 WINS? Star Wars Starfighter NEWS! | BadgerCast 394",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 108,
+            "expanded_url": "https://x.com/i/broadcasts/2dKJJgRBQXQgeR",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133336651258576896/RN9J0VsD?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133336651258576896/RN9J0VsD?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 85,
+            "status": 200,
+            "title": "The Angry Badger",
+            "unwound_url": "https://x.com/i/broadcasts/2dKJJgRBQXQgeR",
+            "url": "https://t.co/Jp4vjEnG59"
+          }
+        ]
+      },
+      "id": "2133336608728289670",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 244,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "Avengers Doomsday ROASTED! Dune 3 WINS? Star Wars Starfighter NEWS! | BadgerCast 394 https://t.co/Jp4vjEnG59",
+      "url": "https://x.com/TheAngryBadger3/status/2133336608728289670"
     }
   ],
   "users": [
     {
-      "id": "56443153",
-      "name": "Carolina Panthers",
-      "public_metrics": {
-        "followers_count": 2803989,
-        "following_count": 6912,
-        "like_count": 101884,
-        "listed_count": 7249,
-        "media_count": 40074,
-        "tweet_count": 105934
-      },
-      "username": "Panthers",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "259893105",
-      "name": "Flagler County Sheriff’s Office",
-      "public_metrics": {
-        "followers_count": 11274,
-        "following_count": 173,
-        "like_count": 4856,
-        "listed_count": 238,
-        "media_count": 8557,
-        "tweet_count": 15672
-      },
-      "username": "FlaglerSheriff",
-      "verified": true,
-      "verified_type": "government"
-    },
-    {
-      "id": "24179879",
-      "name": "Cincinnati Bengals",
-      "public_metrics": {
-        "followers_count": 1646129,
-        "following_count": 188,
-        "like_count": 3265,
-        "listed_count": 7291,
-        "media_count": 23032,
-        "tweet_count": 43829
-      },
-      "username": "Bengals",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
       "id": "31126587",
       "name": "New England Patriots",
       "public_metrics": {
-        "followers_count": 4395057,
+        "followers_count": 4395060,
         "following_count": 403,
         "like_count": 13817,
         "listed_count": 13434,
-        "media_count": 39665,
+        "media_count": 39664,
         "tweet_count": 71802
       },
       "username": "Patriots",
@@ -538,272 +1197,167 @@
       "verified_type": "business"
     },
     {
-      "id": "23642374",
-      "name": "Seattle Seahawks",
-      "public_metrics": {
-        "followers_count": 2421996,
-        "following_count": 1021,
-        "like_count": 25273,
-        "listed_count": 10025,
-        "media_count": 36419,
-        "tweet_count": 104989
-      },
-      "username": "Seahawks",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "271705018",
-      "name": "The Kneaux",
-      "public_metrics": {
-        "followers_count": 9691,
-        "following_count": 1727,
-        "like_count": 29817,
-        "listed_count": 34,
-        "media_count": 4381,
-        "tweet_count": 40653
-      },
-      "username": "beinthekneaux",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "950428121655857154",
-      "name": "Sports with Strawberry Ice",
-      "public_metrics": {
-        "followers_count": 4968,
-        "following_count": 3956,
-        "like_count": 87906,
-        "listed_count": 46,
-        "media_count": 13743,
-        "tweet_count": 73795
-      },
-      "username": "JeffATrennepohl",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "355989081",
       "name": "ANI",
       "public_metrics": {
-        "followers_count": 9490815,
+        "followers_count": 9490810,
         "following_count": 0,
         "like_count": 71,
         "listed_count": 7900,
-        "media_count": 774845,
-        "tweet_count": 1212730
+        "media_count": 774876,
+        "tweet_count": 1212774
       },
       "username": "ANI",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "3305543211",
-      "name": "DawgNation",
+      "id": "1761697828655480832",
+      "name": "America Rising Media",
       "public_metrics": {
-        "followers_count": 113894,
-        "following_count": 4631,
-        "like_count": 4988,
-        "listed_count": 476,
-        "media_count": 13626,
-        "tweet_count": 33350
+        "followers_count": 1806,
+        "following_count": 242,
+        "like_count": 6565,
+        "listed_count": 4,
+        "media_count": 1424,
+        "tweet_count": 8623
       },
-      "username": "DawgNation",
+      "username": "_ARMedia",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1605344804686237698",
-      "name": "Bishop (COL) Paul N. Vincent",
+      "id": "189305014",
+      "name": "BNO News",
       "public_metrics": {
-        "followers_count": 79,
-        "following_count": 151,
-        "like_count": 251,
+        "followers_count": 553877,
+        "following_count": 12,
+        "like_count": 325,
+        "listed_count": 6778,
+        "media_count": 7107,
+        "tweet_count": 26817
+      },
+      "username": "BNONews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1373742910957514752",
+      "name": "Christian B. Wagner 🔫🐒",
+      "public_metrics": {
+        "followers_count": 29208,
+        "following_count": 376,
+        "like_count": 9870,
+        "listed_count": 24,
+        "media_count": 755,
+        "tweet_count": 5420
+      },
+      "username": "WalmartThomist",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "882380500098105344",
+      "name": "Orlando Munguia",
+      "public_metrics": {
+        "followers_count": 1819,
+        "following_count": 1541,
+        "like_count": 12553,
+        "listed_count": 4,
+        "media_count": 1867,
+        "tweet_count": 24828
+      },
+      "username": "tiresumcash",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "169485963",
+      "name": "ESPN 1100/100.9 FM",
+      "public_metrics": {
+        "followers_count": 12354,
+        "following_count": 2790,
+        "like_count": 9668,
+        "listed_count": 189,
+        "media_count": 13391,
+        "tweet_count": 56864
+      },
+      "username": "ESPNLasVegas",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "29535572",
+      "name": "N𝐈Ğ𝕙丅 𝓸𝓦ｌ ⓝ€𝕎ş Archives 🐸",
+      "public_metrics": {
+        "followers_count": 1748,
+        "following_count": 4371,
+        "like_count": 31272,
+        "listed_count": 7,
+        "media_count": 6492,
+        "tweet_count": 24191
+      },
+      "username": "DeeStevensvoice",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1987595847794823168",
+      "name": "Who Did You Boycott Today(Negro Descendant)",
+      "public_metrics": {
+        "followers_count": 394,
+        "following_count": 363,
+        "like_count": 1170,
         "listed_count": 0,
-        "media_count": 3707,
-        "tweet_count": 5320
+        "media_count": 7746,
+        "tweet_count": 11032
       },
-      "username": "BishopColPaul",
+      "username": "whodidUboycott",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "14437914",
-      "name": "PBS News",
+      "id": "2711059713",
+      "name": "💥Boom💥",
       "public_metrics": {
-        "followers_count": 1224294,
-        "following_count": 79248,
-        "like_count": 18568,
-        "listed_count": 14212,
-        "media_count": 38640,
-        "tweet_count": 285601
+        "followers_count": 14895,
+        "following_count": 5935,
+        "like_count": 225208,
+        "listed_count": 109,
+        "media_count": 32860,
+        "tweet_count": 250384
       },
-      "username": "NewsHour",
+      "username": "MrboomstickXL",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "951102264",
-      "name": "McGill Media",
+      "id": "2079977829572501504",
+      "name": "On Tap News",
       "public_metrics": {
-        "followers_count": 23514,
-        "following_count": 556,
-        "like_count": 20567,
-        "listed_count": 338,
-        "media_count": 29224,
-        "tweet_count": 78383
-      },
-      "username": "GoMcGillMedia",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1711789027437768704",
-      "name": "avihuUnfiltered",
-      "public_metrics": {
-        "followers_count": 124,
-        "following_count": 23,
+        "followers_count": 1404,
+        "following_count": 75,
         "like_count": 18,
-        "listed_count": 1,
-        "media_count": 95,
-        "tweet_count": 174
+        "listed_count": 3,
+        "media_count": 163,
+        "tweet_count": 367
       },
-      "username": "avihuunfiltered",
+      "username": "OnTapNewsShow",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "4735593621",
-      "name": "Your Brother In Christ",
+      "id": "2050677654211227649",
+      "name": "HypeTradeIO",
       "public_metrics": {
-        "followers_count": 1676,
-        "following_count": 76,
-        "like_count": 1092,
-        "listed_count": 10,
-        "media_count": 982,
-        "tweet_count": 3015
-      },
-      "username": "EricEIEIO",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1217198127591186437",
-      "name": "NewsNation",
-      "public_metrics": {
-        "followers_count": 319866,
-        "following_count": 247,
-        "like_count": 627,
-        "listed_count": 1475,
-        "media_count": 42355,
-        "tweet_count": 126130
-      },
-      "username": "NewsNation",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "1053941908722991105",
-      "name": "MEAWW News",
-      "public_metrics": {
-        "followers_count": 277,
-        "following_count": 38,
-        "like_count": 13,
-        "listed_count": 1,
-        "media_count": 6943,
-        "tweet_count": 7579
-      },
-      "username": "meawwcom",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "7917922",
-      "name": "Jason DeRusha",
-      "public_metrics": {
-        "followers_count": 95375,
-        "following_count": 13992,
-        "like_count": 118603,
-        "listed_count": 1048,
-        "media_count": 13335,
-        "tweet_count": 140871
-      },
-      "username": "DeRushaJ",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1310610871236915200",
-      "name": "Mike ter Maat",
-      "public_metrics": {
-        "followers_count": 18077,
-        "following_count": 1167,
-        "like_count": 4437,
-        "listed_count": 59,
-        "media_count": 2680,
-        "tweet_count": 14184
-      },
-      "username": "miketermaat_",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "219030055",
-      "name": "ESPN Louisville",
-      "public_metrics": {
-        "followers_count": 17076,
-        "following_count": 1672,
-        "like_count": 23581,
-        "listed_count": 158,
-        "media_count": 8724,
-        "tweet_count": 83311
-      },
-      "username": "ESPN680",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "22771961",
-      "name": "Jim Acosta",
-      "public_metrics": {
-        "followers_count": 2483433,
-        "following_count": 5424,
-        "like_count": 20283,
-        "listed_count": 13198,
-        "media_count": 3591,
-        "tweet_count": 50272
-      },
-      "username": "Acosta",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2092127433809952768",
-      "name": "Between Capitals",
-      "public_metrics": {
-        "followers_count": 67,
-        "following_count": 196,
-        "like_count": 560,
+        "followers_count": 14,
+        "following_count": 65,
+        "like_count": 64,
         "listed_count": 0,
-        "media_count": 8,
-        "tweet_count": 203
+        "media_count": 12,
+        "tweet_count": 81
       },
-      "username": "BtwnCapitals",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "4526895039",
-      "name": "New Orleans Jazz Museum",
-      "public_metrics": {
-        "followers_count": 6032,
-        "following_count": 863,
-        "like_count": 3392,
-        "listed_count": 117,
-        "media_count": 2855,
-        "tweet_count": 5425
-      },
-      "username": "nolajazzmuseum",
+      "username": "HypeTradeIO",
       "verified": true,
       "verified_type": "blue"
     },
@@ -821,6 +1375,171 @@
       "username": "christar_777",
       "verified": false,
       "verified_type": "none"
+    },
+    {
+      "id": "1696626078591164416",
+      "name": "Frankie Stockes",
+      "public_metrics": {
+        "followers_count": 29817,
+        "following_count": 2870,
+        "like_count": 35715,
+        "listed_count": 100,
+        "media_count": 3429,
+        "tweet_count": 16998
+      },
+      "username": "realStockes",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1874956079630794752",
+      "name": "Stew Peters Network",
+      "public_metrics": {
+        "followers_count": 55980,
+        "following_count": 119,
+        "like_count": 425,
+        "listed_count": 111,
+        "media_count": 182,
+        "tweet_count": 2603
+      },
+      "username": "StewPetersNet",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "547830568",
+      "name": "Chris Racic",
+      "public_metrics": {
+        "followers_count": 2163,
+        "following_count": 703,
+        "like_count": 8617,
+        "listed_count": 22,
+        "media_count": 322,
+        "tweet_count": 2626
+      },
+      "username": "ChrisRacic",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1216793092134723586",
+      "name": "Just the News",
+      "public_metrics": {
+        "followers_count": 277415,
+        "following_count": 216,
+        "like_count": 2848,
+        "listed_count": 1388,
+        "media_count": 8134,
+        "tweet_count": 107596
+      },
+      "username": "JustTheNews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "941379774500474881",
+      "name": "Chris",
+      "public_metrics": {
+        "followers_count": 18085,
+        "following_count": 1639,
+        "like_count": 24135,
+        "listed_count": 136,
+        "media_count": 2366,
+        "tweet_count": 17662
+      },
+      "username": "cleartheshelf",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "26014321",
+      "name": "CNC3TV",
+      "public_metrics": {
+        "followers_count": 229244,
+        "following_count": 638,
+        "like_count": 1294,
+        "listed_count": 426,
+        "media_count": 92488,
+        "tweet_count": 167238
+      },
+      "username": "CNC3TV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "845097667877318656",
+      "name": "Flyers Broadcast Network",
+      "public_metrics": {
+        "followers_count": 5804,
+        "following_count": 18,
+        "like_count": 507,
+        "listed_count": 90,
+        "media_count": 834,
+        "tweet_count": 2349
+      },
+      "username": "FlyersBroadcast",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "1783593837052465152",
+      "name": "Secret America Live!",
+      "public_metrics": {
+        "followers_count": 11820,
+        "following_count": 704,
+        "like_count": 12934,
+        "listed_count": 9,
+        "media_count": 329,
+        "tweet_count": 9883
+      },
+      "username": "SecretAmericaTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "714377713",
+      "name": "UTV Ghana",
+      "public_metrics": {
+        "followers_count": 1497053,
+        "following_count": 204,
+        "like_count": 271,
+        "listed_count": 418,
+        "media_count": 62443,
+        "tweet_count": 95231
+      },
+      "username": "utvghana",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "3214466631",
+      "name": "Adam Green - Know More News",
+      "public_metrics": {
+        "followers_count": 95642,
+        "following_count": 2441,
+        "like_count": 129938,
+        "listed_count": 308,
+        "media_count": 9712,
+        "tweet_count": 69528
+      },
+      "username": "Know_More_News",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1039050981239967746",
+      "name": "The Angry Badger",
+      "public_metrics": {
+        "followers_count": 2146,
+        "following_count": 708,
+        "like_count": 37261,
+        "listed_count": 12,
+        "media_count": 2520,
+        "tweet_count": 11689
+      },
+      "username": "TheAngryBadger3",
+      "verified": true,
+      "verified_type": "blue"
     }
   ]
 }
