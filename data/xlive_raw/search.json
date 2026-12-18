@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-18T18:05:46Z",
+  "fetched_at": "2026-12-18T20:01:16Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-18T15:05:46Z",
+    "start_time": "2026-12-18T17:01:16Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,16 +25,133 @@
   },
   "data": [
     {
+      "author_id": "21094901",
+      "created_at": "2026-12-18T18:59:47.000Z",
+      "edit_history_tweet_ids": [
+        "2134000694265057764"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Incoming Senate majority leader Schumer lays out plan for Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 160,
+            "expanded_url": "https://x.com/i/broadcasts/2nQgKJdApmqONA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133973449425006592/11GqW5Xn?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133973449425006592/11GqW5Xn?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 137,
+            "status": 200,
+            "title": "Reuters",
+            "unwound_url": "https://x.com/i/broadcasts/2nQgKJdApmqONA",
+            "url": "https://t.co/q9cjwRGhfG"
+          }
+        ]
+      },
+      "id": "2134000694265057764",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Democrats Schumer, Booker, hold press conference on their plan to fight the President every day for two years.\n\nWhat else do they have?\n\nhttps://t.co/q9cjwRGhfG",
+      "url": "https://x.com/timothypeck/status/2134000694265057764"
+    },
+    {
+      "author_id": "1664017833406218244",
+      "created_at": "2026-12-18T18:58:16.000Z",
+      "edit_history_tweet_ids": [
+        "2134000309638693164"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Andi Jackson Introductory Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 66,
+            "expanded_url": "https://x.com/i/broadcasts/2lgLregYbQKobR",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134000352215060480/z8LprgYR?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134000352215060480/z8LprgYR?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 43,
+            "status": 200,
+            "title": "Omaha Supernovas",
+            "unwound_url": "https://x.com/i/broadcasts/2lgLregYbQKobR",
+            "url": "https://t.co/T5EGBarZSx"
+          }
+        ]
+      },
+      "id": "2134000309638693164",
+      "public_metrics": {
+        "bookmark_count": 15,
+        "impression_count": 4496,
+        "like_count": 97,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 7
+      },
+      "text": "Andi Jackson Introductory Press Conference https://t.co/T5EGBarZSx",
+      "url": "https://x.com/OmahaSupernovas/status/2134000309638693164"
+    },
+    {
       "author_id": "56443153",
       "created_at": "2026-12-18T17:21:03.000Z",
       "edit_history_tweet_ids": [
         "2133975843491770466"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Dave Canales Live Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 58,
+            "expanded_url": "https://x.com/i/broadcasts/2LPNBoXMKvylzY",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133975886248480769/6sgoULxh?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133975886248480769/6sgoULxh?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 35,
+            "status": 200,
+            "title": "Carolina Panthers",
+            "unwound_url": "https://x.com/i/broadcasts/2LPNBoXMKvylzY",
+            "url": "https://t.co/ap5uNo9Yi3"
+          }
+        ]
+      },
       "id": "2133975843491770466",
       "public_metrics": {
         "bookmark_count": 3,
-        "impression_count": 6190,
-        "like_count": 39,
+        "impression_count": 9857,
+        "like_count": 50,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 9
@@ -43,23 +160,49 @@
       "url": "https://x.com/Panthers/status/2133975843491770466"
     },
     {
-      "author_id": "8824902",
-      "created_at": "2026-12-18T16:47:04.000Z",
+      "author_id": "17000333",
+      "created_at": "2026-12-18T17:59:59.000Z",
       "edit_history_tweet_ids": [
-        "2133967292329316522",
-        "2133967437947437193"
+        "2133985641662702078"
       ],
-      "id": "2133967292329316522",
+      "entities": {
+        "urls": [
+          {
+            "description": "310 To Left LIVE: WooSox Manager Introductory Press Conference",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 86,
+            "expanded_url": "https://x.com/i/broadcasts/2JQJgbMpLBeoyY",
+            "images": [
+              {
+                "height": 675,
+                "url": "https://pbs.twimg.com/news_img/2133955929766866944/GU5WQtYC?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133955929766866944/GU5WQtYC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 63,
+            "status": 200,
+            "title": "NESN",
+            "unwound_url": "https://x.com/i/broadcasts/2JQJgbMpLBeoyY",
+            "url": "https://t.co/YI0QfBkGz5"
+          }
+        ]
+      },
+      "id": "2133985641662702078",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 6281,
-        "like_count": 1,
+        "bookmark_count": 1,
+        "impression_count": 1735,
+        "like_count": 3,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
-      "text": "LIVE: Brian Schottenheimer Press Conference | 12-18-26 https://t.co/16EkTNR78a",
-      "url": "https://x.com/dallascowboys/status/2133967292329316522"
+      "text": "310 To Left LIVE: WooSox Manager Introductory Press Conference https://t.co/YI0QfBkGz5",
+      "url": "https://x.com/NESN/status/2133985641662702078"
     },
     {
       "author_id": "19383279",
@@ -67,11 +210,38 @@
       "edit_history_tweet_ids": [
         "2133973192221831182"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Live Press Conference: 11:15 AM CT: HC Robert Saleh  ",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2EmXEPEvNzpnmX",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133973234676543489/L2KWdNDP?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133973234676543489/L2KWdNDP?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "Tennessee Titans",
+            "unwound_url": "https://x.com/i/broadcasts/2EmXEPEvNzpnmX",
+            "url": "https://t.co/ztC9Xm7yPH"
+          }
+        ]
+      },
       "id": "2133973192221831182",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 3979,
-        "like_count": 10,
+        "impression_count": 5723,
+        "like_count": 14,
         "quote_count": 1,
         "reply_count": 0,
         "retweet_count": 6
@@ -80,37 +250,46 @@
       "url": "https://x.com/Titans/status/2133973192221831182"
     },
     {
-      "author_id": "17000333",
-      "created_at": "2026-12-18T17:59:59.000Z",
-      "edit_history_tweet_ids": [
-        "2133985641662702078"
-      ],
-      "id": "2133985641662702078",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 370,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "310 To Left LIVE: WooSox Manager Introductory Press Conference https://t.co/YI0QfBkGz5",
-      "url": "https://x.com/NESN/status/2133985641662702078"
-    },
-    {
       "author_id": "339275903",
       "created_at": "2026-12-18T18:04:54.000Z",
       "edit_history_tweet_ids": [
         "2133986878818836987"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Pryce Tracy Press Conference Reaction | The Adam Carriker Show (12/18)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 94,
+            "expanded_url": "https://x.com/i/broadcasts/2XyqpdnkobbPQv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133986921395187712/WlXvE5Fw?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133986921395187712/WlXvE5Fw?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 71,
+            "status": 200,
+            "title": "93.7 The Ticket",
+            "unwound_url": "https://x.com/i/broadcasts/2XyqpdnkobbPQv",
+            "url": "https://t.co/aVgIwNt6z5"
+          }
+        ]
+      },
       "id": "2133986878818836987",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 24,
-        "like_count": 0,
-        "quote_count": 0,
+        "impression_count": 733,
+        "like_count": 1,
+        "quote_count": 2,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
       "text": "Pryce Tracy Press Conference Reaction | The Adam Carriker Show (12/18) https://t.co/aVgIwNt6z5",
       "url": "https://x.com/937TheTicket/status/2133986878818836987"
@@ -121,10 +300,37 @@
       "edit_history_tweet_ids": [
         "2133975725455646990"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LA Mayor Nithya Raman hosts a press conference on a executive directive for street cleaning",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 115,
+            "expanded_url": "https://x.com/i/broadcasts/2nQgKVPJMezlPL",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133975768451428352/swgmHRGo?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133975768451428352/swgmHRGo?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 92,
+            "status": 200,
+            "title": "Diya TV",
+            "unwound_url": "https://x.com/i/broadcasts/2nQgKVPJMezlPL",
+            "url": "https://t.co/Zw5rSm8Zhh"
+          }
+        ]
+      },
       "id": "2133975725455646990",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 12,
+        "impression_count": 24,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -134,23 +340,37 @@
       "url": "https://x.com/DiyaTV/status/2133975725455646990"
     },
     {
-      "author_id": "8824902",
-      "created_at": "2026-12-18T16:47:39.000Z",
+      "author_id": "22455409",
+      "created_at": "2026-12-18T19:31:38.000Z",
       "edit_history_tweet_ids": [
-        "2133967292329316522",
-        "2133967437947437193"
+        "2134008706664730686"
       ],
-      "id": "2133967437947437193",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 9433,
-        "like_count": 21,
-        "quote_count": 0,
-        "reply_count": 5,
-        "retweet_count": 4
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump’s Epstein Files Veto Overridden — “Political Suicide” | Eric Deters Show National #ericdetersshow#trump#donaldtrump#epsteinfiles#jeffreyepstein#trumpveto#congress#vetooverride#whitehouse#news",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 221,
+            "expanded_url": "https://x.com/i/broadcasts/2zkJyQezeKkeOq",
+            "start": 198,
+            "status": 200,
+            "title": "Eric Deters",
+            "unwound_url": "https://x.com/i/broadcasts/2zkJyQezeKkeOq",
+            "url": "https://t.co/7eBTiC0IVn"
+          }
+        ]
       },
-      "text": "Join HC Brian Schottenheimer from The Star in Frisco for a press conference presented by North Texas Ford Dealers\n \nUp Next 📺: #DALvsLAR 12/20 on CBS\n \n#DallasCowboys | @ntxford \n https://t.co/16EkTNREXI",
-      "url": "https://x.com/dallascowboys/status/2133967437947437193"
+      "id": "2134008706664730686",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 109,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Trump’s Epstein Files Veto Overridden — “Political Suicide” | Eric Deters Show National #ericdetersshow#trump#donaldtrump#epsteinfiles#jeffreyepstein#trumpveto#congress#vetooverride#whitehouse#news https://t.co/7eBTiC0IVn",
+      "url": "https://x.com/bulllaw/status/2134008706664730686"
     },
     {
       "author_id": "1913722626218110976",
@@ -158,10 +378,54 @@
       "edit_history_tweet_ids": [
         "2133977141725278708"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 78,
+            "start": 70,
+            "tag": "Schumer"
+          },
+          {
+            "end": 89,
+            "start": 79,
+            "tag": "Democrats"
+          },
+          {
+            "end": 99,
+            "start": 90,
+            "tag": "Congress"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Chuck Schumer Unveils Senate Democrats’ 120th Congress Agenda | #Schumer #Democrats #Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2ybJnYMAEWedAa",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133977184427491330/JmtASGgO?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133977184427491330/JmtASGgO?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "Spin City News",
+            "unwound_url": "https://x.com/i/broadcasts/2ybJnYMAEWedAa",
+            "url": "https://t.co/HpK0n8jliZ"
+          }
+        ]
+      },
       "id": "2133977141725278708",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 37,
+        "impression_count": 53,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -176,10 +440,54 @@
       "edit_history_tweet_ids": [
         "2133978472103964674"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 63,
+            "start": 55,
+            "tag": "Schumer"
+          },
+          {
+            "end": 74,
+            "start": 64,
+            "tag": "Democrats"
+          },
+          {
+            "end": 84,
+            "start": 75,
+            "tag": "Congress"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Chuck Schumer Unveils Senate Democrats Agenda | #Schumer #Democrats #Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 108,
+            "expanded_url": "https://x.com/i/broadcasts/2KoJRzYaEoZLpk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133978515800203265/fV55Vhg3?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133978515800203265/fV55Vhg3?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 85,
+            "status": 200,
+            "title": "Spin City News",
+            "unwound_url": "https://x.com/i/broadcasts/2KoJRzYaEoZLpk",
+            "url": "https://t.co/S3zEyZ7f9C"
+          }
+        ]
+      },
       "id": "2133978472103964674",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 34,
+        "impression_count": 48,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -189,33 +497,30 @@
       "url": "https://x.com/spnctynews/status/2133978472103964674"
     },
     {
-      "author_id": "1917731",
-      "created_at": "2026-12-18T17:08:48.000Z",
-      "edit_history_tweet_ids": [
-        "2133972762913829313"
-      ],
-      "id": "2133972762913829313",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 3914,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 4,
-        "retweet_count": 2
-      },
-      "text": "Watch live: Schumer, Senate Dems lay out priorities for next Congress https://t.co/V8IakB62jz",
-      "url": "https://x.com/thehill/status/2133972762913829313"
-    },
-    {
       "author_id": "91931146",
       "created_at": "2026-12-18T17:32:54.000Z",
       "edit_history_tweet_ids": [
         "2133978827177050586"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "The Finance Debate- Senate Edition",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 58,
+            "expanded_url": "https://x.com/i/broadcasts/2POYaglpJrKMej",
+            "start": 35,
+            "status": 200,
+            "title": "The Penny Mafia",
+            "unwound_url": "https://x.com/i/broadcasts/2POYaglpJrKMej",
+            "url": "https://t.co/KtTduOig5k"
+          }
+        ]
+      },
       "id": "2133978827177050586",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 6,
+        "impression_count": 10,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -225,94 +530,224 @@
       "url": "https://x.com/Penny_Mafia/status/2133978827177050586"
     },
     {
+      "author_id": "1917731",
+      "created_at": "2026-12-18T17:08:48.000Z",
+      "edit_history_tweet_ids": [
+        "2133972762913829313"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Watch live: Schumer, Senate Dems lay out priorities for next Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 93,
+            "expanded_url": "https://x.com/i/broadcasts/2KoJRONbvqnbOe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133972764277026817/UuDqsH_O?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133972764277026817/UuDqsH_O?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 70,
+            "status": 200,
+            "title": "The Hill",
+            "unwound_url": "https://x.com/i/broadcasts/2KoJRONbvqnbOe",
+            "url": "https://t.co/V8IakB62jz"
+          }
+        ]
+      },
+      "id": "2133972762913829313",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4881,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 3
+      },
+      "text": "Watch live: Schumer, Senate Dems lay out priorities for next Congress https://t.co/V8IakB62jz",
+      "url": "https://x.com/thehill/status/2133972762913829313"
+    },
+    {
       "author_id": "1652541",
       "created_at": "2026-12-18T17:11:31.000Z",
       "edit_history_tweet_ids": [
         "2133973448082772080"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Incoming Senate majority leader Schumer lays out plan for Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 90,
+            "expanded_url": "https://x.com/i/broadcasts/2nQgKJdApmqONA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133973449425006592/11GqW5Xn?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133973449425006592/11GqW5Xn?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 67,
+            "status": 200,
+            "title": "Reuters",
+            "unwound_url": "https://x.com/i/broadcasts/2nQgKJdApmqONA",
+            "url": "https://t.co/QoYLXTbJF6"
+          }
+        ]
+      },
       "id": "2133973448082772080",
       "public_metrics": {
         "bookmark_count": 2,
-        "impression_count": 27117,
-        "like_count": 14,
-        "quote_count": 1,
-        "reply_count": 4,
-        "retweet_count": 3
+        "impression_count": 34825,
+        "like_count": 17,
+        "quote_count": 2,
+        "reply_count": 8,
+        "retweet_count": 5
       },
       "text": "Incoming Senate majority leader Schumer lays out plan for Congress https://t.co/QoYLXTbJF6",
       "url": "https://x.com/Reuters/status/2133973448082772080"
     },
     {
+      "author_id": "220233994",
+      "created_at": "2026-12-18T18:56:26.000Z",
+      "edit_history_tweet_ids": [
+        "2133999850421125175"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Congress Just Overrode President Trump's Veto — Plus Gould, Henyard, Schiff",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 105,
+            "expanded_url": "https://x.com/i/broadcasts/2lgLlEOWqjvJvg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133948775487905793/8nlNOYm7?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133948775487905793/8nlNOYm7?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 82,
+            "status": 200,
+            "title": "Gary Franchi",
+            "unwound_url": "https://x.com/i/broadcasts/2lgLlEOWqjvJvg",
+            "url": "https://t.co/kkOzdUVoG5"
+          }
+        ]
+      },
+      "id": "2133999850421125175",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 90,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Congress Just Overrode President Trump's Veto — Plus Gould, Henyard, Schiff https://t.co/kkOzdUVoG5",
+      "url": "https://x.com/garyfranchi/status/2133999850421125175"
+    },
+    {
+      "author_id": "1398376668192985091",
+      "created_at": "2026-12-18T20:00:52.000Z",
+      "edit_history_tweet_ids": [
+        "2134016066187624622"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "US Senate OVERWHELMINGLY passes Farm Bill, heads to TRUMP for signature | FLV Radio",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 107,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYkJkydkqqdE",
+            "start": 84,
+            "status": 200,
+            "title": "Florida’s Voice",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYkJkydkqqdE",
+            "url": "https://t.co/QLV6unKySY"
+          }
+        ]
+      },
+      "id": "2134016066187624622",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 105,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "US Senate OVERWHELMINGLY passes Farm Bill, heads to TRUMP for signature | FLV Radio https://t.co/QLV6unKySY",
+      "url": "https://x.com/FLVoiceNews/status/2134016066187624622"
+    },
+    {
       "author_id": "104872280",
-      "created_at": "2026-12-18T16:59:17.000Z",
+      "created_at": "2026-12-18T19:03:38.000Z",
       "edit_history_tweet_ids": [
-        "2133970367873950094"
+        "2134001661601333532"
       ],
-      "id": "2133970367873950094",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 89,
+            "start": 76,
+            "tag": "CitiNewsroom"
+          }
+        ],
+        "urls": [
+          {
+            "description": "🚨 Citi FM LIVE!!! | Eyewitness News - Breaking News From Ghana | 18-12-26 | #CitiNewsroom",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 113,
+            "expanded_url": "https://x.com/i/broadcasts/2kEgWMYJXgAOEo",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134001703972200448/w0V4ry2m?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134001703972200448/w0V4ry2m?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 90,
+            "status": 200,
+            "title": "CITI FM 97.3",
+            "unwound_url": "https://x.com/i/broadcasts/2kEgWMYJXgAOEo",
+            "url": "https://t.co/uAP529kRXw"
+          }
+        ]
+      },
+      "id": "2134001661601333532",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1249,
+        "impression_count": 362,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🚨 Citi FM LIVE!!! | Eyewitness News - Breaking News From Ghana | 18-12-26 | #CitiNewsroom https://t.co/HcG6UeBrnh",
-      "url": "https://x.com/Citi973/status/2133970367873950094"
-    },
-    {
-      "author_id": "11435642",
-      "created_at": "2026-12-18T16:06:06.000Z",
-      "edit_history_tweet_ids": [
-        "2133956981543121098"
-      ],
-      "id": "2133956981543121098",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 481,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Breaking the News - Live https://t.co/v4kojvhdJh",
-      "url": "https://x.com/jeffjarvis/status/2133956981543121098"
-    },
-    {
-      "author_id": "19205064",
-      "created_at": "2026-12-18T17:00:31.000Z",
-      "edit_history_tweet_ids": [
-        "2133970677841461422"
-      ],
-      "id": "2133970677841461422",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 10,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "“Critical N***a Theory” Is REAL?! And Congress Overrides Trump. https://t.co/XjTAWiHJoO",
-      "url": "https://x.com/AJsRantRoom/status/2133970677841461422"
-    },
-    {
-      "author_id": "19783899",
-      "created_at": "2026-12-18T16:56:50.000Z",
-      "edit_history_tweet_ids": [
-        "2133969749398753769"
-      ],
-      "id": "2133969749398753769",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 119,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Trump hosts the world at Doral: VP Vance Declares Globalism is Over! https://t.co/g4GL0xgQcE",
-      "url": "https://x.com/realakkamara/status/2133969749398753769"
+      "text": "🚨 Citi FM LIVE!!! | Eyewitness News - Breaking News From Ghana | 18-12-26 | #CitiNewsroom https://t.co/uAP529kRXw",
+      "url": "https://x.com/Citi973/status/2134001661601333532"
     },
     {
       "author_id": "125346858",
@@ -320,17 +755,89 @@
       "edit_history_tweet_ids": [
         "2133985208298823692"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Politics Today",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 38,
+            "expanded_url": "https://x.com/i/broadcasts/2ybJnqqKpPMVPq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133985209854898177/mN7chr9z?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133985209854898177/mN7chr9z?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 15,
+            "status": 200,
+            "title": "Channels Television",
+            "unwound_url": "https://x.com/i/broadcasts/2ybJnqqKpPMVPq",
+            "url": "https://t.co/iiK3c8G4na"
+          }
+        ]
+      },
       "id": "2133985208298823692",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 11646,
-        "like_count": 5,
+        "bookmark_count": 2,
+        "impression_count": 18750,
+        "like_count": 28,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 5
+      },
+      "text": "Politics Today https://t.co/iiK3c8G4na",
+      "url": "https://x.com/channelstv/status/2133985208298823692"
+    },
+    {
+      "author_id": "1519030638032134146",
+      "created_at": "2026-12-18T18:01:28.000Z",
+      "edit_history_tweet_ids": [
+        "2133986017128386928"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "THE LUO GIRLS PRESENT: THE JOURNAL OF AFRICAN HISTORY -SHILLUK TRADE AND POLITICS PT 5",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2MEgbLErXZpAkj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133986059948077056/1kb6pbG9?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133986059948077056/1kb6pbG9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "RamothGK",
+            "unwound_url": "https://x.com/i/broadcasts/2MEgbLErXZpAkj",
+            "url": "https://t.co/jcFkueiZt6"
+          }
+        ]
+      },
+      "id": "2133986017128386928",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "Politics Today https://t.co/iiK3c8G4na",
-      "url": "https://x.com/channelstv/status/2133985208298823692"
+      "text": "THE LUO GIRLS PRESENT: THE JOURNAL OF AFRICAN HISTORY -SHILLUK TRADE AND POLITICS PT 5 https://t.co/jcFkueiZt6",
+      "url": "https://x.com/Mak_o_polo/status/2133986017128386928"
     },
     {
       "author_id": "2409251852",
@@ -338,11 +845,38 @@
       "edit_history_tweet_ids": [
         "2133979728805593269"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "THE LUO GIRLS PRESENT: THE JOURNAL OF AFRICAN HISTORY -SHILLUK TRADE AND POLITICS PT 5",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2zkJyrWbejYmEk",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133979771298062336/QAgxyNvP?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133979771298062336/QAgxyNvP?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "Ouda George Ouda",
+            "unwound_url": "https://x.com/i/broadcasts/2zkJyrWbejYmEk",
+            "url": "https://t.co/ucHblgrX2V"
+          }
+        ]
+      },
       "id": "2133979728805593269",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 48,
-        "like_count": 2,
+        "impression_count": 98,
+        "like_count": 3,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
@@ -351,76 +885,139 @@
       "url": "https://x.com/GeorgeOuda/status/2133979728805593269"
     },
     {
-      "author_id": "1519030638032134146",
-      "created_at": "2026-12-18T18:01:28.000Z",
+      "author_id": "976067864800169984",
+      "created_at": "2026-12-18T19:06:53.000Z",
       "edit_history_tweet_ids": [
-        "2133986017128386928"
+        "2134002478345544179"
       ],
-      "id": "2133986017128386928",
+      "entities": {
+        "urls": [
+          {
+            "description": "he Typical Badibunka Case: Justice, Politics and the Rule of Law | Bantaba Dialogue",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 107,
+            "expanded_url": "https://x.com/i/broadcasts/2ongvvPWnJWkeV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134002521190371328/otOYZTbl?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134002521190371328/otOYZTbl?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 84,
+            "status": 200,
+            "title": "Ebrima Sonko",
+            "unwound_url": "https://x.com/i/broadcasts/2ongvvPWnJWkeV",
+            "url": "https://t.co/Bv15PTFccq"
+          }
+        ]
+      },
+      "id": "2134002478345544179",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 2,
+        "impression_count": 48,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "he Typical Badibunka Case: Justice, Politics and the Rule of Law | Bantaba Dialogue https://t.co/Bv15PTFccq",
+      "url": "https://x.com/Sonkondeyni/status/2134002478345544179"
+    },
+    {
+      "author_id": "798528058999312389",
+      "created_at": "2026-12-18T19:24:39.000Z",
+      "edit_history_tweet_ids": [
+        "2134006948366287017"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 LIVE | Cameroon’s Constitutional Council Resumes Hearings on Election Disputes – PART 2",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 113,
+            "expanded_url": "https://x.com/i/broadcasts/2KoJRKvdlzqJdv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134006991148154880/JAxq52zp?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134006991148154880/JAxq52zp?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 90,
+            "status": 200,
+            "title": "MMI News",
+            "unwound_url": "https://x.com/i/broadcasts/2KoJRKvdlzqJdv",
+            "url": "https://t.co/LoGIDioKbc"
+          }
+        ]
+      },
+      "id": "2134006948366287017",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 576,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "text": "🔴 LIVE | Cameroon’s Constitutional Council Resumes Hearings on Election Disputes – PART 2 https://t.co/LoGIDioKbc",
+      "url": "https://x.com/MimiMefoInfo/status/2134006948366287017"
+    },
+    {
+      "author_id": "2055327282600808448",
+      "created_at": "2026-12-18T18:54:32.000Z",
+      "edit_history_tweet_ids": [
+        "2133999371175809417"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "(18-12-26) Now We Know 100% Peter Obi Is On The Ballot For The 2027 Presidential Election|",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2rJgzeRMenLYKb",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133999413810909184/936RA0rE?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133999413810909184/936RA0rE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 91,
+            "status": 200,
+            "title": "NAIJA WATCH MEDIA",
+            "unwound_url": "https://x.com/i/broadcasts/2rJgzeRMenLYKb",
+            "url": "https://t.co/NV3d6KdvKD"
+          }
+        ]
+      },
+      "id": "2133999371175809417",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "THE LUO GIRLS PRESENT: THE JOURNAL OF AFRICAN HISTORY -SHILLUK TRADE AND POLITICS PT 5 https://t.co/jcFkueiZt6",
-      "url": "https://x.com/Mak_o_polo/status/2133986017128386928"
-    },
-    {
-      "author_id": "164381844",
-      "created_at": "2026-12-18T16:23:23.000Z",
-      "edit_history_tweet_ids": [
-        "2133961333221548265"
-      ],
-      "id": "2133961333221548265",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 18,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "2026-12-18 - Coffee &amp; Politics Greenville Edition. Join Us  every Friday, 11AM - 1PM.  We're meeting in person at HQ, 2505 Wade Hampton Blvd, Greenville, SC 29615, but if you can’t make it through the doors, you can easily tune in via our livestream https://t.co/2JRuJBhiw3",
-      "url": "https://x.com/JeffDavisTRUTH/status/2133961333221548265"
-    },
-    {
-      "author_id": "2351171600",
-      "created_at": "2026-12-18T17:00:48.000Z",
-      "edit_history_tweet_ids": [
-        "2133970747290759680"
-      ],
-      "id": "2133970747290759680",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 1253,
-        "like_count": 40,
-        "quote_count": 1,
-        "reply_count": 2,
-        "retweet_count": 19
-      },
-      "text": "Ex-Election Staffer ARRESTED! 🚨 BlueSky Loons LOSE! 🚨 MORE! https://t.co/5fk6LgQk7I",
-      "url": "https://x.com/RobGouveiaEsq/status/2133970747290759680"
-    },
-    {
-      "author_id": "951102264",
-      "created_at": "2026-12-18T17:11:30.000Z",
-      "edit_history_tweet_ids": [
-        "2133973442483413167"
-      ],
-      "id": "2133973442483413167",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 51,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "U.S. Senate Democratic Leadership Previews New Majority Vision in Washington, D.C. https://t.co/KI49e7noF5",
-      "url": "https://x.com/GoMcGillMedia/status/2133973442483413167"
+      "text": "(18-12-26) Now We Know 100% Peter Obi Is On The Ballot For The 2027 Presidential Election| https://t.co/NV3d6KdvKD",
+      "url": "https://x.com/NAIJAWATCHMD/status/2133999371175809417"
     },
     {
       "author_id": "1053941908722991105",
@@ -428,6 +1025,33 @@
       "edit_history_tweet_ids": [
         "2133973443108385014"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Senate Democratic Leader Chuck Schumer & Leadership Preview New Majority Vision",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 107,
+            "expanded_url": "https://x.com/i/broadcasts/2YRJqkyMVRRWgm",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133973485512761345/UHpyegE0?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133973485512761345/UHpyegE0?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 84,
+            "status": 200,
+            "title": "MEAWW News",
+            "unwound_url": "https://x.com/i/broadcasts/2YRJqkyMVRRWgm",
+            "url": "https://t.co/ve7wKQfvu5"
+          }
+        ]
+      },
       "id": "2133973443108385014",
       "public_metrics": {
         "bookmark_count": 0,
@@ -441,70 +1065,154 @@
       "url": "https://x.com/meawwcom/status/2133973443108385014"
     },
     {
-      "author_id": "14437914",
-      "created_at": "2026-12-18T16:58:49.000Z",
+      "author_id": "951102264",
+      "created_at": "2026-12-18T17:11:30.000Z",
       "edit_history_tweet_ids": [
-        "2133970248726413332"
+        "2133973442483413167"
       ],
-      "id": "2133970248726413332",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 2281,
-        "like_count": 9,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "U.S. Senate Democratic Leadership Previews New Majority Vision in Washington, D.C.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 106,
+            "expanded_url": "https://x.com/i/broadcasts/2KoJROpKpzENAB",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2133973484875210752/uaZIoWYk?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133973484875210752/uaZIoWYk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 83,
+            "status": 200,
+            "title": "McGill Media",
+            "unwound_url": "https://x.com/i/broadcasts/2KoJROpKpzENAB",
+            "url": "https://t.co/KI49e7noF5"
+          }
+        ]
       },
-      "text": "WATCH LIVE: Senate Democrats lay out party’s vision for new majority next year https://t.co/lB7fVfdEiu",
-      "url": "https://x.com/NewsHour/status/2133970248726413332"
-    },
-    {
-      "author_id": "2250858631",
-      "created_at": "2026-12-18T15:51:25.000Z",
-      "edit_history_tweet_ids": [
-        "2133953289922506768"
-      ],
-      "id": "2133953289922506768",
+      "id": "2133973442483413167",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 18,
+        "impression_count": 89,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Senate follows House in passing the Farm, Food, and National Security Act in resounding 88-9 vote &gt;&gt;\nhttps://t.co/ypWplyCMjz",
-      "url": "https://x.com/FedNet/status/2133953289922506768"
+      "text": "U.S. Senate Democratic Leadership Previews New Majority Vision in Washington, D.C. https://t.co/KI49e7noF5",
+      "url": "https://x.com/GoMcGillMedia/status/2133973442483413167"
+    },
+    {
+      "author_id": "69963168",
+      "created_at": "2026-12-18T19:33:37.000Z",
+      "edit_history_tweet_ids": [
+        "2134009208471228433"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "DEBATE NERDOLIVE - VINGADORES DOOMSDAY #006",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 68,
+            "expanded_url": "https://x.com/i/broadcasts/2ReqlyrlyRvYkp",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134009250980446208/sqN57KaP?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134009250980446208/sqN57KaP?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 45,
+            "status": 200,
+            "title": "Wagner Thomazoni",
+            "unwound_url": "https://x.com/i/broadcasts/2ReqlyrlyRvYkp",
+            "url": "https://t.co/q5IwWE8072"
+          }
+        ]
+      },
+      "id": "2134009208471228433",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 833,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "DEBATE NERDOLIVE - VINGADORES DOOMSDAY  #006 https://t.co/q5IwWE8072",
+      "url": "https://x.com/WagnerThomazoni/status/2134009208471228433"
     }
   ],
   "users": [
     {
+      "id": "21094901",
+      "name": "Tim Peck",
+      "public_metrics": {
+        "followers_count": 1222,
+        "following_count": 208,
+        "like_count": 904,
+        "listed_count": 69,
+        "media_count": 9249,
+        "tweet_count": 65280
+      },
+      "username": "timothypeck",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1664017833406218244",
+      "name": "Omaha Supernovas",
+      "public_metrics": {
+        "followers_count": 11152,
+        "following_count": 104,
+        "like_count": 672,
+        "listed_count": 34,
+        "media_count": 3030,
+        "tweet_count": 3303
+      },
+      "username": "OmahaSupernovas",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "56443153",
       "name": "Carolina Panthers",
       "public_metrics": {
-        "followers_count": 2804005,
-        "following_count": 6912,
+        "followers_count": 2803993,
+        "following_count": 6911,
         "like_count": 101882,
         "listed_count": 7249,
-        "media_count": 40084,
-        "tweet_count": 105951
+        "media_count": 40086,
+        "tweet_count": 105953
       },
       "username": "Panthers",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "8824902",
-      "name": "Dallas Cowboys",
+      "id": "17000333",
+      "name": "NESN",
       "public_metrics": {
-        "followers_count": 4145982,
-        "following_count": 268,
-        "like_count": 2622,
-        "listed_count": 12021,
-        "media_count": 40662,
-        "tweet_count": 90804
+        "followers_count": 378481,
+        "following_count": 859,
+        "like_count": 10441,
+        "listed_count": 2944,
+        "media_count": 149987,
+        "tweet_count": 354681
       },
-      "username": "dallascowboys",
+      "username": "NESN",
       "verified": true,
       "verified_type": "business"
     },
@@ -512,7 +1220,7 @@
       "id": "19383279",
       "name": "Tennessee Titans",
       "public_metrics": {
-        "followers_count": 1046509,
+        "followers_count": 1046519,
         "following_count": 1873,
         "like_count": 26526,
         "listed_count": 6627,
@@ -524,27 +1232,12 @@
       "verified_type": "business"
     },
     {
-      "id": "17000333",
-      "name": "NESN",
-      "public_metrics": {
-        "followers_count": 378479,
-        "following_count": 859,
-        "like_count": 10440,
-        "listed_count": 2944,
-        "media_count": 149984,
-        "tweet_count": 354677
-      },
-      "username": "NESN",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
       "id": "339275903",
       "name": "93.7 The Ticket",
       "public_metrics": {
         "followers_count": 11572,
         "following_count": 203,
-        "like_count": 1390,
+        "like_count": 1391,
         "listed_count": 74,
         "media_count": 11928,
         "tweet_count": 42946
@@ -562,9 +1255,24 @@
         "like_count": 2771,
         "listed_count": 79,
         "media_count": 3569,
-        "tweet_count": 18434
+        "tweet_count": 18437
       },
       "username": "DiyaTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "22455409",
+      "name": "Eric Deters",
+      "public_metrics": {
+        "followers_count": 27804,
+        "following_count": 3787,
+        "like_count": 7442,
+        "listed_count": 60,
+        "media_count": 23910,
+        "tweet_count": 71299
+      },
+      "username": "bulllaw",
       "verified": true,
       "verified_type": "blue"
     },
@@ -572,7 +1280,7 @@
       "id": "1913722626218110976",
       "name": "Spin City News",
       "public_metrics": {
-        "followers_count": 1807,
+        "followers_count": 1808,
         "following_count": 462,
         "like_count": 917,
         "listed_count": 6,
@@ -584,27 +1292,12 @@
       "verified_type": "blue"
     },
     {
-      "id": "1917731",
-      "name": "The Hill",
-      "public_metrics": {
-        "followers_count": 4190102,
-        "following_count": 355,
-        "like_count": 267,
-        "listed_count": 28320,
-        "media_count": 1041555,
-        "tweet_count": 1256027
-      },
-      "username": "thehill",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "91931146",
       "name": "The Penny Mafia",
       "public_metrics": {
-        "followers_count": 1716,
+        "followers_count": 1715,
         "following_count": 1870,
-        "like_count": 114528,
+        "like_count": 114539,
         "listed_count": 48,
         "media_count": 4013,
         "tweet_count": 55069
@@ -614,77 +1307,77 @@
       "verified_type": "blue"
     },
     {
+      "id": "1917731",
+      "name": "The Hill",
+      "public_metrics": {
+        "followers_count": 4190142,
+        "following_count": 355,
+        "like_count": 267,
+        "listed_count": 28321,
+        "media_count": 1041555,
+        "tweet_count": 1256035
+      },
+      "username": "thehill",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "1652541",
       "name": "Reuters",
       "public_metrics": {
-        "followers_count": 26462085,
+        "followers_count": 26462124,
         "following_count": 1198,
         "like_count": 669,
-        "listed_count": 138747,
-        "media_count": 1018394,
-        "tweet_count": 1417940
+        "listed_count": 138745,
+        "media_count": 1018399,
+        "tweet_count": 1417963
       },
       "username": "Reuters",
       "verified": true,
       "verified_type": "business"
     },
     {
+      "id": "220233994",
+      "name": "Gary Franchi",
+      "public_metrics": {
+        "followers_count": 15096,
+        "following_count": 771,
+        "like_count": 1872,
+        "listed_count": 68,
+        "media_count": 3149,
+        "tweet_count": 14167
+      },
+      "username": "garyfranchi",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1398376668192985091",
+      "name": "Florida’s Voice",
+      "public_metrics": {
+        "followers_count": 145323,
+        "following_count": 147,
+        "like_count": 2108,
+        "listed_count": 477,
+        "media_count": 14090,
+        "tweet_count": 55388
+      },
+      "username": "FLVoiceNews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "104872280",
       "name": "CITI FM 97.3",
       "public_metrics": {
-        "followers_count": 1734549,
+        "followers_count": 1734555,
         "following_count": 527,
         "like_count": 2933,
         "listed_count": 712,
-        "media_count": 182389,
-        "tweet_count": 581558
+        "media_count": 182394,
+        "tweet_count": 581575
       },
       "username": "Citi973",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "11435642",
-      "name": "Jeff (Hot Type) Jarvis",
-      "public_metrics": {
-        "followers_count": 165746,
-        "following_count": 5093,
-        "like_count": 40462,
-        "listed_count": 10023,
-        "media_count": 7643,
-        "tweet_count": 208798
-      },
-      "username": "jeffjarvis",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19205064",
-      "name": "AJs RANT Room 🇺🇸",
-      "public_metrics": {
-        "followers_count": 1229,
-        "following_count": 603,
-        "like_count": 31174,
-        "listed_count": 19,
-        "media_count": 693,
-        "tweet_count": 11787
-      },
-      "username": "AJsRantRoom",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19783899",
-      "name": "AK Kamara",
-      "public_metrics": {
-        "followers_count": 18000,
-        "following_count": 1672,
-        "like_count": 65662,
-        "listed_count": 58,
-        "media_count": 5012,
-        "tweet_count": 21005
-      },
-      "username": "realakkamara",
       "verified": true,
       "verified_type": "blue"
     },
@@ -692,29 +1385,14 @@
       "id": "125346858",
       "name": "Channels Television",
       "public_metrics": {
-        "followers_count": 7404051,
+        "followers_count": 7404072,
         "following_count": 177,
         "like_count": 4798,
         "listed_count": 3897,
-        "media_count": 168749,
-        "tweet_count": 254665
+        "media_count": 168752,
+        "tweet_count": 254668
       },
       "username": "channelstv",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2409251852",
-      "name": "Ouda George Ouda",
-      "public_metrics": {
-        "followers_count": 1159,
-        "following_count": 2396,
-        "like_count": 177,
-        "listed_count": 0,
-        "media_count": 158,
-        "tweet_count": 897
-      },
-      "username": "GeorgeOuda",
       "verified": true,
       "verified_type": "blue"
     },
@@ -734,47 +1412,62 @@
       "verified_type": "blue"
     },
     {
-      "id": "164381844",
-      "name": "Jeff Davis",
+      "id": "2409251852",
+      "name": "Ouda George Ouda",
       "public_metrics": {
-        "followers_count": 546,
-        "following_count": 861,
-        "like_count": 6187,
-        "listed_count": 7,
-        "media_count": 154,
-        "tweet_count": 861
+        "followers_count": 1159,
+        "following_count": 2396,
+        "like_count": 177,
+        "listed_count": 0,
+        "media_count": 158,
+        "tweet_count": 897
       },
-      "username": "JeffDavisTRUTH",
+      "username": "GeorgeOuda",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2351171600",
-      "name": "Robert Gouveia Esq.",
+      "id": "976067864800169984",
+      "name": "Ebrima Sonko",
       "public_metrics": {
-        "followers_count": 83272,
-        "following_count": 6752,
-        "like_count": 16489,
-        "listed_count": 333,
-        "media_count": 7978,
-        "tweet_count": 12012
+        "followers_count": 2324,
+        "following_count": 1759,
+        "like_count": 25494,
+        "listed_count": 1,
+        "media_count": 200,
+        "tweet_count": 4044
       },
-      "username": "RobGouveiaEsq",
+      "username": "Sonkondeyni",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "798528058999312389",
+      "name": "MMI News",
+      "public_metrics": {
+        "followers_count": 192000,
+        "following_count": 1260,
+        "like_count": 2437,
+        "listed_count": 233,
+        "media_count": 37012,
+        "tweet_count": 58696
+      },
+      "username": "MimiMefoInfo",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "951102264",
-      "name": "McGill Media",
+      "id": "2055327282600808448",
+      "name": "NAIJA WATCH MEDIA",
       "public_metrics": {
-        "followers_count": 25919,
-        "following_count": 555,
-        "like_count": 20567,
-        "listed_count": 338,
-        "media_count": 29376,
-        "tweet_count": 78555
+        "followers_count": 15,
+        "following_count": 29,
+        "like_count": 1,
+        "listed_count": 0,
+        "media_count": 57,
+        "tweet_count": 285
       },
-      "username": "GoMcGillMedia",
+      "username": "NAIJAWATCHMD",
       "verified": true,
       "verified_type": "blue"
     },
@@ -786,40 +1479,40 @@
         "following_count": 38,
         "like_count": 13,
         "listed_count": 1,
-        "media_count": 7101,
-        "tweet_count": 7747
+        "media_count": 7114,
+        "tweet_count": 7760
       },
       "username": "meawwcom",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "14437914",
-      "name": "PBS News",
+      "id": "951102264",
+      "name": "McGill Media",
       "public_metrics": {
-        "followers_count": 1224383,
-        "following_count": 79246,
-        "like_count": 18568,
-        "listed_count": 14213,
-        "media_count": 38688,
-        "tweet_count": 285717
+        "followers_count": 25982,
+        "following_count": 555,
+        "like_count": 20567,
+        "listed_count": 338,
+        "media_count": 29386,
+        "tweet_count": 78565
       },
-      "username": "NewsHour",
+      "username": "GoMcGillMedia",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2250858631",
-      "name": "Federal Network",
+      "id": "69963168",
+      "name": "Wagner Thomazoni",
       "public_metrics": {
-        "followers_count": 853,
-        "following_count": 718,
-        "like_count": 11,
-        "listed_count": 77,
-        "media_count": 4028,
-        "tweet_count": 30670
+        "followers_count": 103867,
+        "following_count": 297,
+        "like_count": 6443,
+        "listed_count": 117,
+        "media_count": 3159,
+        "tweet_count": 45818
       },
-      "username": "FedNet",
+      "username": "WagnerThomazoni",
       "verified": true,
       "verified_type": "blue"
     }
