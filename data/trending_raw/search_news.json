@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T20:01:16Z",
+  "fetched_at": "2026-12-18T22:06:09Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -241,9 +241,11 @@
       ],
       "contexts": {
         "entities": {
-          "events": [],
+          "events": [
+            "119th Congress"
+          ],
           "organizations": [
-            "House Republicans"
+            "CBS News"
           ],
           "people": [
             "Mike Johnson"
@@ -268,73 +270,6 @@
       "summary": "In a prime-time Hannity interview and his farewell floor speech, Johnson touted achievements like the largest tax cut for working families, biggest spending cuts, a secure border for 19 months, record-low poverty and crime rates, sharp prescription drug price drops, the first nationwide school choice program, and over one million private-sector jobs added. He expressed no regrets about his tenure, grateful for the service despite a razor-thin GOP majority that demanded near-unanimity on votes. Yet a Pew analysis ranked the 119th Congress among the least productive in 40 years with just 121 public laws by mid-October, drawing quick online pushback labeling it one of the least effective sessions in history.",
       "updated_at": "2026-12-18T19:46:37.000Z",
       "url": "https://x.com/i/trending/2133781347034611948"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2133533703577939973"
-        },
-        {
-          "post_id": "2133516059600941144"
-        },
-        {
-          "post_id": "2133597736377155888"
-        },
-        {
-          "post_id": "2133533703577939973"
-        },
-        {
-          "post_id": "2133597736377155888"
-        },
-        {
-          "post_id": "2133516059600941144"
-        },
-        {
-          "post_id": "2133600872055615675"
-        },
-        {
-          "post_id": "2133518522416554008"
-        },
-        {
-          "post_id": "2133568091762151511"
-        },
-        {
-          "post_id": "2133568480284758496"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [],
-          "organizations": [
-            "Jesse Watters"
-          ],
-          "people": [
-            "JB Pritzker"
-          ],
-          "places": [
-            "Illinois",
-            "Chicago"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "As whispers of a 2028 White House run grow louder, critics are spotlighting Illinois' economic struggles under Gov. JB Pritzker's watch.",
-      "id": "2133589288684023845",
-      "name": "Illinois Gov. Pritzker Faces Online Scrutiny Over 2028 Presidential Speculation",
-      "summary": "Pritzker recently won a third term and plans inauguration events in Springfield and Chicago next month, while reports suggest a presidential campaign launch soon after. Online critics highlight Illinois ranking third-worst economically, with residents and businesses like Boeing and Citadel leaving, plus high taxes, poor credit ratings, and low test scores. Supporters point to minimum wage increases, balanced budgets, and business climate gains, but population and income losses continue amid debates over his record and national ambitions.",
-      "updated_at": "2026-12-17T19:05:29.000Z",
-      "url": "https://x.com/i/trending/2133589288684023845"
     },
     {
       "category": "News",
@@ -413,45 +348,49 @@
           "post_id": "2133660848082096393"
         },
         {
-          "post_id": "2133964874539827336"
-        },
-        {
           "post_id": "2133944030182441319"
         },
         {
-          "post_id": "2133937327785554350"
-        },
-        {
-          "post_id": "2133970729507164600"
-        },
-        {
-          "post_id": "2133944030182441319"
-        },
-        {
-          "post_id": "2133964874539827336"
-        },
-        {
-          "post_id": "2133970729507164600"
-        },
-        {
-          "post_id": "2133937327785554350"
+          "post_id": "2133752273520181539"
         },
         {
           "post_id": "2133958169332253142"
+        },
+        {
+          "post_id": "2133944030182441319"
+        },
+        {
+          "post_id": "2133964874539827336"
+        },
+        {
+          "post_id": "2133970729507164600"
+        },
+        {
+          "post_id": "2133958226752500207"
+        },
+        {
+          "post_id": "2133937327785554350"
+        },
+        {
+          "post_id": "2134001324497019210"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "Midterm Elections"
+            "Heritage Foundation's year-end donor summit"
           ],
           "organizations": [
-            "Heritage Foundation"
+            "Heritage Foundation",
+            "National Press Club",
+            "USAID"
           ],
           "people": [
             "Kevin Roberts"
           ],
-          "places": [],
+          "places": [
+            "National Press Club"
+          ],
           "products": []
         },
         "finance": {
@@ -465,64 +404,60 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Kevin Roberts stood at the National Press Club podium, calling out Senate Republicans as complacent and lethargic for letting key bills gather dust.",
+      "hook": "Kevin Roberts didn't hold back at the National Press Club, pinning Republican midterm defeats on a 'complacent, lethargic, entitled' Senate majority.",
       "id": "2133993269600333975",
-      "name": "Heritage Chief Blasts Senate Republicans Over Midterm Losses",
-      "summary": "In a pointed speech, Heritage Foundation President Kevin Roberts blamed the GOP's midterm defeats on senators who sat on House-passed bills addressing border security and crime for 17 months, despite President Trump's priorities. He dismissed claims that his Project 2025 policy work hurt Republicans, instead urging conservatives to focus on everyday issues like affordability, housing, and wages to build a 'kitchen table majority.' Social media responses divided, with some echoing his frustration over GOP inaction and others pointing to senators possibly dodging tough votes.",
-      "updated_at": "2026-12-18T18:44:07.000Z",
+      "name": "Heritage President Blames Senate Republicans for Midterm Losses",
+      "summary": "Roberts, president of the Heritage Foundation, argued the losses stemmed from Senate failures on border security and crime, not poor messaging, after Democrats took both chambers in November 2026. Speaker Mike Johnson countered by touting tax cuts, spending reductions, and other achievements despite obstacles. Data shows the 119th Congress passed few laws, fueling divided reactions and party tensions over accountability.",
+      "updated_at": "2026-12-18T21:30:43.000Z",
       "url": "https://x.com/i/trending/2133993269600333975"
     },
     {
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2133343218825822226"
+          "post_id": "2133593231849873560"
         },
         {
-          "post_id": "2133330100800426356"
+          "post_id": "2133620999832912088"
         },
         {
-          "post_id": "2133954617956524166"
+          "post_id": "2133603795066339625"
         },
         {
-          "post_id": "2133955137756598381"
+          "post_id": "2133603148048548259"
         },
         {
-          "post_id": "2133363940134707342"
+          "post_id": "2133593231849873560"
         },
         {
-          "post_id": "2133343218825822226"
+          "post_id": "2133643910765514902"
         },
         {
-          "post_id": "2133985894709244341"
+          "post_id": "2133603795066339625"
         },
         {
-          "post_id": "2133330100800426356"
+          "post_id": "2133613511615951008"
         },
         {
-          "post_id": "2133363940134707342"
+          "post_id": "2133696181125726372"
         },
         {
-          "post_id": "2133995463343018474"
+          "post_id": "2133620999832912088"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "Republican midterm election losses"
+            "Vote on Constitutional Amendment to Bar Noncitizens from Voting in Federal Elections"
           ],
           "organizations": [
-            "Republican Party"
+            "House Democrats",
+            "Republicans"
           ],
-          "people": [
-            "Tucker Carlson",
-            "John McEntee",
-            "Donald Trump",
-            "JD Vance",
-            "Marco Rubio",
-            "Charlie Kirk"
+          "people": [],
+          "places": [
+            "U.S. House of Representatives"
           ],
-          "places": [],
           "products": []
         },
         "finance": {
@@ -536,12 +471,12 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Young conservatives are rallying behind John McEntee, with him dominating straw polls at UC Davis and Georgia Tech. His message to unrepresented young men: 'Buckle up, because it’s coming.'",
-      "id": "2133375605584662813",
-      "name": "John McEntee Gains Traction in College Republican Polls for 2028",
-      "summary": "John McEntee, a former Trump aide who ran the White House Presidential Personnel Office, is drawing strong support from some right-wing influencers and college Republicans. He took over 60 percent in a UC Davis poll, far ahead of Marco Rubio, and tied Ron DeSantis at 45 percent in one at Georgia Tech, with similar leads in informal votes at Tennessee and Penn State. While betting markets give him just 4 percent odds for the 2028 GOP nomination—behind frontrunners like JD Vance and Rubio—his recent interviews on housing, crime, China, and the political field show growing grassroots buzz among younger crowds. Critics note past issues like a security clearance problem and lobbying for Chinese tech firms.",
-      "updated_at": "2026-12-18T18:42:45.000Z",
-      "url": "https://x.com/i/trending/2133375605584662813"
+      "hook": "In a tense late-night vote, the House came up 32 votes short of enshrining U.S. citizenship as a requirement for federal elections. Republicans stood united, but Democrats largely opposed the measure.",
+      "id": "2133610550978322828",
+      "name": "House Fails on Citizenship Requirement for Federal Voting Amendment",
+      "summary": "The proposal, H.J. Res. 152, stated that only U.S. citizens may vote in federal elections for president, vice president, electors, senators, or representatives. Sponsored by Rep. Laurel Lee (R-FL), it passed 250-173 but needed a two-thirds majority of 282 votes under suspension rules. Supporters like Lee argued it reinforces existing law against noncitizen voting, a felony under federal statute, to protect against court challenges. Opponents, including Rep. Jamie Raskin (D-MD), called it redundant since no states allow noncitizen voting in federal races and urged awaiting ongoing court cases.",
+      "updated_at": "2026-12-18T19:06:13.000Z",
+      "url": "https://x.com/i/trending/2133610550978322828"
     },
     {
       "category": "News",
@@ -615,47 +550,119 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2133190349107683710"
+          "post_id": "2134007040175689984"
         },
         {
-          "post_id": "2133207932552831443"
+          "post_id": "2134027933010276837"
         },
         {
-          "post_id": "2133198563010138304"
+          "post_id": "2134012917024477286"
         },
         {
-          "post_id": "2133357826294608199"
+          "post_id": "2134029177921925554"
         },
         {
-          "post_id": "2133313388776435798"
+          "post_id": "2133988272153952275"
         },
         {
-          "post_id": "2133207932552831443"
+          "post_id": "2134007040175689984"
         },
         {
-          "post_id": "2133190349107683710"
+          "post_id": "2134027933010276837"
         },
         {
-          "post_id": "2133270663230038346"
+          "post_id": "2133955504657641530"
         },
         {
-          "post_id": "2133268741332848950"
+          "post_id": "2133950869708095492"
         },
         {
-          "post_id": "2133680578687824331"
+          "post_id": "2133997796927709326"
         }
       ],
       "contexts": {
         "entities": {
           "events": [],
           "organizations": [
-            "X"
+            "House Democrats",
+            "House Democratic Caucus"
           ],
           "people": [
-            "sumna755"
+            "Jim McGovern",
+            "George Santos"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Incoming Rules Chairman Jim McGovern shared a major ethics overhaul on a caucus call, aiming to block members and staff from profiting on insider info through prediction markets.",
+      "id": "2134035951445778807",
+      "name": "House Democrats Propose Ban on Prediction Markets for Lawmakers",
+      "summary": "The sweeping rules package bans House Democrats, staff, and members from participating in prediction markets, alongside tougher sexual harassment policies, staff relationship prohibitions, proxy voting for new parents, remote hearing witnesses, and revoked floor access for expelled members. Rep. Dina Titus hailed it as a win for accountability, saying no one should profit from insider knowledge amid the sector's $410 billion trading volume surge. The changes address conflicts of interest as Democrats prepare to control the House in January, while tribes expand into the industry through new Kalshi partnerships for community revenue.",
+      "updated_at": "2026-12-18T21:30:31.000Z",
+      "url": "https://x.com/i/trending/2134035951445778807"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2133736560864759913"
+        },
+        {
+          "post_id": "2133642026000216407"
+        },
+        {
+          "post_id": "2133620915657183406"
+        },
+        {
+          "post_id": "2133934403147513891"
+        },
+        {
+          "post_id": "2133736560864759913"
+        },
+        {
+          "post_id": "2133642026000216407"
+        },
+        {
+          "post_id": "2133959884836155747"
+        },
+        {
+          "post_id": "2133620915657183406"
+        },
+        {
+          "post_id": "2133956292968628497"
+        },
+        {
+          "post_id": "2133696952953164198"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "Eric Ueland nomination"
+          ],
+          "organizations": [
+            "Senate Democrats",
+            "Government Accountability Office",
+            "Senate Republicans"
+          ],
+          "people": [
+            "Eric Ueland",
+            "John Thune",
+            "Chuck Schumer"
           ],
           "places": [
-            "California"
+            "United States Senate"
           ],
           "products": []
         },
@@ -666,16 +673,16 @@
           "teams": []
         },
         "topics": [
-          "Elections"
+          "Politics"
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Hillary Clinton laid out a clear stance on the 'High Stakes' podcast: disarming Hamas is essential to stop it from terrorizing Palestinians in Gaza.",
-      "id": "2133219490888376768",
-      "name": "Clinton Calls for Hamas Disarmament as Gaza Peace Precondition",
-      "summary": "During the December 16 episode co-hosted with Kara Swisher, Clinton described Hamas disarmament as the top priority in a 20-point peace framework, noting the group still controls half of Gaza and would resist a vetted Palestinian police force. Critics accused her of gaslighting and highlighted perceived double standards, while supporters agreed she was right and saw opposition as pro-war bias. She also urged action against violent West Bank settlers, citing concerns over IDF orders from Netanyahu amid ongoing debates on Gaza stability.",
-      "updated_at": "2026-12-18T05:01:20.000Z",
-      "url": "https://x.com/i/trending/2133219490888376768"
+      "hook": "In a tense late-night negotiation, Senate Democrats drew a line to protect the government's independent spending watchdog from a White House insider.",
+      "id": "2133653508880572675",
+      "name": "Democrats Block Trump's GAO Nominee Eric Ueland in Final Senate Push",
+      "summary": "Senate Democrats celebrated blocking Eric Ueland, a longtime Republican and deputy at the Office of Management and Budget, from a confirmation vote to lead the Government Accountability Office. Minority Leader Chuck Schumer negotiated with Majority Leader John Thune to remove Ueland from the year-end nominee list, after Democrats threatened procedural delays on other votes. Critics saw Ueland as too close to Trump for the nonpartisan role that investigates waste and fraud, while supporters highlighted his experience. The move leaves the GAO without a permanent leader as Democrats prepare to take Senate control in January.",
+      "updated_at": "2026-12-18T20:29:36.000Z",
+      "url": "https://x.com/i/trending/2133653508880572675"
     }
   ]
 }
