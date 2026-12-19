@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T22:06:09Z",
+ "fetched_at": "2026-12-19T02:02:58Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,136 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3699,
-   "following_count": 4601,
-   "like_count": 3581,
+   "followers_count": 3702,
+   "following_count": 4605,
+   "like_count": 3587,
    "listed_count": 2,
-   "media_count": 978,
-   "tweet_count": 7090
+   "media_count": 980,
+   "tweet_count": 7113
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2134090535178821846",
+     "created_at": "2026-12-19T00:56:47.000Z",
+     "edit_history_tweet_ids": [
+      "2134090535178821846"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 116,
+        "start": 106,
+        "tag": "smackdown"
+       }
+      ],
+      "mentions": [
+       {
+        "end": 96,
+        "id": "1587930057804234754",
+        "start": 87,
+        "username": "Drax2431"
+       }
+      ]
+     },
+     "id": "2134090535178821846",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 202,
+      "like_count": 5,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+     },
+     "text": "I’m taking week off of streaming be back next week cus I got be somewhere here at 9 PM @Drax2431 pub chat #smackdown",
+     "url": "https://x.com/zxnbluehandus/status/2134090535178821846"
+    },
+    {
+     "attachments": {
+      "media_keys": [
+       "3_2134088922363822080"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "conversation_id": "2134088926474523077",
+     "created_at": "2026-12-19T00:50:24.000Z",
+     "edit_history_tweet_ids": [
+      "2134088926474523077"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 36,
+        "start": 26,
+        "tag": "SmackDown"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/sxtsLW91Kk",
+        "end": 60,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2134088926474523077/photo/1",
+        "media_key": "3_2134088922363822080",
+        "start": 37,
+        "url": "https://t.co/sxtsLW91Kk"
+       }
+      ]
+     },
+     "id": "2134088926474523077",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 188,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+     },
+     "text": "See you guys next week on #SmackDown https://t.co/sxtsLW91Kk",
+     "url": "https://x.com/zxnbluehandus/status/2134088926474523077"
+    }
+   ],
+   "includes": {
+    "media": [
+     {
+      "height": 248,
+      "media_key": "3_2134088922363822080",
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ3OkWiXgAAr_AZ.jpg",
+      "width": 440
+     }
+    ],
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3702,
+       "following_count": 4605,
+       "like_count": 3587,
+       "listed_count": 2,
+       "media_count": 980,
+       "tweet_count": 7113
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2134090535178821846",
+    "oldest_id": "2134088926474523077",
+    "result_count": 2
+   }
+  },
   {
    "data": [
     {

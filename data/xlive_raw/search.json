@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-19T00:06:29Z",
+  "fetched_at": "2026-12-19T02:02:58Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-18T21:06:29Z",
+    "start_time": "2026-12-18T23:02:58Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,51 +25,362 @@
   },
   "data": [
     {
-      "author_id": "1644072341104672774",
-      "created_at": "2026-12-18T21:21:43.000Z",
-      "edit_history_tweet_ids": [
-        "2134036411141759305"
-      ],
-      "id": "2134036411141759305",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 14,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "President Trump Participates in a Working Visit with the President of the Republic of Korea\n@WhiteHouse\nThe White House LIVE \nhttps://t.co/XUzcR9QosS",
-      "url": "https://x.com/RosanneMil3145/status/2134036411141759305"
-    },
-    {
-      "author_id": "35315192",
-      "created_at": "2026-12-18T21:07:53.000Z",
-      "edit_history_tweet_ids": [
-        "2134032930167029772"
-      ],
-      "id": "2134032930167029772",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 379,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "BREAKING NEWS: MANGIONE · CUBA · TRUMP–LEE https://t.co/JwMSMRNHvF",
-      "url": "https://x.com/ZevShalev/status/2134032930167029772"
-    },
-    {
       "author_id": "1586216598956048384",
       "created_at": "2026-12-18T23:58:50.000Z",
       "edit_history_tweet_ids": [
         "2134075951533224328"
       ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 104,
+            "id": "162949754",
+            "start": 92,
+            "username": "IvanRaiklin"
+          },
+          {
+            "end": 178,
+            "id": "24440856",
+            "start": 170,
+            "username": "SPMGURL"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Live with Democrats for Trump — Ask Me Anything",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 278,
+            "expanded_url": "https://x.com/i/broadcasts/2pegMeWYnLQYQk",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2134075462540500992/N7UzJWxU?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134075462540500992/N7UzJWxU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 255,
+            "status": 200,
+            "title": "Democrats for Trump",
+            "unwound_url": "https://x.com/i/broadcasts/2pegMeWYnLQYQk",
+            "url": "https://t.co/G2pjxZnNYn"
+          }
+        ]
+      },
       "id": "2134075951533224328",
+      "note_tweet": {
+        "entities": {
+          "hashtags": [
+            {
+              "end": 1039,
+              "start": 1021,
+              "tag": "DemocratsForTrump"
+            },
+            {
+              "end": 1053,
+              "start": 1040,
+              "tag": "AmericaFirst"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 104,
+              "id": "162949754",
+              "start": 92,
+              "username": "IvanRaiklin"
+            },
+            {
+              "end": 178,
+              "id": "24440856",
+              "start": 170,
+              "username": "SPMGURL"
+            },
+            {
+              "end": 483,
+              "id": "24440856",
+              "start": 475,
+              "username": "SPMGURL"
+            },
+            {
+              "end": 496,
+              "id": "162949754",
+              "start": 484,
+              "username": "IvanRaiklin"
+            },
+            {
+              "end": 509,
+              "id": "813286",
+              "start": 497,
+              "username": "BarackObama"
+            },
+            {
+              "end": 526,
+              "id": "25073877",
+              "start": 510,
+              "username": "realDonaldTrump"
+            },
+            {
+              "end": 535,
+              "id": "1542228578",
+              "start": 527,
+              "username": "JDVance"
+            },
+            {
+              "end": 549,
+              "id": "26637348",
+              "start": 536,
+              "username": "TulsiGabbard"
+            },
+            {
+              "end": 559,
+              "id": "240454812",
+              "start": 550,
+              "username": "GenFlynn"
+            },
+            {
+              "end": 574,
+              "id": "47253057",
+              "start": 560,
+              "username": "RogerJStoneJr"
+            },
+            {
+              "end": 589,
+              "id": "1586216598956048384",
+              "start": 575,
+              "username": "DemsFor_Trump"
+            },
+            {
+              "end": 600,
+              "id": "1597399874118586377",
+              "start": 590,
+              "username": "DaveUSA86"
+            },
+            {
+              "end": 615,
+              "id": "109065990",
+              "start": 601,
+              "username": "RealAlexJones"
+            },
+            {
+              "end": 629,
+              "id": "15212187",
+              "start": 616,
+              "username": "bennyjohnson"
+            },
+            {
+              "end": 639,
+              "id": "232901331",
+              "start": 630,
+              "username": "dbongino"
+            },
+            {
+              "end": 654,
+              "id": "19211550",
+              "start": 640,
+              "username": "gatewaypundit"
+            },
+            {
+              "end": 668,
+              "id": "1616897762142097408",
+              "start": 655,
+              "username": "RealTomHoman"
+            },
+            {
+              "end": 685,
+              "id": "1815733680335450113",
+              "start": 669,
+              "username": "Bannons_WarRoom"
+            },
+            {
+              "end": 702,
+              "id": "1892594777075417088",
+              "start": 686,
+              "username": "FBIDirectorKash"
+            },
+            {
+              "end": 719,
+              "id": "337808606",
+              "start": 703,
+              "username": "RobertKennedyJr"
+            },
+            {
+              "end": 729,
+              "id": "1858947201709305856",
+              "start": 720,
+              "username": "SecRubio"
+            },
+            {
+              "end": 742,
+              "id": "1518709627927633920",
+              "start": 730,
+              "username": "PeteHegseth"
+            },
+            {
+              "end": 757,
+              "id": "1910742306820378624",
+              "start": 743,
+              "username": "AGToddBlanche"
+            },
+            {
+              "end": 774,
+              "id": "1889019333960998912",
+              "start": 758,
+              "username": "SecScottBessent"
+            },
+            {
+              "end": 789,
+              "id": "1393335583834091521",
+              "start": 775,
+              "username": "howardlutnick"
+            },
+            {
+              "end": 799,
+              "id": "1329891389430243330",
+              "start": 790,
+              "username": "StephenM"
+            },
+            {
+              "end": 811,
+              "id": "620571475",
+              "start": 800,
+              "username": "DanScavino"
+            },
+            {
+              "end": 821,
+              "id": "1879670389057474560",
+              "start": 812,
+              "username": "PressSec"
+            },
+            {
+              "end": 833,
+              "id": "114388293",
+              "start": 822,
+              "username": "KristiNoem"
+            },
+            {
+              "end": 849,
+              "id": "827279765287559171",
+              "start": 834,
+              "username": "SpeakerJohnson"
+            },
+            {
+              "end": 861,
+              "id": "18166778",
+              "start": 850,
+              "username": "Jim_Jordan"
+            },
+            {
+              "end": 870,
+              "id": "1610230835289923584",
+              "start": 862,
+              "username": "RepLuna"
+            },
+            {
+              "end": 886,
+              "id": "1028854804087492613",
+              "start": 871,
+              "username": "RepTimBurchett"
+            },
+            {
+              "end": 901,
+              "id": "233737858",
+              "start": 887,
+              "username": "SenRonJohnson"
+            },
+            {
+              "end": 911,
+              "id": "2352629311",
+              "start": 902,
+              "username": "HawleyMO"
+            },
+            {
+              "end": 923,
+              "id": "88784440",
+              "start": 912,
+              "username": "SenMikeLee"
+            },
+            {
+              "end": 933,
+              "id": "216881337",
+              "start": 924,
+              "username": "RandPaul"
+            },
+            {
+              "end": 942,
+              "id": "23022687",
+              "start": 934,
+              "username": "tedcruz"
+            },
+            {
+              "end": 956,
+              "id": "1692943419776131072",
+              "start": 943,
+              "username": "realmflynnJR"
+            },
+            {
+              "end": 966,
+              "id": "44196397",
+              "start": 957,
+              "username": "elonmusk"
+            },
+            {
+              "end": 983,
+              "id": "523248016",
+              "start": 967,
+              "username": "jsolomonReports"
+            },
+            {
+              "end": 996,
+              "id": "1216793092134723586",
+              "start": 984,
+              "username": "JustTheNews"
+            },
+            {
+              "end": 1010,
+              "id": "592730371",
+              "start": 997,
+              "username": "JackPosobiec"
+            },
+            {
+              "end": 1020,
+              "id": "1140486218884505600",
+              "start": 1011,
+              "username": "hw_floyd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/i/broadcasts/2…",
+              "end": 274,
+              "expanded_url": "https://x.com/i/broadcasts/2pegMeWYnLQYQk",
+              "start": 251,
+              "url": "https://t.co/4DftXoNdnh"
+            },
+            {
+              "display_url": "tiktok.com/@democrat.for.…",
+              "end": 306,
+              "expanded_url": "https://www.tiktok.com/@democrat.for.trum/live",
+              "start": 283,
+              "url": "https://t.co/mGALFCL0dk"
+            },
+            {
+              "display_url": "tiktok.com/@dft835/live",
+              "end": 344,
+              "expanded_url": "https://www.tiktok.com/@dft835/live",
+              "start": 321,
+              "url": "https://t.co/jsRPHpLkNA"
+            }
+          ]
+        },
+        "text": "This Democrat thinks Barack Obama is going down as a criminal president and going to jail.\n\n@IvanRaiklin — this is one of the people that have stabbed Trump in the back.\n@SPMGURL — I don't know what to think.\n\n🚨 LIVE ON TIKTOK & X RIGHT NOW 👇\nX Live: https://t.co/4DftXoNdnh\nTikTok: https://t.co/mGALFCL0dk\nOther TikTok: https://t.co/jsRPHpLkNA\n\nAmerica First, no filter, people over parties. Pull up on TikTok or right here on X, hit request to join, and argue with me. 🇺🇸\n\n@SPMGURL @IvanRaiklin @BarackObama @realDonaldTrump @JDVance @TulsiGabbard @GenFlynn @RogerJStoneJr @DemsFor_Trump @DaveUSA86 @RealAlexJones @bennyjohnson @dbongino @gatewaypundit @RealTomHoman @Bannons_WarRoom @FBIDirectorKash @RobertKennedyJr @SecRubio @PeteHegseth @AGToddBlanche @SecScottBessent @howardlutnick @StephenM @DanScavino @PressSec @KristiNoem @SpeakerJohnson @Jim_Jordan @RepLuna @RepTimBurchett @SenRonJohnson @HawleyMO @SenMikeLee @RandPaul @tedcruz @realmflynnJR @elonmusk @jsolomonReports @JustTheNews @JackPosobiec @hw_floyd #DemocratsForTrump #AmericaFirst"
+      },
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 9,
+        "impression_count": 12,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -79,94 +390,250 @@
       "url": "https://x.com/DemsFor_Trump/status/2134075951533224328"
     },
     {
+      "author_id": "1039015705",
+      "created_at": "2026-12-19T01:44:24.000Z",
+      "edit_history_tweet_ids": [
+        "2134102516761788696"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 112,
+            "start": 102,
+            "tag": "hindinews"
+          },
+          {
+            "end": 122,
+            "start": 113,
+            "tag": "amitshah"
+          },
+          {
+            "end": 138,
+            "start": 123,
+            "tag": "upelection2027"
+          }
+        ],
+        "urls": [
+          {
+            "description": "News Nation Live TV",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 162,
+            "expanded_url": "https://x.com/i/broadcasts/2VNznJmlNQEKyX",
+            "start": 139,
+            "status": 200,
+            "title": "News Nation",
+            "unwound_url": "https://x.com/i/broadcasts/2VNznJmlNQEKyX",
+            "url": "https://t.co/Qte8C06Z34"
+          }
+        ]
+      },
+      "id": "2134102516761788696",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 279,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "News Nation LIVE TV: Amit Shah | PM Modi US Visit | Indigo | UP Election 2027 | CM Yogi | Hindi News\n\n#hindinews #amitshah #upelection2027 https://t.co/Qte8C06Z34",
+      "url": "https://x.com/NewsNationTV/status/2134102516761788696"
+    },
+    {
       "author_id": "2079977829572501504",
       "created_at": "2026-12-19T00:00:15.000Z",
       "edit_history_tweet_ids": [
         "2134076306014851319"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "MARK COOK | Understanding the Entire Election System | On Tap News | 12.18.26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2ybJzMyAMjabAk",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134076348721225728/hEn_TwdF?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134076348721225728/hEn_TwdF?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 78,
+            "status": 200,
+            "title": "On Tap News",
+            "unwound_url": "https://x.com/i/broadcasts/2ybJzMyAMjabAk",
+            "url": "https://t.co/sXSHcxILw7"
+          }
+        ]
+      },
       "id": "2134076306014851319",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
-        "like_count": 1,
+        "impression_count": 323,
+        "like_count": 11,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 2
+        "retweet_count": 9
       },
       "text": "MARK COOK | Understanding the Entire Election System | On Tap News | 12.18.26 https://t.co/sXSHcxILw7",
       "url": "https://x.com/OnTapNewsShow/status/2134076306014851319"
     },
     {
-      "author_id": "1267857595647307776",
-      "created_at": "2026-12-18T21:17:06.000Z",
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-19T01:58:00.000Z",
       "edit_history_tweet_ids": [
-        "2134035250011406840"
+        "2134105938680275101"
       ],
-      "id": "2134035250011406840",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 1302,
-        "like_count": 67,
-        "quote_count": 1,
-        "reply_count": 1,
-        "retweet_count": 16
+      "entities": {
+        "mentions": [
+          {
+            "end": 18,
+            "id": "1636787851491672075",
+            "start": 2,
+            "username": "PatrickBashamDI"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Patrick Basham on the global anti-incumbent wave...and why it crashed the Republicans' party",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 271,
+            "expanded_url": "https://x.com/i/broadcasts/2gqYNmKLyZAKZP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134099571642916864/9tyMJSGy?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134099571642916864/9tyMJSGy?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 248,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2gqYNmKLyZAKZP",
+            "url": "https://t.co/7O71h8ioeC"
+          }
+        ]
       },
-      "text": "Their DOOM is at Hand! Election Report Due TODAY as Trump Just SET a TRAP with the Epstein Files https://t.co/1zoyFIH2aQ",
-      "url": "https://x.com/ace_afire/status/2134035250011406840"
-    },
-    {
-      "author_id": "98992586",
-      "created_at": "2026-12-18T21:16:19.000Z",
-      "edit_history_tweet_ids": [
-        "2134035052363423978"
-      ],
-      "id": "2134035052363423978",
-      "public_metrics": {
-        "bookmark_count": 5,
-        "impression_count": 6219,
-        "like_count": 111,
-        "quote_count": 2,
-        "reply_count": 6,
-        "retweet_count": 24
-      },
-      "text": "Trump LASHES OUT &amp; Threatens To Keep Fighting After Congress Overrides Epstein Bill Veto! https://t.co/3dTsXBvUdC",
-      "url": "https://x.com/jimmy_dore/status/2134035052363423978"
-    },
-    {
-      "author_id": "1528449740173606914",
-      "created_at": "2026-12-18T21:37:03.000Z",
-      "edit_history_tweet_ids": [
-        "2134040270517792851"
-      ],
-      "id": "2134040270517792851",
+      "id": "2134105938680275101",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 21,
+        "impression_count": 54,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "The Newsroom - Trump Vetoes Epstein Bill, Flock, Lutnik Gets Grilled, Congress To Hire Criminals https://t.co/9DohzYWFIh",
-      "url": "https://x.com/thefrontporchc1/status/2134040270517792851"
+      "text": "🚨🔴@PatrickBashamDI on...\n\n🌎The global anti-incumbent political wave\n\n 🐘Why Republicans lost the midterms\n\n😡What's making voters angry\n\n🗳️How populism is reshaping politics\n\n❓Why Americans care about Jeffrey Epstein\n\n📺Get the truth on 'News Sight': https://t.co/7O71h8ioeC",
+      "url": "https://x.com/JosephFordCotto/status/2134105938680275101"
     },
     {
-      "author_id": "1528449740173606914",
-      "created_at": "2026-12-18T21:39:39.000Z",
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-19T01:53:22.000Z",
       "edit_history_tweet_ids": [
-        "2134040923189211365"
+        "2134104774161424817"
       ],
-      "id": "2134040923189211365",
+      "entities": {
+        "mentions": [
+          {
+            "end": 17,
+            "id": "1636787851491672075",
+            "start": 1,
+            "username": "PatrickBashamDI"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Patrick Basham on the global anti-incumbent wave...and why it crashed the Republicans' party",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 270,
+            "expanded_url": "https://x.com/i/broadcasts/2gqYNmKLyZAKZP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134099571642916864/9tyMJSGy?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134099571642916864/9tyMJSGy?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 247,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2gqYNmKLyZAKZP",
+            "url": "https://t.co/7O71h8iW4a"
+          }
+        ]
+      },
+      "id": "2134104774161424817",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 14,
+        "impression_count": 52,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "The Newsroom - Trump Vetoes Epstein Bill, Flock, Lutnik Gets Grilled, Congress To Hire Criminals https://t.co/l8UZl9Xho8",
-      "url": "https://x.com/thefrontporchc1/status/2134040923189211365"
+      "text": "🔴@PatrickBashamDI on...\n\n🌎The global anti-incumbent political wave\n\n 🐘Why Republicans lost the midterms\n\n😡What's making voters angry\n\n🗳️How populism is reshaping politics\n\n❓Why Americans care about Jeffrey Epstein\n\n📺Get the truth on 'News Sight': https://t.co/7O71h8iW4a",
+      "url": "https://x.com/JosephFordCotto/status/2134104774161424817"
+    },
+    {
+      "author_id": "1592394953346334720",
+      "created_at": "2026-12-19T01:31:05.000Z",
+      "edit_history_tweet_ids": [
+        "2134099167538737343"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "CONGRESS OVERRIDES TRUMP EPSTEIN VETO, MANGIONE CALLS SHOOTING WEAK | LIVE FROM STUDIO 6B",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 23,
+            "expanded_url": "https://x.com/i/broadcasts/2jPgNQMBeXXzRK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134091735319883776/nrxOi4J9?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134091735319883776/nrxOi4J9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 0,
+            "status": 200,
+            "title": "Real America's Voice (RAV)",
+            "unwound_url": "https://x.com/i/broadcasts/2jPgNQMBeXXzRK",
+            "url": "https://t.co/8Y4bxMgvvL"
+          }
+        ]
+      },
+      "id": "2134099167538737343",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 22,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "https://t.co/8Y4bxMgvvL \n\nCONGRESS OVERRIDES TRUMP EPSTEIN VETO, MANGIONE CALLS SHOOTING WEAK | LIVE FROM STUDIO 6B",
+      "url": "https://x.com/MyriamCarlyle/status/2134099167538737343"
     },
     {
       "author_id": "1189608528950054913",
@@ -174,269 +641,314 @@
       "edit_history_tweet_ids": [
         "2134076730621259938"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump Under FIRE! Veto Defeated | Lutnick Congress Hearing & More Viral Stories | Bek Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2NgYARvYjMQeMZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134076732286365696/papeVuSQ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134076732286365696/papeVuSQ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "Bek Lover",
+            "unwound_url": "https://x.com/i/broadcasts/2NgYARvYjMQeMZ",
+            "url": "https://t.co/vT9WboF0Bs"
+          }
+        ]
+      },
       "id": "2134076730621259938",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 81,
-        "like_count": 0,
+        "bookmark_count": 2,
+        "impression_count": 363,
+        "like_count": 7,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
       "text": "Trump Under FIRE! Veto Defeated | Lutnick Congress Hearing &amp; More Viral Stories | Bek Live https://t.co/vT9WboF0Bs",
       "url": "https://x.com/BekLoverNYC/status/2134076730621259938"
     },
     {
-      "author_id": "1367531",
-      "created_at": "2026-12-18T21:09:55.000Z",
+      "author_id": "1310428943460294657",
+      "created_at": "2026-12-19T02:01:49.000Z",
       "edit_history_tweet_ids": [
-        "2134033441339371783"
+        "2134106898999701576"
       ],
-      "id": "2134033441339371783",
-      "public_metrics": {
-        "bookmark_count": 14,
-        "impression_count": 46952,
-        "like_count": 137,
-        "quote_count": 2,
-        "reply_count": 22,
-        "retweet_count": 30
+      "entities": {
+        "urls": [
+          {
+            "description": "Everyone Has Turned On Trump... Except The People Of America",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 84,
+            "expanded_url": "https://x.com/i/broadcasts/2zkJMqgBVVvvKW",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134106941513138176/XLGwrxiD?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134106941513138176/XLGwrxiD?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 61,
+            "status": 200,
+            "title": "The Daily Discourse",
+            "unwound_url": "https://x.com/i/broadcasts/2zkJMqgBVVvvKW",
+            "url": "https://t.co/dBvgzRRmUO"
+          }
+        ]
       },
-      "text": "WATCH LIVE: President Trump meets with South Korean President Lee Jae Myung https://t.co/ZvTpriIcPu",
-      "url": "https://x.com/FoxNews/status/2134033441339371783"
-    },
-    {
-      "author_id": "951102264",
-      "created_at": "2026-12-18T21:08:42.000Z",
-      "edit_history_tweet_ids": [
-        "2134033137122398214"
-      ],
-      "id": "2134033137122398214",
+      "id": "2134106898999701576",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 171,
-        "like_count": 1,
+        "impression_count": 60,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 0
       },
-      "text": "President Trump Hosts South Korean President Lee Jae Myung at Mar-a-Lago https://t.co/RTZYLvKzJG",
-      "url": "https://x.com/GoMcGillMedia/status/2134033137122398214"
+      "text": "Everyone Has Turned On Trump... Except The People Of America https://t.co/dBvgzRRmUO",
+      "url": "https://x.com/TheDDiscourse/status/2134106898999701576"
     },
     {
-      "author_id": "940430173517811714",
-      "created_at": "2026-12-18T21:14:55.000Z",
+      "author_id": "1694304501048434688",
+      "created_at": "2026-12-19T00:21:21.000Z",
       "edit_history_tweet_ids": [
-        "2134034698976608644"
+        "2134081616053952777"
       ],
-      "id": "2134034698976608644",
+      "entities": {
+        "urls": [
+          {
+            "description": "LOW IQ OR EQ NATION ---EPSTEIN OVER ELECTION INTEGRITY & THE REPUBLIC OF SELECTIVE OUTRAGE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2ZBJNomWmALaVN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134081658592600064/GDLo6qG1?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134081658592600064/GDLo6qG1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "Brett C Collins",
+            "unwound_url": "https://x.com/i/broadcasts/2ZBJNomWmALaVN",
+            "url": "https://t.co/UBRCDcdMHt"
+          }
+        ]
+      },
+      "id": "2134081616053952777",
       "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 1009,
-        "like_count": 20,
+        "bookmark_count": 0,
+        "impression_count": 19,
+        "like_count": 0,
         "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 14
+        "reply_count": 0,
+        "retweet_count": 0
       },
-      "text": "President Trump Participates in a Working Visit with the President of the Republic of Korea https://t.co/OO5SB9dn32",
-      "url": "https://x.com/intheMatrixxx/status/2134034698976608644"
+      "text": "LOW IQ OR EQ NATION ---EPSTEIN OVER ELECTION INTEGRITY &amp; THE REPUBLIC OF SELECTIVE OUTRAGE https://t.co/UBRCDcdMHt",
+      "url": "https://x.com/WeAreRiseFree/status/2134081616053952777"
     },
     {
-      "author_id": "1879644163769335808",
-      "created_at": "2026-12-18T21:13:07.000Z",
+      "author_id": "1541353538491764736",
+      "created_at": "2026-12-19T01:39:56.000Z",
       "edit_history_tweet_ids": [
-        "2134034248688431376"
+        "2134101392218263604"
       ],
-      "id": "2134034248688431376",
-      "public_metrics": {
-        "bookmark_count": 51,
-        "impression_count": 95224,
-        "like_count": 1246,
-        "quote_count": 25,
-        "reply_count": 139,
-        "retweet_count": 340
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Day Two of TPUSA’s AmericaFest Conference Ft. Benny Johnson & Dr. Ben Carson - 12/18/26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2jPglXnyPmLppK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2133982539987529728/4FV3VA42?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133982539987529728/4FV3VA42?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "RSBN 🇺🇸",
+            "unwound_url": "https://x.com/i/broadcasts/2jPglXnyPmLppK",
+            "url": "https://t.co/ZZuTwjKHvU"
+          }
+        ]
       },
-      "text": "President Trump Participates in a Working Visit with the President of the Republic of Korea https://t.co/p1jIAsqkWg",
-      "url": "https://x.com/WhiteHouse/status/2134034248688431376"
-    },
-    {
-      "author_id": "14336645",
-      "created_at": "2026-12-18T22:59:53.000Z",
-      "edit_history_tweet_ids": [
-        "2134061116296777986"
-      ],
-      "id": "2134061116296777986",
+      "id": "2134101392218263604",
       "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 1034,
-        "like_count": 53,
-        "quote_count": 1,
-        "reply_count": 4,
-        "retweet_count": 16
-      },
-      "text": "Did Trump Just Tell Us That He Caught The Rats In A Trap? You Won't Believe This! Lots More News! https://t.co/uxAWJZ429R",
-      "url": "https://x.com/barrycunningham/status/2134061116296777986"
-    },
-    {
-      "author_id": "42548887",
-      "created_at": "2026-12-18T21:41:53.000Z",
-      "edit_history_tweet_ids": [
-        "2134041485829894421"
-      ],
-      "id": "2134041485829894421",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 94,
+        "bookmark_count": 0,
+        "impression_count": 60,
         "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 2
+        "retweet_count": 0
       },
-      "text": "President Trump Participates in a Working Visit with the President of the Republic of Korea https://t.co/1oYM3oc70I",
-      "url": "https://x.com/DiyaTV/status/2134041485829894421"
+      "text": "Happening LIVE TPUSA AMFEST debate Mockler vs Wilson  https://t.co/ZZuTwjKHvU",
+      "url": "https://x.com/TruthDebates/status/2134101392218263604"
     },
     {
-      "author_id": "1900375238548086788",
-      "created_at": "2026-12-18T21:40:21.000Z",
+      "author_id": "1493332393268293637",
+      "created_at": "2026-12-19T01:27:54.000Z",
       "edit_history_tweet_ids": [
-        "2134041100310430117"
+        "2134098365956710829"
       ],
-      "id": "2134041100310430117",
+      "entities": {
+        "urls": [
+          {
+            "description": "Debate watch and Gaming",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 47,
+            "expanded_url": "https://x.com/i/broadcasts/2EmXQYpbjgaayv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134098408402976768/wfA3W3F2?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134098408402976768/wfA3W3F2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 24,
+            "status": 200,
+            "title": "Dar☦︎h Geeoff ☧",
+            "unwound_url": "https://x.com/i/broadcasts/2EmXQYpbjgaayv",
+            "url": "https://t.co/Lu1DOHb385"
+          }
+        ]
+      },
+      "id": "2134098365956710829",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 33,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Debate watch and Gaming https://t.co/Lu1DOHb385",
+      "url": "https://x.com/GeoffKlein3/status/2134098365956710829"
+    },
+    {
+      "author_id": "36549922",
+      "created_at": "2026-12-19T00:49:58.000Z",
+      "edit_history_tweet_ids": [
+        "2134088819875975289"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Adam Mockler vs. Andrew Wilson – Right vs. Left Debate at AmFest 2026 | Honest Ash",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2pegNOaaegPMjr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134088862297149440/rxsuP9nB?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134088862297149440/rxsuP9nB?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "Honest Ash",
+            "unwound_url": "https://x.com/i/broadcasts/2pegNOaaegPMjr",
+            "url": "https://t.co/PCBJX0YSS8"
+          }
+        ]
+      },
+      "id": "2134088819875975289",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 444,
-        "like_count": 10,
-        "quote_count": 0,
+        "impression_count": 550,
+        "like_count": 9,
+        "quote_count": 3,
         "reply_count": 0,
-        "retweet_count": 9
+        "retweet_count": 3
       },
-      "text": "🇺🇸|🇰🇷 President Trump Meets South Korean President Lee Jae Myung at Mar-a-Lago [LIVE] https://t.co/E7adrsOPac",
-      "url": "https://x.com/magnonewsworld/status/2134041100310430117"
+      "text": "LIVE: Adam Mockler vs. Andrew Wilson – Right vs. Left Debate at AmFest 2026 | Honest Ash https://t.co/PCBJX0YSS8",
+      "url": "https://x.com/realhonestash/status/2134088819875975289"
     },
     {
-      "author_id": "1053941908722991105",
-      "created_at": "2026-12-18T21:08:42.000Z",
+      "author_id": "1488975065442045952",
+      "created_at": "2026-12-19T01:00:18.000Z",
       "edit_history_tweet_ids": [
-        "2134033136891695371"
+        "2134091419962736890"
       ],
-      "id": "2134033136891695371",
+      "entities": {
+        "urls": [
+          {
+            "description": "THEY CAN’T HIDE THIS ANYMORE: Congress Unlocks the Epstein Files & Washington Is Panicking!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2qVgQAVrVZKjpY",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134091462451122176/OyEknH2p?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134091462451122176/OyEknH2p?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "The Red Pill",
+            "unwound_url": "https://x.com/i/broadcasts/2qVgQAVrVZKjpY",
+            "url": "https://t.co/CZ9f7pmoAt"
+          }
+        ]
+      },
+      "id": "2134091419962736890",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 12,
+        "impression_count": 43,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "President Donald Trump Welcomes South Korean President Lee Jae Myung in Palm Beach https://t.co/CkmZ5O89PN",
-      "url": "https://x.com/meawwcom/status/2134033136891695371"
-    },
-    {
-      "author_id": "1585667220591345674",
-      "created_at": "2026-12-18T21:18:32.000Z",
-      "edit_history_tweet_ids": [
-        "2134035609400361081"
-      ],
-      "id": "2134035609400361081",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 680,
-        "like_count": 10,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Badlands Coverage: President Trump Delivers Remarks with the President of the Republic of Korea https://t.co/mbpD7uVJWz",
-      "url": "https://x.com/BadlandsMedia_/status/2134035609400361081"
-    },
-    {
-      "author_id": "1884415074489503744",
-      "created_at": "2026-12-18T21:32:51.000Z",
-      "edit_history_tweet_ids": [
-        "2134039212597125422"
-      ],
-      "id": "2134039212597125422",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 0,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE AND REPLAY : President Trump Participates in a Working Visit with the President of the Republic of Korea \nFRIDAY 18 DECEMBER 2026 \n\nhttps://t.co/QwsZjzqlak \n\nhttps://t.co/krqdJxSgVs \n\nhttps://t.co/Y2dwrC4QMM https://t.co/c2PXEOOhts",
-      "url": "https://x.com/Scramblepad/status/2134039212597125422"
-    },
-    {
-      "author_id": "875800820167712768",
-      "created_at": "2026-12-18T22:00:20.000Z",
-      "edit_history_tweet_ids": [
-        "2134046130161791157"
-      ],
-      "id": "2134046130161791157",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 25,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "ELECTION???     Ep.1544 https://t.co/XVCdWWy1gX",
-      "url": "https://x.com/thejimpriceshow/status/2134046130161791157"
-    },
-    {
-      "author_id": "1228624033731825665",
-      "created_at": "2026-12-18T21:23:17.000Z",
-      "edit_history_tweet_ids": [
-        "2134036806702112855"
-      ],
-      "id": "2134036806702112855",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 32,
-        "like_count": 1,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Circle Of Debate - XMAS Good Or Bad List (AEW/WWE/NXT/TNA/NJPW) https://t.co/aKMPcl7v4m",
-      "url": "https://x.com/CircleOfDebate/status/2134036806702112855"
-    },
-    {
-      "author_id": "1347646592447176704",
-      "created_at": "2026-12-18T22:56:38.000Z",
-      "edit_history_tweet_ids": [
-        "2134060295450513668"
-      ],
-      "id": "2134060295450513668",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 82,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 7,
-        "retweet_count": 0
-      },
-      "text": "WE THE PEOPLE SHOW ⚔️ | #302 Satoshi Coins Debate https://t.co/3TRvuCz7sk",
-      "url": "https://x.com/cryptomancc/status/2134060295450513668"
-    },
-    {
-      "author_id": "1917340261",
-      "created_at": "2026-12-18T22:04:27.000Z",
-      "edit_history_tweet_ids": [
-        "2134047166284857423"
-      ],
-      "id": "2134047166284857423",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 222,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "1 Pro-Choice vs 10  Pro-Life Advocates HEATED Debate https://t.co/N6sdIoOZZ4",
-      "url": "https://x.com/seankelly25/status/2134047166284857423"
+      "text": "THEY CAN’T HIDE THIS ANYMORE: Congress Unlocks the Epstein Files &amp; Washington Is Panicking! https://t.co/CZ9f7pmoAt",
+      "url": "https://x.com/RedPillActual/status/2134091419962736890"
     },
     {
       "author_id": "2110922501970624512",
@@ -444,11 +956,26 @@
       "edit_history_tweet_ids": [
         "2134062478011027776"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "SERGIO BETTS REACTS | IS BLACK AMERICAN CULTURE TO BLAME FOR IMMIGRANT CRIME?! | HEATED DEBATE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2MEgAyyOXomVAW",
+            "start": 95,
+            "status": 200,
+            "title": "Sergio Betts | The Golden Original",
+            "unwound_url": "https://x.com/i/broadcasts/2MEgAyyOXomVAW",
+            "url": "https://t.co/K0sSk5AsXr"
+          }
+        ]
+      },
       "id": "2134062478011027776",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 0,
+        "impression_count": 9,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
@@ -457,55 +984,546 @@
       "url": "https://x.com/SergioRBetts/status/2134062478011027776"
     },
     {
-      "author_id": "1202344233857880065",
-      "created_at": "2026-12-18T21:32:30.000Z",
+      "author_id": "139022852",
+      "created_at": "2026-12-18T23:29:24.000Z",
       "edit_history_tweet_ids": [
-        "2134039124424134749"
+        "2134068542248976883"
       ],
-      "id": "2134039124424134749",
+      "entities": {
+        "mentions": [
+          {
+            "end": 65,
+            "id": "34903414",
+            "start": 55,
+            "username": "jasonmyrt"
+          },
+          {
+            "end": 79,
+            "id": "52601035",
+            "start": 66,
+            "username": "BSmithFlyers"
+          },
+          {
+            "end": 94,
+            "id": "139022852",
+            "start": 84,
+            "username": "ctherien6"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Bank of America Pregame Show, Flyers vs Red Wings with @jasonmyrt @BSmithFlyers and @CTherien6",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2YRJWMVeQzPbJv",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134068584779239424/ZrCAL1qr?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134068584779239424/ZrCAL1qr?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "Chris Therien",
+            "unwound_url": "https://x.com/i/broadcasts/2YRJWMVeQzPbJv",
+            "url": "https://t.co/pNL2scGdAF"
+          }
+        ]
+      },
+      "id": "2134068542248976883",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 234,
-        "like_count": 4,
+        "impression_count": 628,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Latest Arsenal News Update | DEC 18, 2026 (Evening News) https://t.co/mukPbvNPRI",
-      "url": "https://x.com/SIRCHUKSARSENAL/status/2134039124424134749"
+      "text": "Bank of America Pregame Show, Flyers vs Red Wings with @jasonmyrt @BSmithFlyers and @CTherien6 https://t.co/pNL2scGdAF",
+      "url": "https://x.com/ctherien6/status/2134068542248976883"
+    },
+    {
+      "author_id": "845097667877318656",
+      "created_at": "2026-12-18T23:29:24.000Z",
+      "edit_history_tweet_ids": [
+        "2134068541833810135"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 65,
+            "id": "34903414",
+            "start": 55,
+            "username": "jasonmyrt"
+          },
+          {
+            "end": 79,
+            "id": "52601035",
+            "start": 66,
+            "username": "BSmithFlyers"
+          },
+          {
+            "end": 94,
+            "id": "139022852",
+            "start": 84,
+            "username": "ctherien6"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Bank of America Pregame Show, Flyers vs Red Wings with @jasonmyrt @BSmithFlyers and @CTherien6",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2aWZoqzEXBYZbd",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134068584389255169/u7hSC9VU?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134068584389255169/u7hSC9VU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "Flyers Broadcast Network",
+            "unwound_url": "https://x.com/i/broadcasts/2aWZoqzEXBYZbd",
+            "url": "https://t.co/2sBt18KzvW"
+          }
+        ]
+      },
+      "id": "2134068541833810135",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 192,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Bank of America Pregame Show, Flyers vs Red Wings with @jasonmyrt @BSmithFlyers and @CTherien6 https://t.co/2sBt18KzvW",
+      "url": "https://x.com/FlyersBroadcast/status/2134068541833810135"
+    },
+    {
+      "author_id": "459843598",
+      "created_at": "2026-12-19T01:30:22.000Z",
+      "edit_history_tweet_ids": [
+        "2134098985128181946"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "True Blue Podcast | Browns @ Giants | Latest Giants News and Updates",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 92,
+            "expanded_url": "https://x.com/i/broadcasts/2OdNzQmkvRKgaj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134099028157579264/t4sCTKTo?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134099028157579264/t4sCTKTo?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 69,
+            "status": 200,
+            "title": "MacDaGiantsFan",
+            "unwound_url": "https://x.com/i/broadcasts/2OdNzQmkvRKgaj",
+            "url": "https://t.co/OvMoB7EfkF"
+          }
+        ]
+      },
+      "id": "2134098985128181946",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 15,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "True Blue Podcast | Browns @ Giants | Latest Giants News and Updates https://t.co/OvMoB7EfkF",
+      "url": "https://x.com/MacDaGiantsFan/status/2134098985128181946"
+    },
+    {
+      "author_id": "1987595847794823168",
+      "created_at": "2026-12-18T23:57:07.000Z",
+      "edit_history_tweet_ids": [
+        "2134075518605484414"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 33,
+            "start": 26,
+            "tag": "Racism"
+          },
+          {
+            "end": 97,
+            "start": 89,
+            "tag": "Negroes"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Ep6-America was build off #Racism by Non Melanin Human Beings& Stolen Birthrights of #Negroes 1619",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 126,
+            "expanded_url": "https://x.com/i/broadcasts/2kEgBedvYVeOaW",
+            "start": 103,
+            "status": 200,
+            "title": "Who Did You Boycott Today(Negro Descendant)",
+            "unwound_url": "https://x.com/i/broadcasts/2kEgBedvYVeOaW",
+            "url": "https://t.co/IxQc50FpvB"
+          }
+        ]
+      },
+      "id": "2134075518605484414",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Ep6-America was build off #Racism by Non Melanin Human Beings&amp; Stolen Birthrights of #Negroes 1619 https://t.co/IxQc50FpvB",
+      "url": "https://x.com/whodidUboycott/status/2134075518605484414"
+    },
+    {
+      "author_id": "34903414",
+      "created_at": "2026-12-18T23:29:24.000Z",
+      "edit_history_tweet_ids": [
+        "2134068542135837077"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 65,
+            "id": "34903414",
+            "start": 55,
+            "username": "jasonmyrt"
+          },
+          {
+            "end": 79,
+            "id": "52601035",
+            "start": 66,
+            "username": "BSmithFlyers"
+          },
+          {
+            "end": 94,
+            "id": "139022852",
+            "start": 84,
+            "username": "ctherien6"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Bank of America Pregame Show, Flyers vs Red Wings with @jasonmyrt @BSmithFlyers and @CTherien6",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2MEgAQBnpvNabV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134068584682840064/KNvYSP9H?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134068584682840064/KNvYSP9H?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "Jason Myrtetus",
+            "unwound_url": "https://x.com/i/broadcasts/2MEgAQBnpvNabV",
+            "url": "https://t.co/AjRTJoTlGI"
+          }
+        ]
+      },
+      "id": "2134068542135837077",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1082,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Bank of America Pregame Show, Flyers vs Red Wings with @jasonmyrt @BSmithFlyers and @CTherien6 https://t.co/AjRTJoTlGI",
+      "url": "https://x.com/jasonmyrt/status/2134068542135837077"
+    },
+    {
+      "author_id": "1862953297109241856",
+      "created_at": "2026-12-18T23:16:38.000Z",
+      "edit_history_tweet_ids": [
+        "2134065331014439309"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "😈 LIVE | DIPPINDOTTI'S CHARITY TOURNEY | FEEDING AMERICA",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 80,
+            "expanded_url": "https://x.com/i/broadcasts/2zkJoopZPXpmNj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134065373565652992/oAQrHb8v?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134065373565652992/oAQrHb8v?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 57,
+            "status": 200,
+            "title": "lyss",
+            "unwound_url": "https://x.com/i/broadcasts/2zkJoopZPXpmNj",
+            "url": "https://t.co/sjuxjH3vM1"
+          }
+        ]
+      },
+      "id": "2134065331014439309",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 436,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "😈 LIVE | DIPPINDOTTI'S CHARITY TOURNEY | FEEDING AMERICA https://t.co/sjuxjH3vM1",
+      "url": "https://x.com/lifetimeoflyss/status/2134065331014439309"
+    },
+    {
+      "author_id": "85814753",
+      "created_at": "2026-12-19T01:23:07.000Z",
+      "edit_history_tweet_ids": [
+        "2134097162862837774"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Sandesh News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 36,
+            "expanded_url": "https://x.com/i/broadcasts/2mdYNVjXjNJrZY",
+            "start": 13,
+            "status": 200,
+            "title": "Sandesh",
+            "unwound_url": "https://x.com/i/broadcasts/2mdYNVjXjNJrZY",
+            "url": "https://t.co/fdzwf47mOC"
+          }
+        ]
+      },
+      "id": "2134097162862837774",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 259,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Sandesh News https://t.co/fdzwf47mOC",
+      "url": "https://x.com/sandeshnews/status/2134097162862837774"
+    },
+    {
+      "author_id": "29535572",
+      "created_at": "2026-12-19T02:00:18.000Z",
+      "edit_history_tweet_ids": [
+        "2134106520375656957"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Night Owl News Archives - 12/18/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 60,
+            "expanded_url": "https://x.com/i/broadcasts/2OdNzynZAkBZdK",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134106562893418496/gqLpIIGy?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134106562893418496/gqLpIIGy?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 37,
+            "status": 200,
+            "title": "N𝐈Ğ𝕙丅 𝓸𝓦ｌ ⓝ€𝕎ş Archives 🐸",
+            "unwound_url": "https://x.com/i/broadcasts/2OdNzynZAkBZdK",
+            "url": "https://t.co/5uC0WKPPTU"
+          }
+        ]
+      },
+      "id": "2134106520375656957",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Night Owl News Archives - 12/18/2026 https://t.co/5uC0WKPPTU",
+      "url": "https://x.com/DeeStevensvoice/status/2134106520375656957"
+    },
+    {
+      "author_id": "2017026385710370816",
+      "created_at": "2026-12-19T01:20:22.000Z",
+      "edit_history_tweet_ids": [
+        "2134096470357799115"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 36,
+            "id": "557392295",
+            "start": 27,
+            "username": "GregNeft"
+          }
+        ],
+        "urls": [
+          {
+            "description": "The KKFT News at Noon with @GregNeft",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 60,
+            "expanded_url": "https://x.com/i/broadcasts/2brXNOKgzrYpLb",
+            "start": 37,
+            "status": 200,
+            "title": "991FMTalk",
+            "unwound_url": "https://x.com/i/broadcasts/2brXNOKgzrYpLb",
+            "url": "https://t.co/z1NOrj7JpB"
+          }
+        ]
+      },
+      "id": "2134096470357799115",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "The KKFT News at Noon with @GregNeft https://t.co/z1NOrj7JpB",
+      "url": "https://x.com/991FMTalk/status/2134096470357799115"
+    },
+    {
+      "author_id": "882380500098105344",
+      "created_at": "2026-12-19T02:00:19.000Z",
+      "edit_history_tweet_ids": [
+        "2134106522187714631"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Night Owl News Archives - 12/18/2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 60,
+            "expanded_url": "https://x.com/i/broadcasts/2LPNvEQMeeRkMY",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134106564600401920/prvPGmix?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134106564600401920/prvPGmix?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 37,
+            "status": 200,
+            "title": "Orlando Munguia",
+            "unwound_url": "https://x.com/i/broadcasts/2LPNvEQMeeRkMY",
+            "url": "https://t.co/zONrNqiEXi"
+          }
+        ]
+      },
+      "id": "2134106522187714631",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Night Owl News Archives - 12/18/2026 https://t.co/zONrNqiEXi",
+      "url": "https://x.com/tiresumcash/status/2134106522187714631"
+    },
+    {
+      "author_id": "2074459588703727616",
+      "created_at": "2026-12-18T23:52:45.000Z",
+      "edit_history_tweet_ids": [
+        "2134074418405974390"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "DRUBK, HIGH, WORK AT 6AM, BUT GTA!{420 ACROSS AMERICA EP. 55}{KICK PARTNER}~{LIVE REVIEWS WEEKLY}~{RIPS FOR FOLLOWS}",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 140,
+            "expanded_url": "https://x.com/i/broadcasts/2ybJzbJprMBnAn",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2134074460885962752/8NEu5HzS?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134074460885962752/8NEu5HzS?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 117,
+            "status": 200,
+            "title": "Shade",
+            "unwound_url": "https://x.com/i/broadcasts/2ybJzbJprMBnAn",
+            "url": "https://t.co/AqfisL6pRE"
+          }
+        ]
+      },
+      "id": "2134074418405974390",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "DRUBK, HIGH, WORK AT 6AM, BUT GTA!{420 ACROSS AMERICA EP. 55}{KICK PARTNER}~{LIVE REVIEWS WEEKLY}~{RIPS FOR FOLLOWS} https://t.co/AqfisL6pRE",
+      "url": "https://x.com/ShadeSmokes/status/2134074418405974390"
     }
   ],
   "users": [
-    {
-      "id": "1644072341104672774",
-      "name": "Rosanne Miller",
-      "public_metrics": {
-        "followers_count": 3922,
-        "following_count": 3402,
-        "like_count": 185085,
-        "listed_count": 24,
-        "media_count": 9085,
-        "tweet_count": 223525
-      },
-      "username": "RosanneMil3145",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "35315192",
-      "name": "Zev Shalev",
-      "public_metrics": {
-        "followers_count": 49812,
-        "following_count": 7227,
-        "like_count": 13004,
-        "listed_count": 370,
-        "media_count": 3171,
-        "tweet_count": 27446
-      },
-      "username": "ZevShalev",
-      "verified": true,
-      "verified_type": "blue"
-    },
     {
       "id": "1586216598956048384",
       "name": "Democrats for Trump",
@@ -515,9 +1533,24 @@
         "like_count": 6339,
         "listed_count": 11,
         "media_count": 1012,
-        "tweet_count": 18432
+        "tweet_count": 18434
       },
       "username": "DemsFor_Trump",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1039015705",
+      "name": "News Nation",
+      "public_metrics": {
+        "followers_count": 397983,
+        "following_count": 17,
+        "like_count": 1956,
+        "listed_count": 769,
+        "media_count": 309145,
+        "tweet_count": 622417
+      },
+      "username": "NewsNationTV",
       "verified": true,
       "verified_type": "blue"
     },
@@ -525,7 +1558,7 @@
       "id": "2079977829572501504",
       "name": "On Tap News",
       "public_metrics": {
-        "followers_count": 1409,
+        "followers_count": 1411,
         "following_count": 76,
         "like_count": 25,
         "listed_count": 3,
@@ -537,47 +1570,32 @@
       "verified_type": "blue"
     },
     {
-      "id": "1267857595647307776",
-      "name": "Ace 🇺🇲",
+      "id": "1270489357208649728",
+      "name": "Dr. Joseph Ford Cotto",
       "public_metrics": {
-        "followers_count": 10955,
-        "following_count": 1077,
-        "like_count": 180290,
-        "listed_count": 55,
-        "media_count": 1993,
-        "tweet_count": 66454
+        "followers_count": 126533,
+        "following_count": 104854,
+        "like_count": 121207,
+        "listed_count": 530,
+        "media_count": 5199,
+        "tweet_count": 540255
       },
-      "username": "ace_afire",
+      "username": "JosephFordCotto",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "98992586",
-      "name": "Jimmy Dore",
+      "id": "1592394953346334720",
+      "name": "Myriam Carlyle",
       "public_metrics": {
-        "followers_count": 732667,
-        "following_count": 2295,
-        "like_count": 162704,
-        "listed_count": 3881,
-        "media_count": 7974,
-        "tweet_count": 54177
+        "followers_count": 4656,
+        "following_count": 7501,
+        "like_count": 66713,
+        "listed_count": 1,
+        "media_count": 702,
+        "tweet_count": 62754
       },
-      "username": "jimmy_dore",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1528449740173606914",
-      "name": "thefrontporchconservative",
-      "public_metrics": {
-        "followers_count": 1013,
-        "following_count": 1445,
-        "like_count": 13084,
-        "listed_count": 4,
-        "media_count": 667,
-        "tweet_count": 23662
-      },
-      "username": "thefrontporchc1",
+      "username": "MyriamCarlyle",
       "verified": true,
       "verified_type": "blue"
     },
@@ -585,224 +1603,104 @@
       "id": "1189608528950054913",
       "name": "Bek Lover",
       "public_metrics": {
-        "followers_count": 21892,
-        "following_count": 621,
+        "followers_count": 21896,
+        "following_count": 622,
         "like_count": 2232,
         "listed_count": 49,
         "media_count": 1626,
-        "tweet_count": 6988
+        "tweet_count": 6989
       },
       "username": "BekLoverNYC",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1367531",
-      "name": "Fox News",
+      "id": "1310428943460294657",
+      "name": "The Daily Discourse",
       "public_metrics": {
-        "followers_count": 29436366,
-        "following_count": 186,
-        "like_count": 39,
-        "listed_count": 80767,
-        "media_count": 188476,
-        "tweet_count": 712013
+        "followers_count": 7979,
+        "following_count": 528,
+        "like_count": 11471,
+        "listed_count": 11,
+        "media_count": 1783,
+        "tweet_count": 11781
       },
-      "username": "FoxNews",
+      "username": "TheDDiscourse",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "951102264",
-      "name": "McGill Media",
+      "id": "1694304501048434688",
+      "name": "Brett C Collins",
       "public_metrics": {
-        "followers_count": 26262,
-        "following_count": 555,
-        "like_count": 20567,
-        "listed_count": 340,
-        "media_count": 29395,
-        "tweet_count": 78579
-      },
-      "username": "GoMcGillMedia",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "940430173517811714",
-      "name": "Jeffrey Pedersen",
-      "public_metrics": {
-        "followers_count": 182314,
-        "following_count": 42542,
-        "like_count": 345216,
-        "listed_count": 697,
-        "media_count": 52977,
-        "tweet_count": 149336
-      },
-      "username": "intheMatrixxx",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1879644163769335808",
-      "name": "The White House",
-      "public_metrics": {
-        "followers_count": 5370368,
-        "following_count": 5,
-        "like_count": 274,
-        "listed_count": 9656,
-        "media_count": 7732,
-        "tweet_count": 21612
-      },
-      "username": "WhiteHouse",
-      "verified": true,
-      "verified_type": "government"
-    },
-    {
-      "id": "14336645",
-      "name": "Barry Cunningham",
-      "public_metrics": {
-        "followers_count": 77204,
-        "following_count": 15265,
-        "like_count": 200038,
-        "listed_count": 757,
-        "media_count": 20781,
-        "tweet_count": 90277
-      },
-      "username": "barrycunningham",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "42548887",
-      "name": "Diya TV",
-      "public_metrics": {
-        "followers_count": 2552,
-        "following_count": 2046,
-        "like_count": 2771,
-        "listed_count": 79,
-        "media_count": 3569,
-        "tweet_count": 18439
-      },
-      "username": "DiyaTV",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1900375238548086788",
-      "name": "MAGNO NEWS WORLD",
-      "public_metrics": {
-        "followers_count": 2947,
-        "following_count": 278,
-        "like_count": 29,
-        "listed_count": 16,
-        "media_count": 48,
-        "tweet_count": 2370
-      },
-      "username": "magnonewsworld",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1053941908722991105",
-      "name": "MEAWW News",
-      "public_metrics": {
-        "followers_count": 279,
-        "following_count": 38,
-        "like_count": 13,
-        "listed_count": 1,
-        "media_count": 7122,
-        "tweet_count": 7769
-      },
-      "username": "meawwcom",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1585667220591345674",
-      "name": "Badlands Media",
-      "public_metrics": {
-        "followers_count": 47539,
-        "following_count": 49,
-        "like_count": 3362,
-        "listed_count": 137,
-        "media_count": 3648,
-        "tweet_count": 31294
-      },
-      "username": "BadlandsMedia_",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1884415074489503744",
-      "name": "\" SCRAMBLEPAD \"",
-      "public_metrics": {
-        "followers_count": 5,
-        "following_count": 75,
-        "like_count": 934,
+        "followers_count": 234,
+        "following_count": 104,
+        "like_count": 1517,
         "listed_count": 0,
-        "media_count": 484,
-        "tweet_count": 923
+        "media_count": 211,
+        "tweet_count": 4955
       },
-      "username": "Scramblepad",
+      "username": "WeAreRiseFree",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1541353538491764736",
+      "name": "David",
+      "public_metrics": {
+        "followers_count": 4276,
+        "following_count": 80,
+        "like_count": 26504,
+        "listed_count": 42,
+        "media_count": 10135,
+        "tweet_count": 55958
+      },
+      "username": "TruthDebates",
       "verified": false,
       "verified_type": "none"
     },
     {
-      "id": "875800820167712768",
-      "name": "THE JIM PRICE SHOW",
+      "id": "1493332393268293637",
+      "name": "Dar☦︎h Geeoff ☧",
       "public_metrics": {
-        "followers_count": 3478,
-        "following_count": 1804,
-        "like_count": 74536,
-        "listed_count": 4,
-        "media_count": 390,
-        "tweet_count": 38768
+        "followers_count": 2528,
+        "following_count": 4779,
+        "like_count": 90356,
+        "listed_count": 12,
+        "media_count": 8308,
+        "tweet_count": 39892
       },
-      "username": "thejimpriceshow",
+      "username": "GeoffKlein3",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1228624033731825665",
-      "name": "Circle Of Debate",
+      "id": "36549922",
+      "name": "Honest Ash",
       "public_metrics": {
-        "followers_count": 2372,
-        "following_count": 3017,
-        "like_count": 39504,
-        "listed_count": 6,
-        "media_count": 2554,
-        "tweet_count": 41892
+        "followers_count": 19623,
+        "following_count": 1968,
+        "like_count": 34764,
+        "listed_count": 57,
+        "media_count": 2593,
+        "tweet_count": 14281
       },
-      "username": "CircleOfDebate",
+      "username": "realhonestash",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1347646592447176704",
-      "name": "Cryptomancc り乇 ᄃんひ๓ｱ",
+      "id": "1488975065442045952",
+      "name": "The Red Pill",
       "public_metrics": {
-        "followers_count": 22773,
-        "following_count": 15475,
-        "like_count": 72030,
-        "listed_count": 108,
-        "media_count": 11897,
-        "tweet_count": 35469
+        "followers_count": 2833,
+        "following_count": 40,
+        "like_count": 3643,
+        "listed_count": 20,
+        "media_count": 359,
+        "tweet_count": 2576
       },
-      "username": "cryptomancc",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1917340261",
-      "name": "Sean Mike Kelly",
-      "public_metrics": {
-        "followers_count": 81393,
-        "following_count": 3293,
-        "like_count": 65080,
-        "listed_count": 232,
-        "media_count": 7280,
-        "tweet_count": 9928
-      },
-      "username": "seankelly25",
+      "username": "RedPillActual",
       "verified": true,
       "verified_type": "blue"
     },
@@ -812,7 +1710,7 @@
       "public_metrics": {
         "followers_count": 517,
         "following_count": 8,
-        "like_count": 1060,
+        "like_count": 1063,
         "listed_count": 0,
         "media_count": 20,
         "tweet_count": 564
@@ -822,17 +1720,167 @@
       "verified_type": "blue"
     },
     {
-      "id": "1202344233857880065",
-      "name": "Sir Chuks",
+      "id": "139022852",
+      "name": "Chris Therien",
       "public_metrics": {
-        "followers_count": 2281,
-        "following_count": 1735,
-        "like_count": 1438,
-        "listed_count": 1,
-        "media_count": 1276,
-        "tweet_count": 4568
+        "followers_count": 38220,
+        "following_count": 1177,
+        "like_count": 26123,
+        "listed_count": 506,
+        "media_count": 461,
+        "tweet_count": 20349
       },
-      "username": "SIRCHUKSARSENAL",
+      "username": "ctherien6",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "845097667877318656",
+      "name": "Flyers Broadcast Network",
+      "public_metrics": {
+        "followers_count": 5806,
+        "following_count": 18,
+        "like_count": 507,
+        "listed_count": 90,
+        "media_count": 835,
+        "tweet_count": 2351
+      },
+      "username": "FlyersBroadcast",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "459843598",
+      "name": "MacDaGiantsFan",
+      "public_metrics": {
+        "followers_count": 542,
+        "following_count": 785,
+        "like_count": 14034,
+        "listed_count": 0,
+        "media_count": 458,
+        "tweet_count": 3296
+      },
+      "username": "MacDaGiantsFan",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1987595847794823168",
+      "name": "Who Did You Boycott Today(Negro Descendant)",
+      "public_metrics": {
+        "followers_count": 394,
+        "following_count": 363,
+        "like_count": 1170,
+        "listed_count": 0,
+        "media_count": 7764,
+        "tweet_count": 11069
+      },
+      "username": "whodidUboycott",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "34903414",
+      "name": "Jason Myrtetus",
+      "public_metrics": {
+        "followers_count": 39657,
+        "following_count": 801,
+        "like_count": 3214,
+        "listed_count": 383,
+        "media_count": 3267,
+        "tweet_count": 76573
+      },
+      "username": "jasonmyrt",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1862953297109241856",
+      "name": "lyss",
+      "public_metrics": {
+        "followers_count": 4741,
+        "following_count": 205,
+        "like_count": 4951,
+        "listed_count": 3,
+        "media_count": 712,
+        "tweet_count": 3012
+      },
+      "username": "lifetimeoflyss",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "85814753",
+      "name": "Sandesh",
+      "public_metrics": {
+        "followers_count": 520015,
+        "following_count": 2,
+        "like_count": 1748,
+        "listed_count": 373,
+        "media_count": 231752,
+        "tweet_count": 472234
+      },
+      "username": "sandeshnews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "29535572",
+      "name": "N𝐈Ğ𝕙丅 𝓸𝓦ｌ ⓝ€𝕎ş Archives 🐸",
+      "public_metrics": {
+        "followers_count": 1751,
+        "following_count": 4379,
+        "like_count": 31286,
+        "listed_count": 7,
+        "media_count": 6498,
+        "tweet_count": 24204
+      },
+      "username": "DeeStevensvoice",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2017026385710370816",
+      "name": "991FMTalk",
+      "public_metrics": {
+        "followers_count": 48,
+        "following_count": 85,
+        "like_count": 758,
+        "listed_count": 0,
+        "media_count": 174,
+        "tweet_count": 793
+      },
+      "username": "991FMTalk",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "882380500098105344",
+      "name": "Orlando Munguia",
+      "public_metrics": {
+        "followers_count": 1819,
+        "following_count": 1541,
+        "like_count": 12553,
+        "listed_count": 4,
+        "media_count": 1867,
+        "tweet_count": 24879
+      },
+      "username": "tiresumcash",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2074459588703727616",
+      "name": "Shade",
+      "public_metrics": {
+        "followers_count": 122,
+        "following_count": 85,
+        "like_count": 4335,
+        "listed_count": 8,
+        "media_count": 424,
+        "tweet_count": 6380
+      },
+      "username": "ShadeSmokes",
       "verified": true,
       "verified_type": "blue"
     }
