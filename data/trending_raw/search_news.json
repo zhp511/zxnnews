@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T12:07:22Z",
+  "fetched_at": "2026-12-19T14:08:09Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -16,6 +16,75 @@
     ]
   },
   "data": [
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2134266245465907430"
+        },
+        {
+          "post_id": "2134264988055540012"
+        },
+        {
+          "post_id": "2134267503329362371"
+        },
+        {
+          "post_id": "2134215862219370950"
+        },
+        {
+          "post_id": "2134266245465907430"
+        },
+        {
+          "post_id": "2134267503329362371"
+        },
+        {
+          "post_id": "2134280087327375608"
+        },
+        {
+          "post_id": "2134264988055540012"
+        },
+        {
+          "post_id": "2134214968098931135"
+        },
+        {
+          "post_id": "2134269577328721988"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Republican Party",
+            "Fox News",
+            "Trump administration",
+            "Democratic Party"
+          ],
+          "people": [
+            "Ron DeSantis",
+            "Mark Levin"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "News",
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Ron DeSantis recalled his narrow 2018 Florida win, declaring he earned full executive power and planned to use it fully. He contrasted that decisiveness with Republicans who govern timidly.",
+      "id": "2134270901247947201",
+      "name": "DeSantis Urges Bolder GOP Leadership Amid 2028 Speculation",
+      "summary": "On Fox News with Mark Levin, Florida Gov. Ron DeSantis called for stronger Republican leadership, noting Florida's shift from 300,000 more registered Democrats to 1.5 million more Republicans since 2018. He warned the national GOP brand remains weak, predicting a Democrat win in a hypothetical presidential race today due to voter exhaustion. The comments coincide with 2028 talk, where J.D. Vance leads prediction markets at 32%, Marco Rubio at 24%, and DeSantis at 12%; Rubio reportedly leans against running if Vance does.",
+      "updated_at": "2026-12-19T13:00:52.000Z",
+      "url": "https://x.com/i/trending/2134270901247947201"
+    },
     {
       "category": "News",
       "cluster_posts_results": [
@@ -214,75 +283,6 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2134004354281767092"
-        },
-        {
-          "post_id": "2133993221692801455"
-        },
-        {
-          "post_id": "2133973358739894429"
-        },
-        {
-          "post_id": "2134030295468802274"
-        },
-        {
-          "post_id": "2134004354281767092"
-        },
-        {
-          "post_id": "2134039454105120966"
-        },
-        {
-          "post_id": "2133991273090420946"
-        },
-        {
-          "post_id": "2134069803543368066"
-        },
-        {
-          "post_id": "2134030295468802274"
-        },
-        {
-          "post_id": "2133973358739894429"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "first 100 days of 120th Congress"
-          ],
-          "organizations": [
-            "House",
-            "Senate",
-            "ICE"
-          ],
-          "people": [
-            "Hakeem Jeffries",
-            "Chuck Schumer"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Standing with Sen. Elizabeth Warren on Capitol Hill, Chuck Schumer promised a fast start to help American families with lower costs and key fixes.",
-      "id": "2133981213467791593",
-      "name": "Schumer Unveils Democrats' First 100-Day Agenda for New Congress",
-      "summary": "Senate Democratic Leader Chuck Schumer announced his party's 100-day priorities on Friday, including ending the war in Iran, banning congressional stock trading, raising the minimum wage, capping insulin costs, and putting strong AI guardrails in place. House Leader Hakeem Jeffries outlined a matching 100-hour plan with steps like reversing Medicaid cuts and repealing Trump tariffs. Schumer called these quick actions a 'down payment' on affordability, set to begin when Democrats take control of both chambers in January, even without Republican backing.",
-      "updated_at": "2026-12-19T11:35:52.000Z",
-      "url": "https://x.com/i/trending/2133981213467791593"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
           "post_id": "2133659712378093684"
         },
         {
@@ -351,6 +351,76 @@
       "category": "News",
       "cluster_posts_results": [
         {
+          "post_id": "2134004354281767092"
+        },
+        {
+          "post_id": "2133993221692801455"
+        },
+        {
+          "post_id": "2133973358739894429"
+        },
+        {
+          "post_id": "2134030295468802274"
+        },
+        {
+          "post_id": "2134004354281767092"
+        },
+        {
+          "post_id": "2134039454105120966"
+        },
+        {
+          "post_id": "2133991273090420946"
+        },
+        {
+          "post_id": "2134069803543368066"
+        },
+        {
+          "post_id": "2134030295468802274"
+        },
+        {
+          "post_id": "2133973358739894429"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "House Democrats",
+            "Senate Democrats",
+            "ICE"
+          ],
+          "people": [
+            "Hakeem Jeffries",
+            "Chuck Schumer",
+            "Donald Trump"
+          ],
+          "places": [
+            "Capitol Hill"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Standing with Sen. Elizabeth Warren on Capitol Hill, Chuck Schumer promised a fast start to help American families with lower costs and key fixes.",
+      "id": "2133981213467791593",
+      "name": "Schumer Unveils Democrats' First 100-Day Agenda for New Congress",
+      "summary": "Senate Democratic Leader Chuck Schumer announced his party's 100-day priorities on Friday, including ending the war in Iran, banning congressional stock trading, raising the minimum wage, capping insulin costs, and putting strong AI guardrails in place. House Leader Hakeem Jeffries outlined a matching 100-hour plan with steps like reversing Medicaid cuts and repealing Trump tariffs. Schumer called these quick actions a 'down payment' on affordability, set to begin when Democrats take control of both chambers in January, even without Republican backing.",
+      "updated_at": "2026-12-19T11:35:52.000Z",
+      "url": "https://x.com/i/trending/2133981213467791593"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
           "post_id": "2134047819271229495"
         },
         {
@@ -408,6 +478,76 @@
       "summary": "The new law requires the Justice Department to release more Jeffrey Epstein records and lets state attorneys general, district attorneys, Congress members, and survivors sue if documents are withheld. Trump vetoed it on December 16 over constitutional issues and victim privacy risks, but the House voted 415-5 and Senate 98-1 to override the next day. Online discussions highlight debates over its constitutionality, drawing irony-filled parallels to the Laken Riley Act that Trump signed, with Rep. Thomas Massie defending the similar enforcement language and the Justice Department eyeing a court challenge.",
       "updated_at": "2026-12-19T01:43:56.000Z",
       "url": "https://x.com/i/trending/2134100025756242231"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2133990544565207152"
+        },
+        {
+          "post_id": "2134088840130310169"
+        },
+        {
+          "post_id": "2134001044002603328"
+        },
+        {
+          "post_id": "2134000629614088350"
+        },
+        {
+          "post_id": "2134031274595570000"
+        },
+        {
+          "post_id": "2134002004053643440"
+        },
+        {
+          "post_id": "2133990544565207152"
+        },
+        {
+          "post_id": "2134001044002603328"
+        },
+        {
+          "post_id": "2134000629614088350"
+        },
+        {
+          "post_id": "2134088840130310169"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "AmericaFest"
+          ],
+          "organizations": [
+            "Turning Point USA",
+            "Pentagon"
+          ],
+          "people": [
+            "Pete Hegseth"
+          ],
+          "places": [
+            "AmericaFest"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "News",
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Standing before a flag-draped stage in Phoenix, Defense Secretary Pete Hegseth boiled down his vision for America to four straightforward words that lit up the crowd.",
+      "id": "2134004336321601967",
+      "name": "Hegseth Outlines Defense Pillars: Bibles, Babies, Borders, Bullets",
+      "summary": "At Turning Point USA’s AmericaFest conference on Friday, Hegseth presented the 'four B’s'—Bibles for faith over big government, babies for protecting life and building families, borders for strict immigration enforcement, and bullets for a robust military and gun rights. He urged the audience to embrace traditional gender roles, called college a scam based on his Princeton and Harvard experiences, and dismissed social studies as fake. The speech, later posted online, drew cheers from supporters for its bold traditional values and sharp rebukes from critics who saw it as unfit for a top defense official amid global tensions.",
+      "updated_at": "2026-12-19T12:36:46.000Z",
+      "url": "https://x.com/i/trending/2134004336321601967"
     },
     {
       "category": "News",
@@ -544,139 +684,6 @@
       "summary": "Senate Democrats celebrated blocking Eric Ueland, a longtime Republican and deputy at the Office of Management and Budget, from a confirmation vote to lead the Government Accountability Office. Minority Leader Chuck Schumer negotiated with Majority Leader John Thune to remove Ueland from the year-end nominee list, after Democrats threatened procedural delays on other votes. Critics saw Ueland as too close to Trump for the nonpartisan role that investigates waste and fraud, while supporters highlighted his experience. The move leaves the GAO without a permanent leader as Democrats prepare to take Senate control in January.",
       "updated_at": "2026-12-18T20:29:36.000Z",
       "url": "https://x.com/i/trending/2133653508880572675"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2133660848082096393"
-        },
-        {
-          "post_id": "2133944030182441319"
-        },
-        {
-          "post_id": "2133752273520181539"
-        },
-        {
-          "post_id": "2133958169332253142"
-        },
-        {
-          "post_id": "2133944030182441319"
-        },
-        {
-          "post_id": "2133964874539827336"
-        },
-        {
-          "post_id": "2133970729507164600"
-        },
-        {
-          "post_id": "2133958226752500207"
-        },
-        {
-          "post_id": "2133937327785554350"
-        },
-        {
-          "post_id": "2134001324497019210"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "2026 midterms"
-          ],
-          "organizations": [
-            "Heritage Foundation"
-          ],
-          "people": [
-            "Kevin Roberts"
-          ],
-          "places": [
-            "Michigan"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Kevin Roberts didn't hold back at the National Press Club, pinning Republican midterm defeats on a 'complacent, lethargic, entitled' Senate majority.",
-      "id": "2133993269600333975",
-      "name": "Heritage President Blames Senate Republicans for Midterm Losses",
-      "summary": "Roberts, president of the Heritage Foundation, argued the losses stemmed from Senate failures on border security and crime, not poor messaging, after Democrats took both chambers in November 2026. Speaker Mike Johnson countered by touting tax cuts, spending reductions, and other achievements despite obstacles. Data shows the 119th Congress passed few laws, fueling divided reactions and party tensions over accountability.",
-      "updated_at": "2026-12-18T21:30:43.000Z",
-      "url": "https://x.com/i/trending/2133993269600333975"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2133905843028398297"
-        },
-        {
-          "post_id": "2134047467263955227"
-        },
-        {
-          "post_id": "2134042819841138917"
-        },
-        {
-          "post_id": "2134080984421130391"
-        },
-        {
-          "post_id": "2134083554229604361"
-        },
-        {
-          "post_id": "2134047467263955227"
-        },
-        {
-          "post_id": "2134030746570444854"
-        },
-        {
-          "post_id": "2134042819841138917"
-        },
-        {
-          "post_id": "2134080984421130391"
-        },
-        {
-          "post_id": "2134036689722941710"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "2008 financial crisis"
-          ],
-          "organizations": [],
-          "people": [],
-          "places": [
-            "United States",
-            "France"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Business & Finance"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Back in 1980, the U.S. and France were neck-and-neck in GDP per capita. A new chart shows America pulling far ahead by 2026, sparking wide-ranging views on why.",
-      "id": "2134108053381276019",
-      "name": "Chart Reveals U.S. GDP Per Capita Surge Past France Since 1980",
-      "summary": "David Galbraith's chart, using IMF data in constant 2021 dollars, tracks U.S. GDP per capita from $35,122 in 1980 to a projected $95,212 in 2026, while France rises from $32,813 to $68,852. The gap widened sharply after the 2008 crisis, with critics like economist Daniel Lacalle blaming France's socialist policies and others calling it an indictment of Europe's social democratic model. Defenders note French workers average fewer hours—about 20% less than Americans—opting for leisure over income, while debates also touch on productivity, debt, and work culture.",
-      "updated_at": "2026-12-19T02:15:20.000Z",
-      "url": "https://x.com/i/trending/2134108053381276019"
     }
   ]
 }
