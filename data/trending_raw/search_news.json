@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T22:01:42Z",
+  "fetched_at": "2026-12-20T00:07:42Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -16,6 +16,75 @@
     ]
   },
   "data": [
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2134329472497389887"
+        },
+        {
+          "post_id": "2134063843475362054"
+        },
+        {
+          "post_id": "2134061923641553023"
+        },
+        {
+          "post_id": "2134329332118306900"
+        },
+        {
+          "post_id": "2134289813608272323"
+        },
+        {
+          "post_id": "2134329472497389887"
+        },
+        {
+          "post_id": "2134329332118306900"
+        },
+        {
+          "post_id": "2134289813608272323"
+        },
+        {
+          "post_id": "2134293636162732320"
+        },
+        {
+          "post_id": "2134309722971074934"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "AmericaFest"
+          ],
+          "organizations": [
+            "Turning Point USA"
+          ],
+          "people": [
+            "Curt Mills",
+            "Will Chamberlain"
+          ],
+          "places": [
+            "AmericaFest"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Curt Mills stepped onstage in Phoenix and called the U.S.-Israel alliance a drag on the America First agenda, sparking boos, applause, and a divided crowd.",
+      "id": "2134345993999245668",
+      "name": "Conservative Split Emerges Over U.S.-Israel Ties at AmericaFest",
+      "summary": "At Turning Point USA’s AmericaFest, Curt Mills of The American Conservative debated Will Chamberlain on the future of conservative support for Israel. Mills argued the relationship undermines MAGA priorities, fuels Iran conflicts, and brings cultural shifts, dismissing biblical ties to modern Israel and admitting uncertainty about Iran as an enemy. Chamberlain countered by highlighting Iran's threats like 'death to America day' and defended Israel's actions post-October 7. The exchange revealed generational rifts, with younger attendees more skeptical, turning foreign policy into a growing conservative flashpoint.",
+      "updated_at": "2026-12-19T21:21:44.000Z",
+      "url": "https://x.com/i/trending/2134345993999245668"
+    },
     {
       "category": "News",
       "cluster_posts_results": [
@@ -90,75 +159,6 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2134004354281767092"
-        },
-        {
-          "post_id": "2134039454105120966"
-        },
-        {
-          "post_id": "2134277605746704672"
-        },
-        {
-          "post_id": "2134341951818191091"
-        },
-        {
-          "post_id": "2133991273090420946"
-        },
-        {
-          "post_id": "2134327326175318059"
-        },
-        {
-          "post_id": "2134069803543368066"
-        },
-        {
-          "post_id": "2134030295468802274"
-        },
-        {
-          "post_id": "2134059324637135149"
-        },
-        {
-          "post_id": "2133973358739894429"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "Democrats' first 100 hours in new Congress"
-          ],
-          "organizations": [
-            "House Democrats"
-          ],
-          "people": [
-            "Hakeem Jeffries",
-            "Donald Trump"
-          ],
-          "places": [
-            "House of Representatives"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Chuck Schumer stood with Sens. Elizabeth Warren and Cory Booker at a Capitol press conference, laying out bold first steps to cut costs and boost accountability right from day one.",
-      "id": "2133981213467791593",
-      "name": "Schumer and Jeffries Unveil Democratic 100-Day Agendas for New Congress",
-      "summary": "Senate Democratic Leader Chuck Schumer detailed a 100-day agenda on Dec. 18 that includes ending the war in Iran, banning congressional stock trading, raising the minimum wage, reversing Medicaid cuts, and capping insulin at $35. House Democratic Leader Hakeem Jeffries outlined a matching 100-hour plan starting with similar moves like repealing Trump tariffs, restoring ACA tax credits, and advancing AI guardrails. The leaders, who met this week, aim to prioritize affordability and ethics after Democratic midterm wins, though Republicans like Rep. Jim Jordan predict pushback on investigations and spending.",
-      "updated_at": "2026-12-19T19:59:29.000Z",
-      "url": "https://x.com/i/trending/2133981213467791593"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
           "post_id": "2134327326175318059"
         },
         {
@@ -177,33 +177,94 @@
           "post_id": "2134327326175318059"
         },
         {
-          "post_id": "2134333639462633717"
-        },
-        {
           "post_id": "2134341058947666353"
         },
         {
-          "post_id": "2134350622514188428"
+          "post_id": "2134333639462633717"
         },
         {
           "post_id": "2134386386304418165"
+        },
+        {
+          "post_id": "2134350622514188428"
         }
       ],
       "contexts": {
         "entities": {
-          "events": [
-            "2028 Republican presidential nomination"
-          ],
+          "events": [],
           "organizations": [
-            "Fox News",
-            "House of Representatives"
+            "House Republican",
+            "Fox News"
           ],
           "people": [
-            "Jim Jordan"
+            "Jim Jordan",
+            "Kayleigh McEnany"
           ],
-          "places": [
-            "Washington, D.C."
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "On Fox News, incoming House GOP leader Jim Jordan warned of tough times ahead for President Trump and Republicans once Democrats control the House.",
+      "id": "2134357591157543263",
+      "name": "Jim Jordan Predicts Democrats Will Impeach Trump Again in New Congress",
+      "summary": "During an interview on 'Saturday in America' with Kayleigh McEnany, Jordan predicted Democrats would impeach Trump a second time, target his cabinet, private sector figures, and even potential 2028 GOP nominees. He contrasted this with Republicans' focus on facts amid what he called Democrats' weaponized oversight, following reports that Hakeem Jeffries hasn't ruled out impeachment. Despite the clashes, Jordan noted he's met Jeffries and stays open to bipartisan legislation on issues like affordability.",
+      "updated_at": "2026-12-19T21:20:07.000Z",
+      "url": "https://x.com/i/trending/2134357591157543263"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2134395911996379167"
+        },
+        {
+          "post_id": "2134341951818191091"
+        },
+        {
+          "post_id": "2134353228078756211"
+        },
+        {
+          "post_id": "2134368218831581345"
+        },
+        {
+          "post_id": "2134362044509896900"
+        },
+        {
+          "post_id": "2134341951818191091"
+        },
+        {
+          "post_id": "2134395911996379167"
+        },
+        {
+          "post_id": "2134362044509896900"
+        },
+        {
+          "post_id": "2134353228078756211"
+        },
+        {
+          "post_id": "2134368218831581345"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "House Democrats"
           ],
+          "people": [
+            "Hakeem Jeffries"
+          ],
+          "places": [],
           "products": []
         },
         "finance": {
@@ -218,12 +279,12 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "On Fox News, incoming House GOP leader Jim Jordan warned of tough times ahead for President Trump and Republicans once Democrats control the House.",
-      "id": "2134357591157543263",
-      "name": "Jim Jordan Predicts Democrats Will Impeach Trump Again in New Congress",
-      "summary": "During an interview on 'Saturday in America' with Kayleigh McEnany, Jordan predicted Democrats would impeach Trump a second time, target his cabinet, private sector figures, and even potential 2028 GOP nominees. He contrasted this with Republicans' focus on facts amid what he called Democrats' weaponized oversight, following reports that Hakeem Jeffries hasn't ruled out impeachment. Despite the clashes, Jordan noted he's met Jeffries and stays open to bipartisan legislation on issues like affordability.",
-      "updated_at": "2026-12-19T21:20:07.000Z",
-      "url": "https://x.com/i/trending/2134357591157543263"
+      "hook": "House Democratic Leader Hakeem Jeffries laid out a bold starting lineup for the new Congress, zeroing in on families' healthcare costs and everyday pocketbook relief.",
+      "id": "2134429894046093806",
+      "name": "Hakeem Jeffries Unveils House Democrats' First 100 Hours Agenda",
+      "summary": "On a private caucus call, Jeffries detailed priorities for the first 100 hours after Congress convenes January 3, including reversing Medicaid cuts, repealing Trump tariffs, and steps to end the Iran conflict. The broader first-month plan adds restoring ACA tax credits, capping insulin at $35, raising the minimum wage, expanding the child tax credit, and protecting workers' rights via the PRO Act. Democrats also pledge to block funding for what Jeffries calls Trump's 'violent mass deportation machine,' targeting law-abiding communities like Somali refugees, as they gear up to lead the House amid expected clashes on spending and trade.",
+      "updated_at": "2026-12-19T23:33:54.000Z",
+      "url": "https://x.com/i/trending/2134429894046093806"
     },
     {
       "category": "News",
@@ -434,34 +495,34 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2134366975984128423"
+          "post_id": "2133993086229615039"
         },
         {
-          "post_id": "2134362225435721924"
+          "post_id": "2133999410837152111"
         },
         {
-          "post_id": "2134367903646638350"
+          "post_id": "2134300556726342036"
         },
         {
-          "post_id": "2134367078169682425"
+          "post_id": "2134377294894621059"
         },
         {
-          "post_id": "2134369425826738598"
+          "post_id": "2134335334813229334"
         },
         {
-          "post_id": "2134366149592653958"
+          "post_id": "2134316437540159690"
         },
         {
-          "post_id": "2134367078169682425"
+          "post_id": "2134339202695467072"
         },
         {
-          "post_id": "2134393333279523228"
+          "post_id": "2134337789328306517"
         },
         {
-          "post_id": "2134367903646638350"
+          "post_id": "2134335334813229334"
         },
         {
-          "post_id": "2134369226098106438"
+          "post_id": "2134333463784497508"
         }
       ],
       "contexts": {
@@ -470,10 +531,10 @@
             "AmericaFest"
           ],
           "organizations": [
-            "Turning Point USA"
+            "Frankfurt School"
           ],
           "people": [
-            "Brandon Gill"
+            "Pete Hegseth"
           ],
           "places": [
             "AmericaFest"
@@ -491,81 +552,12 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Standing before a cheering young crowd, Texas Congressman Brandon Gill laid out a clear vision for immigration and America's future, drawing standing ovations with every key point.",
-      "id": "2134374647709810900",
-      "name": "Congressman Gill Urges Assimilation and Cultural Preservation at AmericaFest",
-      "summary": "At Turning Point USA’s AmericaFest 2026 in Phoenix on December 19, the youngest Republican in Congress stressed that immigrants must assimilate, adopt American customs, and revere the nation's heritage. Gill, a ranch-raised former investment banker from Texas's 26th district, called for slashing legal immigration, warned of eroding cultural unity, and highlighted challenges like rising costs and family struggles. He praised Turning Point founder Charlie Kirk for giving their generation a voice, urged conservatives to stay united against the left, and shared a lighthearted ranch story about a donkey named Barack that had the audience laughing.",
-      "updated_at": "2026-12-19T20:00:22.000Z",
-      "url": "https://x.com/i/trending/2134374647709810900"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2134329472497389887"
-        },
-        {
-          "post_id": "2134063843475362054"
-        },
-        {
-          "post_id": "2134061923641553023"
-        },
-        {
-          "post_id": "2134329332118306900"
-        },
-        {
-          "post_id": "2134289813608272323"
-        },
-        {
-          "post_id": "2134329472497389887"
-        },
-        {
-          "post_id": "2134329332118306900"
-        },
-        {
-          "post_id": "2134289813608272323"
-        },
-        {
-          "post_id": "2134293636162732320"
-        },
-        {
-          "post_id": "2134286726663458977"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "AmericaFest"
-          ],
-          "organizations": [
-            "Turning Point USA"
-          ],
-          "people": [
-            "Curt Mills",
-            "Donald Trump"
-          ],
-          "places": [
-            "AmericaFest"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Curt Mills stepped onstage in Phoenix and called the U.S.-Israel alliance a drag on the America First agenda, sparking boos, applause, and a divided crowd.",
-      "id": "2134345993999245668",
-      "name": "Conservative Split Emerges Over U.S.-Israel Ties at AmericaFest",
-      "summary": "At Turning Point USA’s AmericaFest, Curt Mills of The American Conservative debated Will Chamberlain on the future of conservative support for Israel. Mills argued the relationship undermines MAGA priorities, fuels Iran conflicts, and brings cultural shifts, dismissing biblical ties to modern Israel and admitting uncertainty about Iran as an enemy. Chamberlain countered by highlighting Iran's threats like 'death to America day' and defended Israel's actions post-October 7. The exchange revealed generational rifts, with younger attendees more skeptical, turning foreign policy into a growing conservative flashpoint.",
-      "updated_at": "2026-12-19T21:21:44.000Z",
-      "url": "https://x.com/i/trending/2134345993999245668"
+      "hook": "Pete Hegseth stood before a cheering crowd in Phoenix and declared social studies a fake subject, saying he even mailed back his Ivy League degree.",
+      "id": "2134406377934143723",
+      "name": "Defense Secretary Hegseth Calls Social Studies a Fake Subject",
+      "summary": "During a December 18 speech at Turning Point USA's AmericaFest, U.S. Defense Secretary Pete Hegseth criticized higher education and public schools, labeling social studies a manufactured subject tied to the Frankfurt School and pushing for classical education in history, theology, and philosophy. He described college as a scam based on his time at two Ivy League schools, including Princeton and Harvard's Kennedy School. Responses divided sharply, with some praising his stand against ideological indoctrination and others decrying it as ignorance that ignores social studies' roots in teaching U.S. history, civics, geography, and economics since 1916.",
+      "updated_at": "2026-12-19T22:02:23.000Z",
+      "url": "https://x.com/i/trending/2134406377934143723"
     },
     {
       "category": "News",

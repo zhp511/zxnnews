@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T22:01:42Z",
+ "fetched_at": "2026-12-20T00:07:42Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -13,12 +13,160 @@
    "following_count": 4614,
    "like_count": 3606,
    "listed_count": 2,
-   "media_count": 980,
-   "tweet_count": 7148
+   "media_count": 982,
+   "tweet_count": 7153
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "attachments": {
+      "media_keys": [
+       "13_2134429130183643136"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "conversation_id": "2134429237721403688",
+     "created_at": "2026-12-19T23:22:40.000Z",
+     "edit_history_tweet_ids": [
+      "2134429237721403688"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 4,
+        "start": 0,
+        "tag": "ZXN"
+       },
+       {
+        "end": 23,
+        "start": 5,
+        "tag": "patriotonenetwork"
+       },
+       {
+        "end": 33,
+        "start": 24,
+        "tag": "BlueHand"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/OpNyJx9B2I",
+        "end": 77,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2134429237721403688/video/1",
+        "media_key": "13_2134429130183643136",
+        "start": 54,
+        "url": "https://t.co/OpNyJx9B2I"
+       }
+      ]
+     },
+     "id": "2134429237721403688",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 101,
+      "like_count": 0,
+      "quote_count": 1,
+      "reply_count": 1,
+      "retweet_count": 2
+     },
+     "text": "#ZXN #patriotonenetwork #BlueHand good evening people https://t.co/OpNyJx9B2I",
+     "url": "https://x.com/zxnbluehandus/status/2134429237721403688"
+    },
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2134423552334110997",
+     "created_at": "2026-12-19T23:00:05.000Z",
+     "edit_history_tweet_ids": [
+      "2134423552334110997"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 74,
+        "id": "10228272",
+        "start": 66,
+        "username": "YouTube"
+       }
+      ],
+      "urls": [
+       {
+        "description": "“Never Seen a Metal Christian Before” is a rebellious blast of Chri...",
+        "display_url": "youtu.be/bMewhz-7R8Q?si…",
+        "end": 61,
+        "expanded_url": "https://youtu.be/bMewhz-7R8Q?si=d2FXhfeNIx9pb51a",
+        "images": [
+         {
+          "height": 360,
+          "url": "https://pbs.twimg.com/news_img/2134423552917176320/VlhMGWzT?format=jpg&name=orig",
+          "width": 480
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2134423552917176320/VlhMGWzT?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 38,
+        "status": 200,
+        "title": "\"Never Seen A Metal Christian Before\"",
+        "unwound_url": "https://www.youtube.com/watch?si=d2FXhfeNIx9pb51a&v=bMewhz-7R8Q&feature=youtu.be",
+        "url": "https://t.co/YRK5tSyCrR"
+       }
+      ]
+     },
+     "id": "2134423552334110997",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 289,
+      "like_count": 2,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+     },
+     "text": "\"Never Seen A Metal Christian Before\" https://t.co/YRK5tSyCrR via @YouTube",
+     "url": "https://x.com/zxnbluehandus/status/2134423552334110997"
+    }
+   ],
+   "includes": {
+    "media": [
+     {
+      "height": 720,
+      "media_key": "13_2134429130183643136",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134429130183643136/img/cdSgDo6m2hFjABFc.jpg",
+      "type": "video",
+      "width": 1280
+     }
+    ],
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3707,
+       "following_count": 4614,
+       "like_count": 3606,
+       "listed_count": 2,
+       "media_count": 982,
+       "tweet_count": 7153
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2134429237721403688",
+    "oldest_id": "2134423552334110997",
+    "result_count": 2
+   }
+  },
   {
    "data": [
     {
