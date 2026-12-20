@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T12:09:16Z",
+ "fetched_at": "2026-12-20T16:07:57Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -10,15 +10,100 @@
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
    "followers_count": 3709,
-   "following_count": 4620,
-   "like_count": 3623,
+   "following_count": 4619,
+   "like_count": 3624,
    "listed_count": 2,
    "media_count": 983,
-   "tweet_count": 7175
+   "tweet_count": 7188
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2134650400238370852",
+     "created_at": "2026-12-20T14:01:29.000Z",
+     "edit_history_tweet_ids": [
+      "2134650400238370852"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 68,
+        "id": "10228272",
+        "start": 60,
+        "username": "YouTube"
+       }
+      ],
+      "urls": [
+       {
+        "description": "Join us every Sunday at 8:00am, 9:45am, and 11:30am on 14800 Highla...",
+        "display_url": "youtube.com/live/I7DsoKu2c…",
+        "end": 55,
+        "expanded_url": "https://www.youtube.com/live/I7DsoKu2cIs?is=HgRFpClfzLAVLoRx",
+        "images": [
+         {
+          "height": 720,
+          "url": "https://pbs.twimg.com/news_img/2134650403593809920/70Q-Ygp3?format=jpg&name=orig",
+          "width": 1280
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2134650403593809920/70Q-Ygp3?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 32,
+        "status": 200,
+        "title": "Overflow Church Live Experience",
+        "unwound_url": "https://www.youtube.com/live/I7DsoKu2cIs?is=HgRFpClfzLAVLoRx",
+        "url": "https://t.co/SEchk7rE12"
+       }
+      ]
+     },
+     "id": "2134650400238370852",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 174,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+     },
+     "text": "Overflow Church Live Experience https://t.co/SEchk7rE12 via @YouTube",
+     "url": "https://x.com/zxnbluehandus/status/2134650400238370852"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3709,
+       "following_count": 4619,
+       "like_count": 3624,
+       "listed_count": 2,
+       "media_count": 983,
+       "tweet_count": 7188
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2134650400238370852",
+    "oldest_id": "2134650400238370852",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
