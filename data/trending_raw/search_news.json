@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T16:05:54Z",
+  "fetched_at": "2026-12-21T18:03:09Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -16,6 +16,73 @@
     ]
   },
   "data": [
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2135046224566689838"
+        },
+        {
+          "post_id": "2135049286056550645"
+        },
+        {
+          "post_id": "2135059707551477884"
+        },
+        {
+          "post_id": "2135053715686252985"
+        },
+        {
+          "post_id": "2135046224566689838"
+        },
+        {
+          "post_id": "2135049286056550645"
+        },
+        {
+          "post_id": "2135053715686252985"
+        },
+        {
+          "post_id": "2135050527562146275"
+        },
+        {
+          "post_id": "2135059707551477884"
+        },
+        {
+          "post_id": "2135052545043181779"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "End of Republican-led Congress"
+          ],
+          "organizations": [
+            "Congress"
+          ],
+          "people": [
+            "Hillary Clinton",
+            "Hakeem Jeffries"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Hillary Clinton shared a simple note on Sunday: 'Today is the last day of this Republican-led Congress,' complete with a party emoji. It captured the shift as Democrats prepare to take House and Senate control.",
+      "id": "2135065229809840603",
+      "name": "Hillary Clinton Marks End of Republican-Led Congress",
+      "summary": "The 119th Congress, with Republican majorities since its start, ends soon after Democrats won both chambers in the 2026 midterms. The 120th Congress convenes January 3, 2027, letting Democrats set the agenda under President Trump's term through 2029. House Democratic Leader Hakeem Jeffries echoed the sentiment, while reactions split along partisan lines, with conservatives referencing Clinton's past campaigns and older memes.",
+      "updated_at": "2026-12-21T17:46:26.000Z",
+      "url": "https://x.com/i/trending/2135065229809840603"
+    },
     {
       "category": "News",
       "cluster_posts_results": [
@@ -121,13 +188,15 @@
       "contexts": {
         "entities": {
           "events": [
-            "Tucker Carlson NPR debate"
+            "NPR Interview"
           ],
           "organizations": [
             "NPR"
           ],
           "people": [
-            "Tucker Carlson"
+            "Tucker Carlson",
+            "Donald Trump",
+            "Stephen Miller"
           ],
           "places": [
             "NPR"
@@ -151,6 +220,68 @@
       "summary": "In a two-minute NPR Newsmakers clip, Carlson described the aid as a direct gift of 2,000-pound bombs, influenced by congressional committees and lobbying. He also questioned Christian Zionism for prioritizing Israel over Jesus in faith. The exchange, shared widely online, highlights debates on U.S. aid amid the Gaza conflict and Israel's leadership shifts, with some praising Carlson for breaking typical media framing.",
       "updated_at": "2026-12-21T12:34:08.000Z",
       "url": "https://x.com/i/trending/2134988427246415880"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2134695033152622727"
+        },
+        {
+          "post_id": "2135015232418599292"
+        },
+        {
+          "post_id": "2135048174364459513"
+        },
+        {
+          "post_id": "2135015919147511814"
+        },
+        {
+          "post_id": "2135015919147511814"
+        },
+        {
+          "post_id": "2135055702880035117"
+        },
+        {
+          "post_id": "2135060631430844523"
+        },
+        {
+          "post_id": "2135015232418599292"
+        },
+        {
+          "post_id": "2135048174364459513"
+        },
+        {
+          "post_id": "2135021334061367409"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Turning Point USA"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A short video from a Turning Point Action event captured young attendees sharing bold 'hot takes' on conservative Christian views, leaving many online viewers stunned and questioning if they've veered too far.",
+      "id": "2135053501973602815",
+      "name": "Young Conservatives' Hot Takes at TPUSA Events Draw Sharp Online Criticism",
+      "summary": "The 53-second clip, shared by Joe Heatly, shows participants at TPUSA-linked gatherings responding to questions about conservatives' biggest hot takes, prompting reactions like accusations of radicalism, fascism, and straying from Christian compassion. Critics online labeled the views as extreme, with some predicting a long decline for the movement and others mocking the participants' social skills. The exchanges tie into larger TPUSA events like AmericaFest, where young supporters discuss faith, culture, and politics amid debates over whether such clips represent the group or just highlight provocative moments.",
+      "updated_at": "2026-12-21T16:55:26.000Z",
+      "url": "https://x.com/i/trending/2135053501973602815"
     },
     {
       "category": "News",
@@ -283,52 +414,55 @@
       "url": "https://x.com/i/trending/2134877721222431222"
     },
     {
-      "category": "News",
+      "category": "Entertainment",
       "cluster_posts_results": [
         {
-          "post_id": "2134141443392348398"
+          "post_id": "2135034857822584975"
         },
         {
-          "post_id": "2134693942151049235"
+          "post_id": "2135009011695063345"
         },
         {
-          "post_id": "2134716360169038256"
+          "post_id": "2135017305473954022"
         },
         {
-          "post_id": "2134752341626687807"
+          "post_id": "2135039150352969731"
         },
         {
-          "post_id": "2134693942151049235"
+          "post_id": "2134981714027913599"
         },
         {
-          "post_id": "2134696965694947504"
+          "post_id": "2135018817428263303"
         },
         {
-          "post_id": "2134711655665897855"
+          "post_id": "2135043722194878561"
         },
         {
-          "post_id": "2134716360169038256"
+          "post_id": "2135046562577338420"
         },
         {
-          "post_id": "2134701071729864971"
+          "post_id": "2135023839536971862"
         },
         {
-          "post_id": "2134732485665943844"
+          "post_id": "2135008189699477895"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "AmericaFest"
+            "The Five"
           ],
           "organizations": [
-            "Turning Point USA"
+            "Fox News"
           ],
           "people": [
-            "Adam Mockler",
-            "Andrew Wilson"
+            "Greg Gutfeld",
+            "Jessica Tarlov",
+            "Joe Biden"
           ],
-          "places": [],
+          "places": [
+            "Fox News"
+          ],
           "products": []
         },
         "finance": {
@@ -342,12 +476,83 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "A liberal YouTuber stepped onto Turning Point USA's stage in Phoenix and stunned the conservative crowd by calling for a closed, secure border—earning cheers from the audience.",
-      "id": "2134767300133994679",
-      "name": "Liberal YouTuber Debates Conservative at AmericaFest, Draws Cheers and Mixed Reactions",
-      "summary": "On December 18 at AmericaFest, Adam Mockler debated Andrew Wilson on 'Right vs. Left: Whose Policies Are Best For America?'—the first time the event invited a Democrat to its main stage. Mockler, with millions of YouTube subscribers, echoed some conservative views like border security, while Wilson countered on voting and taxes. Reactions split sharply: some praised Mockler's performance, TPUSA's Alex Clark criticized Wilson's profanity and refusal to denounce certain positions, and both sides claimed victory online.",
-      "updated_at": "2026-12-20T21:54:41.000Z",
-      "url": "https://x.com/i/trending/2134767300133994679"
+      "hook": "Greg Gutfeld held up pages listing women murdered by illegal immigrants and told Jessica Tarlov nothing she said matters. He called the border crisis a Democrat mess they're now cleaning up.",
+      "id": "2135053499750629751",
+      "name": "Gutfeld Rebukes Tarlov on Fox's The Five Over Border Victims",
+      "summary": "On Fox News' The Five, Gutfeld named victims like Jocelyn Nungaray, Laken Riley, Rachel Morin, and Molly Tibbetts to challenge Tarlov. He dismissed her points on ICE language, saying he was bored by Nazi comparisons and focused on the deaths ignored before. Viewers praised Gutfeld for speaking facts and pushing back against what they see as failed Democrat policies on immigration.",
+      "updated_at": "2026-12-21T16:57:53.000Z",
+      "url": "https://x.com/i/trending/2135053499750629751"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2134750589175124144"
+        },
+        {
+          "post_id": "2134720925618626615"
+        },
+        {
+          "post_id": "2134726540013314338"
+        },
+        {
+          "post_id": "2134778626931634644"
+        },
+        {
+          "post_id": "2134699386097778855"
+        },
+        {
+          "post_id": "2134751458746659009"
+        },
+        {
+          "post_id": "2134720013672288535"
+        },
+        {
+          "post_id": "2134782012913483875"
+        },
+        {
+          "post_id": "2134725468406292674"
+        },
+        {
+          "post_id": "2134771308127015078"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "U.S. Senate confirmation of executive branch nominees"
+          ],
+          "organizations": [
+            "U.S. Senate",
+            "Federal Trade Commission",
+            "Government Accountability Office",
+            "Equal Employment Opportunity Commission"
+          ],
+          "people": [
+            "Donald Trump"
+          ],
+          "places": [
+            "U.S. Senate"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "In the final hours of the 119th Congress, senators pushed through a flurry of confirmations and reforms, even as a major defense bill fell short for the first time in 65 years.",
+      "id": "2134747361696256182",
+      "name": "Senate Ends 119th Congress with Confirmations and Key Bills, But No Defense Authorization",
+      "summary": "The U.S. Senate wrapped up early Sunday with Republicans confirming all remaining federal judges, over 100 executive nominees—including Dr. Nicole Saphier as Surgeon General—and passing bills like the Protect College Sports Act and historic permitting reform. Senate Majority Leader John Thune called it a strong close, while President Trump hailed it as one of the most productive sessions ever, with 734 total confirmations. However, the chamber failed to pass the $1.15 trillion National Defense Authorization Act over Iran-related disputes, marking the first miss in 65 years as Democrats prepare to take control.",
+      "updated_at": "2026-12-21T16:35:01.000Z",
+      "url": "https://x.com/i/trending/2134747361696256182"
     },
     {
       "category": "News",
@@ -478,211 +683,6 @@
       "summary": "Outgoing Michigan Rep. Haley Stevens, who lost her Senate primary last summer to Abdul El-Sayed, has sparked backlash with comments positioning her as a moderate like former British Prime Minister Tony Blair. She endorsed Republican Mike Rogers in the Senate race over Israel policy differences and told interviewers that Black pastors expressed concerns to her about socialism and anti-Zionism in the party. Stevens described anti-Zionism as a deranged obsession and hate movement, while staying open to roles in the incoming Trump administration or future Democratic runs amid party tensions on foreign policy.",
       "updated_at": "2026-12-21T02:47:16.000Z",
       "url": "https://x.com/i/trending/2134786640103063557"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2134620183675420977"
-        },
-        {
-          "post_id": "2134644793531834576"
-        },
-        {
-          "post_id": "2134699273878979046"
-        },
-        {
-          "post_id": "2134606205574164786"
-        },
-        {
-          "post_id": "2134680236176576529"
-        },
-        {
-          "post_id": "2134683687719522736"
-        },
-        {
-          "post_id": "2134673723118731759"
-        },
-        {
-          "post_id": "2134683797606273518"
-        },
-        {
-          "post_id": "2134696101995573295"
-        },
-        {
-          "post_id": "2134654993202577536"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [],
-          "organizations": [
-            "House Democrats"
-          ],
-          "people": [
-            "Hakeem Jeffries"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "President Trump envisions a healthcare shift where funds go straight to people, skipping big insurance profits amid rising costs for families.",
-      "id": "2134726991828132297",
-      "name": "Trump Pushes Direct Healthcare Payments to Bypass Insurers",
-      "summary": "Trump called for sending healthcare money directly to individuals so they can buy their own coverage, cutting out insurers like UnitedHealth that reported $4.1 billion in third-quarter 2026 profits. House Democrats, led by Rep. Hakeem Jeffries, plan to focus their first 100 hours on reversing Medicaid cuts and tackling affordability. Personal stories emerged too, like an American in Germany facing nine-month waits and higher family costs under public coverage, while the U.S. uninsured rate hit 8.8 percent with 29.8 million lacking coverage.",
-      "updated_at": "2026-12-20T19:16:54.000Z",
-      "url": "https://x.com/i/trending/2134726991828132297"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2134764882214146179"
-        },
-        {
-          "post_id": "2134771975084183865"
-        },
-        {
-          "post_id": "2134774684654932190"
-        },
-        {
-          "post_id": "2134820087336988747"
-        },
-        {
-          "post_id": "2134764882214146179"
-        },
-        {
-          "post_id": "2134774684654932190"
-        },
-        {
-          "post_id": "2134771975084183865"
-        },
-        {
-          "post_id": "2134775813266682184"
-        },
-        {
-          "post_id": "2134833606308868148"
-        },
-        {
-          "post_id": "2134820087336988747"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "2028 Republican presidential primary"
-          ],
-          "organizations": [
-            "Republican Party"
-          ],
-          "people": [
-            "Thomas Massie"
-          ],
-          "places": [
-            "Kentucky"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Rep. Thomas Massie fired back at President Trump's 'TRUMP GRAVEYARD' jab with a sharp reminder of Congress's 415-5 veto override. The exchange laid bare their years-long clash.",
-      "id": "2134831750215852249",
-      "name": "Trump Buries Massie in 'Graveyard' Post After Veto Override Loss",
-      "summary": "Trump listed Massie and other Republicans he views as disloyal in a Sunday post, calling it the 'TRUMP GRAVEYARD' after they helped override his veto of the Epstein Files Transparency Act II. Massie, who lost his May 2026 primary 55-45 to Trump-backed Ed Gallrein, quipped 'I lost 55 to 45 but you lost 415 to 5' and joked about his 'free rent in DJT’s head.' The feud underscores Republican divides on loyalty and independence as Massie eyes a possible 2028 presidential bid and leaves Congress in January 2027.",
-      "updated_at": "2026-12-21T07:27:34.000Z",
-      "url": "https://x.com/i/trending/2134831750215852249"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2134693491951452502"
-        },
-        {
-          "post_id": "2134667551942778889"
-        },
-        {
-          "post_id": "2134660651972690348"
-        },
-        {
-          "post_id": "2134702419535634568"
-        },
-        {
-          "post_id": "2134648921742094818"
-        },
-        {
-          "post_id": "2134649702905692573"
-        },
-        {
-          "post_id": "2134657391891538067"
-        },
-        {
-          "post_id": "2134644469563814339"
-        },
-        {
-          "post_id": "2134646519420604419"
-        },
-        {
-          "post_id": "2134665249361891613"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "Epstein Files Transparency Act II"
-          ],
-          "organizations": [
-            "Nvidia"
-          ],
-          "people": [
-            "Tom Cotton",
-            "Donald Trump",
-            "JD Vance",
-            "Jensen Huang"
-          ],
-          "places": [
-            "Arkansas"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": [
-            "NVDA"
-          ]
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Sen. Tom Cotton stepped onto Fox News and laid out a clear case: too much Washington interference in education, healthcare, and housing drives up prices and shrinks supply.",
-      "id": "2134716589346103298",
-      "name": "Sen. Tom Cotton Blames Government Meddling for High Costs in Key Industries",
-      "summary": "On 'Life, Liberty & Levin,' Cotton contrasted those sectors with tech, which thrives with less government involvement, bringing more innovation and lower costs. He reinforced the message online, championing limited government, lower taxes, and liberty as timeless principles. Supporters praised his take as aligned with the founding fathers, while critics hit back with memes like Cotton as a bull labeled 'All hat and no cattle,' questioning his record and calling for action to shrink government's role.",
-      "updated_at": "2026-12-20T18:34:49.000Z",
-      "url": "https://x.com/i/trending/2134716589346103298"
     }
   ]
 }
