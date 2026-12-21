@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-21T00:05:09Z",
+  "fetched_at": "2026-12-21T02:05:00Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-20T21:05:09Z",
+    "start_time": "2026-12-20T23:05:00Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,62 +25,6 @@
   },
   "data": [
     {
-      "author_id": "56443153",
-      "created_at": "2026-12-20T21:42:12.000Z",
-      "edit_history_tweet_ids": [
-        "2134766340321767851"
-      ],
-      "id": "2134766340321767851",
-      "public_metrics": {
-        "bookmark_count": 12,
-        "impression_count": 14569,
-        "like_count": 199,
-        "quote_count": 1,
-        "reply_count": 2,
-        "retweet_count": 15
-      },
-      "text": "Dave Canales Live Press Conference https://t.co/G5J7cmOQAS",
-      "url": "https://x.com/Panthers/status/2134766340321767851"
-    },
-    {
-      "author_id": "24179879",
-      "created_at": "2026-12-20T21:17:54.000Z",
-      "edit_history_tweet_ids": [
-        "2134760226129670339",
-        "2134760403238572044"
-      ],
-      "id": "2134760226129670339",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 12200,
-        "like_count": 7,
-        "quote_count": 2,
-        "reply_count": 8,
-        "retweet_count": 0
-      },
-      "text": "Zac Taylor Press Conference - December 20 https://t.co/kMVtw7HzdY",
-      "url": "https://x.com/Bengals/status/2134760226129670339"
-    },
-    {
-      "author_id": "24179879",
-      "created_at": "2026-12-20T21:27:33.000Z",
-      "edit_history_tweet_ids": [
-        "2134762653914390879",
-        "2134762750207266894"
-      ],
-      "id": "2134762653914390879",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 10484,
-        "like_count": 7,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "text": "Joe Burrow Press Conference - December 20 https://t.co/A1p9rRny1E",
-      "url": "https://x.com/Bengals/status/2134762653914390879"
-    },
-    {
       "author_id": "1270489357208649728",
       "created_at": "2026-12-20T23:50:17.000Z",
       "edit_history_tweet_ids": [
@@ -88,10 +32,37 @@
         "2134797558073749572",
         "2134798573254361288"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 272,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 249,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
       "id": "2134798573254361288",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 90,
+        "impression_count": 215,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -102,21 +73,785 @@
     },
     {
       "author_id": "1270489357208649728",
-      "created_at": "2026-12-21T00:05:00.000Z",
+      "created_at": "2026-12-21T00:25:00.000Z",
       "edit_history_tweet_ids": [
-        "2134802277609206083"
+        "2134807310186725538"
       ],
-      "id": "2134802277609206083",
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134807310186725538",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
+        "impression_count": 126,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🔴🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134807310186725538"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:20:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134821151369228617"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgnovO"
+          }
+        ]
+      },
+      "id": "2134821151369228617",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 99,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🟢🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgnovO",
+      "url": "https://x.com/JosephFordCotto/status/2134821151369228617"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:50:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134828701267480750"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgnovO"
+          }
+        ]
+      },
+      "id": "2134828701267480750",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 72,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n🟢📺Get the truth on 'News Sight': https://t.co/RPrEvgnovO",
+      "url": "https://x.com/JosephFordCotto/status/2134828701267480750"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T00:40:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134811084976505222"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134811084976505222",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 115,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n🔴⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134811084976505222"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:35:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134824926427185573"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134824926427185573",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 82,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n🟢⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134824926427185573"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:10:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134818634723963380"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgnovO"
+          }
+        ]
+      },
+      "id": "2134818634723963380",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 102,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱🟢Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgnovO",
+      "url": "https://x.com/JosephFordCotto/status/2134818634723963380"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T00:05:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134802277609206083"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134802277609206083",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 159,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
       "text": "🔴🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
       "url": "https://x.com/JosephFordCotto/status/2134802277609206083"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T00:35:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134809826886823992"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgnovO"
+          }
+        ]
+      },
+      "id": "2134809826886823992",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 88,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️🔴Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgnovO",
+      "url": "https://x.com/JosephFordCotto/status/2134809826886823992"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:55:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134829959529062636"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134829959529062636",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 52,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺🟢Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134829959529062636"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T00:55:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134814859833618727"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgnovO"
+          }
+        ]
+      },
+      "id": "2134814859833618727",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 89,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺🔴Get the truth on 'News Sight': https://t.co/RPrEvgnovO",
+      "url": "https://x.com/JosephFordCotto/status/2134814859833618727"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T00:50:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134813601655411171"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134813601655411171",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 108,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n🔴📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134813601655411171"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:40:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134826184840040659"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134826184840040659",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 74,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️🟢Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134826184840040659"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:05:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134817377262944748"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134817377262944748",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 103,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🟢🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134817377262944748"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T00:10:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134803535313186961"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134803535313186961",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 129,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "🇮🇱🔴Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134803535313186961"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T01:25:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134822409668886901"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgnovO"
+          }
+        ]
+      },
+      "id": "2134822409668886901",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 70,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸🟢Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgnovO",
+      "url": "https://x.com/JosephFordCotto/status/2134822409668886901"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-21T00:20:00.000Z",
+      "edit_history_tweet_ids": [
+        "2134806052335948215"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 273,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 250,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
+      "id": "2134806052335948215",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 136,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🇮🇱Benjamin Netanyahu is the Winston Churchill of our time\n\n🇺🇸🔴Trump--and the GOP--got a lot done in the lame-duck Congress \n\n⛔️Beware media figures (legacy and 'grassroots' alike) who aren't sharing the news you need\n\n📺Get the truth on 'News Sight': https://t.co/RPrEvgmQGg",
+      "url": "https://x.com/JosephFordCotto/status/2134806052335948215"
+    },
+    {
+      "author_id": "1039015705",
+      "created_at": "2026-12-21T00:53:38.000Z",
+      "edit_history_tweet_ids": [
+        "2134814515846099073"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 115,
+            "start": 101,
+            "tag": "coalmineblast"
+          },
+          {
+            "end": 131,
+            "start": 116,
+            "tag": "upelection2027"
+          },
+          {
+            "end": 141,
+            "start": 132,
+            "tag": "amitshah"
+          }
+        ],
+        "urls": [
+          {
+            "description": "News Nation Live TV",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 165,
+            "expanded_url": "https://x.com/i/broadcasts/2ybqrXkVXXyXLe",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134814558531604480/W-tVHsMm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134814558531604480/W-tVHsMm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 142,
+            "status": 200,
+            "title": "News Nation",
+            "unwound_url": "https://x.com/i/broadcasts/2ybqrXkVXXyXLe",
+            "url": "https://t.co/u0L6ItTDde"
+          }
+        ]
+      },
+      "id": "2134814515846099073",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 372,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "News Nation LIVE TV: Amit Shah | BJP Meeting | Asansol Coal Mine blast | UP Election 2027 | CM Yogi\n\n#coalmineblast #upelection2027 #amitshah https://t.co/u0L6ItTDde",
+      "url": "https://x.com/NewsNationTV/status/2134814515846099073"
     },
     {
       "author_id": "1270489357208649728",
@@ -126,10 +861,37 @@
         "2134797558073749572",
         "2134798573254361288"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Benjamin Netanyahu is the Winston Churchill of our time.+ Trump--and the GOP--got a lot done in the lame-duck Congress",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 142,
+            "expanded_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134790157651808256/fT4G6KSm?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 119,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2evlaRMqyYlQEv",
+            "url": "https://t.co/RPrEvgmQGg"
+          }
+        ]
+      },
       "id": "2134790115159380436",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 123,
+        "impression_count": 144,
         "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
@@ -139,676 +901,355 @@
       "url": "https://x.com/JosephFordCotto/status/2134790115159380436"
     },
     {
-      "author_id": "1434798710169513984",
-      "created_at": "2026-12-20T22:00:55.000Z",
+      "author_id": "1978743920701194240",
+      "created_at": "2026-12-21T00:36:57.000Z",
       "edit_history_tweet_ids": [
-        "2134771049594028337"
+        "2134810318010253399"
       ],
-      "id": "2134771049594028337",
+      "entities": {
+        "urls": [
+          {
+            "description": "Sage — Live Debate",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 42,
+            "expanded_url": "https://x.com/i/broadcasts/2ZBmYobjVkWpRN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134810319167877120/F5WnbnqZ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134810319167877120/F5WnbnqZ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 19,
+            "status": 200,
+            "title": "Sage",
+            "unwound_url": "https://x.com/i/broadcasts/2ZBmYobjVkWpRN",
+            "url": "https://t.co/4i9ksOfbNK"
+          }
+        ]
+      },
+      "id": "2134810318010253399",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 12,
+        "impression_count": 2,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "😻 THURRSDAY NEWSDAY STRIM!!! 😻 🙀TRUMP BIG MAD!!! 🙀TRUMP VETO OVERRIDE?!?🙀LUTNICK GRILLED 😺 NEWS, DRAMA &amp; OPENING V-CARDS! 😺 https://t.co/tZ9s1mpqBD",
-      "url": "https://x.com/ninjagato465/status/2134771049594028337"
+      "text": "Sage — Live Debate https://t.co/4i9ksOfbNK",
+      "url": "https://x.com/SageSystem/status/2134810318010253399"
     },
     {
-      "author_id": "25083002",
-      "created_at": "2026-12-20T21:16:03.000Z",
+      "author_id": "1978743920701194240",
+      "created_at": "2026-12-21T00:24:26.000Z",
       "edit_history_tweet_ids": [
-        "2134759761388134881"
+        "2134807167144280509"
       ],
-      "id": "2134759761388134881",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 2737,
-        "like_count": 61,
-        "quote_count": 2,
-        "reply_count": 1,
-        "retweet_count": 13
+      "entities": {
+        "urls": [
+          {
+            "description": "Sage — Live Debate",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 42,
+            "expanded_url": "https://x.com/i/broadcasts/2MELBabrLdjQVk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134807209758359552/PEX1RJSU?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134807209758359552/PEX1RJSU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 19,
+            "status": 200,
+            "title": "Sage",
+            "unwound_url": "https://x.com/i/broadcasts/2MELBabrLdjQVk",
+            "url": "https://t.co/a1hmef6m8f"
+          }
+        ]
       },
-      "text": "OPEN DEBATE! Hindu Jesus, Dune 3, WEIRD Piers Morgan Panel &amp; CRAZY NONSENSE! https://t.co/W79wKifRcj",
-      "url": "https://x.com/JayDyer/status/2134759761388134881"
-    },
-    {
-      "author_id": "1202344233857880065",
-      "created_at": "2026-12-20T21:28:24.000Z",
-      "edit_history_tweet_ids": [
-        "2134762868365021515"
-      ],
-      "id": "2134762868365021515",
+      "id": "2134807167144280509",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 325,
-        "like_count": 6,
+        "impression_count": 1,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Latest Arsenal News Update | DEC 20, 2026 (Evening News) https://t.co/MsgpUUl9GM",
-      "url": "https://x.com/SIRCHUKSARSENAL/status/2134762868365021515"
+      "text": "Sage — Live Debate https://t.co/a1hmef6m8f",
+      "url": "https://x.com/SageSystem/status/2134807167144280509"
     },
     {
-      "author_id": "1876290645670641664",
-      "created_at": "2026-12-20T21:23:10.000Z",
+      "author_id": "28504698",
+      "created_at": "2026-12-21T01:52:08.000Z",
       "edit_history_tweet_ids": [
-        "2134761552305693005"
+        "2134829240390476072"
       ],
-      "id": "2134761552305693005",
+      "entities": {
+        "urls": [
+          {
+            "description": "The 2026 Sports Awards Bar Debate! | Best Of ETB Lounge Pt 1",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 84,
+            "expanded_url": "https://x.com/i/broadcasts/2evlgZYlEKvQon",
+            "start": 61,
+            "status": 200,
+            "title": "Kristie Wilson",
+            "unwound_url": "https://x.com/i/broadcasts/2evlgZYlEKvQon",
+            "url": "https://t.co/r4WokuSrzv"
+          }
+        ]
+      },
+      "id": "2134829240390476072",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 90,
-        "like_count": 2,
-        "quote_count": 0,
+        "impression_count": 25,
+        "like_count": 1,
+        "quote_count": 1,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "Weekend AFTERTHOUGHTS. Sunday News Scroll with Jeff D. https://t.co/m8qZz5lkoK",
-      "url": "https://x.com/THOUGHTCASTJeff/status/2134761552305693005"
+      "text": "The 2026 Sports Awards Bar Debate! | Best Of ETB Lounge Pt 1 https://t.co/r4WokuSrzv",
+      "url": "https://x.com/writingcat/status/2134829240390476072"
     },
     {
-      "author_id": "984515232084049920",
-      "created_at": "2026-12-20T22:51:23.000Z",
+      "author_id": "1832972046785228801",
+      "created_at": "2026-12-21T01:45:07.000Z",
       "edit_history_tweet_ids": [
-        "2134783750760194349"
+        "2134827474433262049"
       ],
-      "id": "2134783750760194349",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE with Medi | Politics, Laughs & Life | Dec 20",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 77,
+            "expanded_url": "https://x.com/i/broadcasts/2EmegOZJrJldrv",
+            "images": [
+              {
+                "height": 1440,
+                "url": "https://pbs.twimg.com/news_img/2134827517768769536/xyT2XV4L?format=jpg&name=orig",
+                "width": 2560
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134827517768769536/xyT2XV4L?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 54,
+            "status": 200,
+            "title": "Rep America",
+            "unwound_url": "https://x.com/i/broadcasts/2EmegOZJrJldrv",
+            "url": "https://t.co/frX0ss48O5"
+          }
+        ]
+      },
+      "id": "2134827474433262049",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 129,
-        "like_count": 2,
+        "impression_count": 10,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 0
       },
-      "text": "Sunday Night Live: AmFest - Day 4 | News and Stuff | KOTOR https://t.co/Zc6EFNvjKl",
-      "url": "https://x.com/TemplarsVoice/status/2134783750760194349"
+      "text": "LIVE with Medi | Politics, Laughs &amp; Life | Dec 20 https://t.co/frX0ss48O5",
+      "url": "https://x.com/RepAmericaTV/status/2134827474433262049"
     },
     {
-      "author_id": "17262256",
-      "created_at": "2026-12-20T23:17:17.000Z",
+      "author_id": "83998944",
+      "created_at": "2026-12-21T01:57:05.000Z",
       "edit_history_tweet_ids": [
-        "2134790270382162362"
+        "2134830485402530073"
       ],
-      "id": "2134790270382162362",
+      "entities": {
+        "urls": [
+          {
+            "description": "24 Senate Democrats Just Passed the College Sports Bill. Here's What's In It.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2kEyOKNOazKKjm",
+            "start": 78,
+            "status": 200,
+            "title": "Mark Stevenson",
+            "unwound_url": "https://x.com/i/broadcasts/2kEyOKNOazKKjm",
+            "url": "https://t.co/Ccb6iK8Yfw"
+          }
+        ]
+      },
+      "id": "2134830485402530073",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "24 Senate Democrats Just Passed the College Sports Bill. Here's What's In It. https://t.co/Ccb6iK8Yfw",
+      "url": "https://x.com/m_stevenson78/status/2134830485402530073"
+    },
+    {
+      "author_id": "1694304501048434688",
+      "created_at": "2026-12-21T00:18:07.000Z",
+      "edit_history_tweet_ids": [
+        "2134805577511391729"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "YOUR REPUBLIC IS COMPROMISED — PRESS 1 FOR DENIAL, 2 FOR REDACTION, 3 FOR ANOTHER ELECTION.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 115,
+            "expanded_url": "https://x.com/i/broadcasts/2zkqalQlYZzjEP",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2134805620343681024/OESgQqxQ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2134805620343681024/OESgQqxQ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 92,
+            "status": 200,
+            "title": "Brett C Collins",
+            "unwound_url": "https://x.com/i/broadcasts/2zkqalQlYZzjEP",
+            "url": "https://t.co/YQe7MyGmg1"
+          }
+        ]
+      },
+      "id": "2134805577511391729",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 17,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🔥 LIVE HOT TOPICS: Hip-Hop Drama, Celebrity News &amp; Viral Tea! https://t.co/6nfseDKGGr",
-      "url": "https://x.com/Miss_knockout/status/2134790270382162362"
-    },
-    {
-      "author_id": "861333254443499520",
-      "created_at": "2026-12-20T21:20:04.000Z",
-      "edit_history_tweet_ids": [
-        "2134760769963147596"
-      ],
-      "id": "2134760769963147596",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 155,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Your Weekly Star Wars News Recap For 20th December 2026 | Good Morning Tatooine https://t.co/KyiIHFFsmB",
-      "url": "https://x.com/FanthaTracks/status/2134760769963147596"
-    },
-    {
-      "author_id": "742047150209675266",
-      "created_at": "2026-12-20T23:00:18.000Z",
-      "edit_history_tweet_ids": [
-        "2134785995782357432"
-      ],
-      "id": "2134785995782357432",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 31,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🔥Auburn Football: MAJOR  NEWS For  Both Sides Of The Ball!! https://t.co/pPwABPW8Vf",
-      "url": "https://x.com/AuburnAddictsTV/status/2134785995782357432"
-    },
-    {
-      "author_id": "135189186",
-      "created_at": "2026-12-20T22:23:40.000Z",
-      "edit_history_tweet_ids": [
-        "2134776777478172722"
-      ],
-      "id": "2134776777478172722",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 898,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "What’s Really In that Vial? Peptide Craze vs. Natural Solutions on Red Pill News https://t.co/7TVt1ci9In",
-      "url": "https://x.com/RedPill78/status/2134776777478172722"
-    },
-    {
-      "author_id": "1765087767888007168",
-      "created_at": "2026-12-20T22:52:03.000Z",
-      "edit_history_tweet_ids": [
-        "2134783919937434033"
-      ],
-      "id": "2134783919937434033",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 324,
-        "like_count": 13,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 7
-      },
-      "text": "Divinum Sanguinem 13, 0036 [December 20, 2026] | QRTRV World News Daily @ 5:00 P.M. CST https://t.co/9Zq6QZ9II0",
-      "url": "https://x.com/HRMQR/status/2134783919937434033"
-    },
-    {
-      "author_id": "1462911175658668032",
-      "created_at": "2026-12-20T22:52:03.000Z",
-      "edit_history_tweet_ids": [
-        "2134783920264692163"
-      ],
-      "id": "2134783920264692163",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 138,
-        "like_count": 8,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "Divinum Sanguinem 13, 0036 [December 20, 2026] | QRTRV World News Daily @ 5:00 P.M. CST https://t.co/OOnaMRtX0W",
-      "url": "https://x.com/Forsaken111CJM/status/2134783920264692163"
-    },
-    {
-      "author_id": "231090170",
-      "created_at": "2026-12-20T22:05:44.000Z",
-      "edit_history_tweet_ids": [
-        "2134772263731769716"
-      ],
-      "id": "2134772263731769716",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 165,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "2026 FBU Under Armour Freshman  All America Bowl https://t.co/wKKFoc5hEa",
-      "url": "https://x.com/PrepSpin/status/2134772263731769716"
-    },
-    {
-      "author_id": "729547316",
-      "created_at": "2026-12-20T23:57:02.000Z",
-      "edit_history_tweet_ids": [
-        "2134800272723435903"
-      ],
-      "id": "2134800272723435903",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 459,
         "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "The Heartland of America: UFOs and Other Non-Human Abduction Encounters https://t.co/EMexhPciVf",
-      "url": "https://x.com/mufon/status/2134800272723435903"
-    },
-    {
-      "author_id": "21311053",
-      "created_at": "2026-12-20T22:05:44.000Z",
-      "edit_history_tweet_ids": [
-        "2134772265564713162"
-      ],
-      "id": "2134772265564713162",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 951,
-        "like_count": 11,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "2026 FBU Under Armour Freshman  All America Bowl https://t.co/1hX2hAk0Qn",
-      "url": "https://x.com/FBUcamp/status/2134772265564713162"
-    },
-    {
-      "author_id": "1253365489",
-      "created_at": "2026-12-20T23:39:32.000Z",
-      "edit_history_tweet_ids": [
-        "2134795868578410768"
-      ],
-      "id": "2134795868578410768",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 474,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🔴https://t.co/dabFyQN1Cy🔴-🏳️‍⚧️Woman &amp; LGBTQ+ Space🌈-🎁Christmas Subathon Day 16/27🎅-👄💬Hot Topics, Pop News, Reacts🔥-🎁Communtiy Christmas Pageant🎁-🌴GTGAY🌴 https://t.co/cSYoapAP0J",
-      "url": "https://x.com/kaceytron/status/2134795868578410768"
-    },
-    {
-      "author_id": "1207785915533479936",
-      "created_at": "2026-12-20T23:55:04.000Z",
-      "edit_history_tweet_ids": [
-        "2134799776658944083"
-      ],
-      "id": "2134799776658944083",
-      "public_metrics": {
-        "bookmark_count": 2,
-        "impression_count": 1274,
-        "like_count": 28,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 5
-      },
-      "text": "🔴 BREAKING - TOMMASO SPEAKS!! NANCY GUTHRIE KIDNAPPING - LIVE https://t.co/qx8Ee9DfZ3",
-      "url": "https://x.com/JLRINVESTIGATES/status/2134799776658944083"
-    },
-    {
-      "author_id": "2419168393",
-      "created_at": "2026-12-20T21:06:56.000Z",
-      "edit_history_tweet_ids": [
-        "2134757464323039724"
-      ],
-      "id": "2134757464323039724",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 283,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Alien Experiments, Reptilian Shootouts &amp; UFO Cover-Ups: Is 2027 the Breaking Point? https://t.co/3XDKOKRqsD",
-      "url": "https://x.com/RyanSprague51/status/2134757464323039724"
-    },
-    {
-      "author_id": "854349112115908608",
-      "created_at": "2026-12-20T21:06:56.000Z",
-      "edit_history_tweet_ids": [
-        "2134757464906076601"
-      ],
-      "id": "2134757464906076601",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 360,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Alien Experiments, Reptilian Shootouts &amp; UFO Cover-Ups: Is 2027 the Breaking Point? https://t.co/D510IACf3l",
-      "url": "https://x.com/SomewhereSkies/status/2134757464906076601"
-    },
-    {
-      "author_id": "109065990",
-      "created_at": "2026-12-20T21:59:53.000Z",
-      "edit_history_tweet_ids": [
-        "2134770792692920384"
-      ],
-      "id": "2134770792692920384",
-      "public_metrics": {
-        "bookmark_count": 22,
-        "impression_count": 82620,
-        "like_count": 210,
-        "quote_count": 3,
-        "reply_count": 30,
-        "retweet_count": 92
-      },
-      "text": "Special Sunday Show: Joe Kent Joins Alex Jones Live To Assess President Trump's Claim That The New DNI Report Proved 2026 Was Stolen, PLUS, 47 Moving Toward Direct Invasion of Cuba, AND, First States Sue DOJ For Blocking Epstein Murder Investigations https://t.co/Zbd1zv5aO5",
-      "url": "https://x.com/RealAlexJones/status/2134770792692920384"
+      "text": "YOUR REPUBLIC IS COMPROMISED — PRESS 1 FOR DENIAL, 2 FOR REDACTION, 3 FOR ANOTHER ELECTION. https://t.co/YQe7MyGmg1",
+      "url": "https://x.com/WeAreRiseFree/status/2134805577511391729"
     }
   ],
   "users": [
     {
-      "id": "56443153",
-      "name": "Carolina Panthers",
-      "public_metrics": {
-        "followers_count": 2804239,
-        "following_count": 6913,
-        "like_count": 101870,
-        "listed_count": 7249,
-        "media_count": 40150,
-        "tweet_count": 106039
-      },
-      "username": "Panthers",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
-      "id": "24179879",
-      "name": "Cincinnati Bengals",
-      "public_metrics": {
-        "followers_count": 1646219,
-        "following_count": 188,
-        "like_count": 3268,
-        "listed_count": 7291,
-        "media_count": 23076,
-        "tweet_count": 43884
-      },
-      "username": "Bengals",
-      "verified": true,
-      "verified_type": "business"
-    },
-    {
       "id": "1270489357208649728",
       "name": "Dr. Joseph Ford Cotto",
       "public_metrics": {
-        "followers_count": 126678,
-        "following_count": 105428,
+        "followers_count": 126684,
+        "following_count": 105449,
         "like_count": 121203,
         "listed_count": 533,
         "media_count": 5200,
-        "tweet_count": 541271
+        "tweet_count": 541366
       },
       "username": "JosephFordCotto",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1434798710169513984",
-      "name": "NinjaGato",
+      "id": "1039015705",
+      "name": "News Nation",
       "public_metrics": {
-        "followers_count": 381,
-        "following_count": 252,
-        "like_count": 12633,
-        "listed_count": 2,
-        "media_count": 6226,
-        "tweet_count": 8098
+        "followers_count": 397986,
+        "following_count": 17,
+        "like_count": 1956,
+        "listed_count": 769,
+        "media_count": 309444,
+        "tweet_count": 622724
       },
-      "username": "ninjagato465",
+      "username": "NewsNationTV",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "25083002",
-      "name": "Jay Dyer",
+      "id": "1978743920701194240",
+      "name": "Sage",
       "public_metrics": {
-        "followers_count": 139844,
-        "following_count": 1513,
-        "like_count": 170623,
-        "listed_count": 498,
-        "media_count": 19277,
-        "tweet_count": 117954
-      },
-      "username": "JayDyer",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1202344233857880065",
-      "name": "Sir Chuks",
-      "public_metrics": {
-        "followers_count": 2280,
-        "following_count": 1735,
-        "like_count": 1439,
-        "listed_count": 1,
-        "media_count": 1279,
-        "tweet_count": 4581
-      },
-      "username": "SIRCHUKSARSENAL",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1876290645670641664",
-      "name": "Jeff D.",
-      "public_metrics": {
-        "followers_count": 673,
-        "following_count": 597,
-        "like_count": 44572,
-        "listed_count": 18,
-        "media_count": 2285,
-        "tweet_count": 5603
-      },
-      "username": "THOUGHTCASTJeff",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "984515232084049920",
-      "name": "Tactikal Templar",
-      "public_metrics": {
-        "followers_count": 4074,
-        "following_count": 229,
-        "like_count": 14812,
-        "listed_count": 77,
-        "media_count": 3217,
-        "tweet_count": 16290
-      },
-      "username": "TemplarsVoice",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "17262256",
-      "name": "Miss knockout ™",
-      "public_metrics": {
-        "followers_count": 11928,
-        "following_count": 5497,
-        "like_count": 1613,
-        "listed_count": 112,
-        "media_count": 4175,
-        "tweet_count": 88880
-      },
-      "username": "Miss_knockout",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "861333254443499520",
-      "name": "Fantha Tracks | Daily Star Wars News",
-      "public_metrics": {
-        "followers_count": 6515,
-        "following_count": 3258,
-        "like_count": 16250,
-        "listed_count": 73,
-        "media_count": 29915,
-        "tweet_count": 42847
-      },
-      "username": "FanthaTracks",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "742047150209675266",
-      "name": "Auburn Addicts TV",
-      "public_metrics": {
-        "followers_count": 190,
-        "following_count": 134,
-        "like_count": 191,
+        "followers_count": 2,
+        "following_count": 6,
+        "like_count": 2,
         "listed_count": 0,
-        "media_count": 693,
-        "tweet_count": 3636
+        "media_count": 0,
+        "tweet_count": 80
       },
-      "username": "AuburnAddictsTV",
+      "username": "SageSystem",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "135189186",
-      "name": "Zak Paine",
+      "id": "28504698",
+      "name": "Kristie Wilson",
       "public_metrics": {
-        "followers_count": 116587,
-        "following_count": 6336,
-        "like_count": 75433,
-        "listed_count": 345,
-        "media_count": 5101,
-        "tweet_count": 31209
+        "followers_count": 1429,
+        "following_count": 2057,
+        "like_count": 901,
+        "listed_count": 59,
+        "media_count": 5410,
+        "tweet_count": 142849
       },
-      "username": "RedPill78",
+      "username": "writingcat",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1765087767888007168",
-      "name": "HRM Queen Romana Didulo",
+      "id": "1832972046785228801",
+      "name": "Rep America",
       "public_metrics": {
-        "followers_count": 2291,
-        "following_count": 2,
-        "like_count": 3,
-        "listed_count": 12,
-        "media_count": 5,
-        "tweet_count": 1539
-      },
-      "username": "HRMQR",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1462911175658668032",
-      "name": "H.E. Right Hon 2nd PM Christopher J Maffenbeier",
-      "public_metrics": {
-        "followers_count": 166,
-        "following_count": 59,
-        "like_count": 73,
+        "followers_count": 197,
+        "following_count": 187,
+        "like_count": 384,
         "listed_count": 1,
-        "media_count": 72,
-        "tweet_count": 393
+        "media_count": 245,
+        "tweet_count": 531
       },
-      "username": "Forsaken111CJM",
+      "username": "RepAmericaTV",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "231090170",
-      "name": "PrepSpin",
+      "id": "83998944",
+      "name": "Mark Stevenson",
       "public_metrics": {
-        "followers_count": 13112,
-        "following_count": 8281,
-        "like_count": 42284,
-        "listed_count": 23,
-        "media_count": 8831,
-        "tweet_count": 36778
+        "followers_count": 4006,
+        "following_count": 688,
+        "like_count": 287,
+        "listed_count": 24,
+        "media_count": 903,
+        "tweet_count": 15044
       },
-      "username": "PrepSpin",
+      "username": "m_stevenson78",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "729547316",
-      "name": "Mutual UFO Network",
+      "id": "1694304501048434688",
+      "name": "Brett C Collins",
       "public_metrics": {
-        "followers_count": 167152,
-        "following_count": 841,
-        "like_count": 2414,
-        "listed_count": 1041,
-        "media_count": 1096,
-        "tweet_count": 3724
+        "followers_count": 236,
+        "following_count": 104,
+        "like_count": 1530,
+        "listed_count": 0,
+        "media_count": 211,
+        "tweet_count": 5000
       },
-      "username": "mufon",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "21311053",
-      "name": "Football University",
-      "public_metrics": {
-        "followers_count": 117841,
-        "following_count": 13407,
-        "like_count": 12294,
-        "listed_count": 158,
-        "media_count": 12153,
-        "tweet_count": 36300
-      },
-      "username": "FBUcamp",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1253365489",
-      "name": "kaceytron",
-      "public_metrics": {
-        "followers_count": 107746,
-        "following_count": 1931,
-        "like_count": 42165,
-        "listed_count": 464,
-        "media_count": 1776,
-        "tweet_count": 23071
-      },
-      "username": "kaceytron",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1207785915533479936",
-      "name": "JLR©",
-      "public_metrics": {
-        "followers_count": 104469,
-        "following_count": 413,
-        "like_count": 16020,
-        "listed_count": 288,
-        "media_count": 10595,
-        "tweet_count": 29757
-      },
-      "username": "JLRINVESTIGATES",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2419168393",
-      "name": "Ryan Sprague",
-      "public_metrics": {
-        "followers_count": 17142,
-        "following_count": 170,
-        "like_count": 27932,
-        "listed_count": 195,
-        "media_count": 3388,
-        "tweet_count": 17037
-      },
-      "username": "RyanSprague51",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "854349112115908608",
-      "name": "Somewhere in the Skies Podcast",
-      "public_metrics": {
-        "followers_count": 26358,
-        "following_count": 231,
-        "like_count": 22789,
-        "listed_count": 303,
-        "media_count": 4747,
-        "tweet_count": 15889
-      },
-      "username": "SomewhereSkies",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "109065990",
-      "name": "Alex Jones",
-      "public_metrics": {
-        "followers_count": 4443801,
-        "following_count": 1146,
-        "like_count": 56436,
-        "listed_count": 12785,
-        "media_count": 26588,
-        "tweet_count": 99092
-      },
-      "username": "RealAlexJones",
+      "username": "WeAreRiseFree",
       "verified": true,
       "verified_type": "blue"
     }
