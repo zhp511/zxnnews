@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T02:05:00Z",
+ "fetched_at": "2026-12-21T04:05:49Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,115 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3716,
-   "following_count": 4628,
-   "like_count": 3645,
+   "followers_count": 3722,
+   "following_count": 4631,
+   "like_count": 3651,
    "listed_count": 2,
-   "media_count": 985,
-   "tweet_count": 7207
+   "media_count": 990,
+   "tweet_count": 7217
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "attachments": {
+      "media_keys": [
+       "13_2134841068575141888",
+       "13_2134841068570963968"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "conversation_id": "2134841569895481351",
+     "created_at": "2026-12-21T02:41:08.000Z",
+     "edit_history_tweet_ids": [
+      "2134841569895481351"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 102,
+        "start": 83,
+        "tag": "MerryChristmas2026"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/caKZdJDt9o",
+        "end": 126,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2134841569895481351/video/1",
+        "media_key": "13_2134841068575141888",
+        "start": 103,
+        "url": "https://t.co/caKZdJDt9o"
+       },
+       {
+        "display_url": "pic.x.com/caKZdJDt9o",
+        "end": 126,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2134841569895481351/video/2",
+        "media_key": "13_2134841068570963968",
+        "start": 103,
+        "url": "https://t.co/caKZdJDt9o"
+       }
+      ]
+     },
+     "id": "2134841569895481351",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 65,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+     },
+     "text": "From the two groups merry Christmas from ZXN and patriot one network and Blue Hand #MerryChristmas2026 https://t.co/caKZdJDt9o",
+     "url": "https://x.com/zxnbluehandus/status/2134841569895481351"
+    }
+   ],
+   "includes": {
+    "media": [
+     {
+      "height": 720,
+      "media_key": "13_2134841068575141888",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134841068575141888/img/vr5tYaybDwAWPMbg.jpg",
+      "type": "video",
+      "width": 1280
+     },
+     {
+      "height": 2160,
+      "media_key": "13_2134841068570963968",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134841068570963968/img/ufqZnT7BnCO6lK1r.jpg",
+      "type": "video",
+      "width": 3840
+     }
+    ],
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3722,
+       "following_count": 4631,
+       "like_count": 3651,
+       "listed_count": 2,
+       "media_count": 990,
+       "tweet_count": 7217
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2134841569895481351",
+    "oldest_id": "2134841569895481351",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
