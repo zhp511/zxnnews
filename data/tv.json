@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-22T12:03:12Z",
+ "checked_at": "2026-12-22T16:06:35Z",
  "channels": [
   {
    "key": "foxweather",
@@ -9,8 +9,8 @@
    "handle": "FOXWeather",
    "watch_url": "https://www.youtube.com/@FOXWeather/live",
    "video_id": "wt6SIE7BXS8",
-   "ok": true,
-   "title": "Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News, Local and National Forecasts"
+   "ok": false,
+   "why": "check failed: HTTP Error 429: Too Many Requests"
   },
   {
    "key": "livenow",
@@ -20,8 +20,8 @@
    "handle": "LiveNOWFOX",
    "watch_url": "https://www.youtube.com/@LiveNOWFOX/live",
    "video_id": "rBDtR1zyvAA",
-   "ok": true,
-   "title": "LIVE: Trump Accounts announcement, Holiday travel, Winter weather latest, Frankie Valli dies, more"
+   "ok": false,
+   "why": "check failed: HTTP Error 429: Too Many Requests"
   },
   {
    "key": "cbs",
@@ -32,7 +32,7 @@
    "watch_url": "https://www.youtube.com/@CBSNews/live",
    "video_id": "x428c8NKic8",
    "ok": false,
-   "why": "not live right now"
+   "why": "check failed: HTTP Error 429: Too Many Requests"
   },
   {
    "key": "abc",
@@ -42,8 +42,8 @@
    "handle": "ABCNews",
    "watch_url": "https://www.youtube.com/@ABCNews/live",
    "video_id": "OZ1osDTT_N4",
-   "ok": true,
-   "title": "LIVE: ABC News Live - Tuesday, December 22"
+   "ok": false,
+   "why": "check failed: HTTP Error 429: Too Many Requests"
   },
   {
    "key": "nbc",
@@ -53,8 +53,8 @@
    "handle": "NBCNews",
    "watch_url": "https://www.youtube.com/@NBCNews/live",
    "video_id": "k0GEj6r44RI",
-   "ok": true,
-   "title": "LIVE: NBC News NOW - Dec. 22"
+   "ok": false,
+   "why": "check failed: HTTP Error 429: Too Many Requests"
   },
   {
    "key": "bloomberg",
@@ -64,8 +64,8 @@
    "handle": "markets",
    "watch_url": "https://www.youtube.com/@markets/live",
    "video_id": "QB5BNdBFujE",
-   "ok": true,
-   "title": "Howard Lutnick Hearing | Bloomberg Business News Live"
+   "ok": false,
+   "why": "check failed: HTTP Error 429: Too Many Requests"
   },
   {
    "key": "sky",
@@ -75,8 +75,8 @@
    "handle": "SkyNews",
    "watch_url": "https://www.youtube.com/@SkyNews/live",
    "video_id": "53SxFKpbKDE",
-   "ok": true,
-   "title": "Watch Sky News live"
+   "ok": false,
+   "why": "check failed: HTTP Error 429: Too Many Requests"
   },
   {
    "key": "directv",
