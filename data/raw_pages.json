@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T08:03:41Z",
+ "fetched_at": "2026-12-23T12:09:13Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,93 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3757,
-   "following_count": 4682,
-   "like_count": 3726,
+   "followers_count": 3761,
+   "following_count": 4688,
+   "like_count": 3748,
    "listed_count": 2,
-   "media_count": 1025,
-   "tweet_count": 7354
+   "media_count": 1032,
+   "tweet_count": 7382
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2135692825786478736",
+     "created_at": "2026-12-23T11:03:43.000Z",
+     "edit_history_tweet_ids": [
+      "2135692825786478736"
+     ],
+     "entities": {
+      "urls": [
+       {
+        "description": "Bring WWE back to its WWF roots",
+        "display_url": "c.org/MDVFXQpLDw",
+        "end": 23,
+        "expanded_url": "https://c.org/MDVFXQpLDw",
+        "images": [
+         {
+          "height": 900,
+          "url": "https://pbs.twimg.com/news_img/2135692828475076608/zSYbLtr8?format=jpg&name=orig",
+          "width": 1536
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2135692828475076608/zSYbLtr8?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 0,
+        "status": 200,
+        "title": "Sign the Petition",
+        "unwound_url": "https://www.change.org/p/bring-wwe-back-to-its-wwf-roots/sfs/mobileNativeShare/355202064?recruiter=355202064&recruited_by_id=7ae22740-3a7e-11e5-be4e-73f19b6efdf8&utm_source=share_petition&utm_campaign=starter_onboarding_share_personal&utm_medium=mobileNativeShare&share_id=MDVFXQpLDw",
+        "url": "https://t.co/urSI4aFIjW"
+       }
+      ]
+     },
+     "id": "2135692825786478736",
+     "lang": "zxx",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 24,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+     },
+     "text": "https://t.co/urSI4aFIjW",
+     "url": "https://x.com/zxnbluehandus/status/2135692825786478736"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3761,
+       "following_count": 4688,
+       "like_count": 3748,
+       "listed_count": 2,
+       "media_count": 1032,
+       "tweet_count": 7382
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2135692825786478736",
+    "oldest_id": "2135692825786478736",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
