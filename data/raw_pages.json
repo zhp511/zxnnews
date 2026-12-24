@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T12:09:13Z",
+ "fetched_at": "2026-12-24T00:07:08Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,165 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3761,
-   "following_count": 4688,
-   "like_count": 3748,
+   "followers_count": 3782,
+   "following_count": 4703,
+   "like_count": 3775,
    "listed_count": 2,
-   "media_count": 1032,
-   "tweet_count": 7382
+   "media_count": 1044,
+   "tweet_count": 7426
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "attachments": {
+      "media_keys": [
+       "13_2135869372858093569"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "conversation_id": "2135869481889018362",
+     "created_at": "2026-12-23T22:45:41.000Z",
+     "edit_history_tweet_ids": [
+      "2135869481889018362"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 48,
+        "start": 44,
+        "tag": "ZXN"
+       },
+       {
+        "end": 67,
+        "start": 49,
+        "tag": "patriotonenetwork"
+       },
+       {
+        "end": 77,
+        "start": 68,
+        "tag": "BlueHand"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/A7iD3zziD7",
+        "end": 101,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2135869481889018362/video/1",
+        "media_key": "13_2135869372858093569",
+        "start": 78,
+        "url": "https://t.co/A7iD3zziD7"
+       }
+      ]
+     },
+     "id": "2135869481889018362",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 121,
+      "like_count": 3,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+     },
+     "text": "At 12 AM it begins Christmas movies? From.  #ZXN #patriotonenetwork #BlueHand https://t.co/A7iD3zziD7",
+     "url": "https://x.com/zxnbluehandus/status/2135869481889018362"
+    },
+    {
+     "attachments": {
+      "media_keys": [
+       "13_2135868394654076928"
+      ]
+     },
+     "author_id": "2011476148178599939",
+     "conversation_id": "2135868489558557000",
+     "created_at": "2026-12-23T22:41:45.000Z",
+     "edit_history_tweet_ids": [
+      "2135868489558557000"
+     ],
+     "entities": {
+      "hashtags": [
+       {
+        "end": 9,
+        "start": 0,
+        "tag": "NoSpaces"
+       },
+       {
+        "end": 105,
+        "start": 87,
+        "tag": "PatriotoneNetwork"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pic.x.com/L38kc9uYQz",
+        "end": 139,
+        "expanded_url": "https://x.com/zxnbluehandus/status/2135868489558557000/video/1",
+        "media_key": "13_2135868394654076928",
+        "start": 116,
+        "url": "https://t.co/L38kc9uYQz"
+       }
+      ]
+     },
+     "id": "2135868489558557000",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 156,
+      "like_count": 5,
+      "quote_count": 1,
+      "reply_count": 2,
+      "retweet_count": 6
+     },
+     "text": "#NoSpaces tomorrow and the next day it’s Christmas that’s your Christmas reminder from #PatriotoneNetwork thank you https://t.co/L38kc9uYQz",
+     "url": "https://x.com/zxnbluehandus/status/2135868489558557000"
+    }
+   ],
+   "includes": {
+    "media": [
+     {
+      "height": 720,
+      "media_key": "13_2135869372858093569",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135869372858093569/img/mLy8PnTieJhSUtvd.jpg",
+      "type": "video",
+      "width": 1280
+     },
+     {
+      "height": 720,
+      "media_key": "13_2135868394654076928",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135868394654076928/img/xHsmVLWRBYbVIQV_.jpg",
+      "type": "video",
+      "width": 1280
+     }
+    ],
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3782,
+       "following_count": 4703,
+       "like_count": 3775,
+       "listed_count": 2,
+       "media_count": 1044,
+       "tweet_count": 7426
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2135869481889018362",
+    "oldest_id": "2135868489558557000",
+    "result_count": 2
+   }
+  },
   {
    "data": [
     {
