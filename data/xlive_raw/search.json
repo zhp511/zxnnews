@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-25T06:07:59Z",
+  "fetched_at": "2026-12-25T08:04:01Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-25T03:07:59Z",
+    "start_time": "2026-12-25T05:04:01Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,49 +25,102 @@
   },
   "data": [
     {
-      "author_id": "1045335219509768192",
-      "created_at": "2026-12-25T04:51:41.000Z",
+      "author_id": "355989081",
+      "created_at": "2026-12-25T07:42:16.000Z",
       "edit_history_tweet_ids": [
-        "2136323974665740385"
+        "2136366903836991968"
       ],
       "entities": {
+        "hashtags": [
+          {
+            "end": 110,
+            "start": 93,
+            "tag": "sudhanshutrivedi"
+          },
+          {
+            "end": 115,
+            "start": 111,
+            "tag": "bjp"
+          },
+          {
+            "end": 132,
+            "start": 116,
+            "tag": "pressconference"
+          },
+          {
+            "end": 145,
+            "start": 133,
+            "tag": "rahulgandhi"
+          },
+          {
+            "end": 155,
+            "start": 146,
+            "tag": "congress"
+          },
+          {
+            "end": 161,
+            "start": 156,
+            "tag": "live"
+          }
+        ],
         "urls": [
           {
-            "description": "News TV India Live : देश-दुनिया की बड़ी खबरें | Breaking News | Top Headlines | Live Updates",
+            "description": "LIVE: Sudhanshu Trivedi Holds Press Conference I Rahul Gandhi’s ‘Gaddar’ Remark I PM Modi",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 116,
-            "expanded_url": "https://x.com/i/broadcasts/2vymRqnqbnMPlp",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2136324017149861888/r1F9pluA?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2136324017149861888/r1F9pluA?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 93,
+            "end": 185,
+            "expanded_url": "https://x.com/i/broadcasts/2YRroQYlnXRolk",
+            "start": 162,
             "status": 200,
-            "title": "News Tv India",
-            "unwound_url": "https://x.com/i/broadcasts/2vymRqnqbnMPlp",
-            "url": "https://t.co/FISeP6h00t"
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2YRroQYlnXRolk",
+            "url": "https://t.co/0Stsi2Komf"
           }
         ]
       },
-      "id": "2136323974665740385",
+      "id": "2136366903836991968",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 24,
+        "bookmark_count": 1,
+        "impression_count": 9488,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "News TV India Live : देश-दुनिया की बड़ी खबरें | Breaking News | Top Headlines | Live Updates https://t.co/FISeP6h00t",
-      "url": "https://x.com/TheNewsTVIndia/status/2136323974665740385"
+      "text": "LIVE: Sudhanshu Trivedi Holds Press Conference I Rahul Gandhi’s ‘Gaddar’ Remark I PM Modi  \n\n#sudhanshutrivedi #bjp #pressconference #rahulgandhi #congress #live https://t.co/0Stsi2Komf",
+      "url": "https://x.com/ANI/status/2136366903836991968"
+    },
+    {
+      "author_id": "973080382991097857",
+      "created_at": "2026-12-25T07:30:08.000Z",
+      "edit_history_tweet_ids": [
+        "2136363851830686111"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE:DD News Gujarati | Live Updates | Breaking News | Weather | PM Modi | Sport | Mid Day News| 25-12-2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 131,
+            "expanded_url": "https://x.com/i/broadcasts/2pejmrjAMEKpPR",
+            "start": 108,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2pejmrjAMEKpPR",
+            "url": "https://t.co/aT9ClN2xwY"
+          }
+        ]
+      },
+      "id": "2136363851830686111",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 333,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE:DD News Gujarati | Live Updates | Breaking News | Weather | PM Modi | Sport | Mid Day News| 25-12-2026 https://t.co/aT9ClN2xwY",
+      "url": "https://x.com/DDNewsGujarati/status/2136363851830686111"
     },
     {
       "author_id": "973080382991097857",
@@ -82,6 +135,18 @@
             "display_url": "x.com/i/broadcasts/2…",
             "end": 132,
             "expanded_url": "https://x.com/i/broadcasts/2OdyMargORdXRV",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2136333686983581696/mQ8aJgXf?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136333686983581696/mQ8aJgXf?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
             "start": 109,
             "status": 200,
             "title": "DD News Gujarati",
@@ -93,7 +158,7 @@
       "id": "2136333644419719561",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 292,
+        "impression_count": 336,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -101,103 +166,6 @@
       },
       "text": "LIVE:DD News Gujarati | Live Updates | Breaking News | Weather | PM Modi | Sport | Samachar@11am| 25-12-2026 https://t.co/EvUqDaV4Nw",
       "url": "https://x.com/DDNewsGujarati/status/2136333644419719561"
-    },
-    {
-      "author_id": "104872280",
-      "created_at": "2026-12-25T04:21:12.000Z",
-      "edit_history_tweet_ids": [
-        "2136316303765844064"
-      ],
-      "entities": {
-        "hashtags": [
-          {
-            "end": 89,
-            "start": 76,
-            "tag": "CitiNewsroom"
-          }
-        ],
-        "urls": [
-          {
-            "description": "🚨 Citi FM LIVE!!! | Citi Prime News - Breaking News From Ghana | 24-12-26 | #CitiNewsroom",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 113,
-            "expanded_url": "https://x.com/i/broadcasts/2kEyPVNELPmYmn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2136316346157649920/7CuHhVUS?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2136316346157649920/7CuHhVUS?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 90,
-            "status": 200,
-            "title": "CITI FM 97.3",
-            "unwound_url": "https://x.com/i/broadcasts/2kEyPVNELPmYmn",
-            "url": "https://t.co/jqCwBWvgq9"
-          }
-        ]
-      },
-      "id": "2136316303765844064",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1514,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🚨 Citi FM LIVE!!! | Citi Prime News - Breaking News From Ghana | 24-12-26 | #CitiNewsroom https://t.co/jqCwBWvgq9",
-      "url": "https://x.com/Citi973/status/2136316303765844064"
-    },
-    {
-      "author_id": "1978743920701194240",
-      "created_at": "2026-12-25T03:18:29.000Z",
-      "edit_history_tweet_ids": [
-        "2136300522650903004"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Sage — Live Debate",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 42,
-            "expanded_url": "https://x.com/i/broadcasts/2mdBQnaBaoYXQW",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2136300565030150144/8piL5Qdb?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2136300565030150144/8piL5Qdb?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 19,
-            "status": 200,
-            "title": "Sage",
-            "unwound_url": "https://x.com/i/broadcasts/2mdBQnaBaoYXQW",
-            "url": "https://t.co/zxYwznF3B0"
-          }
-        ]
-      },
-      "id": "2136300522650903004",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 0,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Sage — Live Debate https://t.co/zxYwznF3B0",
-      "url": "https://x.com/SageSystem/status/2136300522650903004"
     },
     {
       "author_id": "733591096891047936",
@@ -235,7 +203,7 @@
       "id": "2136341640419913888",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 22,
+        "impression_count": 45,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -243,6 +211,411 @@
       },
       "text": "ਅੱਜ ਦੀਆਂ ਵੱਡੀਆਂ ਖ਼ਬਰਾਂ | Earthquake | Election 2027 | CM FACE | LIVING INDIA TV 24X7 https://t.co/oX7pLoGPNZ",
       "url": "https://x.com/LiPunjab/status/2136341640419913888"
+    },
+    {
+      "author_id": "1375137178762633217",
+      "created_at": "2026-12-25T07:03:28.000Z",
+      "edit_history_tweet_ids": [
+        "2136357140109676871"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 122,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOdnZdjmLQQ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2136357182656712704/PfzD89wM?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136357182656712704/PfzD89wM?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 99,
+            "status": 200,
+            "title": "INC TV",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOdnZdjmLQQ",
+            "url": "https://t.co/kXxbLF6Ao9"
+          }
+        ]
+      },
+      "id": "2136357140109676871",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 658,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi https://t.co/kXxbLF6Ao9",
+      "url": "https://x.com/INC_Television/status/2136357140109676871"
+    },
+    {
+      "author_id": "1615586154",
+      "created_at": "2026-12-25T06:44:59.000Z",
+      "edit_history_tweet_ids": [
+        "2136352488378823093"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "url": "https://t.co/sY9BOADLjS"
+          }
+        ]
+      },
+      "id": "2136352488378823093",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 110,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi\n\nhttps://t.co/sY9BOADLjS",
+      "url": "https://x.com/GeetSethiS/status/2136352488378823093"
+    },
+    {
+      "author_id": "1714955538",
+      "created_at": "2026-12-25T06:45:39.000Z",
+      "edit_history_tweet_ids": [
+        "2136352656004468841"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 101,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "url": "https://t.co/eNEmtEa6Fl"
+          }
+        ]
+      },
+      "id": "2136352656004468841",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 128,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi\n\n https://t.co/eNEmtEa6Fl",
+      "url": "https://x.com/INCPuducherry/status/2136352656004468841"
+    },
+    {
+      "author_id": "1882052538",
+      "created_at": "2026-12-25T06:19:41.000Z",
+      "edit_history_tweet_ids": [
+        "2136346122654560483"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "url": "https://t.co/YosypYxPaS"
+          }
+        ]
+      },
+      "id": "2136346122654560483",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 289,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi\n\nhttps://t.co/YosypYxPaS",
+      "url": "https://x.com/INCHaryana/status/2136346122654560483"
+    },
+    {
+      "author_id": "1649911850",
+      "created_at": "2026-12-25T07:31:48.000Z",
+      "edit_history_tweet_ids": [
+        "2136364271948931258"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 122,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 99,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "url": "https://t.co/wsFwDUN35N"
+          }
+        ]
+      },
+      "id": "2136364271948931258",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 14,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi\nhttps://t.co/wsFwDUN35N",
+      "url": "https://x.com/DrHChaudhary/status/2136364271948931258"
+    },
+    {
+      "author_id": "1906974517",
+      "created_at": "2026-12-25T06:21:57.000Z",
+      "edit_history_tweet_ids": [
+        "2136346692672958961"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "url": "https://t.co/OCPj3ANKBL"
+          }
+        ]
+      },
+      "id": "2136346692672958961",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1782,
+        "like_count": 65,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 13
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi\n\nhttps://t.co/OCPj3ANKBL",
+      "url": "https://x.com/INCUttarPradesh/status/2136346692672958961"
+    },
+    {
+      "author_id": "3181564026",
+      "created_at": "2026-12-25T06:20:42.000Z",
+      "edit_history_tweet_ids": [
+        "2136346378200854610"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "url": "https://t.co/rRfaOGD8UZ"
+          }
+        ]
+      },
+      "id": "2136346378200854610",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 145,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi\n\nhttps://t.co/rRfaOGD8UZ",
+      "url": "https://x.com/SandeepGuptaINC/status/2136346378200854610"
+    },
+    {
+      "author_id": "1153045459",
+      "created_at": "2026-12-25T06:12:01.000Z",
+      "edit_history_tweet_ids": [
+        "2136344194197393436"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 122,
+            "expanded_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344236744417280/kKxu1OUA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 99,
+            "status": 200,
+            "title": "Congress",
+            "unwound_url": "https://x.com/i/broadcasts/2AMEOjZvQlyMpV",
+            "url": "https://t.co/y90bF0oGPg"
+          }
+        ]
+      },
+      "id": "2136344194197393436",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 18047,
+        "like_count": 347,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 82
+      },
+      "text": "LIVE: Prominent political personality joins the Indian National Congress at AICC Office, New Delhi https://t.co/y90bF0oGPg",
+      "url": "https://x.com/INCIndia/status/2136344194197393436"
+    },
+    {
+      "author_id": "1866816245456162816",
+      "created_at": "2026-12-25T08:01:15.000Z",
+      "edit_history_tweet_ids": [
+        "2136371683002827000"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "News Briefing: Africa First. World Insights. Your News Briefing highlighting the major developments across Africa and critical global stories.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 166,
+            "expanded_url": "https://x.com/i/broadcasts/2NgEaknQaWNNdg",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136371725738594304/U_P-1Ttk?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136371725738594304/U_P-1Ttk?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 143,
+            "status": 200,
+            "title": "Pulse of Africa - English",
+            "unwound_url": "https://x.com/i/broadcasts/2NgEaknQaWNNdg",
+            "url": "https://t.co/9uXjh3jM53"
+          }
+        ]
+      },
+      "id": "2136371683002827000",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "News Briefing: Africa First. World Insights. Your News Briefing highlighting the major developments across Africa and critical global stories. https://t.co/9uXjh3jM53",
+      "url": "https://x.com/poaenglish/status/2136371683002827000"
     },
     {
       "author_id": "1503436580824006659",
@@ -287,7 +660,7 @@
       "id": "2136327585688645870",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 9,
+        "impression_count": 10,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -309,6 +682,18 @@
             "display_url": "x.com/i/broadcasts/1…",
             "end": 31,
             "expanded_url": "https://x.com/i/broadcasts/1YqKDNpvpBwJV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136341188945022976/I880BDS5?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136341188945022976/I880BDS5?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
             "start": 8,
             "status": 200,
             "title": "GB News",
@@ -320,14 +705,168 @@
       "id": "2136341146460959200",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1458,
-        "like_count": 3,
+        "impression_count": 4323,
+        "like_count": 18,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 4
+      },
+      "text": "GB News https://t.co/rlwgxt6FhO",
+      "url": "https://x.com/GBNEWS/status/2136341146460959200"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2026-12-25T07:31:41.000Z",
+      "edit_history_tweet_ids": [
+        "2136364242274287624"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 53,
+            "start": 40,
+            "tag": "ITLivestream"
+          },
+          {
+            "end": 62,
+            "start": 54,
+            "tag": "SoSouth"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE | Top News Headlines",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 86,
+            "expanded_url": "https://x.com/i/broadcasts/2LPEkpnnYQBAgJ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136364243650035712/i7umUAHf?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136364243650035712/i7umUAHf?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 63,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2LPEkpnnYQBAgJ",
+            "url": "https://t.co/b3grgOV4tr"
+          }
+        ]
+      },
+      "id": "2136364242274287624",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2153,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "GB News https://t.co/rlwgxt6FhO",
-      "url": "https://x.com/GBNEWS/status/2136341146460959200"
+      "text": "Catch the top news updates at this hour #ITLivestream #SoSouth https://t.co/b3grgOV4tr",
+      "url": "https://x.com/IndiaToday/status/2136364242274287624"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2026-12-25T06:53:10.000Z",
+      "edit_history_tweet_ids": [
+        "2136354549497766338"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 64,
+            "start": 51,
+            "tag": "ITLivestream"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE | Top News Headlines",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 88,
+            "expanded_url": "https://x.com/i/broadcasts/2JQdBNPYEXqKmm",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136354593709907968/U3CufpHp?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136354593709907968/U3CufpHp?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 65,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2JQdBNPYEXqKmm",
+            "url": "https://t.co/I6f8jY26Sg"
+          }
+        ]
+      },
+      "id": "2136354549497766338",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2354,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Take a look at the top news headlines at this hour\n#ITLivestream https://t.co/I6f8jY26Sg",
+      "url": "https://x.com/IndiaToday/status/2136354549497766338"
+    },
+    {
+      "author_id": "974995792380473345",
+      "created_at": "2026-12-25T06:59:51.000Z",
+      "edit_history_tweet_ids": [
+        "2136356230780133744"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Channel One TV Live! Breakfast Daily | Latest News Updates From Ghana | 25th December 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 114,
+            "expanded_url": "https://x.com/i/broadcasts/2LPEkZLJQQmvaK",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2136356273138331648/qM7-UYiV?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136356273138331648/qM7-UYiV?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 91,
+            "status": 200,
+            "title": "ChannelOne TV",
+            "unwound_url": "https://x.com/i/broadcasts/2LPEkZLJQQmvaK",
+            "url": "https://t.co/qAMdnzwyCm"
+          }
+        ]
+      },
+      "id": "2136356230780133744",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 623,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Channel One TV Live! Breakfast Daily | Latest News Updates From Ghana | 25th December 2026 https://t.co/qAMdnzwyCm",
+      "url": "https://x.com/Channel1TVGHA/status/2136356230780133744"
     },
     {
       "author_id": "1873626649125863425",
@@ -376,7 +915,7 @@
       "id": "2136327906133422395",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 30,
+        "impression_count": 37,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -384,108 +923,6 @@
       },
       "text": "Operator Offline — Live 24/7 Autonomous R&amp;D Lab News Desk | https://t.co/Dc3OO5qdD1 https://t.co/YFWfdGmx1P",
       "url": "https://x.com/keven_ink/status/2136327906133422395"
-    },
-    {
-      "author_id": "49365553",
-      "created_at": "2026-12-25T04:28:26.000Z",
-      "edit_history_tweet_ids": [
-        "2136318122864840753"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Hip-Hop News & Rap Debates: Let’s Talk Music! Episode 29 | KLASIC LIVE (TRENDING TOPIC THURSDAY)",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 124,
-            "expanded_url": "https://x.com/i/broadcasts/2QnBggJZPVMakW",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2136318165369962496/ak9pb8Po?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2136318165369962496/ak9pb8Po?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 101,
-            "status": 200,
-            "title": "KLASIC",
-            "unwound_url": "https://x.com/i/broadcasts/2QnBggJZPVMakW",
-            "url": "https://t.co/bwSWTSJhfp"
-          }
-        ]
-      },
-      "id": "2136318122864840753",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 45,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Hip-Hop News &amp; Rap Debates: Let’s Talk Music! Episode 29 | KLASIC LIVE (TRENDING TOPIC THURSDAY) https://t.co/bwSWTSJhfp",
-      "url": "https://x.com/KLASICS/status/2136318122864840753"
-    },
-    {
-      "author_id": "1913722626218110976",
-      "created_at": "2026-12-25T04:31:40.000Z",
-      "edit_history_tweet_ids": [
-        "2136318937813946809"
-      ],
-      "entities": {
-        "hashtags": [
-          {
-            "end": 78,
-            "start": 63,
-            "tag": "MerryChristmas"
-          },
-          {
-            "end": 93,
-            "start": 79,
-            "tag": "Christmas2026"
-          }
-        ],
-        "urls": [
-          {
-            "description": "🎄 Merry Christmas 2026 From the Entire SPIN CITY NEWS Team! ❤️ #MerryChristmas #Christmas2026",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 117,
-            "expanded_url": "https://x.com/i/broadcasts/2aWklVRBRrgzvA",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2136318980490981376/tAn_aV12?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2136318980490981376/tAn_aV12?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 94,
-            "status": 200,
-            "title": "Spin City News",
-            "unwound_url": "https://x.com/i/broadcasts/2aWklVRBRrgzvA",
-            "url": "https://t.co/eFoFHCMhT8"
-          }
-        ]
-      },
-      "id": "2136318937813946809",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 44,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🎄 Merry Christmas 2026 From the Entire SPIN CITY NEWS Team! ❤️ #MerryChristmas #Christmas2026 https://t.co/eFoFHCMhT8",
-      "url": "https://x.com/spnctynews/status/2136318937813946809"
     },
     {
       "author_id": "1638562069237870593",
@@ -500,6 +937,18 @@
             "display_url": "x.com/i/broadcasts/2…",
             "end": 148,
             "expanded_url": "https://x.com/i/broadcasts/2NgEajqWadBpmK",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136328826548617216/62KGxl80?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136328826548617216/62KGxl80?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
             "start": 125,
             "status": 200,
             "title": "Mana ToliVelugu Tv",
@@ -511,7 +960,7 @@
       "id": "2136328783817064927",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 60,
+        "impression_count": 76,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -519,51 +968,6 @@
       },
       "text": "🛑LIVE : Good Morning Telangana With Journalist Raghu |Today News Paper Main Headlines | Mana ToliVelugu | Journalist Raghu | https://t.co/HAXw0mQKaZ",
       "url": "https://x.com/Mana_tolivelugu/status/2136328783817064927"
-    },
-    {
-      "author_id": "1802219943062331392",
-      "created_at": "2026-12-25T03:45:56.000Z",
-      "edit_history_tweet_ids": [
-        "2136307429650633066"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "voting for president is now open",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 56,
-            "expanded_url": "https://x.com/i/broadcasts/2EmelnpLnVJjEP",
-            "images": [
-              {
-                "height": 1080,
-                "url": "https://pbs.twimg.com/news_img/2136307472420007936/uGD5UlNl?format=jpg&name=orig",
-                "width": 1920
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2136307472420007936/uGD5UlNl?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 33,
-            "status": 200,
-            "title": "Livestream_101",
-            "unwound_url": "https://x.com/i/broadcasts/2EmelnpLnVJjEP",
-            "url": "https://t.co/FhrhNkRi2A"
-          }
-        ]
-      },
-      "id": "2136307429650633066",
-      "public_metrics": {
-        "bookmark_count": 27,
-        "impression_count": 1658,
-        "like_count": 58,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "voting for president is now open https://t.co/FhrhNkRi2A",
-      "url": "https://x.com/101_livestream/status/2136307429650633066"
     },
     {
       "author_id": "91966685",
@@ -600,6 +1004,18 @@
             "display_url": "x.com/i/broadcasts/2…",
             "end": 283,
             "expanded_url": "https://x.com/i/broadcasts/2vymWroYezzmdr",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2136339930674823168/JYOMnWJ2?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136339930674823168/JYOMnWJ2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
             "start": 260,
             "status": 200,
             "title": "Joy 99.7 FM",
@@ -611,14 +1027,59 @@
       "id": "2136341624548389058",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 626,
-        "like_count": 0,
+        "impression_count": 992,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
       "text": "🔴LIVE: Watch the Christmas Day edition of the Super Morning Show with @DeedeTettey &amp; @KojoAB! Get the latest News, Business, and Sports. On our Big Stories, we celebrate Christmas with you, More giveaways for the Joy FM Party in the Park and more. #JoySMS https://t.co/PVJCa8FH83",
       "url": "https://x.com/Joy997FM/status/2136341624548389058"
+    },
+    {
+      "author_id": "1586216598956048384",
+      "created_at": "2026-12-25T06:12:48.000Z",
+      "edit_history_tweet_ids": [
+        "2136344387621892099"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Live with Democrats for Trump — Ask Me Anything",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 71,
+            "expanded_url": "https://x.com/i/broadcasts/2mdBlVEMmzBMVr",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2136344430185717760/Ob1NqOCp?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2136344430185717760/Ob1NqOCp?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 48,
+            "status": 200,
+            "title": "Democrats for Trump",
+            "unwound_url": "https://x.com/i/broadcasts/2mdBlVEMmzBMVr",
+            "url": "https://t.co/UOfpLGYVyx"
+          }
+        ]
+      },
+      "id": "2136344387621892099",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 15,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Live with Democrats for Trump — Ask Me Anything https://t.co/UOfpLGYVyx",
+      "url": "https://x.com/DemsFor_Trump/status/2136344387621892099"
     },
     {
       "author_id": "16116288",
@@ -656,119 +1117,44 @@
       "id": "2136333388751483067",
       "public_metrics": {
         "bookmark_count": 2,
-        "impression_count": 1017,
-        "like_count": 8,
+        "impression_count": 1541,
+        "like_count": 11,
         "quote_count": 0,
         "reply_count": 1,
-        "retweet_count": 2
+        "retweet_count": 5
       },
       "text": "DeSantis Suspends Black Prosecutor Again, College Sports Act Passes, Trump Targets Somali Refugees https://t.co/XJWpoWN7IE",
       "url": "https://x.com/rolandsmartin/status/2136333388751483067"
-    },
-    {
-      "author_id": "1687531747515236355",
-      "created_at": "2026-12-25T03:47:46.000Z",
-      "edit_history_tweet_ids": [
-        "2136307889878778026"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Trump Changes Course On NVIDIA, Ukraine Ceasefire Disputed, Iran Tankers !",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 98,
-            "expanded_url": "https://x.com/i/broadcasts/2evlKRYeJVPZJg",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2136307932257980416/dqCY6Xu6?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2136307932257980416/dqCY6Xu6?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 75,
-            "status": 200,
-            "title": "SET_ MEDIA",
-            "unwound_url": "https://x.com/i/broadcasts/2evlKRYeJVPZJg",
-            "url": "https://t.co/5XWb9BRaze"
-          }
-        ]
-      },
-      "id": "2136307889878778026",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 18,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Trump Changes Course On NVIDIA, Ukraine Ceasefire Disputed, Iran Tankers ! https://t.co/5XWb9BRaze",
-      "url": "https://x.com/set_media91347/status/2136307889878778026"
     }
   ],
   "users": [
     {
-      "id": "1045335219509768192",
-      "name": "News Tv India",
+      "id": "355989081",
+      "name": "ANI",
       "public_metrics": {
-        "followers_count": 1223,
-        "following_count": 58,
-        "like_count": 764,
-        "listed_count": 2,
-        "media_count": 23170,
-        "tweet_count": 26053
+        "followers_count": 9493311,
+        "following_count": 0,
+        "like_count": 70,
+        "listed_count": 7906,
+        "media_count": 779282,
+        "tweet_count": 1218284
       },
-      "username": "TheNewsTVIndia",
+      "username": "ANI",
       "verified": true,
-      "verified_type": "blue"
+      "verified_type": "business"
     },
     {
       "id": "973080382991097857",
       "name": "DD News Gujarati",
       "public_metrics": {
-        "followers_count": 203442,
+        "followers_count": 203440,
         "following_count": 341,
         "like_count": 5086,
         "listed_count": 155,
-        "media_count": 182859,
-        "tweet_count": 223270
+        "media_count": 182864,
+        "tweet_count": 223281
       },
       "username": "DDNewsGujarati",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "104872280",
-      "name": "CITI FM 97.3",
-      "public_metrics": {
-        "followers_count": 1734649,
-        "following_count": 527,
-        "like_count": 2958,
-        "listed_count": 712,
-        "media_count": 183033,
-        "tweet_count": 582544
-      },
-      "username": "Citi973",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1978743920701194240",
-      "name": "Sage",
-      "public_metrics": {
-        "followers_count": 2,
-        "following_count": 6,
-        "like_count": 2,
-        "listed_count": 0,
-        "media_count": 0,
-        "tweet_count": 90
-      },
-      "username": "SageSystem",
       "verified": true,
       "verified_type": "blue"
     },
@@ -776,16 +1162,151 @@
       "id": "733591096891047936",
       "name": "Living India News",
       "public_metrics": {
-        "followers_count": 2650,
+        "followers_count": 2651,
         "following_count": 5,
         "like_count": 184,
         "listed_count": 24,
-        "media_count": 55577,
-        "tweet_count": 93981
+        "media_count": 55590,
+        "tweet_count": 93995
       },
       "username": "LiPunjab",
       "verified": true,
       "verified_type": "blue"
+    },
+    {
+      "id": "1375137178762633217",
+      "name": "INC TV",
+      "public_metrics": {
+        "followers_count": 135014,
+        "following_count": 130,
+        "like_count": 5744,
+        "listed_count": 85,
+        "media_count": 28774,
+        "tweet_count": 54096
+      },
+      "username": "INC_Television",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1615586154",
+      "name": "Geet Sethi Advocate",
+      "public_metrics": {
+        "followers_count": 18364,
+        "following_count": 1607,
+        "like_count": 122101,
+        "listed_count": 40,
+        "media_count": 14472,
+        "tweet_count": 219808
+      },
+      "username": "GeetSethiS",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1714955538",
+      "name": "INC PUDUCHERRY",
+      "public_metrics": {
+        "followers_count": 24261,
+        "following_count": 79,
+        "like_count": 29391,
+        "listed_count": 69,
+        "media_count": 12101,
+        "tweet_count": 49513
+      },
+      "username": "INCPuducherry",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1882052538",
+      "name": "Haryana Congress",
+      "public_metrics": {
+        "followers_count": 163778,
+        "following_count": 303,
+        "like_count": 20503,
+        "listed_count": 228,
+        "media_count": 16749,
+        "tweet_count": 42187
+      },
+      "username": "INCHaryana",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1649911850",
+      "name": "Dr Hirdesh Chaudhary",
+      "public_metrics": {
+        "followers_count": 10460,
+        "following_count": 7416,
+        "like_count": 39643,
+        "listed_count": 3,
+        "media_count": 5866,
+        "tweet_count": 29052
+      },
+      "username": "DrHChaudhary",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1906974517",
+      "name": "UP Congress",
+      "public_metrics": {
+        "followers_count": 634511,
+        "following_count": 479,
+        "like_count": 7886,
+        "listed_count": 430,
+        "media_count": 44565,
+        "tweet_count": 84491
+      },
+      "username": "INCUttarPradesh",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "3181564026",
+      "name": "𝐒𝐚𝐧𝐝𝐞𝐞𝐩 𝐆𝐮𝐩𝐭𝐚",
+      "public_metrics": {
+        "followers_count": 4583,
+        "following_count": 328,
+        "like_count": 60377,
+        "listed_count": 12,
+        "media_count": 12195,
+        "tweet_count": 80621
+      },
+      "username": "SandeepGuptaINC",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1153045459",
+      "name": "Congress",
+      "public_metrics": {
+        "followers_count": 11594586,
+        "following_count": 524,
+        "like_count": 1246,
+        "listed_count": 4094,
+        "media_count": 122158,
+        "tweet_count": 186907
+      },
+      "username": "INCIndia",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1866816245456162816",
+      "name": "Pulse of Africa - English",
+      "public_metrics": {
+        "followers_count": 2976,
+        "following_count": 0,
+        "like_count": 17,
+        "listed_count": 4,
+        "media_count": 5484,
+        "tweet_count": 6036
+      },
+      "username": "poaenglish",
+      "verified": false,
+      "verified_type": "none"
     },
     {
       "id": "1503436580824006659",
@@ -806,16 +1327,46 @@
       "id": "1339166129110065152",
       "name": "GB News",
       "public_metrics": {
-        "followers_count": 996942,
+        "followers_count": 996950,
         "following_count": 50,
         "like_count": 0,
         "listed_count": 2729,
-        "media_count": 173518,
-        "tweet_count": 336418
+        "media_count": 173523,
+        "tweet_count": 336432
       },
       "username": "GBNEWS",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "19897138",
+      "name": "IndiaToday",
+      "public_metrics": {
+        "followers_count": 6286204,
+        "following_count": 79,
+        "like_count": 4431,
+        "listed_count": 7341,
+        "media_count": 597555,
+        "tweet_count": 1561624
+      },
+      "username": "IndiaToday",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "974995792380473345",
+      "name": "ChannelOne TV",
+      "public_metrics": {
+        "followers_count": 438787,
+        "following_count": 70,
+        "like_count": 1830,
+        "listed_count": 211,
+        "media_count": 63392,
+        "tweet_count": 158950
+      },
+      "username": "Channel1TVGHA",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "1873626649125863425",
@@ -833,40 +1384,10 @@
       "verified_type": "blue"
     },
     {
-      "id": "49365553",
-      "name": "KLASIC",
-      "public_metrics": {
-        "followers_count": 81676,
-        "following_count": 31868,
-        "like_count": 2826,
-        "listed_count": 161,
-        "media_count": 1314,
-        "tweet_count": 20211
-      },
-      "username": "KLASICS",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1913722626218110976",
-      "name": "Spin City News",
-      "public_metrics": {
-        "followers_count": 1807,
-        "following_count": 463,
-        "like_count": 917,
-        "listed_count": 6,
-        "media_count": 312,
-        "tweet_count": 2260
-      },
-      "username": "spnctynews",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
       "id": "1638562069237870593",
       "name": "Mana ToliVelugu Tv",
       "public_metrics": {
-        "followers_count": 4147,
+        "followers_count": 4146,
         "following_count": 0,
         "like_count": 23,
         "listed_count": 1,
@@ -878,32 +1399,32 @@
       "verified_type": "none"
     },
     {
-      "id": "1802219943062331392",
-      "name": "Livestream_101",
-      "public_metrics": {
-        "followers_count": 7446,
-        "following_count": 42,
-        "like_count": 4549,
-        "listed_count": 9,
-        "media_count": 59,
-        "tweet_count": 223
-      },
-      "username": "101_livestream",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
       "id": "91966685",
       "name": "Joy 99.7 FM",
       "public_metrics": {
-        "followers_count": 2082988,
+        "followers_count": 2082986,
         "following_count": 122,
-        "like_count": 41299,
+        "like_count": 41298,
         "listed_count": 736,
-        "media_count": 145491,
-        "tweet_count": 621554
+        "media_count": 145493,
+        "tweet_count": 621556
       },
       "username": "Joy997FM",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1586216598956048384",
+      "name": "Democrats for Trump",
+      "public_metrics": {
+        "followers_count": 513,
+        "following_count": 237,
+        "like_count": 6424,
+        "listed_count": 12,
+        "media_count": 1020,
+        "tweet_count": 18558
+      },
+      "username": "DemsFor_Trump",
       "verified": true,
       "verified_type": "blue"
     },
@@ -911,29 +1432,14 @@
       "id": "16116288",
       "name": "rolandsmartin",
       "public_metrics": {
-        "followers_count": 710756,
+        "followers_count": 710757,
         "following_count": 4227,
-        "like_count": 96892,
+        "like_count": 96899,
         "listed_count": 4650,
         "media_count": 34850,
-        "tweet_count": 704078
+        "tweet_count": 704091
       },
       "username": "rolandsmartin",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1687531747515236355",
-      "name": "SET_ MEDIA",
-      "public_metrics": {
-        "followers_count": 137,
-        "following_count": 319,
-        "like_count": 408,
-        "listed_count": 2,
-        "media_count": 4174,
-        "tweet_count": 8824
-      },
-      "username": "set_media91347",
       "verified": true,
       "verified_type": "blue"
     }
