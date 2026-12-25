@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T20:05:08Z",
+  "fetched_at": "2026-12-25T22:00:33Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -215,46 +215,50 @@
       "url": "https://x.com/i/trending/2135878103037583727"
     },
     {
-      "category": "News",
+      "category": "Sports",
       "cluster_posts_results": [
         {
-          "post_id": "2136120460110934461"
+          "post_id": "2136109860689248279"
         },
         {
-          "post_id": "2136080639090946244"
+          "post_id": "2136206781693276275"
         },
         {
-          "post_id": "2136127128186077635"
+          "post_id": "2136193591659700611"
         },
         {
-          "post_id": "2136180939743191287"
+          "post_id": "2136223577984917856"
         },
         {
-          "post_id": "2136120460110934461"
+          "post_id": "2136308143051436276"
         },
         {
-          "post_id": "2136080639090946244"
+          "post_id": "2136197452931739866"
         },
         {
-          "post_id": "2136127128186077635"
+          "post_id": "2136225858675495081"
         },
         {
-          "post_id": "2136180939743191287"
+          "post_id": "2136148731292770500"
         },
         {
-          "post_id": "2136123948572283280"
+          "post_id": "2136535316823466306"
         },
         {
-          "post_id": "2136127147341468108"
+          "post_id": "2136231333869273193"
         }
       ],
       "contexts": {
         "entities": {
-          "events": [],
-          "organizations": [
-            "Gallup"
+          "events": [
+            "House and Senate Election Victories"
           ],
-          "people": [],
+          "organizations": [
+            "Democratic Party"
+          ],
+          "people": [
+            "Stephen A. Smith"
+          ],
           "places": [],
           "products": []
         },
@@ -269,12 +273,12 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "On Christmas Eve, Sen. Bernie Sanders shared a stark reminder: U.S. healthcare spending hit $5.7 trillion last year, or $16,667 per person. He called the path ahead insane and unaffordable.",
-      "id": "2136194405900173401",
-      "name": "Sanders Warns of $9 Trillion U.S. Healthcare Costs by 2034",
-      "summary": "Sanders argued the nation cannot afford to skip Medicare for All, as costs could climb to $9 trillion by 2034—over $100,000 for a family of four. Official data from the Centers for Medicare & Medicaid Services backs the 2025 figures, with projections showing health spending nearing 20.6% of GDP. A recent Gallup poll found 53% of Americans now favor a government-run system, led by Democrats and independents, though critics like Rob Schmitt question if it would truly fix affordability issues amid rising premiums and personal bills.",
-      "updated_at": "2026-12-24T20:23:27.000Z",
-      "url": "https://x.com/i/trending/2136194405900173401"
+      "hook": "Stephen A. Smith shared a blunt take on NewsNation: Democrats' huge midterm wins felt like one of the year's worst moments, even though he was glad they triumphed.",
+      "id": "2136211918784270764",
+      "name": "Stephen A. Smith Calls Democrats' Midterm Sweep One of Year's Worst Events",
+      "summary": "During a Chris Cuomo interview, ESPN's Stephen A. Smith said the lopsided Democratic victories in the 2026 midterms—flipping the House 260-175 and Senate 56-44—risked breeding arrogance and blocking compromise, despite lacking a true mandate in his view. Online, critics like Roland Martin called the opinion asinine given the unexpected scale, while Kyle Kulinski branded Smith arrogant for the lecture and others urged him to stick to sports. The backlash highlighted divides over whether the Blue Tsunami signals a clear voter mandate for bold action.",
+      "updated_at": "2026-12-25T21:29:12.000Z",
+      "url": "https://x.com/i/trending/2136211918784270764"
     },
     {
       "category": "News",
@@ -343,72 +347,6 @@
       "summary": "Lawmakers left unfinished the National Defense Authorization Act—a must-pass Pentagon policy bill—and the SAVE America Act, which would require proof of citizenship for voter registration and photo ID at polls, despite polls showing 83 percent public support for ID requirements. Critics, including Heritage Foundation President Kevin Roberts, accused Thune of laziness and abandoning priorities like Trump nominees and spending cuts; Thune defended his record, citing more votes and session hours than recent years, confirmed judges, a farm bill, and permitting reform, while expressing no regrets due to Democratic opposition and filibuster rules. Activists like Scott Pressler vowed to primary Thune in 2028 over the SAVE Act failure, highlighting frustration as Democrats prepare to take Senate control in January 2027.",
       "updated_at": "2026-12-25T07:14:40.000Z",
       "url": "https://x.com/i/trending/2135804929298034864"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2136109860689248279"
-        },
-        {
-          "post_id": "2136308143051436276"
-        },
-        {
-          "post_id": "2136197452931739866"
-        },
-        {
-          "post_id": "2136223577984917856"
-        },
-        {
-          "post_id": "2136109860689248279"
-        },
-        {
-          "post_id": "2136206781693276275"
-        },
-        {
-          "post_id": "2136193591659700611"
-        },
-        {
-          "post_id": "2136223577984917856"
-        },
-        {
-          "post_id": "2136308143051436276"
-        },
-        {
-          "post_id": "2136197452931739866"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "House and Senate Election Victories"
-          ],
-          "organizations": [
-            "Democratic Party"
-          ],
-          "people": [
-            "Stephen A. Smith"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Stephen A. Smith sat down with Chris Cuomo and shared a bold take: Democrats' huge midterm wins might actually be bad news because of the arrogance they could breed.",
-      "id": "2136211918784270764",
-      "name": "Stephen A. Smith Calls Democrats' Midterm Sweep One of 2026's Worst Events",
-      "summary": "During a year-end NewsNation interview, the commentator said he was glad Democrats flipped both chambers on November 3, securing 260 House seats and 56 Senate seats. But he worried the lopsided victory would give them a false sense of mandate and fuel hubris. His remarks drew widespread criticism online, with Roland Martin calling them asinine, Grant Stern deeming him tone deaf, and Kyle Kulinski mocking the arrogance lecture from Smith himself. While a few agreed on the caution against overreach, most told him to stick to sports.",
-      "updated_at": "2026-12-25T05:56:16.000Z",
-      "url": "https://x.com/i/trending/2136211918784270764"
     },
     {
       "category": "News",
@@ -604,47 +542,49 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2136480124996370864"
+          "post_id": "2135495037093892240"
         },
         {
-          "post_id": "2136487310870909054"
+          "post_id": "2135478612635554010"
         },
         {
-          "post_id": "2136492680028786811"
+          "post_id": "2135503897741631613"
         },
         {
-          "post_id": "2136516615596298538"
+          "post_id": "2135477414268661993"
         },
         {
-          "post_id": "2136530381520162937"
+          "post_id": "2135512611735347597"
         },
         {
-          "post_id": "2136507393454559677"
+          "post_id": "2135477414268661993"
         },
         {
-          "post_id": "2136522620841742414"
+          "post_id": "2135478612635554010"
         },
         {
-          "post_id": "2136465989722337759"
+          "post_id": "2136122226680197196"
         },
         {
-          "post_id": "2136510921203651045"
+          "post_id": "2135495037093892240"
         },
         {
-          "post_id": "2136521540032487569"
+          "post_id": "2135503897741631613"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "2024 reelection"
+            "America Fest"
           ],
           "organizations": [
-            "The Atlantic"
+            "Turning Point USA"
           ],
           "people": [
-            "Joe Biden",
-            "Jon Lemire"
+            "Charlie Kirk",
+            "Tucker Carlson",
+            "Jeremy Boreing",
+            "Erika Kirk"
           ],
           "places": [],
           "products": []
@@ -660,11 +600,78 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "An essay paints Joe Biden's current days as fleeting and sad, overshadowed by his 2024 reelection bid amid health struggles and low book sales.",
+      "hook": "Videos from a Phoenix party during AmericaFest showed aerial performers pouring drinks from silks, prompting claims that Turning Point USA has strayed from its conservative roots under new CEO Erika Kirk.",
+      "id": "2135549357688856984",
+      "name": "Turning Point USA Faces Backlash Over Rave Party Videos After Charlie Kirk's Death",
+      "summary": "Charlie Kirk founded Turning Point USA as a conservative Christian youth group before his assassination on September 10, 2025; his widow Erika became CEO eight days later and headlined AmericaFest 2026 in Phoenix, urging adaptation for future elections. The uproar centered on a separate 'Make America Rave Again' event hosted by James O’Keefe at The Duce venue, featuring pole-like performances—not an official TPUSA gathering—with a performer misidentified as Erika Kirk. Critics accused the group of abandoning Kirk's values, while supporters called for prayer and patience amid the leadership transition and grief.",
+      "updated_at": "2026-12-24T22:07:40.000Z",
+      "url": "https://x.com/i/trending/2135549357688856984"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2136480124996370864"
+        },
+        {
+          "post_id": "2136492680028786811"
+        },
+        {
+          "post_id": "2136501369108341100"
+        },
+        {
+          "post_id": "2136487310870909054"
+        },
+        {
+          "post_id": "2136530381520162937"
+        },
+        {
+          "post_id": "2136513472586518591"
+        },
+        {
+          "post_id": "2136480124996370864"
+        },
+        {
+          "post_id": "2136521540032487569"
+        },
+        {
+          "post_id": "2136487310870909054"
+        },
+        {
+          "post_id": "2136530381520162937"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "2024 reelection"
+          ],
+          "organizations": [
+            "The Atlantic"
+          ],
+          "people": [
+            "Jonathan Lemire",
+            "Joe Biden"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A family Christmas photo by the tree captures Biden's private warmth, even as his long public service fades behind one tough choice.",
       "id": "2136515734352363909",
-      "name": "Essay Questions Biden's Post-Presidency Legacy on Christmas Day",
-      "summary": "Jonathan Lemire's 'Joe Biden’s Winter,' published on Christmas Day, contrasts Biden's decades of public service with recent setbacks like Stage 4 cancer, a memoir selling just 21,000 copies in its first week, and fundraising woes for his presidential library. Readers pushed back hard against the piece, with some defending Biden's pandemic leadership and Ukraine support, while others saw his reelection choice as a lasting misstep. Circulating images of Biden laughing with Obama highlight a fuller life story, as the debate weighs his long career against his final political costs.",
-      "updated_at": "2026-12-25T17:37:44.000Z",
+      "name": "Jonathan Lemire Reflects on Biden's Legacy Overshadowed by 2024 Bid",
+      "summary": "In a Christmas Day essay for The Atlantic, Jonathan Lemire looks back at Joe Biden's decades in politics—from his loyalty to Barack Obama and COVID leadership to his 2020 win and legislative successes—now eclipsed by his 2024 re-election run. At 84 and facing Stage 4 prostate cancer diagnosed in 2025, Biden makes rare frail appearances amid a quiet post-White House life. Readers split on the piece, some praising its nuance on his resilience through tragedies, others decrying holiday timing or calling for balanced scrutiny of all leaders.",
+      "updated_at": "2026-12-25T20:30:05.000Z",
       "url": "https://x.com/i/trending/2136515734352363909"
     }
   ]

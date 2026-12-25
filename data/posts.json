@@ -1,6 +1,6 @@
 {
  "generated_from": "data/raw_pages.json + data/raw_archive.json + data/site_config.json site_stories",
- "fetched_at": "2026-12-24T06:04:55Z",
+ "fetched_at": "2026-12-25T22:00:33Z",
  "featured_top": "2129226059581391336",
  "pinned_top": "2114513144307442008",
  "user": {
@@ -11,12 +11,12 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1796755876",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2126179275770413056/onjDOnJg_normal.jpg",
   "public_metrics": {
-   "followers_count": 3780,
-   "following_count": 4701,
-   "like_count": 3792,
+   "followers_count": 3801,
+   "following_count": 4715,
+   "like_count": 3862,
    "listed_count": 2,
-   "media_count": 1044,
-   "tweet_count": 7431
+   "media_count": 1045,
+   "tweet_count": 7527
   },
   "username": "zxnbluehandus",
   "avatar_local": "images/avatar.jpg",
@@ -44,6 +44,36 @@
    "hidden": false,
    "hidden_reason": null,
    "source": "site"
+  },
+  {
+   "id": "2136564887283224869",
+   "url": "https://x.com/zxnbluehandus/status/2136564887283224869",
+   "created_at": "2026-12-25T20:48:59.000Z",
+   "headline": "#RedFriday",
+   "headline_source": "post",
+   "text": "#RedFriday",
+   "original_text": "#RedFriday https://t.co/6JG12uqqoI",
+   "metrics": {
+    "bookmark_count": 0,
+    "impression_count": 43,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "images": [
+    {
+     "src": "images/2136564887283224869_0.jpg",
+     "type": "photo",
+     "width": 1672,
+     "height": 941
+    }
+   ],
+   "image_source": "post",
+   "link": null,
+   "has_video": false,
+   "hidden": false,
+   "hidden_reason": null
   },
   {
    "id": "2135977336256315480",
@@ -1591,8 +1621,8 @@
    "image_source": "post",
    "link": null,
    "has_video": false,
-   "hidden": false,
-   "hidden_reason": null
+   "hidden": true,
+   "hidden_reason": "duplicate"
   },
   {
    "id": "2131227242638307532",
