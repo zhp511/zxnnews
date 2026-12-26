@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T18:01:02Z",
+  "fetched_at": "2026-12-26T20:02:28Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -52,15 +52,13 @@
       ],
       "contexts": {
         "entities": {
-          "events": [
-            "midterm election"
-          ],
+          "events": [],
           "organizations": [
-            "Republican Party"
+            "Republican Party",
+            "New York Times"
           ],
           "people": [
-            "JD Vance",
-            "President Trump"
+            "JD Vance"
           ],
           "places": [],
           "products": []
@@ -87,49 +85,51 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2136823901304865170"
+          "post_id": "2136801689097457752"
         },
         {
-          "post_id": "2136704804286067121"
+          "post_id": "2136802527748526340"
         },
         {
-          "post_id": "2136845646682550712"
+          "post_id": "2136144982650089868"
         },
         {
-          "post_id": "2136823901304865170"
+          "post_id": "2136802527748526340"
         },
         {
-          "post_id": "2136839395806474392"
+          "post_id": "2136144982650089868"
         },
         {
-          "post_id": "2136845646682550712"
+          "post_id": "2136801689097457752"
         },
         {
-          "post_id": "2136873581216669729"
+          "post_id": "2136880082320855384"
         },
         {
-          "post_id": "2136824523643027871"
+          "post_id": "2136801281075216780"
         },
         {
-          "post_id": "2136862695559507976"
+          "post_id": "2136814974802731071"
         },
         {
-          "post_id": "2136849120958832861"
+          "post_id": "2136795667011920253"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "SAVE America Act"
+            "Minneapolis resistance to ICE arrests"
           ],
           "organizations": [
-            "Senate",
-            "GOP Senate"
+            "ICE"
           ],
           "people": [
-            "John Thune"
+            "Jonathan Turley",
+            "Jefferson Davis"
           ],
-          "places": [],
+          "places": [
+            "Minneapolis"
+          ],
           "products": []
         },
         "finance": {
@@ -143,12 +143,80 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "With days left in the 119th Congress, conservative voices expressed sharp frustration toward Senate Majority Leader John Thune for not advancing election integrity measures like the SAVE America Act.",
-      "id": "2136878789846331852",
-      "name": "Conservatives Criticize Thune Over Stalled SAVE America Act",
-      "summary": "The SAVE America Act, requiring proof of U.S. citizenship for voter registration and photo ID at polls, passed the House 218-213 in February 2026 but repeatedly failed in the Senate, needing 60 votes to beat the filibuster. Critics detailed over 100 procedural paths Thune could have taken since 2025, calling his efforts insufficient during a period of Republican control. Thune countered that opposition from some Republicans and all Democrats made bolder moves impossible, emphasizing repeated votes to put senators on record. The debate highlights tensions over Senate rules and voter priorities as the 120th Congress approaches.",
-      "updated_at": "2026-12-26T17:42:49.000Z",
-      "url": "https://x.com/i/trending/2136878789846331852"
+      "hook": "A Boston College law professor suggested blue states negotiate a 'national divorce' from the U.S., sparking reminders of the rhetoric that led to the Civil War.",
+      "id": "2136168348786258110",
+      "name": "Law Professor's Blue State Secession Call Draws Civil War Comparisons",
+      "summary": "In a Dec. 21 Boston Globe op-ed, Kent Greenfield argued the Constitution blocks progressive reforms, urging blue states to form a new nation with universal health care, poverty reduction, climate action, and abortion rights. Critics like Jonathan Turley called it an 'antebellum turn,' quoting Confederate echoes, while others highlighted Southern secession's slavery roots. The debate revives historical tensions amid partisan divides, though secession faces huge legal and practical barriers.",
+      "updated_at": "2026-12-26T18:15:47.000Z",
+      "url": "https://x.com/i/trending/2136168348786258110"
+    },
+    {
+      "category": "Other",
+      "cluster_posts_results": [
+        {
+          "post_id": "2136650913997558241"
+        },
+        {
+          "post_id": "2136870628229775688"
+        },
+        {
+          "post_id": "2136845837112385686"
+        },
+        {
+          "post_id": "2136857932977623500"
+        },
+        {
+          "post_id": "2136880531493023918"
+        },
+        {
+          "post_id": "2136870628229775688"
+        },
+        {
+          "post_id": "2136880531493023918"
+        },
+        {
+          "post_id": "2136843721782223063"
+        },
+        {
+          "post_id": "2136845837112385686"
+        },
+        {
+          "post_id": "2136814090198614486"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "AmFest 2026"
+          ],
+          "organizations": [
+            "Republican Party"
+          ],
+          "people": [
+            "Nick"
+          ],
+          "places": [
+            "X"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Boos and 'Never Vance' chants cut through Vice President JD Vance's speech at Turning Point USA’s AmericaFest in Phoenix, as Nick Fuentes supporters made their loud stand.",
+      "id": "2136886723372261816",
+      "name": "Groypers Heckle JD Vance at AmericaFest 2026, Sparking GOP Infighting",
+      "summary": "At the 2026 event, Groypers—known for their 'America First' views and cartoon toad mascot—coordinated disruptions during Vance's talk, following Fuentes' call to push nationalist priorities. Online, supporters hailed a 'total groyper takeover' tied to Trumpism's roots, while critics labeled them 'Jew-hating, wife-beating' outsiders and political poison with no winning candidates. The clash highlights factional battles over the Republican Party's direction ahead of 2028, with hecklers a vocal minority in the crowd.",
+      "updated_at": "2026-12-26T18:15:25.000Z",
+      "url": "https://x.com/i/trending/2136886723372261816"
     },
     {
       "category": "News",
@@ -211,69 +279,6 @@
       "summary": "In a WTF Media interview, Braden, presenting as a geologist, states that over 90 percent of atmospheric CO2 comes from warming oceans due to geologic and tectonic forces from below, not just human activity. He notes prehistoric CO2 levels topped 1,000 ppm during lush periods like the Jurassic, contrasting with today's 440 ppm. The clip spreads amid observations of declining media coverage, including NPR folding its Climate Desk seven months after layoffs, with former correspondent Jeff Brady reporting no outside conversations on the topic.",
       "updated_at": "2026-12-26T14:25:42.000Z",
       "url": "https://x.com/i/trending/2136829163092807944"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2136492680028786811"
-        },
-        {
-          "post_id": "2136513472586518591"
-        },
-        {
-          "post_id": "2136630141023588767"
-        },
-        {
-          "post_id": "2136639483877437707"
-        },
-        {
-          "post_id": "2136650306738090454"
-        },
-        {
-          "post_id": "2136630141023588767"
-        },
-        {
-          "post_id": "2136639483877437707"
-        },
-        {
-          "post_id": "2136621061156557007"
-        },
-        {
-          "post_id": "2136650306738090454"
-        },
-        {
-          "post_id": "2136619918816628952"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [],
-          "organizations": [],
-          "people": [
-            "Joe Biden",
-            "FDR"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "At 84 and battling Stage 4 cancer, former President Joe Biden's long public service now centers on one debated choice in a new Atlantic piece.",
-      "id": "2136694416467263807",
-      "name": "Online Divide Grows Over Biden's Legacy After Atlantic Article",
-      "summary": "Jonathan Lemire's Atlantic article argues Biden will be remembered most for running for reelection in 2024 despite his age, overshadowing decades of service. A supporter listed wins like no new wars, 16 million jobs added, and laws such as the infrastructure bill and CHIPS Act, claiming America was better off. Critics countered with complaints about immigration, high inflation peaking at 9 percent in 2022, and leadership doubts amid health issues, as official data shows 15.8 million jobs gained from late 2020 to late 2024.",
-      "updated_at": "2026-12-26T05:27:07.000Z",
-      "url": "https://x.com/i/trending/2136694416467263807"
     },
     {
       "category": "Sports",
@@ -345,49 +350,50 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2136764904874848281"
+          "post_id": "2136823901304865170"
         },
         {
-          "post_id": "2136811517009932515"
+          "post_id": "2136704804286067121"
         },
         {
-          "post_id": "2136673327766712540"
+          "post_id": "2136845646682550712"
         },
         {
-          "post_id": "2136829767785865279"
+          "post_id": "2136823901304865170"
         },
         {
-          "post_id": "2136808099809833184"
+          "post_id": "2136839395806474392"
         },
         {
-          "post_id": "2136764904874848281"
+          "post_id": "2136845646682550712"
         },
         {
-          "post_id": "2136811517009932515"
+          "post_id": "2136873581216669729"
         },
         {
-          "post_id": "2136829767785865279"
+          "post_id": "2136891946073551009"
         },
         {
-          "post_id": "2136808099809833184"
+          "post_id": "2136869302775206226"
         },
         {
-          "post_id": "2136839141870404011"
+          "post_id": "2136842997236908403"
         }
       ],
       "contexts": {
         "entities": {
-          "events": [],
+          "events": [
+            "Senate Leader Reelection"
+          ],
           "organizations": [
-            "Republican Party",
-            "Wall Street Journal"
+            "Republican Party"
           ],
           "people": [
-            "Sarah Huckabee Sanders",
-            "Donald Trump"
+            "John Thune",
+            "Anna Paulina Luna"
           ],
           "places": [
-            "Arkansas"
+            "United States Senate"
           ],
           "products": []
         },
@@ -402,12 +408,12 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "After Republicans faced tough midterm losses in 2026, Arkansas Gov. Sarah Huckabee Sanders emerged stronger and shared her vision for the party's comeback.",
-      "id": "2136824220852322501",
-      "name": "Sarah Huckabee Sanders Urges GOP to Prioritize Tax Cuts Over Populism",
-      "summary": "Sanders, who cut state income taxes multiple times and boosted workforce participation, called on Republicans to focus on traditional conservative principles like tax cuts rather than economic populism ahead of a potentially open 2028 primary. She argued that giving people more of their own money builds a stronger economy than government programs. The remarks sparked debate, with Mark Levin defending Ronald Reagan's tax cuts and growth record, while critics like Megan Basham pushed for more attention to families and communities beyond economic metrics. Discussions also weighed potential 2028 contenders like JD Vance and Ron DeSantis amid questions about the GOP's direction.",
-      "updated_at": "2026-12-26T16:33:07.000Z",
-      "url": "https://x.com/i/trending/2136824220852322501"
+      "hook": "With days left in the 119th Congress, conservative voices expressed sharp frustration toward Senate Majority Leader John Thune for not advancing election integrity measures like the SAVE America Act.",
+      "id": "2136878789846331852",
+      "name": "Conservatives Criticize Thune Over Stalled SAVE America Act",
+      "summary": "The SAVE America Act, requiring proof of U.S. citizenship for voter registration and photo ID at polls, passed the House 218-213 in February 2026 but repeatedly failed in the Senate, needing 60 votes to beat the filibuster. Critics detailed over 100 procedural paths Thune could have taken since 2025, calling his efforts insufficient during a period of Republican control. Thune countered that opposition from some Republicans and all Democrats made bolder moves impossible, emphasizing repeated votes to put senators on record. The debate highlights tensions over Senate rules and voter priorities as the 120th Congress approaches.",
+      "updated_at": "2026-12-26T17:42:49.000Z",
+      "url": "https://x.com/i/trending/2136878789846331852"
     },
     {
       "category": "News",
@@ -481,47 +487,49 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2136801689097457752"
+          "post_id": "2136764904874848281"
         },
         {
-          "post_id": "2136802527748526340"
+          "post_id": "2136839141870404011"
         },
         {
-          "post_id": "2136144982650089868"
+          "post_id": "2136811517009932515"
         },
         {
-          "post_id": "2136795667011920253"
+          "post_id": "2136673327766712540"
         },
         {
-          "post_id": "2136801689097457752"
+          "post_id": "2136887679371423960"
         },
         {
-          "post_id": "2136802527748526340"
+          "post_id": "2136764904874848281"
         },
         {
-          "post_id": "2136144982650089868"
+          "post_id": "2136811517009932515"
         },
         {
-          "post_id": "2136801281075216780"
+          "post_id": "2136887679371423960"
         },
         {
-          "post_id": "2136814974802731071"
+          "post_id": "2136829767785865279"
         },
         {
-          "post_id": "2136795667011920253"
+          "post_id": "2136839141870404011"
         }
       ],
       "contexts": {
         "entities": {
           "events": [],
           "organizations": [
-            "Boston College"
+            "Republican Party",
+            "Wall Street Journal"
           ],
           "people": [
-            "Jefferson Davis"
+            "Sarah Huckabee Sanders",
+            "Donald Trump"
           ],
           "places": [
-            "Minneapolis"
+            "Arkansas"
           ],
           "products": []
         },
@@ -536,125 +544,58 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "A Boston College law professor penned an op-ed urging blue states to negotiate a peaceful split from the U.S., echoing old secession debates just after Democratic midterm wins.",
-      "id": "2136168348786258110",
-      "name": "Boston Law Professor Proposes Blue States Secession",
-      "summary": "Kent Greenfield argued in the Boston Globe that the Constitution blocks progressive reforms in Democratic states, suggesting they draft a new constitution and separate, perhaps with Texas. The idea, tied to his upcoming book, drew sharp online reactions, with legal scholar Jonathan Turley comparing it to antebellum rhetoric and quoting Confederate leader Jefferson Davis. Critics called it provocative amid broader talks on Civil War history, like Virginia's moves on Confederate statues, highlighting America's partisan divides.",
-      "updated_at": "2026-12-26T15:22:41.000Z",
-      "url": "https://x.com/i/trending/2136168348786258110"
+      "hook": "Arkansas Gov. Sarah Huckabee Sanders envisions a GOP comeback through tax cuts and classic conservative principles, drawing from her own reelection win amid party struggles.",
+      "id": "2136824220852322501",
+      "name": "Sarah Huckabee Sanders Advocates Tax Cuts Over Economic Populism for GOP Revival",
+      "summary": "In a Wall Street Journal interview, Sanders promoted remaking government, job creation, tax reductions, and education reform as the path forward, contrasting it with Democratic giveaways. She won reelection in 2026 by 15 points, seen as a bright spot after broader Republican setbacks, while her name rises in 2028 presidential speculation. The remarks fueled divides, with supporters like Mark Levin praising Reagan-era tax cuts and growth, critics like James Fishback calling for deportations and jobs over hedge fund benefits, highlighting GOP tensions between traditional conservatism and populism.",
+      "updated_at": "2026-12-26T19:04:36.000Z",
+      "url": "https://x.com/i/trending/2136824220852322501"
     },
     {
       "category": "News",
       "cluster_posts_results": [
-        {
-          "post_id": "2136352512022122509"
-        },
-        {
-          "post_id": "2136533320284680544"
-        },
-        {
-          "post_id": "2136113190329057613"
-        },
-        {
-          "post_id": "2136498705411019184"
-        },
-        {
-          "post_id": "2136263072537100488"
-        },
-        {
-          "post_id": "2136498705411019184"
-        },
-        {
-          "post_id": "2136199245338435753"
-        },
-        {
-          "post_id": "2136269996602826874"
-        },
-        {
-          "post_id": "2136533320284680544"
-        },
-        {
-          "post_id": "2136352512022122509"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "2028 Republican presidential bid"
-          ],
-          "organizations": [
-            "Republican Party"
-          ],
-          "people": [
-            "Nick Fuentes",
-            "John McEntee",
-            "JD Vance",
-            "Hasan Piker"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "At a sold-out rally in Phoenix, Nick Fuentes drew 2,000 supporters who heckled JD Vance nearby, spotlighting deep divides in conservative circles.",
-      "id": "2136207429918507138",
-      "name": "Nick Fuentes Gains Traction Among Young Republicans Amid Right-Wing Tensions",
-      "summary": "Fuentes hosted Fuentes Rally III as counter-programming to Turning Point USA’s AmericaFest, where his backers disrupted Vance's speech and highlighted the group's rising influence. A Haaretz piece noted his sway over young Republicans, while The Jewish Star's Daniel Friedman pointed to Fuentes accusing Tucker Carlson of fueling anti-Israel views. Critics like Melissa Tate decry his focus on doomscrolling and Hitler memes as leading youth into despair, contrasting supporters' praise for the rally's energy with detractors' calls for positive alternatives amid 2028 election talks.",
-      "updated_at": "2026-12-26T13:35:48.000Z",
-      "url": "https://x.com/i/trending/2136207429918507138"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2136513472586518591"
-        },
         {
           "post_id": "2136480124996370864"
         },
         {
+          "post_id": "2136610130376417502"
+        },
+        {
+          "post_id": "2136521540032487569"
+        },
+        {
           "post_id": "2136619192661221886"
+        },
+        {
+          "post_id": "2136513472586518591"
+        },
+        {
+          "post_id": "2136513472586518591"
+        },
+        {
+          "post_id": "2136619192661221886"
+        },
+        {
+          "post_id": "2136480124996370864"
         },
         {
           "post_id": "2136521540032487569"
         },
         {
           "post_id": "2136492680028786811"
-        },
-        {
-          "post_id": "2136530381520162937"
-        },
-        {
-          "post_id": "2136630141023588767"
-        },
-        {
-          "post_id": "2136487310870909054"
-        },
-        {
-          "post_id": "2136516615596298538"
-        },
-        {
-          "post_id": "2136610130376417502"
         }
       ],
       "contexts": {
         "entities": {
-          "events": [],
+          "events": [
+            "2024 reelection"
+          ],
           "organizations": [
             "The Atlantic"
           ],
           "people": [
-            "Jon Lemire",
-            "Joe Biden"
+            "Joe Biden",
+            "Jonathan Lemire"
           ],
           "places": [],
           "products": []
@@ -670,12 +611,82 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "On Christmas Day, as the Biden family shared a warm photo of generations gathered around the tree with arms linked and smiles all around, a new Atlantic article portrayed Joe Biden's public glimpses as fleeting and tinged with sadness.",
+      "hook": "As Joe Biden, now 84 and facing stage 4 prostate cancer, navigates life after the White House, a Christmas Day article sparked heartfelt reflections on his joys and regrets.",
       "id": "2136515734352363909",
-      "name": "Atlantic Article Sparks Debate on Biden's Legacy Amid Family Christmas Photo",
-      "summary": "Jonathan Lemire's piece argues that at 84 and battling Stage 4 prostate cancer diagnosed in 2025, Biden's long career now centers on his 2024 reelection bid, which collapsed and aided Trump's return. Supporters highlight legislative wins like the infrastructure bill, CHIPS Act, PACT Act, job recovery, and no new wars started, while critics cite inflation, border issues, and the Afghanistan withdrawal. Dr. Jill Biden's holiday image drew praise as a reminder of family unity after tough times, contrasting the public debate over his full record of service, COVID recovery leadership, and personal grace.",
-      "updated_at": "2026-12-26T16:58:37.000Z",
+      "name": "Debate Over Biden's Post-Presidency Life and Legacy",
+      "summary": "Jonathan Lemire's Atlantic piece describes Biden's days as tinged with sadness, overshadowed by his 2024 reelection bid, amid limited honors and health challenges diagnosed in May 2025. Supporters countered with praise for achievements like the infrastructure bill, CHIPS Act, and PACT Act, while sharing stories of his family focus, highlighted by Dr. Jill Biden's warm multi-generational Christmas photo. Critics pointed to inflation, border issues, Afghanistan, and Gaza policies, revealing deep divides on how history will view his tenure more than a year after leaving office.",
+      "updated_at": "2026-12-26T20:00:45.000Z",
       "url": "https://x.com/i/trending/2136515734352363909"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2135951269487595985"
+        },
+        {
+          "post_id": "2136218560506597692"
+        },
+        {
+          "post_id": "2136650103695736876"
+        },
+        {
+          "post_id": "2136831233728590210"
+        },
+        {
+          "post_id": "2136056078198550725"
+        },
+        {
+          "post_id": "2136831233728590210"
+        },
+        {
+          "post_id": "2136056078198550725"
+        },
+        {
+          "post_id": "2135951269487595985"
+        },
+        {
+          "post_id": "2136427910755987650"
+        },
+        {
+          "post_id": "2135951074246656219"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "war in Iran",
+            "war in Ukraine",
+            "war in Gaza"
+          ],
+          "organizations": [
+            "Republican Party"
+          ],
+          "people": [
+            "Thomas Massie"
+          ],
+          "places": [
+            "United States"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "John McEntee grinned through a tough CNN grilling on Nick Fuentes, then shared cozy family Christmas clips that drew cheers and eye-rolls alike.",
+      "id": "2135957232172814698",
+      "name": "John McEntee Stands Firm on Fuentes Ties in CNN Interview",
+      "summary": "During a CNN appearance amid 2028 speculation, former Trump aide John McEntee refused to disavow Nick Fuentes or his 'groyper' supporters, declaring no disavowals and welcoming everyone in his movement. He followed up with Instagram stories of his family's matching pajamas and breakfast gatherings, plus a playful video posing with BB guns captioned for a 'photoshoot' to look 'based.' Trump called him a longtime friend but nudged him on Iran messaging, while reactions split conservatives on authenticity, family image, and political edges.",
+      "updated_at": "2026-12-26T19:23:46.000Z",
+      "url": "https://x.com/i/trending/2135957232172814698"
     }
   ]
 }
