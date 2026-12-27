@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T12:01:55Z",
+  "fetched_at": "2026-12-27T13:59:55Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -16,6 +16,75 @@
     ]
   },
   "data": [
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2136944344875631056"
+        },
+        {
+          "post_id": "2137129782886449270"
+        },
+        {
+          "post_id": "2137117675684073661"
+        },
+        {
+          "post_id": "2137168182930473335"
+        },
+        {
+          "post_id": "2137053172900462836"
+        },
+        {
+          "post_id": "2137129782886449270"
+        },
+        {
+          "post_id": "2137019414390202697"
+        },
+        {
+          "post_id": "2137117675684073661"
+        },
+        {
+          "post_id": "2137031797900738942"
+        },
+        {
+          "post_id": "2137168182930473335"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Fox News",
+            "White House"
+          ],
+          "people": [
+            "Stephen Miller",
+            "Sean Hannity",
+            "Donald Trump"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": [
+            "FOXA"
+          ]
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "In an August 2026 Fox News appearance, Stephen Miller warned of an existential struggle, with President Trump as the sole barrier against communist takeover.",
+      "id": "2137095780876104173",
+      "name": "Stephen Miller Frames Politics as Domestic Cold War Against Communists",
+      "summary": "Miller, now Trump's chief of staff, described U.S. political battles as a domestic Cold War, claiming communists could seize control through more House seats, Senate seats, and governors' mansions. The resurfaced clip from Sean Hannity's show split opinions sharply: supporters hailed it as a vital warning, while critics called Miller evil, deluded, or looney, noting no actual communists hold such positions. As the 120th Congress prepares to convene on January 3, 2027, posts emphasized that the constitutional transition cannot be delayed, underscoring divisions ahead of the power shift.",
+      "updated_at": "2026-12-27T13:17:18.000Z",
+      "url": "https://x.com/i/trending/2137095780876104173"
+    },
     {
       "category": "News",
       "cluster_posts_results": [
@@ -80,75 +149,6 @@
       "summary": "After midterm losses linked to cost-of-living frustrations, the Republican Party grapples with its economic direction as Vice President JD Vance champions a working-class agenda. He backed a 2025 law extending trillions in tax cuts while cutting Medicaid benefits for millions, drawing criticism from both left-leaning populists and free-market advocates. Supporters see it as key to broadening appeal, while critics warn it mimics Democratic policies and risks deficits from tariffs and industrial plans. The debate, intensifying ahead of 2028, pits populism against limited-government roots.",
       "updated_at": "2026-12-26T17:42:26.000Z",
       "url": "https://x.com/i/trending/2136878788797702422"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2136944344875631056"
-        },
-        {
-          "post_id": "2137038700886233228"
-        },
-        {
-          "post_id": "2137053172900462836"
-        },
-        {
-          "post_id": "2137031797900738942"
-        },
-        {
-          "post_id": "2137019414390202697"
-        },
-        {
-          "post_id": "2137031797900738942"
-        },
-        {
-          "post_id": "2137053172900462836"
-        },
-        {
-          "post_id": "2137038700886233228"
-        },
-        {
-          "post_id": "2137030576586858758"
-        },
-        {
-          "post_id": "2137086678166638926"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [],
-          "organizations": [
-            "Fox News"
-          ],
-          "people": [
-            "Stephen Miller",
-            "Sean Hannity"
-          ],
-          "places": [
-            "America"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": [
-            "FOXA"
-          ]
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Stephen Miller stood firm on Fox News, declaring the ideological battle against communism now rages inside U.S. borders. He framed President Trump as the lone barrier to an irreversible loss of the American dream.",
-      "id": "2137095780876104173",
-      "name": "Stephen Miller Warns Cold War Has Come Home to America",
-      "summary": "In an August 2026 Fox News appearance with Sean Hannity, White House chief of staff Stephen Miller said the Cold War fought against the Soviet Union has returned to American soil. He warned that communists gaining control of House seats, Senate seats, and governors' mansions would end the 250-year American dream forever, with Trump standing as the only defense. The clip resurfaced on December 26 amid talks of the incoming Congress, drawing sharp divides: supporters called it a vital alert, while critics dismissed Miller as a shrill fearmonger.",
-      "updated_at": "2026-12-27T08:02:19.000Z",
-      "url": "https://x.com/i/trending/2137095780876104173"
     },
     {
       "category": "News",
@@ -248,12 +248,18 @@
       ],
       "contexts": {
         "entities": {
-          "events": [],
-          "organizations": [],
+          "events": [
+            "expiration of ACA subsidies"
+          ],
+          "organizations": [
+            "Affordable Care Act"
+          ],
           "people": [
             "Bernie Sanders"
           ],
-          "places": [],
+          "places": [
+            "United States"
+          ],
           "products": []
         },
         "finance": {
@@ -401,6 +407,72 @@
       "summary": "Social media revives Sen. Schumer's 1996 comments on document fraud in hiring and his 2009 speech calling illegal immigrants 'illegal aliens' who shouldn't be treated like legal entrants. These clips contrast with later Democratic stances, prompting accusations of hypocrisy. Parallel posts question how politicians like Schumer ($66 million net worth), Joe Biden ($92 million), and New Jersey Gov. Mikie Sherrill (family assets near $10 million from her husband's finance career) built fortunes on $174,000 public salaries, with users from both sides demanding investigations into bipartisan self-enrichment.",
       "updated_at": "2026-12-27T05:20:37.000Z",
       "url": "https://x.com/i/trending/2137054784846790665"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
+          "post_id": "2137168473193116152"
+        },
+        {
+          "post_id": "2137180328275952080"
+        },
+        {
+          "post_id": "2137127913233486137"
+        },
+        {
+          "post_id": "2137162328147935480"
+        },
+        {
+          "post_id": "2137175379588882591"
+        },
+        {
+          "post_id": "2137158334406967461"
+        },
+        {
+          "post_id": "2137159838530765220"
+        },
+        {
+          "post_id": "2137118473687798267"
+        },
+        {
+          "post_id": "2137174803740254468"
+        },
+        {
+          "post_id": "2137149969727455360"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "POLITICO"
+          ],
+          "people": [
+            "Sarah Huckabee Sanders"
+          ],
+          "places": [
+            "United States"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Arkansas Gov. Sarah Huckabee Sanders envisions a Republican Party rooted in tax reductions and core conservative values, not economic populism. Her recent interview has fueled talk of her as a 2028 presidential contender.",
+      "id": "2137184749894475844",
+      "name": "Sarah Huckabee Sanders Pushes GOP Back to Tax Cuts Amid 2028 Buzz",
+      "summary": "Fresh off her 2026 reelection, Sanders told The Wall Street Journal that remaking government, creating jobs, cutting taxes, and reforming education offer the right path forward for the GOP. Critics argue Arkansans crave populism focused on everyday people, not elite priorities, while a POLITICO poll shows 51% of Americans open to a female president—prompting online matchups with Sen. Katie Britt. Odds of her 2028 run have jumped to 69%, highlighting party tensions between traditional conservatism and populism, though her team insists her focus stays on Arkansas.",
+      "updated_at": "2026-12-27T13:58:00.000Z",
+      "url": "https://x.com/i/trending/2137184749894475844"
     },
     {
       "category": "News",
@@ -599,66 +671,6 @@
       "summary": "Sanders, who became Arkansas's first female governor in 2023, called on Republicans to revive the party through tax cuts, government reform, job creation, and education changes rather than economic populism. Her comments, made as the GOP eyes 2028, drew support from figures like Mark Levin, who praised Ronald Reagan's tax-cut model for broad appeal, while critics like Glenn Greenwald dismissed her as a 'nepo baby' lacking wide draw. The exchange underscores the party's internal debate on blending traditional conservatism with recent populist trends.",
       "updated_at": "2026-12-27T05:48:16.000Z",
       "url": "https://x.com/i/trending/2136824220852322501"
-    },
-    {
-      "category": "Other",
-      "cluster_posts_results": [
-        {
-          "post_id": "2136642597867213175"
-        },
-        {
-          "post_id": "2136970950541193309"
-        },
-        {
-          "post_id": "2136980026956697605"
-        },
-        {
-          "post_id": "2136728521762279592"
-        },
-        {
-          "post_id": "2136932280644022585"
-        },
-        {
-          "post_id": "2136970950541193309"
-        },
-        {
-          "post_id": "2136932280644022585"
-        },
-        {
-          "post_id": "2136980026956697605"
-        },
-        {
-          "post_id": "2136960042255655046"
-        },
-        {
-          "post_id": "2136954300240732642"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [],
-          "organizations": [],
-          "people": [],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Technology"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Stevie Graham, who helped build gov.uk over a decade ago, surprised many by praising the sleek new america.gov as beautifully designed while critiquing his old project's stark look.",
-      "id": "2137004142195552433",
-      "name": "Gov.uk vs America.gov Design Debate Divides Online Crowd",
-      "summary": "America.gov launched in late 2026 as a conversational hub where users ask questions in plain language, pulling answers from thousands of official U.S. sources to simplify access to services like passports and benefits. The comparison with the UK's longstanding gov.uk, known for its functional 'digital brutalist' style prioritizing user needs and accessibility, drew split reactions: some celebrated america.gov's modern polish, while others championed gov.uk's reliable performance over aesthetics. Commenters like Stamford Sam and Wale Fash argued substance trumps style, insisting the real measure is how easily people complete tasks on these public sites.",
-      "updated_at": "2026-12-27T01:59:49.000Z",
-      "url": "https://x.com/i/trending/2137004142195552433"
     }
   ]
 }
