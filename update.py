@@ -347,7 +347,7 @@ def featured_video_markup(config):
         f'    <div class="featured-video-inner">\n'
         f'      <h2 class="section-label">{esc(title)}</h2>\n'
         f'      <div class="featured-video-player">\n'
-        f'        <video controls playsinline preload="metadata"{poster_attr} width="{esc(w)}" height="{esc(h)}">\n'
+        f'        <video controls autoplay playsinline preload="metadata"{poster_attr} width="{esc(w)}" height="{esc(h)}">\n'
         f'          <source src="{esc(src)}" type="{esc(typ)}">\n'
         f'          Sorry, your browser cannot play this video.\n'
         f'        </video>\n'
