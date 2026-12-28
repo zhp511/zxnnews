@@ -1,33 +1,31 @@
 {
- "x_failures": 0,
+ "x_failures": 1,
  "push_failures": 0,
- "last_error": null,
- "updated_at": "2026-12-27T22:06:18Z",
+ "last_error": "xlive: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-28T00:03:08.453Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2026-12-28T00:03:08.453Z.",
+ "updated_at": "2026-12-28T00:00:02Z",
  "last_x_check": {
-  "at": "2026-12-27T22:06:18Z",
+  "at": "2026-12-28T00:00:02Z",
   "new_posts": 0,
   "new_post_ids": [],
   "newest_id": "2137257827013926994",
-  "published": true,
+  "published": false,
   "refreshed": [
    "trending",
-   "xlive"
+   "tv"
   ],
   "skipped": {
-   "following": "featured_accounts empty",
-   "tv": "less than 3 hours old"
+   "following": "featured_accounts empty"
   },
   "notes": {
    "posts": "no new posts",
    "trending": "refreshed US politics news + US trends",
    "following": "skipped, featured_accounts empty",
-   "tv": "skipped, less than 3 hours old",
-   "xlive": "refreshed search fetched_at 2026-12-27T22:06:18Z",
-   "update": "update.py ok",
-   "publish": "pushed b26b5bc; pages=built http=200"
+   "tv": "refreshed",
+   "xlive": "kept existing; X error: X is rate limiting Grok Bot's shared X access (HTTP 429), so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2026-12-28T00:03:08.453Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2026-12-28T00:03:08.453Z.",
+   "update": "update.py ok"
   }
  },
- "last_publish": "2026-12-27T22:06:18Z",
- "note": "pushed b26b5bc; pages=built http=200",
+ "last_publish": null,
+ "note": "commit pending",
  "failure_streak": 0
 }
