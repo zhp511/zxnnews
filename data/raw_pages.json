@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T10:09:20Z",
+ "fetched_at": "2026-12-28T20:07:19Z",
  "note": "Snapshot of X API v2 GET /2/users/:id/tweets (exclude=retweets,replies) for @zxnbluehandus, 2 pages x 25 posts, fetched via the x MCP tool. Entity fields trimmed to what the site uses (urls/title/image/media_key); mentions & hashtags omitted.",
  "user": {
   "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
@@ -9,16 +9,101 @@
   "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1798263934",
   "profile_image_url": "https://pbs.twimg.com/profile_images/2136704097629736960/5Pxos9hI_normal.jpg",
   "public_metrics": {
-   "followers_count": 3829,
-   "following_count": 4753,
-   "like_count": 3968,
+   "followers_count": 3841,
+   "following_count": 4764,
+   "like_count": 3983,
    "listed_count": 2,
    "media_count": 1046,
-   "tweet_count": 7616
+   "tweet_count": 7622
   },
   "username": "zxnbluehandus"
  },
  "pages": [
+  {
+   "data": [
+    {
+     "author_id": "2011476148178599939",
+     "conversation_id": "2137628873802363229",
+     "created_at": "2026-12-28T19:16:53.000Z",
+     "edit_history_tweet_ids": [
+      "2137628873802363229"
+     ],
+     "entities": {
+      "mentions": [
+       {
+        "end": 29,
+        "id": "1520385351281348608",
+        "start": 13,
+        "username": "CHELLESHOCKEDTM"
+       }
+      ],
+      "urls": [
+       {
+        "description": "🇺🇸Chelle🇺🇸's Space · Where live audio conversations happen",
+        "display_url": "x.com/i/spaces/1MEdW…",
+        "end": 90,
+        "expanded_url": "https://x.com/i/spaces/1MEdWMjBzRKKMd",
+        "images": [
+         {
+          "height": 630,
+          "url": "https://pbs.twimg.com/news_img/2137300673264070657/OowYQ-U2?format=jpg&name=orig",
+          "width": 1200
+         },
+         {
+          "height": 150,
+          "url": "https://pbs.twimg.com/news_img/2137300673264070657/OowYQ-U2?format=jpg&name=150x150",
+          "width": 150
+         }
+        ],
+        "start": 67,
+        "status": 200,
+        "title": "Scheduled: ⚡️CHELLESHOCKED⚡️With Powerhouse J R Majewski / X",
+        "unwound_url": "https://x.com/i/spaces/1MEdWMjBzRKKMd",
+        "url": "https://t.co/DGJ9ID3Cdq"
+       }
+      ]
+     },
+     "id": "2137628873802363229",
+     "lang": "en",
+     "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 46,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+     },
+     "text": "I’m going to @CHELLESHOCKEDTM’s upcoming Space. Will you join too? https://t.co/DGJ9ID3Cdq",
+     "url": "https://x.com/zxnbluehandus/status/2137628873802363229"
+    }
+   ],
+   "includes": {
+    "users": [
+     {
+      "description": "we are Bluehand ZXN #pon im MAGA im Face of this one man my cosing late Dwight D. Eisenhower\n34th U.S. President my Name is Zachary H Parsley I build apps",
+      "id": "2011476148178599939",
+      "location": "God’s country, US TN",
+      "name": "ZXN “ we are bluehand ” AND patriot one network",
+      "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011476148178599939/1798263934",
+      "profile_image_url": "https://pbs.twimg.com/profile_images/2136704097629736960/5Pxos9hI_normal.jpg",
+      "public_metrics": {
+       "followers_count": 3841,
+       "following_count": 4764,
+       "like_count": 3983,
+       "listed_count": 2,
+       "media_count": 1046,
+       "tweet_count": 7622
+      },
+      "username": "zxnbluehandus"
+     }
+    ]
+   },
+   "meta": {
+    "newest_id": "2137628873802363229",
+    "oldest_id": "2137628873802363229",
+    "result_count": 1
+   }
+  },
   {
    "data": [
     {
