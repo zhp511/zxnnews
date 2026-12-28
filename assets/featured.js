@@ -26,7 +26,7 @@
       `<div class="featured-video-inner">` +
       `<h2 class="section-label">${esc(title)}</h2>` +
       `<div class="featured-video-player">` +
-      `<video controls autoplay playsinline preload="metadata"${posterAttr} width="${esc(w)}" height="${esc(h)}">` +
+      `<video controls playsinline preload="metadata"${posterAttr} width="${esc(w)}" height="${esc(h)}">` +
       `<source src="${esc(src)}" type="${esc(typ)}">` +
       `Sorry, your browser cannot play this video.</video>` +
       `</div>` +
@@ -44,13 +44,6 @@
         return;
       }
       if (!mount.querySelector("video")) fill(v);
-      const vid = mount.querySelector("video");
-      if (vid && !vid.hasAttribute("autoplay")) vid.setAttribute("autoplay", "");
-      if (vid) {
-        vid.autoplay = true;
-        const play = vid.play();
-        if (play && play.catch) play.catch(function () {});
-      }
       mount.hidden = false;
       mount.removeAttribute("hidden");
     })

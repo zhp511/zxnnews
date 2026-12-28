@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T00:00:02Z",
+  "fetched_at": "2026-12-28T02:08:45Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -50,6 +50,30 @@
           "post_id": "2137280188471730594"
         }
       ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "New Congress convening on January 3"
+          ],
+          "organizations": [
+            "Democratic Party"
+          ],
+          "people": [
+            "Rick Scott"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
       "hook": "Just weeks after Democrats' midterm sweep, commentator Sholdon Daniels called out the party for inaction on affordability. Replies quickly pointed to one key fact: the new Congress doesn't start until January 3.",
       "id": "2137334794220683619",
@@ -74,9 +98,6 @@
           "post_id": "2137227776713216316"
         },
         {
-          "post_id": "2137194861338255436"
-        },
-        {
           "post_id": "2137019414390202697"
         },
         {
@@ -84,6 +105,9 @@
         },
         {
           "post_id": "2137194270243320101"
+        },
+        {
+          "post_id": "2137327252031635790"
         },
         {
           "post_id": "2137168182930473335"
@@ -95,17 +119,17 @@
       "contexts": {
         "entities": {
           "events": [
-            "Sean Hannity Show"
+            "Sean Hannity Show interview"
           ],
-          "organizations": [
-            "Soviet Union"
-          ],
+          "organizations": [],
           "people": [
             "Stephen Miller",
             "Sean Hannity",
             "President Trump"
           ],
-          "places": [],
+          "places": [
+            "America"
+          ],
           "products": []
         },
         "finance": {
@@ -262,6 +286,74 @@
       "category": "News",
       "cluster_posts_results": [
         {
+          "post_id": "2137202846680379728"
+        },
+        {
+          "post_id": "2137217608340439257"
+        },
+        {
+          "post_id": "2137299583420039204"
+        },
+        {
+          "post_id": "2137289737438138538"
+        },
+        {
+          "post_id": "2137245264041660771"
+        },
+        {
+          "post_id": "2137202846680379728"
+        },
+        {
+          "post_id": "2137217608340439257"
+        },
+        {
+          "post_id": "2137266690216050885"
+        },
+        {
+          "post_id": "2137262238843261056"
+        },
+        {
+          "post_id": "2137285994902622245"
+        }
+      ],
+      "contexts": {
+        "entities": {
+          "events": [
+            "Afghanistan withdrawal"
+          ],
+          "organizations": [
+            "X"
+          ],
+          "people": [
+            "Joe Biden"
+          ],
+          "places": [
+            "United States"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Politics"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Lists of Biden's key wins—like 16 million jobs added and major bills signed—are prompting thousands of replies, with users weighing in on whether the country fared better under his watch.",
+      "id": "2137287661630935098",
+      "name": "Debate Revives Over Biden's Presidential Legacy and Achievements",
+      "summary": "Supporters highlight no new U.S.-initiated wars, nonfarm payrolls rising from 142.5 million to 158.3 million jobs, and laws like the Infrastructure Investment and Jobs Act, CHIPS and Science Act, and PACT Act for veterans. Critics counter with concerns over inflation, border security, and foreign policy stances amid conflicts in Ukraine and the Middle East. The exchanges underscore lasting partisan divides since Biden left office in January 2025, mixing defenses of his steady progress with sharp rebuttals.",
+      "updated_at": "2026-12-27T23:39:14.000Z",
+      "url": "https://x.com/i/trending/2137287661630935098"
+    },
+    {
+      "category": "News",
+      "cluster_posts_results": [
+        {
           "post_id": "2136980467702538628"
         },
         {
@@ -392,51 +484,44 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2137202846680379728"
+          "post_id": "2137277587718025406"
         },
         {
-          "post_id": "2137217608340439257"
+          "post_id": "2136869795941220665"
         },
         {
-          "post_id": "2137299583420039204"
+          "post_id": "2137292930088063042"
         },
         {
-          "post_id": "2137289737438138538"
+          "post_id": "2137299029503685055"
         },
         {
-          "post_id": "2137245264041660771"
+          "post_id": "2137292106763042922"
         },
         {
-          "post_id": "2137202846680379728"
+          "post_id": "2137277587718025406"
         },
         {
-          "post_id": "2137217608340439257"
+          "post_id": "2137279697025487215"
         },
         {
-          "post_id": "2137266690216050885"
+          "post_id": "2137288324519972890"
         },
         {
-          "post_id": "2137262238843261056"
+          "post_id": "2137292930088063042"
         },
         {
-          "post_id": "2137285994902622245"
+          "post_id": "2137292474355769542"
         }
       ],
       "contexts": {
         "entities": {
-          "events": [
-            "Afghanistan withdrawal"
-          ],
+          "events": [],
           "organizations": [
-            "X"
+            "Gallup"
           ],
-          "people": [
-            "Joe Biden",
-            "Hunter Biden"
-          ],
-          "places": [
-            "United States"
-          ],
+          "people": [],
+          "places": [],
           "products": []
         },
         "finance": {
@@ -450,12 +535,12 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Lists of Biden's key wins—like 16 million jobs added and major bills signed—are prompting thousands of replies, with users weighing in on whether the country fared better under his watch.",
-      "id": "2137287661630935098",
-      "name": "Debate Revives Over Biden's Presidential Legacy and Achievements",
-      "summary": "Supporters highlight no new U.S.-initiated wars, nonfarm payrolls rising from 142.5 million to 158.3 million jobs, and laws like the Infrastructure Investment and Jobs Act, CHIPS and Science Act, and PACT Act for veterans. Critics counter with concerns over inflation, border security, and foreign policy stances amid conflicts in Ukraine and the Middle East. The exchanges underscore lasting partisan divides since Biden left office in January 2025, mixing defenses of his steady progress with sharp rebuttals.",
-      "updated_at": "2026-12-27T23:39:14.000Z",
-      "url": "https://x.com/i/trending/2137287661630935098"
+      "hook": "For the first time in 16 years, more than half of Americans support a government-run health care system, fueled by rising frustration over skyrocketing costs.",
+      "id": "2137360379676381314",
+      "name": "Majority of Americans Now Back Government-Run Health Care in Gallup Poll",
+      "summary": "A West Health-Gallup survey from November 2026 found 53% favor government-run health care, up from 46% last year, with Democrats at a record 80% support, independents at 55%, and Republicans at 12%. Family health plan costs have surged from $7,061 in 2001 to $28,303 in 2026, alongside bigger deductibles and limited networks, driving the shift as 43% now rate U.S. coverage as poor—a new high. While many view their own coverage positively, nearly three-quarters see the overall system in crisis, sparking debates on affordability, access, and government versus private roles.",
+      "updated_at": "2026-12-28T01:36:51.000Z",
+      "url": "https://x.com/i/trending/2137360379676381314"
     },
     {
       "category": "News",
@@ -521,120 +606,54 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2136974057639678378"
+          "post_id": "2137284894900605436"
         },
         {
-          "post_id": "2136992717401891123"
+          "post_id": "2137250210149466314"
         },
         {
-          "post_id": "2136984703165157423"
+          "post_id": "2137251036834451511"
         },
         {
-          "post_id": "2136965638526730699"
+          "post_id": "2136876805319688657"
         },
         {
-          "post_id": "2136974057639678378"
+          "post_id": "2137238659170488581"
         },
         {
-          "post_id": "2136902273586311627"
+          "post_id": "2136876805319688657"
         },
         {
-          "post_id": "2137186437879542187"
+          "post_id": "2137292503355203841"
         },
         {
-          "post_id": "2136984703165157423"
+          "post_id": "2137251036834451511"
         },
         {
-          "post_id": "2136839395806474392"
+          "post_id": "2137284894900605436"
         },
         {
-          "post_id": "2137166812077084678"
+          "post_id": "2137238659170488581"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "SAVE America Act"
+            "Republican midterm election losses",
+            "Iran war"
           ],
           "organizations": [
-            "Senate",
-            "House"
+            "Republican Party"
           ],
           "people": [
-            "John Thune"
-          ],
-          "places": [],
-          "products": []
-        },
-        "finance": {
-          "tickers": []
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
-      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "After the House passed voter ID requirements in February 2026, Senate Republican leader John Thune couldn't get it over the finish line despite multiple tries. Now, conservatives are voicing their frustration online.",
-      "id": "2136878789846331852",
-      "name": "Conservatives Criticize Thune Over Stalled SAVE America Act",
-      "summary": "The SAVE America Act, which requires proof of U.S. citizenship to register and photo ID to vote, passed the House 218-213 but fell short of 60 Senate votes needed to beat a Democratic filibuster. Thune blamed a lack of support and accused critics of being paid influencers seeking clicks, but many rejected that, posting lines like 'We hate him for free' and calling out delays over ten months. The backlash highlights Republican tensions on election integrity, with President Trump pushing for action and critics eyeing primary challenges for Thune and others in 2028.",
-      "updated_at": "2026-12-27T21:42:46.000Z",
-      "url": "https://x.com/i/trending/2136878789846331852"
-    },
-    {
-      "category": "News",
-      "cluster_posts_results": [
-        {
-          "post_id": "2137186742348476685"
-        },
-        {
-          "post_id": "2137186787621528011"
-        },
-        {
-          "post_id": "2136993986506330119"
-        },
-        {
-          "post_id": "2137175664759628135"
-        },
-        {
-          "post_id": "2137178621253206372"
-        },
-        {
-          "post_id": "2137186742348476685"
-        },
-        {
-          "post_id": "2137178621253206372"
-        },
-        {
-          "post_id": "2137211353039335436"
-        },
-        {
-          "post_id": "2137175664759628135"
-        },
-        {
-          "post_id": "2137189029909082199"
-        }
-      ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "U.S. Navy warship spotted off Cuba's coast"
-          ],
-          "organizations": [
-            "United States Navy",
-            "United Nations"
-          ],
-          "people": [
-            "Abdul El-Sayed",
-            "Donald Trump",
-            "Mike Waltz"
+            "Joni Ernst",
+            "Pete Hegseth",
+            "JD Vance",
+            "Josh Turek",
+            "Donald Trump"
           ],
           "places": [
-            "Cuba",
-            "Michigan"
+            "Iowa"
           ],
           "products": []
         },
@@ -645,16 +664,17 @@
           "teams": []
         },
         "topics": [
+          "News",
           "Politics"
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "Lawmakers from both parties are raising their voices, warning that any U.S. strike on Cuba without Congress's approval would be unconstitutional and misguided.",
-      "id": "2137169356278968373",
-      "name": "Lawmakers Unite Against Potential U.S. Military Action in Cuba",
-      "summary": "Bipartisan opposition grows as figures like Senator-elect Abdul El-Sayed, House Minority Leader Hakeem Jeffries, and Sen. Cory Booker criticize potential military moves as unwarranted and illegal, with 31 lawmakers—five Republicans and 26 Democrats and independents—speaking out. They argue it distracts from domestic issues and fails to address Cuba's humanitarian crisis, amid reports of U.S. warships near the coast and President Trump reviewing options. Critics counter that the Cuban regime poses security risks, but opponents like Rep. Don Beyer emphasize most Americans oppose another unnecessary war, with Democrats eyeing funding blocks when they take Congress in January.",
-      "updated_at": "2026-12-27T16:14:50.000Z",
-      "url": "https://x.com/i/trending/2137169356278968373"
+      "hook": "As she prepares to leave the Senate, Iowa's Joni Ernst reflected candidly on her party's midterm losses and frustrations with the Trump administration.",
+      "id": "2136917060982628851",
+      "name": "Retiring Sen. Joni Ernst Says Republicans Got What They Deserved in Midterms",
+      "summary": "The Iraq War veteran, who served since 2015, told CNN that Republicans failed middle America by not addressing affordability, with tariffs hitting farmers and high diesel prices hurting harvest season. She voiced concerns over Defense Secretary Pete Hegseth's leadership, saying women warriors are being sidelined despite meritocracy talk, even after voting to confirm him. In exit interviews, Ernst admitted biting her tongue on some policies to stay on the president's team, while believing she could have won re-election; her Democratic successor, Josh Turek, now takes the seat.",
+      "updated_at": "2026-12-28T01:50:58.000Z",
+      "url": "https://x.com/i/trending/2136917060982628851"
     }
   ]
 }
