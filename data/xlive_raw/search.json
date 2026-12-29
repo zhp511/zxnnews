@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-29T16:01:16Z",
+  "fetched_at": "2026-12-29T18:04:48Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-29T13:01:16Z",
+    "start_time": "2026-12-29T15:04:48Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,40 +25,94 @@
   },
   "data": [
     {
-      "author_id": "1298002565712420864",
-      "created_at": "2026-12-29T13:02:20.000Z",
+      "author_id": "45568453",
+      "created_at": "2026-12-29T17:45:15.000Z",
       "edit_history_tweet_ids": [
-        "2137897004831211765"
+        "2137968201682010179"
       ],
-      "id": "2137897004831211765",
+      "entities": {
+        "urls": [
+          {
+            "description": "🎙️ CHIEFS WEEKDAY PRESS CONFERENCE | NEXT STOP: LA! 🔴🟡",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 78,
+            "expanded_url": "https://x.com/i/broadcasts/2KoNYQgvzdengZ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137968244463915008/MJ5a_da1?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137968244463915008/MJ5a_da1?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 55,
+            "status": 200,
+            "title": "Steve Walls",
+            "unwound_url": "https://x.com/i/broadcasts/2KoNYQgvzdengZ",
+            "url": "https://t.co/PgMdwU5zMh"
+          }
+        ]
+      },
+      "id": "2137968201682010179",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1077,
+        "impression_count": 56,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🎙️ CHIEFS WEEKDAY PRESS CONFERENCE | NEXT STOP: LA! 🔴🟡 https://t.co/PgMdwU5zMh",
+      "url": "https://x.com/SteveWallsKC/status/2137968201682010179"
+    },
+    {
+      "author_id": "14505245",
+      "created_at": "2026-12-29T17:27:47.000Z",
+      "edit_history_tweet_ids": [
+        "2137963804248158400"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "ALEX JONES LIVE: Trump Now Threatening To Invade Mexico As US Airpower Masses In Florida Ahead Of New Strikes, Paving Way For Ground Invasion! Academic Fraudsters Panic, Blocking Access To Medical Studies At 12 Institutions! TUNE IN NOW!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 239,
+            "expanded_url": "https://x.com/i/broadcasts/2zkRLjnkgLooJp",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2137957018614833152/sYmdlbuK?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137957018614833152/sYmdlbuK?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 216,
+            "status": 200,
+            "title": "INFOWARS",
+            "unwound_url": "https://x.com/i/broadcasts/2zkRLjnkgLooJp",
+            "url": "https://t.co/yJqyoeKDrA"
+          }
+        ]
+      },
+      "id": "2137963804248158400",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2732,
         "like_count": 7,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 2
+        "retweet_count": 4
       },
-      "text": "🚨 XABI ALONSO PRESS CONFERENCE VS IPSWICH EPL, CHELSEA NEWS &amp; MORE https://t.co/TgpcwleyEk",
-      "url": "https://x.com/cfc_gem/status/2137897004831211765"
-    },
-    {
-      "author_id": "2295041216",
-      "created_at": "2026-12-29T13:59:44.000Z",
-      "edit_history_tweet_ids": [
-        "2137911446772031993"
-      ],
-      "id": "2137911446772031993",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 2554,
-        "like_count": 12,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 2
-      },
-      "text": "Head Coach Pat Kelsey Weekly Press Conference, Presented by @NeilHuffman 12-29-2026 https://t.co/j9qQlGmJD1",
-      "url": "https://x.com/LouisvilleMBB/status/2137911446772031993"
+      "text": "THE CUBA SHOWDOWN INTENSIFIES! Diplomatic Relations Collapse, Trump Turns Up The Military Pressure &amp; The White House Faces Demands For Answers! PLUS: China's Quantum Cyber Defense Race Accelerates -  WATCH LIVE! https://t.co/yJqyoeKDrA",
+      "url": "https://x.com/infowars/status/2137963804248158400"
     },
     {
       "author_id": "1476449188770729984",
@@ -66,12 +120,39 @@
       "edit_history_tweet_ids": [
         "2137935153695543457"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trump vs Havana: Who Will Control Cuba? | NewsForce Breaking News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 89,
+            "expanded_url": "https://x.com/i/broadcasts/2aWayrPkrVpByO",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137935196288692224/KS541zsT?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137935196288692224/KS541zsT?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 66,
+            "status": 200,
+            "title": "NewsForce",
+            "unwound_url": "https://x.com/i/broadcasts/2aWayrPkrVpByO",
+            "url": "https://t.co/Py3Ltx1Z0b"
+          }
+        ]
+      },
       "id": "2137935153695543457",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1847,
-        "like_count": 4,
-        "quote_count": 2,
+        "impression_count": 8876,
+        "like_count": 5,
+        "quote_count": 9,
         "reply_count": 0,
         "retweet_count": 2
       },
@@ -79,332 +160,139 @@
       "url": "https://x.com/Newsforce/status/2137935153695543457"
     },
     {
-      "author_id": "17963831",
-      "created_at": "2026-12-29T15:00:52.000Z",
+      "author_id": "1683937299468263424",
+      "created_at": "2026-12-29T16:02:17.000Z",
       "edit_history_tweet_ids": [
-        "2137926834188685537"
+        "2137942289758519447"
       ],
-      "id": "2137926834188685537",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 48,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Trump Strikes Cuba | Iran Is Next",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 67,
+            "expanded_url": "https://x.com/i/broadcasts/2ybyLEpYbWJkjn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137942332259418112/W6gbasbc?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137942332259418112/W6gbasbc?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 44,
+            "status": 200,
+            "title": "Matt Tardio",
+            "unwound_url": "https://x.com/i/broadcasts/2ybyLEpYbWJkjn",
+            "url": "https://t.co/smyoQo67MS"
+          }
+        ]
       },
-      "text": "Dave Anderson Morning News (D.A.M.N) 12.29.2026 | News • Culture • Politics • Roast • No B.S https://t.co/dYoPV5eUO9",
-      "url": "https://x.com/DaBusinessBully/status/2137926834188685537"
+      "id": "2137942289758519447",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1556,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 5
+      },
+      "text": "BREAKING: Trump Strikes Cuba | Iran Is Next https://t.co/smyoQo67MS",
+      "url": "https://x.com/angertab/status/2137942289758519447"
     },
     {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-29T14:59:55.000Z",
+      "author_id": "1638697535836389376",
+      "created_at": "2026-12-29T17:30:17.000Z",
       "edit_history_tweet_ids": [
-        "2137926594039837039"
+        "2137964434412753332"
       ],
-      "id": "2137926594039837039",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 329,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 LIVE CALL-IN DEBATE: Polygyny Is Not Sin, Change My Mind",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2qVMzrvKWRnNmA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137964477094002689/bQZoo2XL?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137964477094002689/bQZoo2XL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "Biblical Marriages",
+            "unwound_url": "https://x.com/i/broadcasts/2qVMzrvKWRnNmA",
+            "url": "https://t.co/GDHyUamnLt"
+          }
+        ]
       },
-      "text": "LIVE : DD News Gujarati | Live Updates | Breaking News | Weather | PM Modi | Sport | News Focus https://t.co/FyzkiA0MhF",
-      "url": "https://x.com/DDNewsGujarati/status/2137926594039837039"
-    },
-    {
-      "author_id": "973080382991097857",
-      "created_at": "2026-12-29T13:29:55.000Z",
-      "edit_history_tweet_ids": [
-        "2137903944819167527"
-      ],
-      "id": "2137903944819167527",
+      "id": "2137964434412753332",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 305,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: DD News Gujarati | Live Updates | Breaking News | Weather | PM Modi | Sport | Evening News https://t.co/XI9TafZPEV",
-      "url": "https://x.com/DDNewsGujarati/status/2137903944819167527"
-    },
-    {
-      "author_id": "1572199491503022080",
-      "created_at": "2026-12-29T14:08:44.000Z",
-      "edit_history_tweet_ids": [
-        "2137913714300862571"
-      ],
-      "id": "2137913714300862571",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 9,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Breaking News, Internet Drama, &amp; Body Cam Reaction - Live https://t.co/EF1lOILiDr",
-      "url": "https://x.com/colludiumwolf/status/2137913714300862571"
-    },
-    {
-      "author_id": "775788412662083585",
-      "created_at": "2026-12-29T13:24:41.000Z",
-      "edit_history_tweet_ids": [
-        "2137902628717605278"
-      ],
-      "id": "2137902628717605278",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 100,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🔴BREAKING NEWS! LAMELO BALL GIRLFRIEND INDICTED ON FELONY DRUG CHARGE! https://t.co/yyvy4HU25P",
-      "url": "https://x.com/TicketTV1/status/2137902628717605278"
-    },
-    {
-      "author_id": "1842411061586120704",
-      "created_at": "2026-12-29T14:22:07.000Z",
-      "edit_history_tweet_ids": [
-        "2137917080229789749"
-      ],
-      "id": "2137917080229789749",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 20,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Christians Should Keep Law — Prove Me Wrong (LIVE DEBATE) https://t.co/DUUHdr25xJ",
-      "url": "https://x.com/NazareneRemnant/status/2137917080229789749"
-    },
-    {
-      "author_id": "1571205562829836290",
-      "created_at": "2026-12-29T15:01:00.000Z",
-      "edit_history_tweet_ids": [
-        "2137926867092992341"
-      ],
-      "id": "2137926867092992341",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 16,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Lions Win Rock Fight Over Giants, Purdy vs Allen MVP Debate, and Best Sports Moments of 2026 https://t.co/DTI4u7nWbY",
-      "url": "https://x.com/GrydNetwork/status/2137926867092992341"
-    },
-    {
-      "author_id": "993896381139116036",
-      "created_at": "2026-12-29T14:59:19.000Z",
-      "edit_history_tweet_ids": [
-        "2137926444202217921"
-      ],
-      "id": "2137926444202217921",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Cowboy State Politics Live: Dec 29 https://t.co/2KOpWp0D8N",
-      "url": "https://x.com/DavidDomIverson/status/2137926444202217921"
-    },
-    {
-      "author_id": "1226655646021492736",
-      "created_at": "2026-12-29T13:05:07.000Z",
-      "edit_history_tweet_ids": [
-        "2137897705280016523"
-      ],
-      "id": "2137897705280016523",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 212,
+        "impression_count": 22,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 1,
         "retweet_count": 0
       },
-      "text": "TUESDAY MORNING LIVE - POLITICS, SPORTS &amp; CULTURE (Ep #1357) https://t.co/QZf4CdrJ0C",
-      "url": "https://x.com/SaveJxn/status/2137897705280016523"
+      "text": "🔴 LIVE CALL-IN DEBATE: Polygyny Is Not Sin, Change My Mind https://t.co/GDHyUamnLt",
+      "url": "https://x.com/biblemarriages/status/2137964434412753332"
     },
     {
-      "author_id": "56130779",
-      "created_at": "2026-12-29T13:06:41.000Z",
+      "author_id": "125346858",
+      "created_at": "2026-12-29T17:58:21.000Z",
       "edit_history_tweet_ids": [
-        "2137898096231153838"
+        "2137971499512242200"
       ],
-      "id": "2137898096231153838",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 19,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 3,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "Politics Today",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 38,
+            "expanded_url": "https://x.com/i/broadcasts/2dKWeVeMjWpKKy",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137971542050983936/6x-iNh_j?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137971542050983936/6x-iNh_j?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 15,
+            "status": 200,
+            "title": "Channels Television",
+            "unwound_url": "https://x.com/i/broadcasts/2dKWeVeMjWpKKy",
+            "url": "https://t.co/fTHsY0LFoO"
+          }
+        ]
       },
-      "text": "Cuba Strike: Epstein Distraction? | Gates’ $10 Billion &amp; Georgia Election Fight https://t.co/qCn8MXGGO8",
-      "url": "https://x.com/hiawasseega/status/2137898096231153838"
-    },
-    {
-      "author_id": "1585651413396365312",
-      "created_at": "2026-12-29T14:57:05.000Z",
-      "edit_history_tweet_ids": [
-        "2137925881888649487"
-      ],
-      "id": "2137925881888649487",
+      "id": "2137971499512242200",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 85,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "USAF - Undersecretary Matthew Lohmeier, Election Integrity - The SCIF PREVIOUSLY AIRED 12/21/26 https://t.co/yaj0WoD4pH",
-      "url": "https://x.com/CTCentinal/status/2137925881888649487"
-    },
-    {
-      "author_id": "1585618712345935876",
-      "created_at": "2026-12-29T14:57:05.000Z",
-      "edit_history_tweet_ids": [
-        "2137925881536385488"
-      ],
-      "id": "2137925881536385488",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 34,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "USAF - Undersecretary Matthew Lohmeier, Election Integrity - The SCIF PREVIOUSLY AIRED 12/21/26 https://t.co/wwqJzaWoLD",
-      "url": "https://x.com/GA_Record/status/2137925881536385488"
-    },
-    {
-      "author_id": "1585436693708120064",
-      "created_at": "2026-12-29T14:57:05.000Z",
-      "edit_history_tweet_ids": [
-        "2137925880890450181"
-      ],
-      "id": "2137925880890450181",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 11,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "USAF - Undersecretary Matthew Lohmeier, Election Integrity - The SCIF PREVIOUSLY AIRED 12/21/26 https://t.co/LXU06sRpAL",
-      "url": "https://x.com/Miamindependent/status/2137925880890450181"
-    },
-    {
-      "author_id": "1674735890764300289",
-      "created_at": "2026-12-29T14:57:05.000Z",
-      "edit_history_tweet_ids": [
-        "2137925880890441843"
-      ],
-      "id": "2137925880890441843",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 45,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "USAF - Undersecretary Matthew Lohmeier, Election Integrity - The SCIF PREVIOUSLY AIRED 12/21/26 https://t.co/kspo8yIbZV",
-      "url": "https://x.com/RealLToddWood/status/2137925880890441843"
-    },
-    {
-      "author_id": "1647749834646999040",
-      "created_at": "2026-12-29T14:57:05.000Z",
-      "edit_history_tweet_ids": [
-        "2137925880911438292"
-      ],
-      "id": "2137925880911438292",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 61,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "USAF - Undersecretary Matthew Lohmeier, Election Integrity - The SCIF PREVIOUSLY AIRED 12/21/26 https://t.co/fV1L3uuLBK",
-      "url": "https://x.com/CDM_PRESS/status/2137925880911438292"
-    },
-    {
-      "author_id": "610124383",
-      "created_at": "2026-12-29T13:11:08.000Z",
-      "edit_history_tweet_ids": [
-        "2137897220766675062",
-        "2137897384340263415",
-        "2137899217590878229"
-      ],
-      "id": "2137899217590878229",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1796,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Trade Union Congress warns economic recovery is not reaching workers and ordinary Ghanaians. We will hear from them shortly, plus engage an Economist\n\nMarket Place with Pious Kojo Backah | 29-12-2026\n\n#JoyNews #MarketPlace\n\nhttps://t.co/X39eun28uP",
-      "url": "https://x.com/JoyNewsOnTV/status/2137899217590878229"
-    },
-    {
-      "author_id": "610124383",
-      "created_at": "2026-12-29T13:03:51.000Z",
-      "edit_history_tweet_ids": [
-        "2137897220766675062",
-        "2137897384340263415",
-        "2137899217590878229"
-      ],
-      "id": "2137897384340263415",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 759,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: Trade Union Congress warns economic recovery is not reaching workers and ordinary Ghanaians. We will hear from them shortly, plus engage an Economist\n\nMarket Place with Pious Kojo Backah |  | 29-12-2026\n\n#JoyNews #MarketPlace\n\nhttps://t.co/X39eun28uP",
-      "url": "https://x.com/JoyNewsOnTV/status/2137897384340263415"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2026-12-29T13:25:04.000Z",
-      "edit_history_tweet_ids": [
-        "2137902724037718115"
-      ],
-      "id": "2137902724037718115",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2267,
+        "impression_count": 12276,
         "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 1
+        "retweet_count": 2
       },
-      "text": "#LIVE | Alliance on track or headed for break? No end to SP-Congress war of words. 6 days of silence, alliance in limbo. On #TTP with @PreetiChoudhry #ITLivestream https://t.co/9zoLl5Z9PG",
-      "url": "https://x.com/IndiaToday/status/2137902724037718115"
+      "text": "Politics Today https://t.co/fTHsY0LFoO",
+      "url": "https://x.com/channelstv/status/2137971499512242200"
     },
     {
       "author_id": "140798905",
@@ -413,10 +301,37 @@
         "2137933418310799414",
         "2137933875930407405"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Khabar Chalisa | Business News | Political News | Sports News | Entertainment News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 106,
+            "expanded_url": "https://x.com/i/broadcasts/2YRdOdpJWBQgKz",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2137933460685930496/H3K96uxL?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137933460685930496/H3K96uxL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 83,
+            "status": 200,
+            "title": "Zee Business",
+            "unwound_url": "https://x.com/i/broadcasts/2YRdOdpJWBQgKz",
+            "url": "https://t.co/DYOnWbHfRT"
+          }
+        ]
+      },
       "id": "2137933418310799414",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 4559,
+        "impression_count": 4898,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -426,88 +341,838 @@
       "url": "https://x.com/ZeeBusiness/status/2137933418310799414"
     },
     {
-      "author_id": "1866816245456162816",
-      "created_at": "2026-12-29T15:00:01.000Z",
+      "author_id": "91966685",
+      "created_at": "2026-12-29T18:00:59.000Z",
       "edit_history_tweet_ids": [
-        "2137926619859755431"
+        "2137972161973289097"
       ],
-      "id": "2137926619859755431",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 107,
+            "start": 97,
+            "tag": "NewsNight"
+          }
+        ],
+        "urls": [
+          {
+            "description": "News Night with Kenneth Gyasi | Tuesday, 29th December, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 131,
+            "expanded_url": "https://x.com/i/broadcasts/2vyKerBVPABXmk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137972204583170048/RJXKPxq_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137972204583170048/RJXKPxq_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 108,
+            "status": 200,
+            "title": "Joy 99.7 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2vyKerBVPABXmk",
+            "url": "https://t.co/1L9YCTT51y"
+          }
+        ]
+      },
+      "id": "2137972161973289097",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 45,
+        "impression_count": 634,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "News Digest: Curated for Africa. Connected to the World. Your News Digest featuring the most important developments from across the continent and key global updates. https://t.co/Zk6egsTSfA",
-      "url": "https://x.com/poaenglish/status/2137926619859755431"
+      "text": "News Night is live with Kenneth Gyasi on Joy 99.7 FM. \n\nGet all the latest news updates with us. #NewsNight https://t.co/1L9YCTT51y",
+      "url": "https://x.com/Joy997FM/status/2137972161973289097"
     },
     {
-      "author_id": "882505074",
-      "created_at": "2026-12-29T15:00:14.000Z",
+      "author_id": "1761697828655480832",
+      "created_at": "2026-12-29T18:01:31.000Z",
       "edit_history_tweet_ids": [
-        "2137926675174170679"
+        "2137972295159394541"
       ],
-      "id": "2137926675174170679",
+      "entities": {
+        "urls": [
+          {
+            "description": "Truth Blitz ep 623",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 72,
+            "expanded_url": "https://x.com/i/broadcasts/2aWaylbnlQoVar",
+            "start": 49,
+            "status": 200,
+            "title": "America Rising Media",
+            "unwound_url": "https://x.com/i/broadcasts/2aWaylbnlQoVar",
+            "url": "https://t.co/dmBU7KmyXf"
+          }
+        ]
+      },
+      "id": "2137972295159394541",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 1531,
+        "impression_count": 19,
+        "like_count": 2,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Today's news and updates with Mary &amp; Christa https://t.co/dmBU7KmyXf",
+      "url": "https://x.com/_ARMedia/status/2137972295159394541"
+    },
+    {
+      "author_id": "2050677654211227649",
+      "created_at": "2026-12-29T17:07:19.000Z",
+      "edit_history_tweet_ids": [
+        "2137958655278670082"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "HypeTrade Live: X News Update (Noon)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 60,
+            "expanded_url": "https://x.com/i/broadcasts/2WXdOeXyZeyver",
+            "start": 37,
+            "status": 200,
+            "title": "HypeTradeIO",
+            "unwound_url": "https://x.com/i/broadcasts/2WXdOeXyZeyver",
+            "url": "https://t.co/gmjrQTpIR3"
+          }
+        ]
+      },
+      "id": "2137958655278670082",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 1
       },
-      "text": "Live broadcast | English News Bulletin https://t.co/H7IAYeQ28M",
-      "url": "https://x.com/omantvnews/status/2137926675174170679"
+      "text": "HypeTrade Live: X News Update (Noon) https://t.co/gmjrQTpIR3",
+      "url": "https://x.com/HypeTradeIO/status/2137958655278670082"
     },
     {
-      "author_id": "1432300055290126343",
-      "created_at": "2026-12-29T13:29:59.000Z",
+      "author_id": "1716847150120972288",
+      "created_at": "2026-12-29T17:18:05.000Z",
       "edit_history_tweet_ids": [
-        "2137903962720284929"
+        "2137961365688275372"
       ],
-      "id": "2137903962720284929",
+      "entities": {
+        "urls": [
+          {
+            "description": "AI News, Global Affairs, Drama & Current Events",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 75,
+            "expanded_url": "https://x.com/i/broadcasts/2evrQvkpLQdRjl",
+            "start": 52,
+            "status": 200,
+            "title": "RedDrakon",
+            "unwound_url": "https://x.com/i/broadcasts/2evrQvkpLQdRjl",
+            "url": "https://t.co/crEqBrM22M"
+          }
+        ]
+      },
+      "id": "2137961365688275372",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 391,
-        "like_count": 2,
+        "impression_count": 16,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "News 29 / 12 / 2026 https://t.co/LFshwI3vmK",
-      "url": "https://x.com/radioalginter/status/2137903962720284929"
+      "text": "AI News, Global Affairs, Drama &amp; Current Events https://t.co/crEqBrM22M",
+      "url": "https://x.com/RealRedDrakon/status/2137961365688275372"
+    },
+    {
+      "author_id": "125342710",
+      "created_at": "2026-12-29T17:29:46.000Z",
+      "edit_history_tweet_ids": [
+        "2137964304326336721"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Frontier Explorers - AI News Show",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 57,
+            "expanded_url": "https://x.com/i/broadcasts/2brMKvKglMdNYz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137964346869178368/gkHmM53C?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137964346869178368/gkHmM53C?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 34,
+            "status": 200,
+            "title": "Jesse Nowlin🎙Google Developer Expert",
+            "unwound_url": "https://x.com/i/broadcasts/2brMKvKglMdNYz",
+            "url": "https://t.co/NWi1vsfDYu"
+          }
+        ]
+      },
+      "id": "2137964304326336721",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 27,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Frontier Explorers - AI News Show https://t.co/NWi1vsfDYu",
+      "url": "https://x.com/jessenowlin/status/2137964304326336721"
+    },
+    {
+      "author_id": "22240612",
+      "created_at": "2026-12-29T16:14:01.000Z",
+      "edit_history_tweet_ids": [
+        "2137945244054241436"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🚨 LIVE: Latest News, Interviews & More from Al Arabiya English",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 90,
+            "expanded_url": "https://x.com/i/broadcasts/2YRdOOoYnlELzb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137945245367033856/zJFIfBWA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137945245367033856/zJFIfBWA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 67,
+            "status": 200,
+            "title": "Al Arabiya English",
+            "unwound_url": "https://x.com/i/broadcasts/2YRdOOoYnlELzb",
+            "url": "https://t.co/CHi3IOXAmH"
+          }
+        ]
+      },
+      "id": "2137945244054241436",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2010,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🚨 LIVE: Latest News, Interviews &amp; More from Al Arabiya English https://t.co/CHi3IOXAmH",
+      "url": "https://x.com/AlArabiya_Eng/status/2137945244054241436"
+    },
+    {
+      "author_id": "26014321",
+      "created_at": "2026-12-29T16:00:12.000Z",
+      "edit_history_tweet_ids": [
+        "2137941766540009523"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "The Midday News - December 29, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 59,
+            "expanded_url": "https://x.com/i/broadcasts/2lgBmapKqkAjJN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137941809057681408/VY01KKah?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137941809057681408/VY01KKah?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 36,
+            "status": 200,
+            "title": "CNC3TV",
+            "unwound_url": "https://x.com/i/broadcasts/2lgBmapKqkAjJN",
+            "url": "https://t.co/QTT2XLJaXG"
+          }
+        ]
+      },
+      "id": "2137941766540009523",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 304,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "The Midday News - December 29, 2026 https://t.co/QTT2XLJaXG",
+      "url": "https://x.com/CNC3TV/status/2137941766540009523"
+    },
+    {
+      "author_id": "1408306125657759744",
+      "created_at": "2026-12-29T16:02:17.000Z",
+      "edit_history_tweet_ids": [
+        "2137942290387660938"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "2 NEWSTUBERS IN ONE STREAM?! YAPPING NEWS WITH LIDIA NEKOZAWA (check below ⬇️)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 102,
+            "expanded_url": "https://x.com/i/broadcasts/2LPVnpzzWvmQrq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137942292635807744/ud3QH1b2?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137942292635807744/ud3QH1b2?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 79,
+            "status": 200,
+            "title": "Elara | 🎸🤘 ⌞VAIFU⌝",
+            "unwound_url": "https://x.com/i/broadcasts/2LPVnpzzWvmQrq",
+            "url": "https://t.co/EiPSvXnEYw"
+          }
+        ]
+      },
+      "id": "2137942290387660938",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1688,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 6
+      },
+      "text": "2 NEWSTUBERS IN ONE STREAM?! YAPPING NEWS WITH LIDIA NEKOZAWA (check below ⬇️) https://t.co/EiPSvXnEYw",
+      "url": "https://x.com/ElaraVtuber/status/2137942290387660938"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2026-12-29T15:27:10.000Z",
+      "edit_history_tweet_ids": [
+        "2137933453039718849",
+        "2137933603338420347"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 62,
+            "start": 52,
+            "tag": "NewsToday"
+          },
+          {
+            "end": 99,
+            "start": 86,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 84,
+            "id": "56304605",
+            "start": 68,
+            "username": "sardesairajdeep"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Watch the top headlines and news stories on #NewsToday with @sardesairajdeep. #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2aWayaEKQjPRBk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137933454247698432/zZTcra_-?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137933454247698432/zZTcra_-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2aWayaEKQjPRBk",
+            "url": "https://t.co/PdD7cOtP1x"
+          }
+        ]
+      },
+      "id": "2137933453039718849",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1989,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "#LIVE | Watch the top headlines and news stories on #NewsToday with @sardesairajdeep. #ITLivestream https://t.co/PdD7cOtP1x",
+      "url": "https://x.com/IndiaToday/status/2137933453039718849"
+    },
+    {
+      "author_id": "18859669",
+      "created_at": "2026-12-29T16:17:16.000Z",
+      "edit_history_tweet_ids": [
+        "2137946061788340664"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Silicon Valley Witches are News AF - December 29, 2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 78,
+            "expanded_url": "https://x.com/i/broadcasts/2OdLObyvrEXeyQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137946104238948352/63RY0zXn?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137946104238948352/63RY0zXn?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 55,
+            "status": 200,
+            "title": "Rob Cesternino 🛎",
+            "unwound_url": "https://x.com/i/broadcasts/2OdLObyvrEXeyQ",
+            "url": "https://t.co/D5pXD3QygU"
+          }
+        ]
+      },
+      "id": "2137946061788340664",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1328,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Silicon Valley Witches are News AF - December 29, 2026 https://t.co/D5pXD3QygU",
+      "url": "https://x.com/robcesternino/status/2137946061788340664"
+    },
+    {
+      "author_id": "1154701708255215620",
+      "created_at": "2026-12-29T17:59:33.000Z",
+      "edit_history_tweet_ids": [
+        "2137971799761563649"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Onua Evening News || 29-12-2026",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 61,
+            "expanded_url": "https://x.com/i/broadcasts/2NgdBboKZOoBEV",
+            "images": [
+              {
+                "height": 360,
+                "url": "https://pbs.twimg.com/news_img/2137971843042619392/YVID3s2r?format=jpg&name=orig",
+                "width": 640
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137971843042619392/YVID3s2r?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 38,
+            "status": 200,
+            "title": "#OnuaTV",
+            "unwound_url": "https://x.com/i/broadcasts/2NgdBboKZOoBEV",
+            "url": "https://t.co/OZQnm25fla"
+          }
+        ]
+      },
+      "id": "2137971799761563649",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 212,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Onua Evening News || 29-12-2026 https://t.co/OZQnm25fla",
+      "url": "https://x.com/OnuaTV/status/2137971799761563649"
+    },
+    {
+      "author_id": "2127490817598406656",
+      "created_at": "2026-12-29T17:45:50.000Z",
+      "edit_history_tweet_ids": [
+        "2137968350504382832"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 STOCK MARKET LIVE | December 29, 2026 | AI Stocks, Market News & Year-End Trading",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2YRdQXRBmpVPBj",
+            "start": 88,
+            "status": 200,
+            "title": "4 Horsemen Trading",
+            "unwound_url": "https://x.com/i/broadcasts/2YRdQXRBmpVPBj",
+            "url": "https://t.co/RxqzYbvSlb"
+          }
+        ]
+      },
+      "id": "2137968350504382832",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🔴 STOCK MARKET LIVE | December 29, 2026 | AI Stocks, Market News &amp; Year-End Trading https://t.co/RxqzYbvSlb",
+      "url": "https://x.com/4horsementrader/status/2137968350504382832"
+    },
+    {
+      "author_id": "1656138820423929856",
+      "created_at": "2026-12-29T16:57:54.000Z",
+      "edit_history_tweet_ids": [
+        "2137956284754247770"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "NEWS & COFFEE: SEATTLE LOSES LAST HARDWARE STORE, AI EXPOSES COOKED DATA, CUBA EXPOSES DSA, & MORE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 130,
+            "expanded_url": "https://x.com/i/broadcasts/2KoNVpBArOkQMj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2137956327242567680/nAlLFbOU?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137956327242567680/nAlLFbOU?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 107,
+            "status": 200,
+            "title": "HandyNEWS",
+            "unwound_url": "https://x.com/i/broadcasts/2KoNVpBArOkQMj",
+            "url": "https://t.co/bN51U8MQA6"
+          }
+        ]
+      },
+      "id": "2137956284754247770",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 38,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "NEWS &amp; COFFEE: SEATTLE LOSES LAST HARDWARE STORE, AI EXPOSES COOKED DATA, CUBA EXPOSES DSA, &amp; MORE https://t.co/bN51U8MQA6",
+      "url": "https://x.com/RightHandy13/status/2137956284754247770"
+    },
+    {
+      "author_id": "358235006",
+      "created_at": "2026-12-29T18:01:10.000Z",
+      "edit_history_tweet_ids": [
+        "2137972208152551759"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Hotline Live | Rangers Raskin exclusive news | Celtic gear up for crucial double-header",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 111,
+            "expanded_url": "https://x.com/i/broadcasts/2qVMJdpKYlKZed",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137972250745638913/XYRr7k1o?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137972250745638913/XYRr7k1o?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 88,
+            "status": 200,
+            "title": "Daily Record Sport",
+            "unwound_url": "https://x.com/i/broadcasts/2qVMJdpKYlKZed",
+            "url": "https://t.co/ZNQJcihuwi"
+          }
+        ]
+      },
+      "id": "2137972208152551759",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 224,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Hotline Live | Rangers Raskin exclusive news | Celtic gear up for crucial double-header https://t.co/ZNQJcihuwi",
+      "url": "https://x.com/Record_Sport/status/2137972208152551759"
+    },
+    {
+      "author_id": "1103667634837639168",
+      "created_at": "2026-12-29T16:01:07.000Z",
+      "edit_history_tweet_ids": [
+        "2137941995515699359"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Cincinnati Bengals News Before Thursday Night Football vs. Ravens Ft Joe Burrow, Dax Hill, AFC North",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2aWayvdMzJodzP",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137941998405578753/rm0ab0qr?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137941998405578753/rm0ab0qr?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 101,
+            "status": 200,
+            "title": "Chatterbox Sports",
+            "unwound_url": "https://x.com/i/broadcasts/2aWayvdMzJodzP",
+            "url": "https://t.co/xEUIKe8aOD"
+          }
+        ]
+      },
+      "id": "2137941995515699359",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 566,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Cincinnati Bengals News Before Thursday Night Football vs. Ravens Ft Joe Burrow, Dax Hill, AFC North https://t.co/xEUIKe8aOD",
+      "url": "https://x.com/CBoxSports/status/2137941995515699359"
+    },
+    {
+      "author_id": "1615962976778952705",
+      "created_at": "2026-12-29T16:55:46.000Z",
+      "edit_history_tweet_ids": [
+        "2137955749938516184"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Keeping It Real: Ep 224 - Real Time News: Tuesday, December 29, 2026 #374",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2YRdOMyboeRPpb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2137955792636485632/ZGlKkmcJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137955792636485632/ZGlKkmcJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 74,
+            "status": 200,
+            "title": "RealAF Patriot",
+            "unwound_url": "https://x.com/i/broadcasts/2YRdOMyboeRPpb",
+            "url": "https://t.co/2yxDfrGp16"
+          }
+        ]
+      },
+      "id": "2137955749938516184",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1412,
+        "like_count": 38,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 25
+      },
+      "text": "Keeping It Real: Ep 224 - Real Time News: Tuesday, December 29, 2026 #374 https://t.co/2yxDfrGp16",
+      "url": "https://x.com/RealAF_Patriot/status/2137955749938516184"
+    },
+    {
+      "author_id": "2595389586",
+      "created_at": "2026-12-29T16:59:30.000Z",
+      "edit_history_tweet_ids": [
+        "2137956687289921942"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 93,
+            "start": 79,
+            "tag": "DallasCowboys"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE: Cowboys Break Podcast | 12-29-26",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 133,
+            "expanded_url": "https://x.com/i/broadcasts/2aWaylEBOYZzlr",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2137956708580233216/GcEiJ7K8?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2137956708580233216/GcEiJ7K8?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 110,
+            "status": 200,
+            "title": "Cowboys Break",
+            "unwound_url": "https://x.com/i/broadcasts/2aWaylEBOYZzlr",
+            "url": "https://t.co/2wxP6ZCvud"
+          }
+        ]
+      },
+      "id": "2137956687289921942",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 470,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "Watch Cowboys Break presented by LG OLED evo LIVE as they bring you the latest #DallasCowboys news and more!\n\nhttps://t.co/2wxP6ZCvud",
+      "url": "https://x.com/CowboysBreak/status/2137956687289921942"
+    },
+    {
+      "author_id": "1856692463198781440",
+      "created_at": "2026-12-29T16:57:00.000Z",
+      "edit_history_tweet_ids": [
+        "2137956059436466337"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 23,
+            "id": "309366491",
+            "start": 16,
+            "username": "Twitch"
+          },
+          {
+            "end": 36,
+            "id": "3065618342",
+            "start": 28,
+            "username": "discord"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Working hard at @twitch and @discord networking for the people come give a follow for updated news on our streamers!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 140,
+            "expanded_url": "https://x.com/i/broadcasts/2XydOAYdVnNjLl",
+            "start": 117,
+            "status": 200,
+            "title": "Homeless Gaming Network",
+            "unwound_url": "https://x.com/i/broadcasts/2XydOAYdVnNjLl",
+            "url": "https://t.co/7wttsLz132"
+          }
+        ]
+      },
+      "id": "2137956059436466337",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 18,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Working hard at @twitch and @discord networking for the people come give a follow for updated news on our streamers! https://t.co/7wttsLz132",
+      "url": "https://x.com/homelessgamer2/status/2137956059436466337"
     }
   ],
   "users": [
     {
-      "id": "1298002565712420864",
-      "name": "CFC Gem ⭐️⭐️",
+      "id": "45568453",
+      "name": "Steve Walls",
       "public_metrics": {
-        "followers_count": 11101,
-        "following_count": 3499,
-        "like_count": 27388,
-        "listed_count": 50,
-        "media_count": 3096,
-        "tweet_count": 18505
+        "followers_count": 3022,
+        "following_count": 1578,
+        "like_count": 3794,
+        "listed_count": 33,
+        "media_count": 2699,
+        "tweet_count": 31094
       },
-      "username": "cfc_gem",
+      "username": "SteveWallsKC",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2295041216",
-      "name": "Louisville Men's Basketball",
+      "id": "14505245",
+      "name": "INFOWARS",
       "public_metrics": {
-        "followers_count": 109874,
-        "following_count": 163,
-        "like_count": 1669,
-        "listed_count": 445,
-        "media_count": 9787,
-        "tweet_count": 13940
+        "followers_count": 701069,
+        "following_count": 1600,
+        "like_count": 22848,
+        "listed_count": 2807,
+        "media_count": 13278,
+        "tweet_count": 78800
       },
-      "username": "LouisvilleMBB",
+      "username": "infowars",
       "verified": true,
       "verified_type": "blue"
     },
@@ -515,254 +1180,59 @@
       "id": "1476449188770729984",
       "name": "NewsForce",
       "public_metrics": {
-        "followers_count": 669950,
+        "followers_count": 669971,
         "following_count": 2040,
         "like_count": 10669,
         "listed_count": 1078,
-        "media_count": 109408,
-        "tweet_count": 139636
+        "media_count": 109423,
+        "tweet_count": 139657
       },
       "username": "Newsforce",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "17963831",
-      "name": "Dave Anderson",
+      "id": "1683937299468263424",
+      "name": "Matt Tardio",
       "public_metrics": {
-        "followers_count": 8422,
-        "following_count": 7048,
-        "like_count": 6540,
-        "listed_count": 150,
-        "media_count": 1071,
-        "tweet_count": 39575
+        "followers_count": 116864,
+        "following_count": 842,
+        "like_count": 12365,
+        "listed_count": 244,
+        "media_count": 2535,
+        "tweet_count": 18721
       },
-      "username": "DaBusinessBully",
+      "username": "angertab",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "973080382991097857",
-      "name": "DD News Gujarati",
+      "id": "1638697535836389376",
+      "name": "Biblical Marriages",
       "public_metrics": {
-        "followers_count": 203479,
-        "following_count": 341,
-        "like_count": 5087,
-        "listed_count": 155,
-        "media_count": 183293,
-        "tweet_count": 223788
+        "followers_count": 1509,
+        "following_count": 338,
+        "like_count": 22940,
+        "listed_count": 11,
+        "media_count": 2655,
+        "tweet_count": 32492
       },
-      "username": "DDNewsGujarati",
-      "verified": true,
-      "verified_type": "blue"
+      "username": "biblemarriages",
+      "verified": false,
+      "verified_type": "none"
     },
     {
-      "id": "1572199491503022080",
-      "name": "GamingWade",
+      "id": "125346858",
+      "name": "Channels Television",
       "public_metrics": {
-        "followers_count": 162,
-        "following_count": 66,
-        "like_count": 514,
-        "listed_count": 0,
-        "media_count": 2481,
-        "tweet_count": 3614
+        "followers_count": 7404576,
+        "following_count": 177,
+        "like_count": 4799,
+        "listed_count": 3904,
+        "media_count": 169022,
+        "tweet_count": 255091
       },
-      "username": "colludiumwolf",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "775788412662083585",
-      "name": "TicketTV",
-      "public_metrics": {
-        "followers_count": 5740,
-        "following_count": 170,
-        "like_count": 838,
-        "listed_count": 10,
-        "media_count": 11892,
-        "tweet_count": 16416
-      },
-      "username": "TicketTV1",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1842411061586120704",
-      "name": "Nazarene Remnants",
-      "public_metrics": {
-        "followers_count": 139,
-        "following_count": 53,
-        "like_count": 319,
-        "listed_count": 2,
-        "media_count": 132,
-        "tweet_count": 722
-      },
-      "username": "NazareneRemnant",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1571205562829836290",
-      "name": "The GRYD Network",
-      "public_metrics": {
-        "followers_count": 145,
-        "following_count": 89,
-        "like_count": 316,
-        "listed_count": 1,
-        "media_count": 368,
-        "tweet_count": 1912
-      },
-      "username": "GrydNetwork",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "993896381139116036",
-      "name": "David Iverson",
-      "public_metrics": {
-        "followers_count": 872,
-        "following_count": 175,
-        "like_count": 711,
-        "listed_count": 12,
-        "media_count": 147,
-        "tweet_count": 6894
-      },
-      "username": "DavidDomIverson",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1226655646021492736",
-      "name": "Clay Edwards",
-      "public_metrics": {
-        "followers_count": 11593,
-        "following_count": 2166,
-        "like_count": 7626,
-        "listed_count": 23,
-        "media_count": 4826,
-        "tweet_count": 16295
-      },
-      "username": "SaveJxn",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "56130779",
-      "name": "Steven Phillips with The Morning Dish",
-      "public_metrics": {
-        "followers_count": 168,
-        "following_count": 720,
-        "like_count": 2694,
-        "listed_count": 0,
-        "media_count": 115,
-        "tweet_count": 877
-      },
-      "username": "hiawasseega",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1585651413396365312",
-      "name": "The Connecticut Centinal",
-      "public_metrics": {
-        "followers_count": 8629,
-        "following_count": 2429,
-        "like_count": 39377,
-        "listed_count": 25,
-        "media_count": 3067,
-        "tweet_count": 25230
-      },
-      "username": "CTCentinal",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1585618712345935876",
-      "name": "The Georgia Record",
-      "public_metrics": {
-        "followers_count": 2402,
-        "following_count": 97,
-        "like_count": 897,
-        "listed_count": 43,
-        "media_count": 901,
-        "tweet_count": 6241
-      },
-      "username": "GA_Record",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1585436693708120064",
-      "name": "The Miami Independent",
-      "public_metrics": {
-        "followers_count": 1547,
-        "following_count": 118,
-        "like_count": 576,
-        "listed_count": 7,
-        "media_count": 882,
-        "tweet_count": 4327
-      },
-      "username": "Miamindependent",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1674735890764300289",
-      "name": "RealLToddWood (Just call me Neo)",
-      "public_metrics": {
-        "followers_count": 3999,
-        "following_count": 204,
-        "like_count": 2584,
-        "listed_count": 27,
-        "media_count": 433,
-        "tweet_count": 7446
-      },
-      "username": "RealLToddWood",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1647749834646999040",
-      "name": "CDM",
-      "public_metrics": {
-        "followers_count": 4590,
-        "following_count": 155,
-        "like_count": 2793,
-        "listed_count": 13,
-        "media_count": 3893,
-        "tweet_count": 26124
-      },
-      "username": "CDM_PRESS",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "610124383",
-      "name": "JoyNews",
-      "public_metrics": {
-        "followers_count": 1504086,
-        "following_count": 209,
-        "like_count": 40271,
-        "listed_count": 346,
-        "media_count": 108934,
-        "tweet_count": 400348
-      },
-      "username": "JoyNewsOnTV",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19897138",
-      "name": "IndiaToday",
-      "public_metrics": {
-        "followers_count": 6288159,
-        "following_count": 79,
-        "like_count": 4431,
-        "listed_count": 7346,
-        "media_count": 598669,
-        "tweet_count": 1562931
-      },
-      "username": "IndiaToday",
+      "username": "channelstv",
       "verified": true,
       "verified_type": "blue"
     },
@@ -770,61 +1240,286 @@
       "id": "140798905",
       "name": "Zee Business",
       "public_metrics": {
-        "followers_count": 797682,
+        "followers_count": 797686,
         "following_count": 33,
         "like_count": 1322,
         "listed_count": 2238,
-        "media_count": 238091,
-        "tweet_count": 463576
+        "media_count": 238095,
+        "tweet_count": 463580
       },
       "username": "ZeeBusiness",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1866816245456162816",
-      "name": "Pulse of Africa - English",
+      "id": "91966685",
+      "name": "Joy 99.7 FM",
       "public_metrics": {
-        "followers_count": 2983,
-        "following_count": 0,
-        "like_count": 18,
-        "listed_count": 4,
-        "media_count": 5524,
-        "tweet_count": 6088
+        "followers_count": 2082977,
+        "following_count": 122,
+        "like_count": 41338,
+        "listed_count": 739,
+        "media_count": 145611,
+        "tweet_count": 621898
       },
-      "username": "poaenglish",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "882505074",
-      "name": "مركز الأخبار",
-      "public_metrics": {
-        "followers_count": 795204,
-        "following_count": 3,
-        "like_count": 300,
-        "listed_count": 634,
-        "media_count": 83339,
-        "tweet_count": 109528
-      },
-      "username": "omantvnews",
+      "username": "Joy997FM",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1432300055290126343",
-      "name": "Radio Algeria international إذاعة الجزائر الدولية",
+      "id": "1761697828655480832",
+      "name": "America Rising Media",
       "public_metrics": {
-        "followers_count": 337718,
-        "following_count": 29,
-        "like_count": 194,
-        "listed_count": 241,
-        "media_count": 80817,
-        "tweet_count": 98568
+        "followers_count": 1814,
+        "following_count": 243,
+        "like_count": 6712,
+        "listed_count": 4,
+        "media_count": 1437,
+        "tweet_count": 8792
       },
-      "username": "radioalginter",
-      "verified": false,
-      "verified_type": "none"
+      "username": "_ARMedia",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2050677654211227649",
+      "name": "HypeTradeIO",
+      "public_metrics": {
+        "followers_count": 14,
+        "following_count": 65,
+        "like_count": 68,
+        "listed_count": 0,
+        "media_count": 14,
+        "tweet_count": 98
+      },
+      "username": "HypeTradeIO",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1716847150120972288",
+      "name": "RedDrakon",
+      "public_metrics": {
+        "followers_count": 463,
+        "following_count": 801,
+        "like_count": 52225,
+        "listed_count": 0,
+        "media_count": 160,
+        "tweet_count": 31520
+      },
+      "username": "RealRedDrakon",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "125342710",
+      "name": "Jesse Nowlin🎙Google Developer Expert",
+      "public_metrics": {
+        "followers_count": 3340,
+        "following_count": 1846,
+        "like_count": 36457,
+        "listed_count": 53,
+        "media_count": 7458,
+        "tweet_count": 41780
+      },
+      "username": "jessenowlin",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "22240612",
+      "name": "Al Arabiya English",
+      "public_metrics": {
+        "followers_count": 900038,
+        "following_count": 43,
+        "like_count": 0,
+        "listed_count": 10897,
+        "media_count": 198384,
+        "tweet_count": 502542
+      },
+      "username": "AlArabiya_Eng",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "26014321",
+      "name": "CNC3TV",
+      "public_metrics": {
+        "followers_count": 229277,
+        "following_count": 638,
+        "like_count": 1294,
+        "listed_count": 428,
+        "media_count": 92942,
+        "tweet_count": 167729
+      },
+      "username": "CNC3TV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1408306125657759744",
+      "name": "Elara | 🎸🤘 ⌞VAIFU⌝",
+      "public_metrics": {
+        "followers_count": 129454,
+        "following_count": 1811,
+        "like_count": 163063,
+        "listed_count": 530,
+        "media_count": 17918,
+        "tweet_count": 61901
+      },
+      "username": "ElaraVtuber",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "19897138",
+      "name": "IndiaToday",
+      "public_metrics": {
+        "followers_count": 6288219,
+        "following_count": 79,
+        "like_count": 4431,
+        "listed_count": 7346,
+        "media_count": 598723,
+        "tweet_count": 1562986
+      },
+      "username": "IndiaToday",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "18859669",
+      "name": "Rob Cesternino 🛎",
+      "public_metrics": {
+        "followers_count": 111223,
+        "following_count": 5532,
+        "like_count": 153781,
+        "listed_count": 1587,
+        "media_count": 3178,
+        "tweet_count": 46337
+      },
+      "username": "robcesternino",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1154701708255215620",
+      "name": "#OnuaTV",
+      "public_metrics": {
+        "followers_count": 70455,
+        "following_count": 212,
+        "like_count": 9527,
+        "listed_count": 21,
+        "media_count": 45397,
+        "tweet_count": 86082
+      },
+      "username": "OnuaTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2127490817598406656",
+      "name": "4 Horsemen Trading",
+      "public_metrics": {
+        "followers_count": 5,
+        "following_count": 49,
+        "like_count": 942,
+        "listed_count": 0,
+        "media_count": 13,
+        "tweet_count": 575
+      },
+      "username": "4horsementrader",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1656138820423929856",
+      "name": "HandyNEWS",
+      "public_metrics": {
+        "followers_count": 4353,
+        "following_count": 3801,
+        "like_count": 209745,
+        "listed_count": 6,
+        "media_count": 24437,
+        "tweet_count": 103588
+      },
+      "username": "RightHandy13",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "358235006",
+      "name": "Daily Record Sport",
+      "public_metrics": {
+        "followers_count": 81143,
+        "following_count": 999,
+        "like_count": 739,
+        "listed_count": 404,
+        "media_count": 202697,
+        "tweet_count": 269166
+      },
+      "username": "Record_Sport",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1103667634837639168",
+      "name": "Chatterbox Sports",
+      "public_metrics": {
+        "followers_count": 22142,
+        "following_count": 1000,
+        "like_count": 5916,
+        "listed_count": 81,
+        "media_count": 28714,
+        "tweet_count": 36936
+      },
+      "username": "CBoxSports",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1615962976778952705",
+      "name": "RealAF Patriot",
+      "public_metrics": {
+        "followers_count": 125478,
+        "following_count": 7500,
+        "like_count": 24726,
+        "listed_count": 297,
+        "media_count": 4293,
+        "tweet_count": 5505
+      },
+      "username": "RealAF_Patriot",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2595389586",
+      "name": "Cowboys Break",
+      "public_metrics": {
+        "followers_count": 44007,
+        "following_count": 21,
+        "like_count": 487,
+        "listed_count": 467,
+        "media_count": 37,
+        "tweet_count": 1610
+      },
+      "username": "CowboysBreak",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1856692463198781440",
+      "name": "Homeless Gaming Network",
+      "public_metrics": {
+        "followers_count": 5232,
+        "following_count": 4597,
+        "like_count": 76724,
+        "listed_count": 2,
+        "media_count": 2892,
+        "tweet_count": 97012
+      },
+      "username": "homelessgamer2",
+      "verified": true,
+      "verified_type": "blue"
     }
   ]
 }
