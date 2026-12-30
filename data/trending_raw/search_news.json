@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T12:04:42Z",
+  "fetched_at": "2026-12-30T14:13:39Z",
   "tool": "x.search_news",
   "args": {
     "query": "US politics",
@@ -20,19 +20,19 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2138038468345504103"
-        },
-        {
           "post_id": "2137971914228551945"
         },
         {
+          "post_id": "2138038468345504103"
+        },
+        {
+          "post_id": "2138141262926487743"
+        },
+        {
           "post_id": "2138077643199184962"
         },
         {
-          "post_id": "2138075170384298219"
-        },
-        {
-          "post_id": "2137548049941471431"
+          "post_id": "2138060276486508994"
         },
         {
           "post_id": "2138075170384298219"
@@ -41,34 +41,34 @@
           "post_id": "2138038468345504103"
         },
         {
-          "post_id": "2137511608322551838"
-        },
-        {
           "post_id": "2138077643199184962"
         },
         {
-          "post_id": "2137548049941471431"
+          "post_id": "2138041924259127516"
+        },
+        {
+          "post_id": "2137511608322551838"
         }
       ],
       "contexts": {
         "entities": {
           "events": [
-            "congressional swearing-in"
+            "swearing-in of the 120th Congress"
           ],
           "organizations": [
-            "White House",
-            "Congress"
+            "Fox News"
           ],
           "people": [
-            "Stephen Miller"
+            "Stephen Miller",
+            "Sean Hannity"
           ],
-          "places": [
-            "Congress"
-          ],
+          "places": [],
           "products": []
         },
         "finance": {
-          "tickers": []
+          "tickers": [
+            "FOXA"
+          ]
         },
         "sports": {
           "teams": []
@@ -78,11 +78,11 @@
         ]
       },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "As the 120th Congress prepares to convene on January 3, 2027, old comments from Trump's chief of staff Stephen Miller about 'communists' in the Democratic Party have reignited online tensions.",
+      "hook": "Stephen Miller's fiery Fox News clip from August resurfaced, leaving people wondering if his words about 'communists' in power hint at blocking newly elected Democrats from taking their seats.",
       "id": "2137580619601203238",
-      "name": "Stephen Miller's Communist Warnings Resurface Ahead of New Congress",
-      "summary": "Miller, appearing on Fox News' Hannity in August 2026, warned that communist influence in America represents an existential struggle, likening it to the Cold War coming home and threatening the American dream if Democrats gain control of Congress and states. Critics interpret these resurfaced remarks as coded threats to block newly elected Democrats from being sworn in, while others note the executive branch has no authority in the process, which is handled by the Congressional Clerk calling the roll of certified members. The timing coincides with a required intelligence assessment on 2026 midterm foreign interference due around January 2, highlighting partisan divides as Democrats hold majorities in both chambers following the November elections.",
-      "updated_at": "2026-12-30T06:53:40.000Z",
+      "name": "Stephen Miller's Old Warning Fuels Debate on Democratic Congress Seating",
+      "summary": "After Democrats won big in the 2026 midterms—260 House seats to Republicans' 175 and a 56-44 Senate majority—posts highlighted Miller's past comment that communist control of Congress would end the American dream. Critics see it as a veiled threat to stop seating the new members when the 120th Congress convenes on January 3, 2027, while others clarify that each chamber handles its own seating under Article I, Section 5, and Miller has no role in it. Supporters call it a warning on ideology, not a plan for crisis, as the conversation underscores partisan rifts ahead of the session.",
+      "updated_at": "2026-12-30T14:01:14.000Z",
       "url": "https://x.com/i/trending/2137580619601203238"
     },
     {
@@ -124,7 +124,8 @@
           "events": [],
           "organizations": [],
           "people": [
-            "Chris Coons"
+            "Chris Coons",
+            "Donald Trump"
           ],
           "places": [],
           "products": []
@@ -350,74 +351,43 @@
       "category": "News",
       "cluster_posts_results": [
         {
-          "post_id": "2138074274191609954"
+          "post_id": "2138213684598251583"
         },
         {
-          "post_id": "2138041924259127516"
+          "post_id": "2137971592378397079"
         },
         {
-          "post_id": "2138099262453891517"
+          "post_id": "2138184722216022136"
         },
         {
-          "post_id": "2137971914228551945"
+          "post_id": "2138073659227214204"
         },
         {
-          "post_id": "2138102821757370564"
+          "post_id": "2138214419905884204"
         },
         {
-          "post_id": "2138074274191609954"
+          "post_id": "2138213684598251583"
         },
         {
-          "post_id": "2138141262926487743"
+          "post_id": "2138184722216022136"
         },
         {
-          "post_id": "2138099262453891517"
+          "post_id": "2138214419905884204"
         },
         {
-          "post_id": "2138102821757370564"
+          "post_id": "2138256713107325408"
         },
         {
-          "post_id": "2138149135349915847"
+          "post_id": "2138258813006340461"
         }
       ],
-      "contexts": {
-        "entities": {
-          "events": [
-            "2026 midterm elections"
-          ],
-          "organizations": [
-            "Fox News",
-            "Democratic Party",
-            "United States Congress"
-          ],
-          "people": [
-            "Stephen Miller",
-            "Donald Trump"
-          ],
-          "places": [
-            "United States Congress"
-          ],
-          "products": []
-        },
-        "finance": {
-          "tickers": [
-            "FOXA"
-          ]
-        },
-        "sports": {
-          "teams": []
-        },
-        "topics": [
-          "Politics"
-        ]
-      },
       "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
-      "hook": "A 44-second clip from Stephen Miller's August Fox News interview has people poring over his words about Democratic wins and what comes next.",
-      "id": "2138176581730455710",
-      "name": "Resurfaced Stephen Miller Video Sparks Debate on Congressional Seating",
-      "summary": "In the video, White House Chief of Staff Stephen Miller criticized the Democratic Party's socialist shift and warned of consequences if such candidates take office. Critics interpret his comments as a veiled threat to block newly elected Democrats from being seated when the 120th Congress convenes on January 3, 2027, following their House (260-175) and Senate (56-44) majorities in the November 2026 midterms. Supporters see it as tough talk against radical policies, while legal analysts dismiss seating refusal fears as unlikely given established procedures. The clip has fueled online divisions ahead of the session.",
-      "updated_at": "2026-12-30T07:38:46.000Z",
-      "url": "https://x.com/i/trending/2138176581730455710"
+      "hook": "India's ambassador to the US took the unusual step of publicly rebutting a scholar's critique of Indian democracy, sparking a lively exchange in a top magazine.",
+      "id": "2138275761236648147",
+      "name": "India's US Ambassador Challenges Critic on Democracy in Foreign Affairs",
+      "summary": "Vinay Kwatra responded to Pratap Bhanu Mehta's October essay in Foreign Affairs, calling it eloquent but factually wrong and biased against Prime Minister Narendra Modi's government. Kwatra defended India's history of regular elections since 1947 and explained voter roll cleanups that removed about 130 million entries for deceased people, movers, duplicates, or untraceable cases. Mehta countered that questioning institutions builds accountability, not predicts collapse, while the debate spread online with praise for dissent and criticism of the ambassador's direct involvement.",
+      "updated_at": "2026-12-30T14:13:06.000Z",
+      "url": "https://x.com/i/trending/2138275761236648147"
     },
     {
       "category": "News",
