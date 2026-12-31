@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-31T06:08:10Z",
+  "fetched_at": "2026-12-31T08:04:05Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2026-12-31T03:08:10Z",
+    "start_time": "2026-12-31T05:04:05Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,10 +25,190 @@
   },
   "data": [
     {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:02:00.000Z",
+      "author_id": "141584822",
+      "created_at": "2026-12-31T07:41:06.000Z",
       "edit_history_tweet_ids": [
-        "2138485799293513927"
+        "2138540939408732530"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Press Conference | New Delhi | Shivraj Singh Chouhan",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2nQkAknpVeJank",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138540981955833856/o_U0UnJA?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138540981955833856/o_U0UnJA?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "IANS",
+            "unwound_url": "https://x.com/i/broadcasts/2nQkAknpVeJank",
+            "url": "https://t.co/mIWajBUekt"
+          }
+        ]
+      },
+      "id": "2138540939408732530",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 995,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Press Conference | New Delhi | Shivraj Singh Chouhan https://t.co/mIWajBUekt",
+      "url": "https://x.com/ians_india/status/2138540939408732530"
+    },
+    {
+      "author_id": "398537661",
+      "created_at": "2026-12-31T06:55:05.000Z",
+      "edit_history_tweet_ids": [
+        "2138529359015109074"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "PRESS CONFERENCE | 2026 ENERGY AND MINERAL SECTOR MILESTONE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 83,
+            "expanded_url": "https://x.com/i/broadcasts/2WXdkZNAVYvMLQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138529401536962560/CjCQoba_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138529401536962560/CjCQoba_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 60,
+            "status": 200,
+            "title": "Uganda Media Centre",
+            "unwound_url": "https://x.com/i/broadcasts/2WXdkZNAVYvMLQ",
+            "url": "https://t.co/EsuvtHC3xg"
+          }
+        ]
+      },
+      "id": "2138529359015109074",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2044,
+        "like_count": 16,
+        "quote_count": 10,
+        "reply_count": 0,
+        "retweet_count": 8
+      },
+      "text": "PRESS CONFERENCE | 2026 ENERGY AND MINERAL SECTOR MILESTONE https://t.co/EsuvtHC3xg",
+      "url": "https://x.com/UgandaMediaCent/status/2138529359015109074"
+    },
+    {
+      "author_id": "20751449",
+      "created_at": "2026-12-31T08:01:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138545944643690800"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Abhijeet Dipke of Cockroach Janata Party addresses press conference in Nagpur",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 101,
+            "expanded_url": "https://x.com/i/broadcasts/2gqKgVLLKyjvEQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138545987094286336/Ln7mR7al?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138545987094286336/Ln7mR7al?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 78,
+            "status": 200,
+            "title": "The Hindu",
+            "unwound_url": "https://x.com/i/broadcasts/2gqKgVLLKyjvEQ",
+            "url": "https://t.co/9o4QfHzRkv"
+          }
+        ]
+      },
+      "id": "2138545944643690800",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5312,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Abhijeet Dipke of Cockroach Janata Party addresses press conference in Nagpur https://t.co/9o4QfHzRkv",
+      "url": "https://x.com/the_hindu/status/2138545944643690800"
+    },
+    {
+      "author_id": "1896622439196762112",
+      "created_at": "2026-12-31T07:01:03.000Z",
+      "edit_history_tweet_ids": [
+        "2138530857497309389"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Punjab Congress Faces Ticket Distribution Challenge | Punjab Election 2027 | Rashtra TV",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 117,
+            "expanded_url": "https://x.com/i/broadcasts/2aWapRWKXlKKvk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138530900178542592/wc9afzDl?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138530900178542592/wc9afzDl?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 94,
+            "status": 200,
+            "title": "Rashtra TV",
+            "unwound_url": "https://x.com/i/broadcasts/2aWapRWKXlKKvk",
+            "url": "https://t.co/jianh7DKt5"
+          }
+        ]
+      },
+      "id": "2138530857497309389",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 18,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Punjab Congress Faces Ticket Distribution Challenge | Punjab Election 2027 | Rashtra TV https://t.co/jianh7DKt5",
+      "url": "https://x.com/Rashtra_TV/status/2138530857497309389"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-31T06:55:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138529335891890203"
       ],
       "entities": {
         "urls": [
@@ -53,21 +233,21 @@
             "status": 200,
             "title": "Dr. Joseph Ford Cotto",
             "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
+            "url": "https://t.co/HkUEEBpHjL"
           }
         ]
       },
-      "id": "2138485799293513927",
+      "id": "2138529335891890203",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 94,
+        "impression_count": 109,
         "like_count": 0,
         "quote_count": 0,
-        "reply_count": 0,
+        "reply_count": 1,
         "retweet_count": 0
       },
-      "text": "▫️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138485799293513927"
+      "text": "🚨🟫Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
+      "url": "https://x.com/JosephFordCotto/status/2138529335891890203"
     },
     {
       "author_id": "1270489357208649728",
@@ -105,419 +285,14 @@
       "id": "2138505428044763275",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 103,
+        "impression_count": 137,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
       "text": "🔹Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
       "url": "https://x.com/JosephFordCotto/status/2138505428044763275"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:52:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138483282182336679"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBpHjL"
-          }
-        ]
-      },
-      "id": "2138483282182336679",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 107,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "⚪️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
-      "url": "https://x.com/JosephFordCotto/status/2138483282182336679"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:42:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138480765721833572"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138480765721833572",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 117,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "▪️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138480765721833572"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:22:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138475732573815293"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138475732573815293",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 89,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "⬛️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138475732573815293"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:37:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138479507426402489"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138479507426402489",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 105,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "◻️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138479507426402489"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:52:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138498381785751957"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 269,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 246,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBpHjL"
-          }
-        ]
-      },
-      "id": "2138498381785751957",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 129,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🟧Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
-      "url": "https://x.com/JosephFordCotto/status/2138498381785751957"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:17:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138474474366472580"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138474474366472580",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 110,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "⚫️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138474474366472580"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:57:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138499639888482327"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 269,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 246,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138499639888482327",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 120,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🟠Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138499639888482327"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:47:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138482024067530752"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138482024067530752",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 164,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "⬜️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138482024067530752"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:32:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138478249302991136"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138478249302991136",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 91,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "◼️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138478249302991136"
     },
     {
       "author_id": "1270489357208649728",
@@ -555,7 +330,7 @@
       "id": "2138502911550501048",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 97,
+        "impression_count": 117,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -563,96 +338,6 @@
       },
       "text": "🔶Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
       "url": "https://x.com/JosephFordCotto/status/2138502911550501048"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:27:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138476990806253570"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138476990806253570",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 90,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "◾️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138476990806253570"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T06:05:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138516753239990602"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 270,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 247,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBpHjL"
-          }
-        ]
-      },
-      "id": "2138516753239990602",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 65,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🚨🟢Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
-      "url": "https://x.com/JosephFordCotto/status/2138516753239990602"
     },
     {
       "author_id": "1270489357208649728",
@@ -690,7 +375,7 @@
       "id": "2138510461154754631",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 89,
+        "impression_count": 128,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -701,16 +386,16 @@
     },
     {
       "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T05:50:00.000Z",
+      "created_at": "2026-12-31T06:05:00.000Z",
       "edit_history_tweet_ids": [
-        "2138512977888526341"
+        "2138516753239990602"
       ],
       "entities": {
         "urls": [
           {
             "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 272,
+            "end": 270,
             "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
             "images": [
               {
@@ -724,25 +409,70 @@
                 "width": 150
               }
             ],
-            "start": 249,
+            "start": 247,
             "status": 200,
             "title": "Dr. Joseph Ford Cotto",
             "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
+            "url": "https://t.co/HkUEEBpHjL"
           }
         ]
       },
-      "id": "2138512977888526341",
+      "id": "2138516753239990602",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 83,
+        "impression_count": 109,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "◻️◻️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138512977888526341"
+      "text": "🚨🟢Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
+      "url": "https://x.com/JosephFordCotto/status/2138516753239990602"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-31T06:40:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138525560804413874"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 270,
+            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 247,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "url": "https://t.co/HkUEEBpHjL"
+          }
+        ]
+      },
+      "id": "2138525560804413874",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 102,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🚨🟧Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
+      "url": "https://x.com/JosephFordCotto/status/2138525560804413874"
     },
     {
       "author_id": "1270489357208649728",
@@ -780,110 +510,20 @@
       "id": "2138506686482547051",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 120,
+        "impression_count": 157,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
       "text": "🔷Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
       "url": "https://x.com/JosephFordCotto/status/2138506686482547051"
     },
     {
       "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:47:00.000Z",
+      "created_at": "2026-12-31T06:50:00.000Z",
       "edit_history_tweet_ids": [
-        "2138497123448770722"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 269,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 246,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138497123448770722",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 124,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🟤Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138497123448770722"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:12:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138488315720634739"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 269,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 246,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
-          }
-        ]
-      },
-      "id": "2138488315720634739",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 124,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🟢Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138488315720634739"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T05:35:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138509203337515383"
+        "2138528077227413796"
       ],
       "entities": {
         "urls": [
@@ -912,30 +552,30 @@
           }
         ]
       },
-      "id": "2138509203337515383",
+      "id": "2138528077227413796",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 103,
+        "impression_count": 111,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🔲🔲Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
-      "url": "https://x.com/JosephFordCotto/status/2138509203337515383"
+      "text": "🚨🟤Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
+      "url": "https://x.com/JosephFordCotto/status/2138528077227413796"
     },
     {
       "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:42:00.000Z",
+      "created_at": "2026-12-31T06:20:00.000Z",
       "edit_history_tweet_ids": [
-        "2138495865023058074"
+        "2138520528021561761"
       ],
       "entities": {
         "urls": [
           {
             "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 269,
+            "end": 270,
             "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
             "images": [
               {
@@ -949,38 +589,38 @@
                 "width": 150
               }
             ],
-            "start": 246,
+            "start": 247,
             "status": 200,
             "title": "Dr. Joseph Ford Cotto",
             "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBpHjL"
+            "url": "https://t.co/HkUEEBqf9j"
           }
         ]
       },
-      "id": "2138495865023058074",
+      "id": "2138520528021561761",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 123,
+        "impression_count": 100,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🟫Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
-      "url": "https://x.com/JosephFordCotto/status/2138495865023058074"
+      "text": "🚨🟩Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
+      "url": "https://x.com/JosephFordCotto/status/2138520528021561761"
     },
     {
       "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:17:00.000Z",
+      "created_at": "2026-12-31T05:50:00.000Z",
       "edit_history_tweet_ids": [
-        "2138489573760004278"
+        "2138512977888526341"
       ],
       "entities": {
         "urls": [
           {
             "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
             "display_url": "x.com/i/broadcasts/2…",
-            "end": 269,
+            "end": 272,
             "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
             "images": [
               {
@@ -994,70 +634,25 @@
                 "width": 150
               }
             ],
-            "start": 246,
+            "start": 249,
             "status": 200,
             "title": "Dr. Joseph Ford Cotto",
             "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBpHjL"
+            "url": "https://t.co/HkUEEBqf9j"
           }
         ]
       },
-      "id": "2138489573760004278",
+      "id": "2138512977888526341",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 118,
+        "impression_count": 113,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🟩Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
-      "url": "https://x.com/JosephFordCotto/status/2138489573760004278"
-    },
-    {
-      "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T04:07:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138487056997245100"
-      ],
-      "entities": {
-        "urls": [
-          {
-            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
-            "display_url": "x.com/i/broadcasts/2…",
-            "end": 269,
-            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "images": [
-              {
-                "height": 720,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
-                "width": 1280
-              },
-              {
-                "height": 150,
-                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
-                "width": 150
-              }
-            ],
-            "start": 246,
-            "status": 200,
-            "title": "Dr. Joseph Ford Cotto",
-            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBpHjL"
-          }
-        ]
-      },
-      "id": "2138487056997245100",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 131,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🔳Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
-      "url": "https://x.com/JosephFordCotto/status/2138487056997245100"
+      "text": "◻️◻️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
+      "url": "https://x.com/JosephFordCotto/status/2138512977888526341"
     },
     {
       "author_id": "1270489357208649728",
@@ -1095,7 +690,7 @@
       "id": "2138514236191973868",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 100,
+        "impression_count": 151,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -1106,9 +701,54 @@
     },
     {
       "author_id": "1270489357208649728",
-      "created_at": "2026-12-31T03:57:00.000Z",
+      "created_at": "2026-12-31T05:35:00.000Z",
       "edit_history_tweet_ids": [
-        "2138484540536684974"
+        "2138509203337515383"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 270,
+            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 247,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "url": "https://t.co/HkUEEBpHjL"
+          }
+        ]
+      },
+      "id": "2138509203337515383",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 133,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🔲🔲Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
+      "url": "https://x.com/JosephFordCotto/status/2138509203337515383"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-31T05:05:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138501653728723174"
       ],
       "entities": {
         "urls": [
@@ -1133,36 +773,501 @@
             "status": 200,
             "title": "Dr. Joseph Ford Cotto",
             "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
-            "url": "https://t.co/HkUEEBqf9j"
+            "url": "https://t.co/HkUEEBpHjL"
           }
         ]
       },
-      "id": "2138484540536684974",
+      "id": "2138501653728723174",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 129,
+        "impression_count": 117,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🔲Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
-      "url": "https://x.com/JosephFordCotto/status/2138484540536684974"
+      "text": "🔸Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
+      "url": "https://x.com/JosephFordCotto/status/2138501653728723174"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-31T05:40:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138510461607755918"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 272,
+            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 249,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "url": "https://t.co/HkUEEBpHjL"
+          }
+        ]
+      },
+      "id": "2138510461607755918",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 133,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "⚪️⚪️Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBpHjL",
+      "url": "https://x.com/JosephFordCotto/status/2138510461607755918"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-31T06:35:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138524302832279989"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 270,
+            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 247,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "url": "https://t.co/HkUEEBqf9j"
+          }
+        ]
+      },
+      "id": "2138524302832279989",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 96,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🚨🟨Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
+      "url": "https://x.com/JosephFordCotto/status/2138524302832279989"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-31T06:25:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138521785859772443"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 270,
+            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 247,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "url": "https://t.co/HkUEEBqf9j"
+          }
+        ]
+      },
+      "id": "2138521785859772443",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 110,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🚨🟡Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
+      "url": "https://x.com/JosephFordCotto/status/2138521785859772443"
+    },
+    {
+      "author_id": "1270489357208649728",
+      "created_at": "2026-12-31T06:10:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138518011015524719"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Daniella Pentsak on why the GOP did so badly with young midterm voters...after doing well in 2024",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 270,
+            "expanded_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138465341013475328/IClgmu3D?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 247,
+            "status": 200,
+            "title": "Dr. Joseph Ford Cotto",
+            "unwound_url": "https://x.com/i/broadcasts/2ybyboVMYPmpdn",
+            "url": "https://t.co/HkUEEBqf9j"
+          }
+        ]
+      },
+      "id": "2138518011015524719",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 124,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🚨🔳Daniella Pentsak on...\n\n👎Why the GOP bombed with young midterm voters...after doing well in 2024\n\n❓What young Americans want from politics\n\n💵How the affordability issue impacts young voters\n\n🫯Boomers vs. Zoomers\n\n📺Get the truth on 'News Sight': https://t.co/HkUEEBqf9j",
+      "url": "https://x.com/JosephFordCotto/status/2138518011015524719"
+    },
+    {
+      "author_id": "973080382991097857",
+      "created_at": "2026-12-31T07:29:55.000Z",
+      "edit_history_tweet_ids": [
+        "2138538122967425299"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 31-12-2026 | MID DAY NEWS",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2QndXmqRKZbOnO",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138538124234145792/wBS7PphV?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138538124234145792/wBS7PphV?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2QndXmqRKZbOnO",
+            "url": "https://t.co/hm5Oy4RFCo"
+          }
+        ]
+      },
+      "id": "2138538122967425299",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 353,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 31-12-2026 | MID DAY NEWS https://t.co/hm5Oy4RFCo",
+      "url": "https://x.com/DDNewsGujarati/status/2138538122967425299"
+    },
+    {
+      "author_id": "1045335219509768192",
+      "created_at": "2026-12-31T05:19:14.000Z",
+      "edit_history_tweet_ids": [
+        "2138505237627613600"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "News TV India Live : देश-दुनिया की बड़ी खबरें | Breaking News | Top Headlines | Live Updates",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2KoNobmqOzMlJB",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138505276559122432/Ij8BWEAC?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138505276559122432/Ij8BWEAC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 93,
+            "status": 200,
+            "title": "News Tv India",
+            "unwound_url": "https://x.com/i/broadcasts/2KoNobmqOzMlJB",
+            "url": "https://t.co/LIc6uut9Yf"
+          }
+        ]
+      },
+      "id": "2138505237627613600",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 32,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "News TV India Live : देश-दुनिया की बड़ी खबरें | Breaking News | Top Headlines | Live Updates https://t.co/LIc6uut9Yf",
+      "url": "https://x.com/TheNewsTVIndia/status/2138505237627613600"
+    },
+    {
+      "author_id": "973080382991097857",
+      "created_at": "2026-12-31T05:29:55.000Z",
+      "edit_history_tweet_ids": [
+        "2138507923915788589"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 31-12-2026 | Samachar@11 AM",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2LPVPOBZoLnJQP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138507925442453505/kZ-yymao?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138507925442453505/kZ-yymao?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2LPVPOBZoLnJQP",
+            "url": "https://t.co/xZg5IBkAAX"
+          }
+        ]
+      },
+      "id": "2138507923915788589",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 329,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 31-12-2026 | Samachar@11 AM https://t.co/xZg5IBkAAX",
+      "url": "https://x.com/DDNewsGujarati/status/2138507923915788589"
+    },
+    {
+      "author_id": "1978743920701194240",
+      "created_at": "2026-12-31T06:11:50.000Z",
+      "edit_history_tweet_ids": [
+        "2138518472657141874"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Sage — Live Debate",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 42,
+            "expanded_url": "https://x.com/i/broadcasts/2KoNnjkznXKWkQ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138518515187433472/bUgX6hcY?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138518515187433472/bUgX6hcY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 19,
+            "status": 200,
+            "title": "Sage",
+            "unwound_url": "https://x.com/i/broadcasts/2KoNnjkznXKWkQ",
+            "url": "https://t.co/BbC5ffu3On"
+          }
+        ]
+      },
+      "id": "2138518472657141874",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Sage — Live Debate https://t.co/BbC5ffu3On",
+      "url": "https://x.com/SageSystem/status/2138518472657141874"
     }
   ],
   "users": [
     {
+      "id": "141584822",
+      "name": "IANS",
+      "public_metrics": {
+        "followers_count": 196707,
+        "following_count": 31,
+        "like_count": 1,
+        "listed_count": 986,
+        "media_count": 925874,
+        "tweet_count": 1041168
+      },
+      "username": "ians_india",
+      "verified": true,
+      "verified_type": "business"
+    },
+    {
+      "id": "398537661",
+      "name": "Uganda Media Centre",
+      "public_metrics": {
+        "followers_count": 620574,
+        "following_count": 185,
+        "like_count": 1368,
+        "listed_count": 465,
+        "media_count": 23538,
+        "tweet_count": 57204
+      },
+      "username": "UgandaMediaCent",
+      "verified": true,
+      "verified_type": "government"
+    },
+    {
+      "id": "20751449",
+      "name": "The Hindu",
+      "public_metrics": {
+        "followers_count": 8438437,
+        "following_count": 190,
+        "like_count": 261,
+        "listed_count": 8603,
+        "media_count": 69625,
+        "tweet_count": 758078
+      },
+      "username": "the_hindu",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1896622439196762112",
+      "name": "Rashtra TV",
+      "public_metrics": {
+        "followers_count": 322,
+        "following_count": 0,
+        "like_count": 433,
+        "listed_count": 1,
+        "media_count": 20285,
+        "tweet_count": 21788
+      },
+      "username": "Rashtra_TV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "1270489357208649728",
       "name": "Dr. Joseph Ford Cotto",
       "public_metrics": {
-        "followers_count": 127247,
-        "following_count": 107880,
-        "like_count": 121177,
+        "followers_count": 127251,
+        "following_count": 107924,
+        "like_count": 121176,
         "listed_count": 553,
         "media_count": 5203,
-        "tweet_count": 545775
+        "tweet_count": 545874
       },
       "username": "JosephFordCotto",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "973080382991097857",
+      "name": "DD News Gujarati",
+      "public_metrics": {
+        "followers_count": 203495,
+        "following_count": 341,
+        "like_count": 5087,
+        "listed_count": 155,
+        "media_count": 183421,
+        "tweet_count": 223942
+      },
+      "username": "DDNewsGujarati",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1045335219509768192",
+      "name": "News Tv India",
+      "public_metrics": {
+        "followers_count": 1249,
+        "following_count": 58,
+        "like_count": 768,
+        "listed_count": 2,
+        "media_count": 23728,
+        "tweet_count": 26618
+      },
+      "username": "TheNewsTVIndia",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1978743920701194240",
+      "name": "Sage",
+      "public_metrics": {
+        "followers_count": 2,
+        "following_count": 6,
+        "like_count": 2,
+        "listed_count": 0,
+        "media_count": 0,
+        "tweet_count": 94
+      },
+      "username": "SageSystem",
       "verified": true,
       "verified_type": "blue"
     }
