@@ -486,7 +486,7 @@ def build():
         size = "medium" if rank < RECENT_FULL else "small"
         no_ent = bool(t.get("_no_entities"))
         has_media = bool((t.get("attachments") or {}).get("media_keys"))
-        note = t.get("note_tweet") or {}
+        note = t.get("note_tweet") or t.get("note_post") or {}
         text = html.unescape(note.get("text") or t["text"])
         urls = (t.get("entities") or {}).get("urls", []) + (note.get("entities") or {}).get("urls", [])
         by_tco = {u["url"]: u for u in urls}
@@ -560,7 +560,7 @@ def build():
                     images.append({"src": local, "type": "link_card"})
                     img_src = "link_card"
         hidden, reason = False, None
-        quoted_ids = [r["id"] for r in (t.get("referenced_tweets") or []) if r.get("type") == "quoted"]
+        quoted_ids = [r["id"] for r in (t.get("referenced_tweets") or t.get("referenced_posts") or []) if r.get("type") == "quoted"]
         quotes_own = any(q in own_ids for q in quoted_ids) or any(
             "/zxnbluehandus/status/" in (u.get("expanded_url") or "") for u in urls)
         if len(bare) <= 80 and EDITORIAL_RE.search(bare) and (quotes_own or quoted_ids or not urls or len(bare) <= 40):

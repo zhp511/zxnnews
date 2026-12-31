@@ -47,6 +47,18 @@ def main():
         fetched.append(d.get("fetched_at"))
         stories += d.get("data", [])
     # keep politics/news; newest first; drop near-duplicate stories (same event, two X story pages)
+    # trending input is saved exactly as X returned it; derive display fields here.
+    normalized = []
+    for s in stories:
+        s = dict(s)
+        if not s.get("topics") and isinstance(s.get("contexts"), dict):
+            s["topics"] = s["contexts"].get("topics") or []
+        if not s.get("posts") and s.get("cluster_posts_results"):
+            s["posts"] = list(dict.fromkeys(
+                c["post_id"] for c in s["cluster_posts_results"]
+                if isinstance(c, dict) and c.get("post_id")))[:3]
+        normalized.append(s)
+    stories = normalized
     stories = [s for s in stories if s.get("name") and ("Politics" in (s.get("topics") or []) or s.get("category") == "News")]
     stories.sort(key=lambda s: s.get("updated_at") or "", reverse=True)
     kept, seen_ids = [], set()
@@ -64,7 +76,7 @@ def main():
                      "updated_at": s.get("updated_at"), "url": s.get("url") or f"https://x.com/i/trending/{s['id']}",
                      "topics": s.get("topics") or [], "post_urls": [f"https://x.com/i/status/{p}" for p in posts[:3]]})
     for k in kept: k.pop("_w")
-    kept = [k for k in kept if not _blocked(" ".join(str(k.get(f) or "") for f in ("name","hook","summary")))]
+    kept = [k for k in kept if not _blocked(" ".join(str(k.get(f) or "") for f in ("name","headline","hook","summary")))]
     trends, tf = [], None
     tp = os.path.join(RAW, "trends_us.json")
     if os.path.exists(tp):
