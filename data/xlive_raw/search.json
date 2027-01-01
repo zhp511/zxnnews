@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2027-01-01T06:06:23Z",
+  "fetched_at": "2027-01-01T08:04:39Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2027-01-01T03:06:23Z",
+    "start_time": "2027-01-01T05:04:39Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -30,108 +30,44 @@
       "edit_history_tweet_ids": [
         "2138864123668738364"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Joe Burrow Press Conference - December 31",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 65,
+            "expanded_url": "https://x.com/i/broadcasts/2AMdaBQPMQOJgz",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138864166027083776/0bm2JA0g?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138864166027083776/0bm2JA0g?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 42,
+            "status": 200,
+            "title": "Cincinnati Bengals",
+            "unwound_url": "https://x.com/i/broadcasts/2AMdaBQPMQOJgz",
+            "url": "https://t.co/j5UsoiDYbT"
+          }
+        ]
+      },
       "id": "2138864123668738364",
       "public_metrics": {
-        "bookmark_count": 39,
-        "impression_count": 23821,
-        "like_count": 300,
-        "quote_count": 4,
+        "bookmark_count": 45,
+        "impression_count": 28906,
+        "like_count": 351,
+        "quote_count": 5,
         "reply_count": 4,
-        "retweet_count": 19
+        "retweet_count": 23
       },
       "text": "Joe Burrow Press Conference - December 31 https://t.co/j5UsoiDYbT",
       "url": "https://x.com/Bengals/status/2138864123668738364"
-    },
-    {
-      "author_id": "24179879",
-      "created_at": "2027-01-01T04:48:43.000Z",
-      "edit_history_tweet_ids": [
-        "2138859942371025222"
-      ],
-      "id": "2138859942371025222",
-      "public_metrics": {
-        "bookmark_count": 16,
-        "impression_count": 21682,
-        "like_count": 141,
-        "quote_count": 1,
-        "reply_count": 15,
-        "retweet_count": 11
-      },
-      "text": "Zac Taylor Press Conference - December 31 https://t.co/JonIbPe5q3",
-      "url": "https://x.com/Bengals/status/2138859942371025222"
-    },
-    {
-      "author_id": "2076705506291249152",
-      "created_at": "2027-01-01T04:35:49.000Z",
-      "edit_history_tweet_ids": [
-        "2138856699742048570"
-      ],
-      "id": "2138856699742048570",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 43,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BREAKING: The Hill reports President Trump says Israeli intelligence warned him Cuban drones could reach Mar-a-Lago.\n\nReceipts: OPEN · Sources: The Hill, Sky News\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/YvaVNdTyNV",
-      "url": "https://x.com/ENN247/status/2138856699742048570"
-    },
-    {
-      "author_id": "114318932",
-      "created_at": "2027-01-01T03:54:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138846173159186692"
-      ],
-      "id": "2138846173159186692",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 17,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Intel agencies hid China's 2020 election meddling from Trump and Congress!\nThe IG memo says the whistleblowers look credible. Last night said a CIA analyst admitted the pressure.\nhttps://t.co/tKTt8MZEFB",
-      "url": "https://x.com/MassStash/status/2138846173159186692"
-    },
-    {
-      "author_id": "1039015705",
-      "created_at": "2027-01-01T04:34:38.000Z",
-      "edit_history_tweet_ids": [
-        "2138856225513296228",
-        "2138856401963499904"
-      ],
-      "id": "2138856401963499904",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 335,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "News Nation LIVE TV: CM Kamal Yojna | SP-Congress Seat Sharing | Parliament Winter Session \n\n #hindinewslive #breakingnewslive #upelection2027\n\nhttps://t.co/ds8dNLu4CT",
-      "url": "https://x.com/NewsNationTV/status/2138856401963499904"
-    },
-    {
-      "author_id": "1260105217082875905",
-      "created_at": "2027-01-01T04:11:11.000Z",
-      "edit_history_tweet_ids": [
-        "2138850499004956965"
-      ],
-      "id": "2138850499004956965",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 118,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "JMD NEWS LIVE | UP News | Breaking News | CM Yogi | Akhilesh Yadav | Uttar Pradesh https://t.co/10JuvMb4kB",
-      "url": "https://x.com/jmdnewsflash/status/2138850499004956965"
     },
     {
       "author_id": "973080382991097857",
@@ -139,11 +75,38 @@
       "edit_history_tweet_ids": [
         "2138870202217664814"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE:DD News Gujarati | Live Updates | Breaking News | NewYear 2027 | Weather | Live | Samachar@11AM",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2LPZJkPjPPaqlY",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138870244747988992/4Mp1UzRJ?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138870244747988992/4Mp1UzRJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 101,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2LPZJkPjPPaqlY",
+            "url": "https://t.co/yT5vpuw5js"
+          }
+        ]
+      },
       "id": "2138870202217664814",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 354,
-        "like_count": 1,
+        "impression_count": 429,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
@@ -152,40 +115,143 @@
       "url": "https://x.com/DDNewsGujarati/status/2138870202217664814"
     },
     {
-      "author_id": "775788412662083585",
-      "created_at": "2027-01-01T03:46:00.000Z",
+      "author_id": "973080382991097857",
+      "created_at": "2027-01-01T07:29:49.000Z",
       "edit_history_tweet_ids": [
-        "2138844162279481559"
+        "2138900484815736873"
       ],
-      "id": "2138844162279481559",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE:DD News Gujarati | Live Updates | Breaking News | NewYear 2027 | Weather | Live | Mid Day News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2peovYmENjApBn",
+            "start": 100,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2peovYmENjApBn",
+            "url": "https://t.co/lcyFiOAn98"
+          }
+        ]
+      },
+      "id": "2138900484815736873",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 87,
+        "impression_count": 354,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "🔴BREAKING NEWS! GIANNIS CAREER IS OVER | SGA DROPS 40 ON SCALP ATTACKS SHAPEUP WITH THE WIN! https://t.co/7mNC4G45jR",
-      "url": "https://x.com/TicketTV1/status/2138844162279481559"
+      "text": "LIVE:DD News Gujarati | Live Updates | Breaking News | NewYear 2027 | Weather | Live | Mid Day News https://t.co/lcyFiOAn98",
+      "url": "https://x.com/DDNewsGujarati/status/2138900484815736873"
     },
     {
       "author_id": "2076705506291249152",
-      "created_at": "2027-01-01T03:35:17.000Z",
+      "created_at": "2027-01-01T07:37:15.000Z",
       "edit_history_tweet_ids": [
-        "2138841465212072392"
+        "2138902359304495558"
       ],
-      "id": "2138841465212072392",
+      "entities": {
+        "urls": [
+          {
+            "description": "ENN — eXperimental News Network · 24/7",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 186,
+            "expanded_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 163,
+            "status": 200,
+            "title": "ENN247",
+            "unwound_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "url": "https://t.co/ME3JMs5Zqd"
+          },
+          {
+            "display_url": "pic.x.com/oBtBDOB6jS",
+            "end": 210,
+            "expanded_url": "https://x.com/ENN247/status/2138902359304495558/video/1",
+            "media_key": "7_2138902305336434688",
+            "start": 187,
+            "url": "https://t.co/oBtBDOB6jS"
+          }
+        ]
+      },
+      "id": "2138902359304495558",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 62,
+        "impression_count": 18,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "BREAKING: The New York Times reports Trump's weighing escalation against Iran, while some Republicans warn him against it.\n\nReceipts: PROVEN · Sources: The New York Times, Fox News, https://t.co/2wfWInxNkl\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/unO2gM99zX",
-      "url": "https://x.com/ENN247/status/2138841465212072392"
+      "text": "BREAKING: ABC says the Cuban military's stepped up its presence in the capital since Monday.\n\nReceipts: OPEN · Sources: CBS News, ABC News, BBC\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/oBtBDOB6jS",
+      "url": "https://x.com/ENN247/status/2138902359304495558"
+    },
+    {
+      "author_id": "2076705506291249152",
+      "created_at": "2027-01-01T06:36:43.000Z",
+      "edit_history_tweet_ids": [
+        "2138887123314872729"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "ENN — eXperimental News Network · 24/7",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 196,
+            "expanded_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 173,
+            "status": 200,
+            "title": "ENN247",
+            "unwound_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "url": "https://t.co/ME3JMs5Zqd"
+          },
+          {
+            "display_url": "pic.x.com/Tn4vm9AXBC",
+            "end": 220,
+            "expanded_url": "https://x.com/ENN247/status/2138887123314872729/video/1",
+            "media_key": "7_2138887094344785920",
+            "start": 197,
+            "url": "https://t.co/Tn4vm9AXBC"
+          }
+        ]
+      },
+      "id": "2138887123314872729",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "BREAKING: The dismissed angle we are taking seriously: CNN says a CIA assessment questions the strike case.\n\nReceipts: OPEN · Sources: The Hill, Sky News\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/Tn4vm9AXBC",
+      "url": "https://x.com/ENN247/status/2138887123314872729"
     },
     {
       "author_id": "2076705506291249152",
@@ -193,10 +259,45 @@
       "edit_history_tweet_ids": [
         "2138871920804196735"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "ENN — eXperimental News Network · 24/7",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 208,
+            "expanded_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 185,
+            "status": 200,
+            "title": "ENN247",
+            "unwound_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "url": "https://t.co/ME3JMs5Zqd"
+          },
+          {
+            "display_url": "pic.x.com/rrMe6dsKta",
+            "end": 232,
+            "expanded_url": "https://x.com/ENN247/status/2138871920804196735/video/1",
+            "media_key": "7_2138871879943311361",
+            "start": 209,
+            "url": "https://t.co/rrMe6dsKta"
+          }
+        ]
+      },
       "id": "2138871920804196735",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 99,
+        "impression_count": 115,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -206,41 +307,229 @@
       "url": "https://x.com/ENN247/status/2138871920804196735"
     },
     {
-      "author_id": "1339166129110065152",
-      "created_at": "2027-01-01T05:59:55.000Z",
+      "author_id": "1457704420171468803",
+      "created_at": "2027-01-01T08:03:27.000Z",
       "edit_history_tweet_ids": [
-        "2138877861520081174"
+        "2138908948711231816"
       ],
-      "id": "2138877861520081174",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1274,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE : 01-01-27 | Politics Punjab Special With Jeeta Singh",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2OdZarobQqLRdz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138908991346397184/bB4qXT3k?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138908991346397184/bB4qXT3k?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "Politics Punjab TV",
+            "unwound_url": "https://x.com/i/broadcasts/2OdZarobQqLRdz",
+            "url": "https://t.co/MzXGc50zaf"
+          }
+        ]
       },
-      "text": "GB News https://t.co/gVcvxrkfCA",
-      "url": "https://x.com/GBNEWS/status/2138877861520081174"
-    },
-    {
-      "author_id": "1039015705",
-      "created_at": "2027-01-01T04:33:56.000Z",
-      "edit_history_tweet_ids": [
-        "2138856225513296228",
-        "2138856401963499904"
-      ],
-      "id": "2138856225513296228",
+      "id": "2138908948711231816",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 275,
+        "impression_count": 1,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "News Nation Live TV https://t.co/ds8dNLu4CT",
-      "url": "https://x.com/NewsNationTV/status/2138856225513296228"
+      "text": "LIVE : 01-01-27 | Politics Punjab Special With Jeeta Singh https://t.co/MzXGc50zaf",
+      "url": "https://x.com/PoliticsPunj767/status/2138908948711231816"
+    },
+    {
+      "author_id": "1866816245456162816",
+      "created_at": "2027-01-01T08:01:37.000Z",
+      "edit_history_tweet_ids": [
+        "2138908487945974226"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "News Update: Timely. Trusted. Africa-Focused. Your News Update covering essential developments from across Africa and stories from around the world.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 172,
+            "expanded_url": "https://x.com/i/broadcasts/2NgZXWraROLmap",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138908530719477760/Xz1eVbeS?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138908530719477760/Xz1eVbeS?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 149,
+            "status": 200,
+            "title": "Pulse of Africa - English",
+            "unwound_url": "https://x.com/i/broadcasts/2NgZXWraROLmap",
+            "url": "https://t.co/I7WVGvJ8an"
+          }
+        ]
+      },
+      "id": "2138908487945974226",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 25,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "News Update: Timely. Trusted. Africa-Focused. Your News Update covering essential developments from across Africa and stories from around the world. https://t.co/I7WVGvJ8an",
+      "url": "https://x.com/poaenglish/status/2138908487945974226"
+    },
+    {
+      "author_id": "1339166129110065152",
+      "created_at": "2027-01-01T05:59:55.000Z",
+      "edit_history_tweet_ids": [
+        "2138877861520081174"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "GB News",
+            "display_url": "x.com/i/broadcasts/1…",
+            "end": 31,
+            "expanded_url": "https://x.com/i/broadcasts/1dRKZaZwZlaxB",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138877864376492032/ftP52ZJc?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138877864376492032/ftP52ZJc?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 8,
+            "status": 200,
+            "title": "GB News",
+            "unwound_url": "https://x.com/i/broadcasts/1dRKZaZwZlaxB",
+            "url": "https://t.co/gVcvxrkfCA"
+          }
+        ]
+      },
+      "id": "2138877861520081174",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3935,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 3
+      },
+      "text": "GB News https://t.co/gVcvxrkfCA",
+      "url": "https://x.com/GBNEWS/status/2138877861520081174"
+    },
+    {
+      "author_id": "461841349",
+      "created_at": "2027-01-01T07:01:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138893235867230486"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Zee News LIVE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 37,
+            "expanded_url": "https://x.com/i/broadcasts/2peovdbEQLvaok",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138893238199291904/hRsFKnBB?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138893238199291904/hRsFKnBB?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 14,
+            "status": 200,
+            "title": "Zee News",
+            "unwound_url": "https://x.com/i/broadcasts/2peovdbEQLvaok",
+            "url": "https://t.co/x0bLHM1Vz0"
+          }
+        ]
+      },
+      "id": "2138893235867230486",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3314,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Zee News LIVE https://t.co/x0bLHM1Vz0",
+      "url": "https://x.com/ZeeNews/status/2138893235867230486"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2027-01-01T07:29:29.000Z",
+      "edit_history_tweet_ids": [
+        "2138900401177145717"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 69,
+            "start": 56,
+            "tag": "ITLivestream"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 93,
+            "expanded_url": "https://x.com/i/broadcasts/2onoPXBNreYJyP",
+            "start": 70,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2onoPXBNreYJyP",
+            "url": "https://t.co/ObyRLobnKI"
+          }
+        ]
+      },
+      "id": "2138900401177145717",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2487,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream https://t.co/ObyRLobnKI",
+      "url": "https://x.com/IndiaToday/status/2138900401177145717"
     },
     {
       "author_id": "2055060938684821504",
@@ -248,10 +537,37 @@
       "edit_history_tweet_ids": [
         "2138874534656651724"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "EXCEED GLOBAL NEWS AT 6:45AM",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 52,
+            "expanded_url": "https://x.com/i/broadcasts/2EmdZLRNZzQnnJ",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138874577233039360/omYW1Z2g?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138874577233039360/omYW1Z2g?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 29,
+            "status": 200,
+            "title": "EXCEED 93.5 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2EmdZLRNZzQnnJ",
+            "url": "https://t.co/ZPDTGkO894"
+          }
+        ]
+      },
       "id": "2138874534656651724",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 5,
+        "impression_count": 6,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -266,10 +582,37 @@
       "edit_history_tweet_ids": [
         "2138874440834551847"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "New Year’s Eve in a Tower Full of Robots | Live AI Simulation",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 88,
+            "expanded_url": "https://x.com/i/broadcasts/2AMdavrkeWvdrA",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138873651445497856/oWghYdO9?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138873651445497856/oWghYdO9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 65,
+            "status": 200,
+            "title": "News With Robots",
+            "unwound_url": "https://x.com/i/broadcasts/2AMdavrkeWvdrA",
+            "url": "https://t.co/fWONV7hRxz"
+          }
+        ]
+      },
       "id": "2138874440834551847",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 11,
+        "impression_count": 49,
         "like_count": 1,
         "quote_count": 1,
         "reply_count": 0,
@@ -279,148 +622,94 @@
       "url": "https://x.com/newswithrobots/status/2138874440834551847"
     },
     {
-      "author_id": "1635014717394624514",
-      "created_at": "2027-01-01T03:53:41.000Z",
+      "author_id": "2844732419",
+      "created_at": "2027-01-01T07:00:02.000Z",
       "edit_history_tweet_ids": [
-        "2138846095723687943"
+        "2138892990563123440"
       ],
-      "id": "2138846095723687943",
+      "entities": {
+        "urls": [
+          {
+            "description": "GOING INTO 2027 AND LOOKING BACK AT 2026 UFO AND UAP NEWS.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 82,
+            "expanded_url": "https://x.com/i/broadcasts/2zkbaZBQzezRrq",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138893032975966208/7b7fBey_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138893032975966208/7b7fBey_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 59,
+            "status": 200,
+            "title": "Spaced Out Radio Official Account",
+            "unwound_url": "https://x.com/i/broadcasts/2zkbaZBQzezRrq",
+            "url": "https://t.co/s9j4YxHVgF"
+          }
+        ]
+      },
+      "id": "2138892990563123440",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 50,
+        "impression_count": 80,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "Lil Durk Gives Feds Life Rights will He Come Home | Trenches News Speaks https://t.co/l4VvCszs2X",
-      "url": "https://x.com/swipper3837/status/2138846095723687943"
+      "text": "GOING INTO 2027 AND LOOKING BACK AT 2026 UFO AND UAP NEWS. https://t.co/s9j4YxHVgF",
+      "url": "https://x.com/SpacedOutRadio/status/2138892990563123440"
     },
     {
-      "author_id": "1548030198863388674",
-      "created_at": "2027-01-01T03:34:58.000Z",
+      "author_id": "1104987866",
+      "created_at": "2027-01-01T06:40:20.000Z",
       "edit_history_tweet_ids": [
-        "2138841385620865463"
+        "2138888035416563820"
       ],
-      "id": "2138841385620865463",
+      "entities": {
+        "urls": [
+          {
+            "description": "Wraith Broadcast Network Is Now Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 64,
+            "expanded_url": "https://x.com/i/broadcasts/2kEoQbPrdKQQad",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138887980060217344/HaEDB1B6?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138887980060217344/HaEDB1B6?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 41,
+            "status": 200,
+            "title": "winning. 👻",
+            "unwound_url": "https://x.com/i/broadcasts/2kEoQbPrdKQQad",
+            "url": "https://t.co/HITOtHsP5g"
+          }
+        ]
+      },
+      "id": "2138888035416563820",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
-        "like_count": 0,
-        "quote_count": 0,
+        "impression_count": 100,
+        "like_count": 6,
+        "quote_count": 2,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 4
       },
-      "text": "BWB Real-Time News and Stock Predictions: Live Stability Test Version 4.0 https://t.co/ZbvveUinka",
-      "url": "https://x.com/BillyOfYoutube/status/2138841385620865463"
-    },
-    {
-      "author_id": "1548030198863388674",
-      "created_at": "2027-01-01T03:25:59.000Z",
-      "edit_history_tweet_ids": [
-        "2138839125503393940"
-      ],
-      "id": "2138839125503393940",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 4,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BWB Real-Time News and Stock Predictions: Live Stability Test Version 4.0 https://t.co/mFdQ4NIyyP",
-      "url": "https://x.com/BillyOfYoutube/status/2138839125503393940"
-    },
-    {
-      "author_id": "130157613",
-      "created_at": "2027-01-01T03:06:27.000Z",
-      "edit_history_tweet_ids": [
-        "2138834209653334047"
-      ],
-      "id": "2138834209653334047",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 259,
-        "like_count": 3,
-        "quote_count": 0,
-        "reply_count": 2,
-        "retweet_count": 1
-      },
-      "text": "America's Countdown to 2027 | New Year's Eve Special | Real News with Lucretia Hughes https://t.co/eoXOkCjv8P",
-      "url": "https://x.com/cre35/status/2138834209653334047"
-    },
-    {
-      "author_id": "1302508792698015749",
-      "created_at": "2027-01-01T05:37:52.000Z",
-      "edit_history_tweet_ids": [
-        "2138872315492409531"
-      ],
-      "id": "2138872315492409531",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 116,
-        "like_count": 3,
-        "quote_count": 3,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "NUBBINS NEW YEAR | BALL DROPS IN CENTRAL, MTN, AND WEST COAST TIME ZONES | NEWS | MUSIC | LIVE EVENTS | CHAT https://t.co/EXTmT65pKF",
-      "url": "https://x.com/NubbinSaint/status/2138872315492409531"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2027-01-01T04:28:45.000Z",
-      "edit_history_tweet_ids": [
-        "2138854918329127124"
-      ],
-      "id": "2138854918329127124",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2955,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Killer Gurez Avalanche!\nWatch this and more news updates with Aneesha Mathur.\n#ITLivestream | @AneeshaMathur https://t.co/Q4gHQA2rIG",
-      "url": "https://x.com/IndiaToday/status/2138854918329127124"
-    },
-    {
-      "author_id": "49365553",
-      "created_at": "2027-01-01T04:21:37.000Z",
-      "edit_history_tweet_ids": [
-        "2138853123762335765"
-      ],
-      "id": "2138853123762335765",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 51,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
-      },
-      "text": "Hip-Hop News &amp; Rap Debates: Let’s Talk Music! Episode 32 | KLASIC LIVE (TRENDING TOPIC THURSDAY) https://t.co/fltphZI9qI",
-      "url": "https://x.com/KLASICS/status/2138853123762335765"
-    },
-    {
-      "author_id": "2135188274704519168",
-      "created_at": "2027-01-01T04:10:29.000Z",
-      "edit_history_tweet_ids": [
-        "2138850323821154670"
-      ],
-      "id": "2138850323821154670",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 19,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVE: New Year’s Eve Fireworks at St. Pete Pier | Tampa Bay Scanner Live x Spin City News https://t.co/v9teowhVPZ",
-      "url": "https://x.com/tbscannerlive/status/2138850323821154670"
+      "text": "Live Now, Come Get The News From Wraith \nhttps://t.co/HITOtHsP5g",
+      "url": "https://x.com/DagentX_/status/2138888035416563820"
     },
     {
       "author_id": "1302508792698015749",
@@ -428,14 +717,41 @@
       "edit_history_tweet_ids": [
         "2138872345209024887"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "NUBBINS NEW YEAR | BALL DROPS IN CENTRAL, MTN, AND WEST COAST TIME ZONES | NEWS | MUSIC | LIVE EVENTS | CHAT",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 132,
+            "expanded_url": "https://x.com/i/broadcasts/2peoPXvkYLJarj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138872358244864003/AgH-sp7t?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138872358244864003/AgH-sp7t?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 109,
+            "status": 200,
+            "title": "Nubbin St. Nubbins",
+            "unwound_url": "https://x.com/i/broadcasts/2peoPXvkYLJarj",
+            "url": "https://t.co/EXTmT65pKF"
+          }
+        ]
+      },
       "id": "2138872345209024887",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 62,
-        "like_count": 0,
+        "impression_count": 114,
+        "like_count": 2,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
       "text": "NUBBINS NEW YEAR | BALL DROPS IN CENTRAL, MTN, AND WEST COAST TIME ZONES | NEWS | MUSIC | LIVE EVENTS | CHAT\nhttps://t.co/EXTmT65pKF",
       "url": "https://x.com/NubbinSaint/status/2138872345209024887"
@@ -446,10 +762,37 @@
       "edit_history_tweet_ids": [
         "2138869545897165006"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🛑LIVE : Good Morning Telangana With Journalist Raghu |Today News Paper Main Headlines | Mana ToliVelugu | Journalist Raghu |",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 148,
+            "expanded_url": "https://x.com/i/broadcasts/2jPJMjYJVprXma",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138869588561641472/x8_yncPO?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138869588561641472/x8_yncPO?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 125,
+            "status": 200,
+            "title": "Mana ToliVelugu Tv",
+            "unwound_url": "https://x.com/i/broadcasts/2jPJMjYJVprXma",
+            "url": "https://t.co/tCKq0udPv9"
+          }
+        ]
+      },
       "id": "2138869545897165006",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 40,
+        "impression_count": 54,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -459,15 +802,172 @@
       "url": "https://x.com/Mana_tolivelugu/status/2138869545897165006"
     },
     {
+      "author_id": "1548030198863388674",
+      "created_at": "2027-01-01T06:17:52.000Z",
+      "edit_history_tweet_ids": [
+        "2138882379573756140"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BWB Real-Time News and Stock Predictions: Live Stability Test Version 4.0",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 97,
+            "expanded_url": "https://x.com/i/broadcasts/2EmdKZEpKZgOpP",
+            "start": 74,
+            "status": 200,
+            "title": "Banking With Billy",
+            "unwound_url": "https://x.com/i/broadcasts/2EmdKZEpKZgOpP",
+            "url": "https://t.co/ewFzGG2bZx"
+          }
+        ]
+      },
+      "id": "2138882379573756140",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 21,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "BWB Real-Time News and Stock Predictions: Live Stability Test Version 4.0 https://t.co/ewFzGG2bZx",
+      "url": "https://x.com/BillyOfYoutube/status/2138882379573756140"
+    },
+    {
+      "author_id": "1302508792698015749",
+      "created_at": "2027-01-01T05:37:52.000Z",
+      "edit_history_tweet_ids": [
+        "2138872315492409531"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "NUBBINS NEW YEAR | BALL DROPS IN CENTRAL, MTN, AND WEST COAST TIME ZONES | NEWS | MUSIC | LIVE EVENTS | CHAT",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 132,
+            "expanded_url": "https://x.com/i/broadcasts/2peoPXvkYLJarj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138872358244864003/AgH-sp7t?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138872358244864003/AgH-sp7t?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 109,
+            "status": 200,
+            "title": "Nubbin St. Nubbins",
+            "unwound_url": "https://x.com/i/broadcasts/2peoPXvkYLJarj",
+            "url": "https://t.co/EXTmT65pKF"
+          }
+        ]
+      },
+      "id": "2138872315492409531",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 331,
+        "like_count": 5,
+        "quote_count": 4,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "NUBBINS NEW YEAR | BALL DROPS IN CENTRAL, MTN, AND WEST COAST TIME ZONES | NEWS | MUSIC | LIVE EVENTS | CHAT https://t.co/EXTmT65pKF",
+      "url": "https://x.com/NubbinSaint/status/2138872315492409531"
+    },
+    {
+      "author_id": "974995792380473345",
+      "created_at": "2027-01-01T06:59:46.000Z",
+      "edit_history_tweet_ids": [
+        "2138892922602840457"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Channel One TV Live! Breakfast Daily | Latest News Updates From Ghana | 1st January 2027",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 112,
+            "expanded_url": "https://x.com/i/broadcasts/2EmdKbVyaWdvLN",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138892965028278272/Bx4mjpTO?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138892965028278272/Bx4mjpTO?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 89,
+            "status": 200,
+            "title": "ChannelOne TV",
+            "unwound_url": "https://x.com/i/broadcasts/2EmdKbVyaWdvLN",
+            "url": "https://t.co/JCF5hgVfDB"
+          }
+        ]
+      },
+      "id": "2138892922602840457",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 578,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Channel One TV Live! Breakfast Daily | Latest News Updates From Ghana | 1st January 2027 https://t.co/JCF5hgVfDB",
+      "url": "https://x.com/Channel1TVGHA/status/2138892922602840457"
+    },
+    {
       "author_id": "2094286379132002304",
       "created_at": "2027-01-01T05:43:14.000Z",
       "edit_history_tweet_ids": [
         "2138873662434672876"
       ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 137,
+            "start": 120,
+            "tag": "HappyNewYear2027"
+          }
+        ],
+        "urls": [
+          {
+            "description": "HAPPY NEW YEAR 2027 CONCERT!! | ROCKBAND 4 ONE MAN BAND",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 162,
+            "expanded_url": "https://x.com/i/broadcasts/2qVoPyavoBdOWY",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138840610702557184/mi0jdGwl?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138840610702557184/mi0jdGwl?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 139,
+            "status": 200,
+            "title": "BluWolfDragon",
+            "unwound_url": "https://x.com/i/broadcasts/2qVoPyavoBdOWY",
+            "url": "https://t.co/Kll2qQHJWR"
+          }
+        ]
+      },
       "id": "2138873662434672876",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 17,
+        "impression_count": 18,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -475,6 +975,51 @@
       },
       "text": "My favorite movie of all time is back to the future. NOw live playing Huey Lewis and the news the power of love on this #HappyNewYear2027 \nhttps://t.co/Kll2qQHJWR",
       "url": "https://x.com/BluWolfDragon/status/2138873662434672876"
+    },
+    {
+      "author_id": "1981401630689071104",
+      "created_at": "2027-01-01T07:27:28.000Z",
+      "edit_history_tweet_ids": [
+        "2138899896572715049"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "ELDEN RING: Chocolate Trump Returns for a New Year’s Extravaganza",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 89,
+            "expanded_url": "https://x.com/i/broadcasts/2JQZqprLnXMANR",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138899939014983680/KbG2x7hN?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138899939014983680/KbG2x7hN?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 66,
+            "status": 200,
+            "title": "GhostWorld",
+            "unwound_url": "https://x.com/i/broadcasts/2JQZqprLnXMANR",
+            "url": "https://t.co/pKL2KytoOK"
+          }
+        ]
+      },
+      "id": "2138899896572715049",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 15,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "ELDEN RING: Chocolate Trump Returns for a New Year’s Extravaganza https://t.co/pKL2KytoOK",
+      "url": "https://x.com/therealjoshkeck/status/2138899896572715049"
     }
   ],
   "users": [
@@ -482,16 +1027,31 @@
       "id": "24179879",
       "name": "Cincinnati Bengals",
       "public_metrics": {
-        "followers_count": 1646422,
+        "followers_count": 1646464,
         "following_count": 188,
         "like_count": 3277,
-        "listed_count": 7294,
-        "media_count": 23247,
-        "tweet_count": 44090
+        "listed_count": 7295,
+        "media_count": 23252,
+        "tweet_count": 44097
       },
       "username": "Bengals",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "973080382991097857",
+      "name": "DD News Gujarati",
+      "public_metrics": {
+        "followers_count": 203515,
+        "following_count": 341,
+        "like_count": 5087,
+        "listed_count": 155,
+        "media_count": 183481,
+        "tweet_count": 224020
+      },
+      "username": "DDNewsGujarati",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "2076705506291249152",
@@ -501,102 +1061,92 @@
         "following_count": 0,
         "like_count": 0,
         "listed_count": 0,
-        "media_count": 19,
-        "tweet_count": 30
+        "media_count": 21,
+        "tweet_count": 32
       },
       "username": "ENN247",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "114318932",
-      "name": "MassStash™",
+      "id": "1457704420171468803",
+      "name": "Politics Punjab TV",
       "public_metrics": {
-        "followers_count": 571,
-        "following_count": 1180,
-        "like_count": 25519,
-        "listed_count": 23,
-        "media_count": 1622,
-        "tweet_count": 30396
+        "followers_count": 2221,
+        "following_count": 128,
+        "like_count": 902,
+        "listed_count": 3,
+        "media_count": 5557,
+        "tweet_count": 9518
       },
-      "username": "MassStash",
+      "username": "PoliticsPunj767",
       "verified": true,
-      "verified_type": "blue"
+      "verified_type": "blue",
+      "withheld": {
+        "country_codes": [
+          "IN"
+        ]
+      }
     },
     {
-      "id": "1039015705",
-      "name": "News Nation",
+      "id": "1866816245456162816",
+      "name": "Pulse of Africa - English",
       "public_metrics": {
-        "followers_count": 398029,
-        "following_count": 17,
-        "like_count": 1956,
-        "listed_count": 771,
-        "media_count": 311257,
-        "tweet_count": 624568
+        "followers_count": 2989,
+        "following_count": 0,
+        "like_count": 18,
+        "listed_count": 4,
+        "media_count": 5560,
+        "tweet_count": 6132
       },
-      "username": "NewsNationTV",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1260105217082875905",
-      "name": "JMD NEWS",
-      "public_metrics": {
-        "followers_count": 7080,
-        "following_count": 1,
-        "like_count": 11010,
-        "listed_count": 18,
-        "media_count": 128706,
-        "tweet_count": 141105
-      },
-      "username": "jmdnewsflash",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "973080382991097857",
-      "name": "DD News Gujarati",
-      "public_metrics": {
-        "followers_count": 203511,
-        "following_count": 341,
-        "like_count": 5087,
-        "listed_count": 155,
-        "media_count": 183475,
-        "tweet_count": 224012
-      },
-      "username": "DDNewsGujarati",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "775788412662083585",
-      "name": "TicketTV",
-      "public_metrics": {
-        "followers_count": 5733,
-        "following_count": 170,
-        "like_count": 842,
-        "listed_count": 10,
-        "media_count": 11892,
-        "tweet_count": 16431
-      },
-      "username": "TicketTV1",
-      "verified": true,
-      "verified_type": "blue"
+      "username": "poaenglish",
+      "verified": false,
+      "verified_type": "none"
     },
     {
       "id": "1339166129110065152",
       "name": "GB News",
       "public_metrics": {
-        "followers_count": 997593,
+        "followers_count": 997595,
         "following_count": 50,
         "like_count": 0,
         "listed_count": 2736,
-        "media_count": 173817,
-        "tweet_count": 337028
+        "media_count": 173821,
+        "tweet_count": 337037
       },
       "username": "GBNEWS",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "461841349",
+      "name": "Zee News",
+      "public_metrics": {
+        "followers_count": 6907356,
+        "following_count": 21,
+        "like_count": 23,
+        "listed_count": 2865,
+        "media_count": 399008,
+        "tweet_count": 726692
+      },
+      "username": "ZeeNews",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "19897138",
+      "name": "IndiaToday",
+      "public_metrics": {
+        "followers_count": 6289108,
+        "following_count": 77,
+        "like_count": 4431,
+        "listed_count": 7345,
+        "media_count": 599369,
+        "tweet_count": 1563746
+      },
+      "username": "IndiaToday",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "2055060938684821504",
@@ -607,7 +1157,7 @@
         "like_count": 45,
         "listed_count": 0,
         "media_count": 131,
-        "tweet_count": 231
+        "tweet_count": 233
       },
       "username": "exceedfmphc",
       "verified": true,
@@ -617,59 +1167,44 @@
       "id": "2097096588825124864",
       "name": "News With Robots",
       "public_metrics": {
-        "followers_count": 19,
-        "following_count": 78,
-        "like_count": 179,
+        "followers_count": 20,
+        "following_count": 79,
+        "like_count": 187,
         "listed_count": 0,
-        "media_count": 9,
-        "tweet_count": 74
+        "media_count": 10,
+        "tweet_count": 77
       },
       "username": "newswithrobots",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1635014717394624514",
-      "name": "Trenches News",
+      "id": "2844732419",
+      "name": "Spaced Out Radio Official Account",
       "public_metrics": {
-        "followers_count": 2060,
-        "following_count": 4,
-        "like_count": 3873,
-        "listed_count": 3,
-        "media_count": 2420,
-        "tweet_count": 4285
+        "followers_count": 10255,
+        "following_count": 756,
+        "like_count": 96183,
+        "listed_count": 127,
+        "media_count": 20476,
+        "tweet_count": 74010
       },
-      "username": "swipper3837",
+      "username": "SpacedOutRadio",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "1548030198863388674",
-      "name": "Banking With Billy",
+      "id": "1104987866",
+      "name": "winning. 👻",
       "public_metrics": {
-        "followers_count": 746,
-        "following_count": 35,
-        "like_count": 679,
-        "listed_count": 4,
-        "media_count": 7215,
-        "tweet_count": 10326
+        "followers_count": 2346,
+        "following_count": 2788,
+        "like_count": 18542,
+        "listed_count": 6,
+        "media_count": 3773,
+        "tweet_count": 27967
       },
-      "username": "BillyOfYoutube",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "130157613",
-      "name": "Lucretia Hughes",
-      "public_metrics": {
-        "followers_count": 8998,
-        "following_count": 2053,
-        "like_count": 18426,
-        "listed_count": 19,
-        "media_count": 2739,
-        "tweet_count": 30235
-      },
-      "username": "cre35",
+      "username": "DagentX_",
       "verified": true,
       "verified_type": "blue"
     },
@@ -678,58 +1213,13 @@
       "name": "Nubbin St. Nubbins",
       "public_metrics": {
         "followers_count": 2210,
-        "following_count": 2497,
-        "like_count": 16182,
+        "following_count": 2499,
+        "like_count": 16185,
         "listed_count": 3,
         "media_count": 577,
-        "tweet_count": 12428
+        "tweet_count": 12430
       },
       "username": "NubbinSaint",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19897138",
-      "name": "IndiaToday",
-      "public_metrics": {
-        "followers_count": 6289099,
-        "following_count": 77,
-        "like_count": 4431,
-        "listed_count": 7345,
-        "media_count": 599351,
-        "tweet_count": 1563724
-      },
-      "username": "IndiaToday",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "49365553",
-      "name": "KLASIC",
-      "public_metrics": {
-        "followers_count": 81664,
-        "following_count": 31865,
-        "like_count": 2827,
-        "listed_count": 161,
-        "media_count": 1319,
-        "tweet_count": 20221
-      },
-      "username": "KLASICS",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2135188274704519168",
-      "name": "Tampa Bay Scanner Live",
-      "public_metrics": {
-        "followers_count": 5,
-        "following_count": 27,
-        "like_count": 0,
-        "listed_count": 0,
-        "media_count": 1,
-        "tweet_count": 5
-      },
-      "username": "tbscannerlive",
       "verified": true,
       "verified_type": "blue"
     },
@@ -737,16 +1227,46 @@
       "id": "1638562069237870593",
       "name": "Mana ToliVelugu Tv",
       "public_metrics": {
-        "followers_count": 4203,
+        "followers_count": 4204,
         "following_count": 0,
         "like_count": 23,
         "listed_count": 1,
-        "media_count": 4143,
-        "tweet_count": 4332
+        "media_count": 4151,
+        "tweet_count": 4340
       },
       "username": "Mana_tolivelugu",
       "verified": false,
       "verified_type": "none"
+    },
+    {
+      "id": "1548030198863388674",
+      "name": "Banking With Billy",
+      "public_metrics": {
+        "followers_count": 745,
+        "following_count": 35,
+        "like_count": 679,
+        "listed_count": 4,
+        "media_count": 7215,
+        "tweet_count": 10327
+      },
+      "username": "BillyOfYoutube",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "974995792380473345",
+      "name": "ChannelOne TV",
+      "public_metrics": {
+        "followers_count": 438750,
+        "following_count": 70,
+        "like_count": 1857,
+        "listed_count": 212,
+        "media_count": 63516,
+        "tweet_count": 159198
+      },
+      "username": "Channel1TVGHA",
+      "verified": true,
+      "verified_type": "blue"
     },
     {
       "id": "2094286379132002304",
@@ -757,9 +1277,24 @@
         "like_count": 1322,
         "listed_count": 0,
         "media_count": 37,
-        "tweet_count": 659
+        "tweet_count": 666
       },
       "username": "BluWolfDragon",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1981401630689071104",
+      "name": "GhostWorld",
+      "public_metrics": {
+        "followers_count": 155,
+        "following_count": 123,
+        "like_count": 8755,
+        "listed_count": 1,
+        "media_count": 577,
+        "tweet_count": 6486
+      },
+      "username": "therealjoshkeck",
       "verified": true,
       "verified_type": "blue"
     }
