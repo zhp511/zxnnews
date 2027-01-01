@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2027-01-01T10:00:23Z",
+  "fetched_at": "2027-01-01T14:10:50Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2027-01-01T07:00:23Z",
+    "start_time": "2027-01-01T11:10:50Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -25,30 +25,842 @@
   },
   "data": [
     {
-      "author_id": "973080382991097857",
-      "created_at": "2027-01-01T07:29:49.000Z",
+      "author_id": "1609327575200923654",
+      "created_at": "2027-01-01T12:52:34.000Z",
       "edit_history_tweet_ids": [
-        "2138900484815736873"
+        "2138981709391528034"
       ],
-      "id": "2138900484815736873",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE - The White House Podcast 🏛️ 🔴",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 60,
+            "expanded_url": "https://x.com/i/broadcasts/2peoOpyWQbaVvr",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138981751942684672/5hYuZbmJ?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138981751942684672/5hYuZbmJ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 37,
+            "status": 200,
+            "title": "Free People Radio",
+            "unwound_url": "https://x.com/i/broadcasts/2peoOpyWQbaVvr",
+            "url": "https://t.co/kdJwZiGGyA"
+          }
+        ]
+      },
+      "id": "2138981709391528034",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 409,
+        "impression_count": 2077,
+        "like_count": 4,
+        "quote_count": 3,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "LIVE - The White House Podcast  🏛️ 🔴 https://t.co/kdJwZiGGyA",
+      "url": "https://x.com/FreePeopleRadio/status/2138981709391528034"
+    },
+    {
+      "author_id": "1039015705",
+      "created_at": "2027-01-01T12:27:09.000Z",
+      "edit_history_tweet_ids": [
+        "2138975314009309593"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 106,
+            "start": 92,
+            "tag": "hindinewslive"
+          },
+          {
+            "end": 124,
+            "start": 107,
+            "tag": "breakingnewslive"
+          },
+          {
+            "end": 140,
+            "start": 125,
+            "tag": "upelection2027"
+          },
+          {
+            "end": 152,
+            "start": 141,
+            "tag": "newsnation"
+          }
+        ],
+        "urls": [
+          {
+            "description": "News Nation Live TV",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 176,
+            "expanded_url": "https://x.com/i/broadcasts/2NgZKzqNyrzPJq",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138975356631810049/xvt_F_k-?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138975356631810049/xvt_F_k-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 153,
+            "status": 200,
+            "title": "News Nation",
+            "unwound_url": "https://x.com/i/broadcasts/2NgZKzqNyrzPJq",
+            "url": "https://t.co/8RhVvL57TO"
+          }
+        ]
+      },
+      "id": "2138975314009309593",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 745,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "News Nation LIVE TV: CM Kamal Yojna | SP-Congress Seat Sharing | Parliament Winter Session\n\n#hindinewslive #breakingnewslive #upelection2027 #newsnation https://t.co/8RhVvL57TO",
+      "url": "https://x.com/NewsNationTV/status/2138975314009309593"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2027-01-01T12:26:17.000Z",
+      "edit_history_tweet_ids": [
+        "2138975096513450262"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 142,
+            "start": 135,
+            "tag": "Super6"
+          },
+          {
+            "end": 156,
+            "start": 143,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 131,
+            "id": "282163133",
+            "start": 120,
+            "username": "PoojaShali"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | BJP's anti-Hindu attack on Congress. Relief and rescue ops continue in Gurez. Catch the top news headlines with @PoojaShali on #Super6 #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 180,
+            "expanded_url": "https://x.com/i/broadcasts/2YRBYAQmqVWmVM",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138975139110785024/IcQwo8of?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138975139110785024/IcQwo8of?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 157,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2YRBYAQmqVWmVM",
+            "url": "https://t.co/tNGZa2H5bS"
+          }
+        ]
+      },
+      "id": "2138975096513450262",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3808,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "LIVE:DD News Gujarati | Live Updates | Breaking News | NewYear 2027 | Weather | Live | Mid Day News https://t.co/lcyFiOAn98",
-      "url": "https://x.com/DDNewsGujarati/status/2138900484815736873"
+      "text": "#LIVE | BJP's anti-Hindu attack on Congress. Relief and rescue ops continue in Gurez. Catch the top news headlines with @PoojaShali on #Super6 #ITLivestream https://t.co/tNGZa2H5bS",
+      "url": "https://x.com/IndiaToday/status/2138975096513450262"
     },
     {
-      "author_id": "2076705506291249152",
-      "created_at": "2027-01-01T07:37:15.000Z",
+      "author_id": "973080382991097857",
+      "created_at": "2027-01-01T13:29:55.000Z",
       "edit_history_tweet_ids": [
-        "2138902359304495558"
+        "2138991107715596483"
       ],
-      "id": "2138902359304495558",
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Breaking News | CM | DyCM | Flower Show | Road Safety | 01-01-2027 | Evening News @7.00pm",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 119,
+            "expanded_url": "https://x.com/i/broadcasts/2brmndeWMMPZPK",
+            "start": 96,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2brmndeWMMPZPK",
+            "url": "https://t.co/m7rERAYUt9"
+          }
+        ]
+      },
+      "id": "2138991107715596483",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 305,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Breaking News | CM | DyCM | Flower Show | Road Safety | 01-01-2027 | Evening News @7.00pm https://t.co/m7rERAYUt9",
+      "url": "https://x.com/DDNewsGujarati/status/2138991107715596483"
+    },
+    {
+      "author_id": "1572199491503022080",
+      "created_at": "2027-01-01T14:09:17.000Z",
+      "edit_history_tweet_ids": [
+        "2139001014833352781"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Breaking News, Internet Drama, & Body Cam Reaction - Live",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 85,
+            "expanded_url": "https://x.com/i/broadcasts/2jPJBrBEJErQRV",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2139001057392947200/V_f-Qn3z?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139001057392947200/V_f-Qn3z?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 62,
+            "status": 200,
+            "title": "GamingWade",
+            "unwound_url": "https://x.com/i/broadcasts/2jPJBrBEJErQRV",
+            "url": "https://t.co/5UzMrraoQ9"
+          }
+        ]
+      },
+      "id": "2139001014833352781",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Breaking News, Internet Drama, &amp; Body Cam Reaction - Live https://t.co/5UzMrraoQ9",
+      "url": "https://x.com/colludiumwolf/status/2139001014833352781"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2027-01-01T11:25:48.000Z",
+      "edit_history_tweet_ids": [
+        "2138959872708509743"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 67,
+            "start": 54,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 80,
+            "id": "1243960910437220352",
+            "start": 68,
+            "username": "Sriya_Kundu"
+          }
+        ],
+        "urls": [
+          {
+            "description": "LIVE || Protest & politics over Gurez in Tragedy #ITLivestream @sriya_kundu",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 104,
+            "expanded_url": "https://x.com/i/broadcasts/2ReQXnXWaROpKN",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138959915125551104/AZ70GGeY?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138959915125551104/AZ70GGeY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 81,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2ReQXnXWaROpKN",
+            "url": "https://t.co/J4pnTGYLFW"
+          }
+        ]
+      },
+      "id": "2138959872708509743",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2837,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "LIVE || Protest &amp; politics over Gurez in Tragedy  #ITLivestream @sriya_kundu https://t.co/J4pnTGYLFW",
+      "url": "https://x.com/IndiaToday/status/2138959872708509743"
+    },
+    {
+      "author_id": "2217408934",
+      "created_at": "2027-01-01T13:55:40.000Z",
+      "edit_history_tweet_ids": [
+        "2138997587436863984"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BIG QUESTION- Whats wrong with gandhi-congress Neta Priyank Kharge",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 90,
+            "expanded_url": "https://x.com/i/broadcasts/2BldOyQPkbYgZo",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138997630428475392/VWK-JKr6?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138997630428475392/VWK-JKr6?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 67,
+            "status": 200,
+            "title": "Mamta Painuly Kale",
+            "unwound_url": "https://x.com/i/broadcasts/2BldOyQPkbYgZo",
+            "url": "https://t.co/EQZrHkBnHy"
+          }
+        ]
+      },
+      "id": "2138997587436863984",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 153,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "BIG QUESTION- Whats wrong with gandhi-congress Neta Priyank Kharge https://t.co/EQZrHkBnHy",
+      "url": "https://x.com/mamta_kale/status/2138997587436863984"
+    },
+    {
+      "author_id": "17680851",
+      "created_at": "2027-01-01T13:46:08.000Z",
+      "edit_history_tweet_ids": [
+        "2138995190316646517"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "TEAM NEWS LIVE: Norwich City vs Lincoln City",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 68,
+            "expanded_url": "https://x.com/i/broadcasts/2brmnqrZlVPWMM",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138995232700030976/GqagouCL?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138995232700030976/GqagouCL?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 45,
+            "status": 200,
+            "title": "The Pink Un",
+            "unwound_url": "https://x.com/i/broadcasts/2brmnqrZlVPWMM",
+            "url": "https://t.co/LsBmGaheLg"
+          }
+        ]
+      },
+      "id": "2138995190316646517",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1044,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "TEAM NEWS LIVE: Norwich City vs Lincoln City https://t.co/LsBmGaheLg",
+      "url": "https://x.com/pinkun/status/2138995190316646517"
+    },
+    {
+      "author_id": "2530363285",
+      "created_at": "2027-01-01T12:06:31.000Z",
+      "edit_history_tweet_ids": [
+        "2138970121754251767"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "||LIVE: News Central || 01-01-2027",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 58,
+            "expanded_url": "https://x.com/i/broadcasts/2evpgqyZnlrXbL",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138970164175478784/qn_BU99U?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138970164175478784/qn_BU99U?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 35,
+            "status": 200,
+            "title": "#TV3GH",
+            "unwound_url": "https://x.com/i/broadcasts/2evpgqyZnlrXbL",
+            "url": "https://t.co/nloaFtOe6X"
+          }
+        ]
+      },
+      "id": "2138970121754251767",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3175,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "||LIVE: News Central || 01-01-2027 https://t.co/nloaFtOe6X",
+      "url": "https://x.com/tv3_ghana/status/2138970121754251767"
+    },
+    {
+      "author_id": "1801671476359184384",
+      "created_at": "2027-01-01T14:00:06.000Z",
+      "edit_history_tweet_ids": [
+        "2138998705730593218"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "The Daily Receipt - Morning Edition | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 80,
+            "expanded_url": "https://x.com/i/broadcasts/2YRBYPOArZMkBK",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138998748176908289/49GtWM_y?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138998748176908289/49GtWM_y?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 57,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2YRBYPOArZMkBK",
+            "url": "https://t.co/V0zxAjpm85"
+          }
+        ]
+      },
+      "id": "2138998705730593218",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 35,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "The Daily Receipt - Morning Edition | Truther Media News https://t.co/V0zxAjpm85",
+      "url": "https://x.com/FreedomFire1776/status/2138998705730593218"
+    },
+    {
+      "author_id": "1432300055290126343",
+      "created_at": "2027-01-01T13:30:53.000Z",
+      "edit_history_tweet_ids": [
+        "2138991351958020417"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "news 01/01/2027",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 40,
+            "expanded_url": "https://x.com/i/broadcasts/2kEoOaBLbplkXv",
+            "start": 17,
+            "status": 200,
+            "title": "Radio Algeria international إذاعة الجزائر الدولية",
+            "unwound_url": "https://x.com/i/broadcasts/2kEoOaBLbplkXv",
+            "url": "https://t.co/sFVYS2koLV"
+          }
+        ]
+      },
+      "id": "2138991351958020417",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 398,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "news  01/01/2027 https://t.co/sFVYS2koLV",
+      "url": "https://x.com/radioalginter/status/2138991351958020417"
+    },
+    {
+      "author_id": "1975340139812429824",
+      "created_at": "2027-01-01T13:59:46.000Z",
+      "edit_history_tweet_ids": [
+        "2138998620854640999"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "\"Dunhees Daily News\"",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 44,
+            "expanded_url": "https://x.com/i/broadcasts/2NgZKengqoyzZb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138998663418372096/8xPnfgBp?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138998663418372096/8xPnfgBp?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 21,
+            "status": 200,
+            "title": "Conspiracy Therapist",
+            "unwound_url": "https://x.com/i/broadcasts/2NgZKengqoyzZb",
+            "url": "https://t.co/9SJpq5p07W"
+          }
+        ]
+      },
+      "id": "2138998620854640999",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 27,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "\"Dunhees Daily News\" https://t.co/9SJpq5p07W",
+      "url": "https://x.com/Conspiracy1717/status/2138998620854640999"
+    },
+    {
+      "author_id": "1519009150042206208",
+      "created_at": "2027-01-01T14:00:06.000Z",
+      "edit_history_tweet_ids": [
+        "2138998704849764477"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "We're Living in an Alternate Timeline! | Secret America Live - Episode 308",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 98,
+            "expanded_url": "https://x.com/i/broadcasts/2POZKvQapvYZPk",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138941674831093760/7Uh1W8g0?format=png&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138941674831093760/7Uh1W8g0?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 75,
+            "status": 200,
+            "title": "Talk Red",
+            "unwound_url": "https://x.com/i/broadcasts/2POZKvQapvYZPk",
+            "url": "https://t.co/p5IYFgPLDE"
+          }
+        ]
+      },
+      "id": "2138998704849764477",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 128,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "We're Living in an Alternate Timeline! | Secret America Live - Episode 308 https://t.co/p5IYFgPLDE",
+      "url": "https://x.com/TalkRedOfficial/status/2138998704849764477"
+    },
+    {
+      "author_id": "2217408934",
+      "created_at": "2027-01-01T12:04:52.000Z",
+      "edit_history_tweet_ids": [
+        "2138969705134145748"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "IMPORTANT NEWS ABOUT LATE SRIDEVI & HER PROPERTY BATTLE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 84,
+            "expanded_url": "https://x.com/i/broadcasts/2QnZNKOQoBEoPz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138969747794366464/AYZ9PMOf?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138969747794366464/AYZ9PMOf?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 61,
+            "status": 200,
+            "title": "Mamta Painuly Kale",
+            "unwound_url": "https://x.com/i/broadcasts/2QnZNKOQoBEoPz",
+            "url": "https://t.co/SbAvazCVZ3"
+          }
+        ]
+      },
+      "id": "2138969705134145748",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 399,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "IMPORTANT NEWS ABOUT LATE SRIDEVI  &amp; HER PROPERTY BATTLE https://t.co/SbAvazCVZ3",
+      "url": "https://x.com/mamta_kale/status/2138969705134145748"
+    },
+    {
+      "author_id": "18719880",
+      "created_at": "2027-01-01T13:10:49.000Z",
+      "edit_history_tweet_ids": [
+        "2138986302250815993"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Wisconsin's Morning News, New Year's Edition!",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 75,
+            "expanded_url": "https://x.com/i/broadcasts/2ZBbYNMJOLjroY",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138986344604921856/UbhVfUDR?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138986344604921856/UbhVfUDR?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 52,
+            "status": 200,
+            "title": "620 WTMJ",
+            "unwound_url": "https://x.com/i/broadcasts/2ZBbYNMJOLjroY",
+            "url": "https://t.co/ab0VLo4Djo"
+          }
+        ]
+      },
+      "id": "2138986302250815993",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 199,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "LIVE: Wisconsin's Morning News, New Year's Edition! https://t.co/ab0VLo4Djo",
+      "url": "https://x.com/620wtmj/status/2138986302250815993"
+    },
+    {
+      "author_id": "725382535396610048",
+      "created_at": "2027-01-01T12:05:03.000Z",
+      "edit_history_tweet_ids": [
+        "2138969750738792579"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Akan News @ 12pm On Peace 104.3 FM (01/01/2027)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 71,
+            "expanded_url": "https://x.com/i/broadcasts/2XyRrBKXqXmBKl",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2138969793130627072/oplaiCle?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138969793130627072/oplaiCle?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 48,
+            "status": 200,
+            "title": "PEACE 104.3 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2XyRrBKXqXmBKl",
+            "url": "https://t.co/M4s6cQcRVR"
+          }
+        ]
+      },
+      "id": "2138969750738792579",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 190,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Akan News @ 12pm On Peace 104.3 FM (01/01/2027) https://t.co/M4s6cQcRVR",
+      "url": "https://x.com/Peace1043fm/status/2138969750738792579"
+    },
+    {
+      "author_id": "2107094653065449472",
+      "created_at": "2027-01-01T12:14:46.000Z",
+      "edit_history_tweet_ids": [
+        "2138972195674026312"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Marcus live: markets, charts and the news · Friday, January 1, 2027",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 91,
+            "expanded_url": "https://x.com/i/broadcasts/2evpgozKYyyBWb",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138972238183284736/kSwCyVI0?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138972238183284736/kSwCyVI0?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 68,
+            "status": 200,
+            "title": "FinVibe",
+            "unwound_url": "https://x.com/i/broadcasts/2evpgozKYyyBWb",
+            "url": "https://t.co/4N4Tf7cU3N"
+          }
+        ]
+      },
+      "id": "2138972195674026312",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Marcus live: markets, charts and the news · Friday, January 1, 2027 https://t.co/4N4Tf7cU3N",
+      "url": "https://x.com/finvibelive/status/2138972195674026312"
+    },
+    {
+      "author_id": "1603033354638708739",
+      "created_at": "2027-01-01T14:06:51.000Z",
+      "edit_history_tweet_ids": [
+        "2139000403438022732"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "PSB - 24-HOUR News/Commentary/Entertainment broadcaster hosted by EVERYDAY PATRIOTS. Tune in and join us! Visit our linktree in our profile.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 164,
+            "expanded_url": "https://x.com/i/broadcasts/2vyXpVWooBlgbL",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2139000446085718016/qTAoYgRS?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139000446085718016/qTAoYgRS?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 141,
+            "status": 200,
+            "title": "Patriots' Soapbox News & Entertainment",
+            "unwound_url": "https://x.com/i/broadcasts/2vyXpVWooBlgbL",
+            "url": "https://t.co/HshU7A3Tep"
+          }
+        ]
+      },
+      "id": "2139000403438022732",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 24,
@@ -57,214 +869,157 @@
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "BREAKING: ABC says the Cuban military's stepped up its presence in the capital since Monday.\n\nReceipts: OPEN · Sources: CBS News, ABC News, BBC\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/oBtBDOB6jS",
-      "url": "https://x.com/ENN247/status/2138902359304495558"
-    },
-    {
-      "author_id": "2011457470322114560",
-      "created_at": "2027-01-01T08:21:19.000Z",
-      "edit_history_tweet_ids": [
-        "2138913447349756305"
-      ],
-      "id": "2138913447349756305",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 93,
-        "like_count": 2,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 2
-      },
-      "text": "The enternal blood of Jesus is already at the ground zero breaking news is all over the field #SuperHistoricStorm\nhttps://t.co/VIqctkFWcA",
-      "url": "https://x.com/Blessedtvkenya/status/2138913447349756305"
-    },
-    {
-      "author_id": "1951352920412397572",
-      "created_at": "2027-01-01T08:31:47.000Z",
-      "edit_history_tweet_ids": [
-        "2138916079590138062"
-      ],
-      "id": "2138916079590138062",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 733,
-        "like_count": 53,
-        "quote_count": 5,
-        "reply_count": 6,
-        "retweet_count": 39
-      },
-      "text": "🚨 BREAKING NEWS: Immediately after the decree of the blood of Jesus by The Mega Prophet of the LORD, miracles have broken out like a nuclear explosion at the ground of visitation.\n\nTune in to partake of the powerful healing service | #SuperHistoricStorm\nhttps://t.co/cZ96kzNbZ8",
-      "url": "https://x.com/RepentanceNews/status/2138916079590138062"
-    },
-    {
-      "author_id": "1457704420171468803",
-      "created_at": "2027-01-01T08:03:27.000Z",
-      "edit_history_tweet_ids": [
-        "2138908948711231816"
-      ],
-      "id": "2138908948711231816",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 75,
-        "like_count": 4,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
-      },
-      "text": "LIVE : 01-01-27 | Politics Punjab Special With Jeeta Singh https://t.co/MzXGc50zaf",
-      "url": "https://x.com/PoliticsPunj767/status/2138908948711231816"
-    },
-    {
-      "author_id": "4233938657",
-      "created_at": "2027-01-01T09:51:58.000Z",
-      "edit_history_tweet_ids": [
-        "2138936260244717775"
-      ],
-      "id": "2138936260244717775",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 538,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 3
-      },
-      "text": "If you want to live long, don't even think of rigging our election because if you rig, you'll die.\n\nThat's just the message.\nElection rigging is a criminal activity and it's a responsibility to protect yourself from any criminal attack.\n\nBe warned⚠️ https://t.co/nZGK2snXXu",
-      "url": "https://x.com/Mallam_jabeer/status/2138936260244717775"
-    },
-    {
-      "author_id": "1866816245456162816",
-      "created_at": "2027-01-01T08:01:37.000Z",
-      "edit_history_tweet_ids": [
-        "2138908487945974226"
-      ],
-      "id": "2138908487945974226",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 87,
-        "like_count": 2,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "News Update: Timely. Trusted. Africa-Focused. Your News Update covering essential developments from across Africa and stories from around the world. https://t.co/I7WVGvJ8an",
-      "url": "https://x.com/poaenglish/status/2138908487945974226"
-    },
-    {
-      "author_id": "461841349",
-      "created_at": "2027-01-01T07:01:00.000Z",
-      "edit_history_tweet_ids": [
-        "2138893235867230486"
-      ],
-      "id": "2138893235867230486",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 3502,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Zee News LIVE https://t.co/x0bLHM1Vz0",
-      "url": "https://x.com/ZeeNews/status/2138893235867230486"
-    },
-    {
-      "author_id": "461841349",
-      "created_at": "2027-01-01T08:26:04.000Z",
-      "edit_history_tweet_ids": [
-        "2138914641057345612"
-      ],
-      "id": "2138914641057345612",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2909,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Zee News https://t.co/NNF9lxNa8r",
-      "url": "https://x.com/ZeeNews/status/2138914641057345612"
-    },
-    {
-      "author_id": "461841349",
-      "created_at": "2027-01-01T09:28:45.000Z",
-      "edit_history_tweet_ids": [
-        "2138930415742398757"
-      ],
-      "id": "2138930415742398757",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 444,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "Zee News https://t.co/ShuCXCiVq6",
-      "url": "https://x.com/ZeeNews/status/2138930415742398757"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2027-01-01T09:28:15.000Z",
-      "edit_history_tweet_ids": [
-        "2138930293197406695"
-      ],
-      "id": "2138930293197406695",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2343,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "#LIVE || Watch the top news and headlines at this hour | #ITLivestream https://t.co/CuyXc7xJWS",
-      "url": "https://x.com/IndiaToday/status/2138930293197406695"
-    },
-    {
-      "author_id": "19897138",
-      "created_at": "2027-01-01T07:29:29.000Z",
-      "edit_history_tweet_ids": [
-        "2138900401177145717"
-      ],
-      "id": "2138900401177145717",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2970,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 0
-      },
-      "text": "#LIVE | Watch the top news and headlines at this hour | #ITLivestream https://t.co/ObyRLobnKI",
-      "url": "https://x.com/IndiaToday/status/2138900401177145717"
-    },
-    {
-      "author_id": "1996201346211663872",
-      "created_at": "2027-01-01T09:27:42.000Z",
-      "edit_history_tweet_ids": [
-        "2138930154214957262"
-      ],
-      "id": "2138930154214957262",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 9,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "🔴 LIVE |Islamabad Address by Federal Minister for Planning and Development Ahsan Iqbal.| Choice News https://t.co/ymFpR7DQuq",
-      "url": "https://x.com/choicenewspk/status/2138930154214957262"
+      "text": "PSB - 24-HOUR News/Commentary/Entertainment broadcaster hosted by EVERYDAY PATRIOTS. Tune in and join us! Visit our linktree in our profile. https://t.co/HshU7A3Tep",
+      "url": "https://x.com/realPSBNews/status/2139000403438022732"
     },
     {
       "author_id": "2076705506291249152",
-      "created_at": "2027-01-01T09:38:14.000Z",
+      "created_at": "2027-01-01T11:39:07.000Z",
       "edit_history_tweet_ids": [
-        "2138932802171121842"
+        "2138963225580384644"
       ],
-      "id": "2138932802171121842",
+      "entities": {
+        "urls": [
+          {
+            "description": "ENN — eXperimental News Network · 24/7",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 228,
+            "expanded_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 205,
+            "status": 200,
+            "title": "ENN247",
+            "unwound_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "url": "https://t.co/ME3JMs5Zqd"
+          },
+          {
+            "display_url": "pic.x.com/F1Mxs6yoiv",
+            "end": 252,
+            "expanded_url": "https://x.com/ENN247/status/2138963225580384644/video/1",
+            "media_key": "7_2138963191593926656",
+            "start": 229,
+            "url": "https://t.co/F1Mxs6yoiv"
+          }
+        ]
+      },
+      "id": "2138963225580384644",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "JUST IN: ABC reports California's high court rejected Newsom's bid to commute hundreds of death sentences.\n\nReceipts: OPEN · Sources: ABC News, NPR, Al Jazeera, South China Morning Post\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/F1Mxs6yoiv",
+      "url": "https://x.com/ENN247/status/2138963225580384644"
+    },
+    {
+      "author_id": "2076705506291249152",
+      "created_at": "2027-01-01T13:40:00.000Z",
+      "edit_history_tweet_ids": [
+        "2138993644350705835"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "ENN — eXperimental News Network · 24/7",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 189,
+            "expanded_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 166,
+            "status": 200,
+            "title": "ENN247",
+            "unwound_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "url": "https://t.co/ME3JMs5Zqd"
+          },
+          {
+            "display_url": "pic.x.com/mKT190H2k4",
+            "end": 213,
+            "expanded_url": "https://x.com/ENN247/status/2138993644350705835/video/1",
+            "media_key": "7_2138993605544927232",
+            "start": 190,
+            "url": "https://t.co/mKT190H2k4"
+          }
+        ]
+      },
+      "id": "2138993644350705835",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "BREAKING: Several outlets report Israeli strikes killed people in Gaza overnight.\n\nReceipts: OPEN · Sources: DW, The Straits Times, France 24, BBC\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/mKT190H2k4",
+      "url": "https://x.com/ENN247/status/2138993644350705835"
+    },
+    {
+      "author_id": "2076705506291249152",
+      "created_at": "2027-01-01T12:39:32.000Z",
+      "edit_history_tweet_ids": [
+        "2138978430284648675"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "ENN — eXperimental News Network · 24/7",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 212,
+            "expanded_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138795704059301888/jN2Jj6q_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 189,
+            "status": 200,
+            "title": "ENN247",
+            "unwound_url": "https://x.com/i/broadcasts/2ybQXRyQQaVByn",
+            "url": "https://t.co/ME3JMs5Zqd"
+          },
+          {
+            "display_url": "pic.x.com/eXvFtSXEA9",
+            "end": 236,
+            "expanded_url": "https://x.com/ENN247/status/2138978430284648675/video/1",
+            "media_key": "7_2138978404313509888",
+            "start": 213,
+            "url": "https://t.co/eXvFtSXEA9"
+          }
+        ]
+      },
+      "id": "2138978430284648675",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 8,
@@ -273,77 +1028,454 @@
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "BREAKING: Reuters reports Israeli strikes in Gaza killed 9 on Friday, health officials say.\n\nReceipts: OPEN · Sources: The Straits Times, Al Jazeera, Thetimesofisrael\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/R8uCmnsD2C",
-      "url": "https://x.com/ENN247/status/2138932802171121842"
+      "text": "BREAKING: Al Jazeera reports Ukraine says 6 civilians were killed during a New Year truce with Russia.\n\nReceipts: OPEN · Sources: Al Jazeera, The Straits Times, Euronews\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/eXvFtSXEA9",
+      "url": "https://x.com/ENN247/status/2138978430284648675"
     },
     {
-      "author_id": "1981401630689071104",
-      "created_at": "2027-01-01T07:27:28.000Z",
+      "author_id": "1821683902005575681",
+      "created_at": "2027-01-01T12:56:48.000Z",
       "edit_history_tweet_ids": [
-        "2138899896572715049"
+        "2138982776485343365"
       ],
-      "id": "2138899896572715049",
+      "entities": {
+        "urls": [
+          {
+            "description": "2027!!!Let's talk.Bamenda mega trade fair Jovi fans & lies President Paul Biya speech NB: Why you like or hate me ( thou I don't care) but I want to know.",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 190,
+            "expanded_url": "https://x.com/i/broadcasts/2rJdPzBdYgqQnq",
+            "images": [
+              {
+                "height": 512,
+                "url": "https://pbs.twimg.com/news_img/2138982818881433600/8C6wG9ix?format=jpg&name=orig",
+                "width": 288
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138982818881433600/8C6wG9ix?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 167,
+            "status": 200,
+            "title": "The Boy From Cameroon ( 🇨🇲FBI)",
+            "unwound_url": "https://x.com/i/broadcasts/2rJdPzBdYgqQnq",
+            "url": "https://t.co/hjTvwhS0ag"
+          }
+        ]
+      },
+      "id": "2138982776485343365",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 21,
+        "impression_count": 97,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "ELDEN RING: Chocolate Trump Returns for a New Year’s Extravaganza https://t.co/pKL2KytoOK",
-      "url": "https://x.com/therealjoshkeck/status/2138899896572715049"
+      "text": "2027!!!\n\nLet's talk.\n\nBamenda mega trade fair \nJovi fans &amp; lies \nPresident Paul Biya speech \n\nNB: Why you like or hate me ( thou I don't care) but I want to know. https://t.co/hjTvwhS0ag",
+      "url": "https://x.com/Johnybreez/status/2138982776485343365"
     },
     {
-      "author_id": "71487564",
-      "created_at": "2027-01-01T08:28:10.000Z",
+      "author_id": "935942321756966912",
+      "created_at": "2027-01-01T13:59:34.000Z",
       "edit_history_tweet_ids": [
-        "2138915169174733260"
+        "2138998568320933946"
       ],
-      "id": "2138915169174733260",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 583,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
+      "entities": {
+        "urls": [
+          {
+            "description": "TRUMP AGENDA SURVIVES, CHRISTIAN REVIVAL BUILDS | THE EARLY BIRD",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 88,
+            "expanded_url": "https://x.com/i/broadcasts/2nQoPONAAzVgbJ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138998610842791936/x1ILyGcE?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138998610842791936/x1ILyGcE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 65,
+            "status": 200,
+            "title": "Real America's Voice (RAV)",
+            "unwound_url": "https://x.com/i/broadcasts/2nQoPONAAzVgbJ",
+            "url": "https://t.co/bE8uxmANWo"
+          }
+        ]
       },
-      "text": "#LIVE | #TheWorldReport with @VishalV054 | Pakistan's Deadliest Year | US Hikes Canada Tariffs | Trump Says 'No' To 'attack Iran'?\n\nhttps://t.co/r0S6WTVGMx",
-      "url": "https://x.com/NDTVWorld/status/2138915169174733260"
-    },
-    {
-      "author_id": "2076705506291249152",
-      "created_at": "2027-01-01T08:37:47.000Z",
-      "edit_history_tweet_ids": [
-        "2138917591724838998"
-      ],
-      "id": "2138917591724838998",
+      "id": "2138998568320933946",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 9,
+        "impression_count": 1813,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "TRUMP AGENDA SURVIVES, CHRISTIAN REVIVAL BUILDS | THE EARLY BIRD https://t.co/bE8uxmANWo",
+      "url": "https://x.com/RealAmVoice/status/2138998568320933946"
+    },
+    {
+      "author_id": "14574380",
+      "created_at": "2027-01-01T12:00:11.000Z",
+      "edit_history_tweet_ids": [
+        "2138968524504658316"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "PBMs Squeeze Independent Pharmacies, the Supreme Court Shields Trump & Italy Cuts Public Healthcare",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 127,
+            "expanded_url": "https://x.com/i/broadcasts/2onoMolNgWPqnz",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2138968573607346177/yujIvGFd?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2138968573607346177/yujIvGFd?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 104,
+            "status": 200,
+            "title": "Egberto Willies, Politics Done Right host 🇺🇲🇵🇦",
+            "unwound_url": "https://x.com/i/broadcasts/2onoMolNgWPqnz",
+            "url": "https://t.co/2RRI1Fl5Ij"
+          }
+        ]
+      },
+      "id": "2138968524504658316",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "JUST IN: DW, Al Jazeera, and PBS report Trump revived a rarely used 1954 anti-communist law.\n\nReceipts: OPEN · Sources: Al Jazeera, South China Morning Post, PBS NewsHour, DW\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/voHy5w9T2K",
-      "url": "https://x.com/ENN247/status/2138917591724838998"
+      "text": "PBMs Squeeze Independent Pharmacies, the Supreme Court Shields Trump &amp; Italy Cuts Public Healthcare https://t.co/2RRI1Fl5Ij",
+      "url": "https://x.com/EgbertoWillies/status/2138968524504658316"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2027-01-01T14:10:52.000Z",
+      "edit_history_tweet_ids": [
+        "2139001094001025473",
+        "2139001416102625706"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 141,
+            "start": 130,
+            "tag": "IndiaFirst"
+          },
+          {
+            "end": 176,
+            "start": 163,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 161,
+            "id": "177886974",
+            "start": 147,
+            "username": "gauravcsawant"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | Trump bombs Cuba, China eyes Taiwan. Ambassador John Bolton Exclusive. 2027 will see more friction, less peace. Tune into #IndiaFirst with @gauravsawant #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 200,
+            "expanded_url": "https://x.com/i/broadcasts/2brmkbabmQKevB",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2139001097528471552/fy7TAkEB?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139001097528471552/fy7TAkEB?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 177,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2brmkbabmQKevB",
+            "url": "https://t.co/DlLLWXJcs5"
+          }
+        ]
+      },
+      "id": "2139001416102625706",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 419,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "#LIVE | Trump bombs Cuba, China eyes Taiwan. Ambassador John Bolton Exclusive. 2027 will see more friction, less peace. Tune into #IndiaFirst with @gauravcsawant  #ITLivestream https://t.co/DlLLWXJcs5",
+      "url": "https://x.com/IndiaToday/status/2139001416102625706"
     }
   ],
   "users": [
     {
+      "id": "1609327575200923654",
+      "name": "Free People Radio",
+      "public_metrics": {
+        "followers_count": 1450,
+        "following_count": 4,
+        "like_count": 12,
+        "listed_count": 1,
+        "media_count": 77,
+        "tweet_count": 338
+      },
+      "username": "FreePeopleRadio",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1039015705",
+      "name": "News Nation",
+      "public_metrics": {
+        "followers_count": 398031,
+        "following_count": 17,
+        "like_count": 1956,
+        "listed_count": 771,
+        "media_count": 311327,
+        "tweet_count": 624640
+      },
+      "username": "NewsNationTV",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "19897138",
+      "name": "IndiaToday",
+      "public_metrics": {
+        "followers_count": 6289207,
+        "following_count": 77,
+        "like_count": 4431,
+        "listed_count": 7345,
+        "media_count": 599452,
+        "tweet_count": 1563844
+      },
+      "username": "IndiaToday",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
       "id": "973080382991097857",
       "name": "DD News Gujarati",
       "public_metrics": {
-        "followers_count": 203518,
+        "followers_count": 203525,
         "following_count": 341,
         "like_count": 5087,
         "listed_count": 155,
-        "media_count": 183497,
-        "tweet_count": 224036
+        "media_count": 183522,
+        "tweet_count": 224067
       },
       "username": "DDNewsGujarati",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1572199491503022080",
+      "name": "GamingWade",
+      "public_metrics": {
+        "followers_count": 165,
+        "following_count": 66,
+        "like_count": 514,
+        "listed_count": 0,
+        "media_count": 2493,
+        "tweet_count": 3629
+      },
+      "username": "colludiumwolf",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2217408934",
+      "name": "Mamta Painuly Kale",
+      "public_metrics": {
+        "followers_count": 48768,
+        "following_count": 771,
+        "like_count": 22697,
+        "listed_count": 36,
+        "media_count": 4632,
+        "tweet_count": 20354
+      },
+      "username": "mamta_kale",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "17680851",
+      "name": "The Pink Un",
+      "public_metrics": {
+        "followers_count": 32950,
+        "following_count": 522,
+        "like_count": 5120,
+        "listed_count": 289,
+        "media_count": 20862,
+        "tweet_count": 103311
+      },
+      "username": "pinkun",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2530363285",
+      "name": "#TV3GH",
+      "public_metrics": {
+        "followers_count": 2940802,
+        "following_count": 122,
+        "like_count": 16699,
+        "listed_count": 648,
+        "media_count": 140291,
+        "tweet_count": 338099
+      },
+      "username": "tv3_ghana",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1801671476359184384",
+      "name": "FreedomFire1776",
+      "public_metrics": {
+        "followers_count": 6057,
+        "following_count": 1092,
+        "like_count": 30410,
+        "listed_count": 7,
+        "media_count": 684,
+        "tweet_count": 10806
+      },
+      "username": "FreedomFire1776",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1432300055290126343",
+      "name": "Radio Algeria international إذاعة الجزائر الدولية",
+      "public_metrics": {
+        "followers_count": 337762,
+        "following_count": 29,
+        "like_count": 194,
+        "listed_count": 242,
+        "media_count": 80880,
+        "tweet_count": 98653
+      },
+      "username": "radioalginter",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "1975340139812429824",
+      "name": "Conspiracy Therapist",
+      "public_metrics": {
+        "followers_count": 1651,
+        "following_count": 1387,
+        "like_count": 2784,
+        "listed_count": 5,
+        "media_count": 627,
+        "tweet_count": 2212
+      },
+      "username": "Conspiracy1717",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1519009150042206208",
+      "name": "Talk Red",
+      "public_metrics": {
+        "followers_count": 47089,
+        "following_count": 719,
+        "like_count": 36885,
+        "listed_count": 184,
+        "media_count": 7582,
+        "tweet_count": 40138
+      },
+      "username": "TalkRedOfficial",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "18719880",
+      "name": "620 WTMJ",
+      "public_metrics": {
+        "followers_count": 29186,
+        "following_count": 670,
+        "like_count": 3126,
+        "listed_count": 619,
+        "media_count": 39459,
+        "tweet_count": 147936
+      },
+      "username": "620wtmj",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "725382535396610048",
+      "name": "PEACE 104.3 FM",
+      "public_metrics": {
+        "followers_count": 127991,
+        "following_count": 18,
+        "like_count": 246,
+        "listed_count": 82,
+        "media_count": 18243,
+        "tweet_count": 36816
+      },
+      "username": "Peace1043fm",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "2107094653065449472",
+      "name": "FinVibe",
+      "public_metrics": {
+        "followers_count": 6,
+        "following_count": 0,
+        "like_count": 0,
+        "listed_count": 0,
+        "media_count": 442,
+        "tweet_count": 504
+      },
+      "username": "finvibelive",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1603033354638708739",
+      "name": "Patriots' Soapbox News & Entertainment",
+      "public_metrics": {
+        "followers_count": 2441,
+        "following_count": 461,
+        "like_count": 2380,
+        "listed_count": 5,
+        "media_count": 427,
+        "tweet_count": 11603
+      },
+      "username": "realPSBNews",
       "verified": true,
       "verified_type": "blue"
     },
@@ -355,167 +1487,57 @@
         "following_count": 0,
         "like_count": 0,
         "listed_count": 0,
-        "media_count": 23,
-        "tweet_count": 34
+        "media_count": 27,
+        "tweet_count": 38
       },
       "username": "ENN247",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2011457470322114560",
-      "name": "Blessed Tv",
+      "id": "1821683902005575681",
+      "name": "The Boy From Cameroon ( 🇨🇲FBI)",
       "public_metrics": {
-        "followers_count": 164,
-        "following_count": 238,
-        "like_count": 850,
-        "listed_count": 0,
-        "media_count": 58,
-        "tweet_count": 656
-      },
-      "username": "Blessedtvkenya",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1951352920412397572",
-      "name": "Repentance News",
-      "public_metrics": {
-        "followers_count": 2782,
-        "following_count": 2,
-        "like_count": 1104,
-        "listed_count": 1,
-        "media_count": 909,
-        "tweet_count": 1360
-      },
-      "username": "RepentanceNews",
-      "verified": false,
-      "verified_type": "none"
-    },
-    {
-      "id": "1457704420171468803",
-      "name": "Politics Punjab TV",
-      "public_metrics": {
-        "followers_count": 2221,
-        "following_count": 128,
-        "like_count": 902,
+        "followers_count": 3181,
+        "following_count": 888,
+        "like_count": 96321,
         "listed_count": 3,
-        "media_count": 5557,
-        "tweet_count": 9518
+        "media_count": 5135,
+        "tweet_count": 62958
       },
-      "username": "PoliticsPunj767",
-      "verified": true,
-      "verified_type": "blue",
-      "withheld": {
-        "country_codes": [
-          "IN"
-        ]
-      }
-    },
-    {
-      "id": "4233938657",
-      "name": "Mallam jabir",
-      "public_metrics": {
-        "followers_count": 52815,
-        "following_count": 1746,
-        "like_count": 89866,
-        "listed_count": 14,
-        "media_count": 7067,
-        "tweet_count": 50455
-      },
-      "username": "Mallam_jabeer",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1866816245456162816",
-      "name": "Pulse of Africa - English",
-      "public_metrics": {
-        "followers_count": 2990,
-        "following_count": 0,
-        "like_count": 18,
-        "listed_count": 4,
-        "media_count": 5561,
-        "tweet_count": 6133
-      },
-      "username": "poaenglish",
+      "username": "Johnybreez",
       "verified": false,
       "verified_type": "none"
     },
     {
-      "id": "461841349",
-      "name": "Zee News",
+      "id": "935942321756966912",
+      "name": "Real America's Voice (RAV)",
       "public_metrics": {
-        "followers_count": 6907356,
-        "following_count": 21,
-        "like_count": 23,
-        "listed_count": 2865,
-        "media_count": 399027,
-        "tweet_count": 726713
+        "followers_count": 579521,
+        "following_count": 1932,
+        "like_count": 12557,
+        "listed_count": 1606,
+        "media_count": 89617,
+        "tweet_count": 142207
       },
-      "username": "ZeeNews",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "19897138",
-      "name": "IndiaToday",
-      "public_metrics": {
-        "followers_count": 6289127,
-        "following_count": 77,
-        "like_count": 4431,
-        "listed_count": 7346,
-        "media_count": 599391,
-        "tweet_count": 1563770
-      },
-      "username": "IndiaToday",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1996201346211663872",
-      "name": "Choice News",
-      "public_metrics": {
-        "followers_count": 279,
-        "following_count": 0,
-        "like_count": 0,
-        "listed_count": 0,
-        "media_count": 4699,
-        "tweet_count": 5259
-      },
-      "username": "choicenewspk",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "1981401630689071104",
-      "name": "GhostWorld",
-      "public_metrics": {
-        "followers_count": 155,
-        "following_count": 123,
-        "like_count": 8756,
-        "listed_count": 1,
-        "media_count": 578,
-        "tweet_count": 6487
-      },
-      "username": "therealjoshkeck",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "71487564",
-      "name": "NDTV World",
-      "public_metrics": {
-        "followers_count": 1878033,
-        "following_count": 10,
-        "like_count": 0,
-        "listed_count": 1068,
-        "media_count": 43118,
-        "tweet_count": 234138
-      },
-      "username": "NDTVWorld",
+      "username": "RealAmVoice",
       "verified": true,
       "verified_type": "business"
+    },
+    {
+      "id": "14574380",
+      "name": "Egberto Willies, Politics Done Right host 🇺🇲🇵🇦",
+      "public_metrics": {
+        "followers_count": 9023,
+        "following_count": 2246,
+        "like_count": 1770,
+        "listed_count": 276,
+        "media_count": 14759,
+        "tweet_count": 73856
+      },
+      "username": "EgbertoWillies",
+      "verified": true,
+      "verified_type": "blue"
     }
   ]
 }

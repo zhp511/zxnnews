@@ -1,28 +1,28 @@
 {
- "x_failures": 1,
+ "x_failures": 2,
  "push_failures": 0,
- "last_error": "trending: Grok Bot's shared X access is temporarily rate-limited by outbound pacing, so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2027-01-01T12:07:24.184Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2027-01-01T12:07:24.184Z.",
- "updated_at": "2027-01-01T12:04:52Z",
+ "last_error": "trending: Grok Bot's shared X access is temporarily rate-limited by outbound pacing, so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2027-01-01T14:12:59.652Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2027-01-01T14:12:59.652Z.",
+ "updated_at": "2027-01-01T14:10:50Z",
  "last_x_check": {
-  "at": "2027-01-01T12:04:52Z",
+  "at": "2027-01-01T14:10:50Z",
   "new_posts": 0,
   "new_post_ids": [],
   "newest_id": "2138878172217397541",
-  "published": true,
+  "published": false,
   "refreshed": [
-   "tv"
+   "xlive"
   ],
   "skipped": {
-   "following": "featured_accounts empty"
+   "following": "featured_accounts empty",
+   "tv": "less than 3 hours old"
   },
   "notes": {
    "posts": "0 new post(s)",
-   "tv": "ok",
-   "update": "ok",
-   "publish": "pushed b29c490; pages=built http=200"
+   "xlive": "ok",
+   "update": "ok"
   }
  },
  "last_publish": "2027-01-01T12:04:52Z",
- "note": "pushed b29c490; pages=built http=200",
- "failure_streak": 0
+ "note": "commit pending",
+ "failure_streak": 1
 }
