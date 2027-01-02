@@ -2,31 +2,29 @@
  "x_failures": 0,
  "push_failures": 0,
  "last_error": null,
- "updated_at": "2027-01-02T08:02:54Z",
+ "updated_at": "2027-01-02T10:00:33Z",
  "last_x_check": {
-  "at": "2027-01-02T08:02:54Z",
+  "at": "2027-01-02T10:00:33Z",
   "new_posts": 0,
   "new_post_ids": [],
   "newest_id": "2138878172217397541",
-  "published": true,
+  "published": false,
   "refreshed": [
-   "xlive",
    "trending",
-   "tv"
+   "xlive"
   ],
   "skipped": {
-   "following": "featured_accounts empty"
+   "following": "featured_accounts empty",
+   "tv": "less than 3 hours old"
   },
   "notes": {
    "posts": "0 new post(s)",
    "trending": "ok",
-   "tv": "ok",
    "xlive": "ok",
-   "update": "ok",
-   "publish": "pushed c3bc431; pages=built http=200"
+   "update": "ok"
   }
  },
  "last_publish": "2027-01-02T08:02:54Z",
- "note": "pushed c3bc431; pages=built http=200",
+ "note": "commit pending",
  "failure_streak": 0
 }
