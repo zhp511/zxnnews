@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2027-01-02T06:01:21Z",
+  "fetched_at": "2027-01-02T08:02:54Z",
   "tool": "x.search_posts_all",
   "args": {
     "query": "url:\"x.com/i/broadcasts\" -is:retweet -is:reply -is:quote lang:en (news OR breaking OR politics OR Trump OR president OR election OR debate OR congress OR senate OR hurricane OR \"press conference\" OR \"White House\" OR America) -nfl -mlb -nba -game -postgame -onlyfans -crypto",
-    "start_time": "2027-01-02T03:01:21Z",
+    "start_time": "2027-01-02T05:02:54Z",
     "max_results": 25,
     "sort_order": "relevancy",
     "post.fields": [
@@ -26,101 +26,189 @@
   "data": [
     {
       "author_id": "1801671476359184384",
-      "created_at": "2027-01-02T03:47:15.000Z",
+      "created_at": "2027-01-02T06:05:32.000Z",
       "edit_history_tweet_ids": [
-        "2139206863996465589"
+        "2139241661737664597"
       ],
-      "id": "2139206863996465589",
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: White House: Iran's IRGC Accelerating Assassination Plots Against Trump | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 126,
+            "expanded_url": "https://x.com/i/broadcasts/2WXyPWXeMjkbyO",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139241663620923392/25CmWSgq?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139241663620923392/25CmWSgq?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 103,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2WXyPWXeMjkbyO",
+            "url": "https://t.co/obOXjEgzfv"
+          }
+        ]
+      },
+      "id": "2139241661737664597",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 251,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "text": "BREAKING: White House: Iran's IRGC Accelerating Assassination Plots Against Trump | Truther Media News https://t.co/obOXjEgzfv",
+      "url": "https://x.com/FreedomFire1776/status/2139241661737664597"
+    },
+    {
+      "author_id": "711694309",
+      "created_at": "2027-01-02T07:14:08.000Z",
+      "edit_history_tweet_ids": [
+        "2139258927246405651"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 45,
+            "id": "170396389",
+            "start": 32,
+            "username": "BhagwantMann"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Honble Chief Minister of Punjab @BhagwantMann Addressing an Important Press Conference from Hockey Stadium, Mohali | LIVE",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 145,
+            "expanded_url": "https://x.com/i/broadcasts/2nQoVVZMMRnzpv",
+            "start": 122,
+            "status": 200,
+            "title": "AAP",
+            "unwound_url": "https://x.com/i/broadcasts/2nQoVVZMMRnzpv",
+            "url": "https://t.co/KXQmisJo0T"
+          }
+        ]
+      },
+      "id": "2139258927246405651",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 786,
-        "like_count": 29,
-        "quote_count": 3,
+        "impression_count": 3665,
+        "like_count": 15,
+        "quote_count": 0,
         "reply_count": 1,
-        "retweet_count": 15
+        "retweet_count": 4
       },
-      "text": "BREAKING: White House Releases Declassified Intel on Iran Plots | Truther Media News https://t.co/0BO3De0OCy",
-      "url": "https://x.com/FreedomFire1776/status/2139206863996465589"
+      "text": "Honble Chief Minister of Punjab @BhagwantMann Addressing an Important Press Conference from Hockey Stadium, Mohali | LIVE https://t.co/KXQmisJo0T",
+      "url": "https://x.com/AamAadmiParty/status/2139258927246405651"
     },
     {
-      "author_id": "2137767102551613440",
-      "created_at": "2027-01-02T03:39:42.000Z",
+      "author_id": "355989081",
+      "created_at": "2027-01-02T07:29:21.000Z",
       "edit_history_tweet_ids": [
-        "2139204965394710684"
+        "2139262756935356897"
       ],
-      "id": "2139204965394710684",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 82,
+            "start": 78,
+            "tag": "mea"
+          },
+          {
+            "end": 98,
+            "start": 83,
+            "tag": "pressconfrence"
+          },
+          {
+            "end": 115,
+            "start": 99,
+            "tag": "foreignminister"
+          },
+          {
+            "end": 138,
+            "start": 116,
+            "tag": "pravasibharatiyadivas"
+          },
+          {
+            "end": 145,
+            "start": 139,
+            "tag": "delhi"
+          },
+          {
+            "end": 151,
+            "start": 146,
+            "tag": "live"
+          }
+        ],
+        "urls": [
+          {
+            "description": "MEA Holds Press Conference on Upcoming Pravasi Bharatiya Divas 2027 in Delhi",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 175,
+            "expanded_url": "https://x.com/i/broadcasts/2ybBYWnbNQoWAr",
+            "start": 152,
+            "status": 200,
+            "title": "ANI",
+            "unwound_url": "https://x.com/i/broadcasts/2ybBYWnbNQoWAr",
+            "url": "https://t.co/tXqyR7sDJB"
+          }
+        ]
+      },
+      "id": "2139262756935356897",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 3,
-        "like_count": 0,
+        "impression_count": 11869,
+        "like_count": 5,
         "quote_count": 0,
-        "reply_count": 0,
+        "reply_count": 1,
         "retweet_count": 0
       },
-      "text": "Squawk Bot will carry the White House news conference LIVE from Mar-a-Lago on Sat, Jan 2, 9 AM ET (7 AM MT), via the official White House feed, with the Stress Gauge reacting in real time.\nFollow @SquawkBotlive and turn on notifications!\nWatch live: https://t.co/sThUf5axhY",
-      "url": "https://x.com/SquawkBotlive/status/2139204965394710684"
-    },
-    {
-      "author_id": "21910130",
-      "created_at": "2027-01-02T03:15:25.000Z",
-      "edit_history_tweet_ids": [
-        "2139198854180336071"
-      ],
-      "id": "2139198854180336071",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 108,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BREAKING NEWS LIVESTREAM | US and Israel Strike Iran Again. Did Congress Get a Say? https://t.co/mMRTUM2pgz",
-      "url": "https://x.com/xplisset/status/2139198854180336071"
+      "text": "MEA Holds Press Conference on Upcoming Pravasi Bharatiya Divas 2027 in Delhi\n\n#mea #pressconfrence #foreignminister #pravasibharatiyadivas #delhi #live https://t.co/tXqyR7sDJB",
+      "url": "https://x.com/ANI/status/2139262756935356897"
     },
     {
       "author_id": "1801671476359184384",
-      "created_at": "2027-01-02T03:08:32.000Z",
+      "created_at": "2027-01-02T08:01:39.000Z",
       "edit_history_tweet_ids": [
-        "2139197121647534087"
+        "2139270885416595500"
       ],
-      "id": "2139197121647534087",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 540,
-        "like_count": 18,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 6
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Trump: Khamenei Targeted; Odds He's Dead '50-50, Maybe 70-30' | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 116,
+            "expanded_url": "https://x.com/i/broadcasts/2WXyZyPkLlMBZW",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139270927850311681/KrLxD3wY?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139270927850311681/KrLxD3wY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 93,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2WXyZyPkLlMBZW",
+            "url": "https://t.co/kiudB9v2h6"
+          }
+        ]
       },
-      "text": "BREAKING: Trump to Fox News: Iran Operation 'Is Not Finished by a Long Shot' | Truther Media News https://t.co/5ccmRV9D2b",
-      "url": "https://x.com/FreedomFire1776/status/2139197121647534087"
-    },
-    {
-      "author_id": "2076705506291249152",
-      "created_at": "2027-01-02T04:44:26.000Z",
-      "edit_history_tweet_ids": [
-        "2139221255857332460"
-      ],
-      "id": "2139221255857332460",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 61,
-        "like_count": 1,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BREAKING: The New York Times reports Trump cited Iran's conduct while announcing strikes.\n\nReceipts: OPEN · Sources: The New York Times, Fox News, The Guardian\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/Dg15fDbfge",
-      "url": "https://x.com/ENN247/status/2139221255857332460"
-    },
-    {
-      "author_id": "1958774156474163202",
-      "created_at": "2027-01-02T05:15:18.000Z",
-      "edit_history_tweet_ids": [
-        "2139229021770506345"
-      ],
-      "id": "2139229021770506345",
+      "id": "2139270885416595500",
       "public_metrics": {
         "bookmark_count": 0,
         "impression_count": 28,
@@ -129,80 +217,188 @@
         "reply_count": 0,
         "retweet_count": 0
       },
+      "text": "BREAKING: Trump: Khamenei Targeted; Odds He's Dead '50-50, Maybe 70-30' | Truther Media News https://t.co/kiudB9v2h6",
+      "url": "https://x.com/FreedomFire1776/status/2139270885416595500"
+    },
+    {
+      "author_id": "1958774156474163202",
+      "created_at": "2027-01-02T05:15:18.000Z",
+      "edit_history_tweet_ids": [
+        "2139229021770506345"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Justice or Just Politics? Trump Signs Kayleigh’s Law, Arizona’s Medicaid Lawsuit & America’s Political Future",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 137,
+            "expanded_url": "https://x.com/i/broadcasts/2dKvOZmzMJNNvb",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139229064271454208/A3gKcF9n?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139229064271454208/A3gKcF9n?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 114,
+            "status": 200,
+            "title": "Unfiltered with Teri Ann",
+            "unwound_url": "https://x.com/i/broadcasts/2dKvOZmzMJNNvb",
+            "url": "https://t.co/btL1AeWpRH"
+          }
+        ]
+      },
+      "id": "2139229021770506345",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 46,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
       "text": "Justice or Just Politics? Trump Signs Kayleigh’s Law, Arizona’s Medicaid Lawsuit &amp; America’s Political Future https://t.co/btL1AeWpRH",
       "url": "https://x.com/teriannhourihan/status/2139229021770506345"
     },
     {
-      "author_id": "1801671476359184384",
-      "created_at": "2027-01-02T04:43:44.000Z",
+      "author_id": "973080382991097857",
+      "created_at": "2027-01-02T07:29:55.000Z",
       "edit_history_tweet_ids": [
-        "2139221078408827206"
+        "2139262899407470636"
       ],
-      "id": "2139221078408827206",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 671,
-        "like_count": 11,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 4
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 02-01-2027 | Mid Day News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 110,
+            "expanded_url": "https://x.com/i/broadcasts/2zkbYYXpJlpzXj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139262941761544192/TM5EB_kz?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139262941761544192/TM5EB_kz?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 87,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2zkbYYXpJlpzXj",
+            "url": "https://t.co/VkU358q3go"
+          }
+        ]
       },
-      "text": "BREAKING: CENTCOM Video: U.S. Forces Strike Iranian Military Targets | Truther Media News https://t.co/FXYpERi3og",
-      "url": "https://x.com/FreedomFire1776/status/2139221078408827206"
-    },
-    {
-      "author_id": "1801671476359184384",
-      "created_at": "2027-01-02T04:16:51.000Z",
-      "edit_history_tweet_ids": [
-        "2139214310945509633"
-      ],
-      "id": "2139214310945509633",
+      "id": "2139262899407470636",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 550,
-        "like_count": 9,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 4
-      },
-      "text": "BREAKING: Navy Carrier Groups Launch Jets, Tomahawks as Epic Fury Resumes | Truther Media News https://t.co/84CHrmAL7y",
-      "url": "https://x.com/FreedomFire1776/status/2139214310945509633"
-    },
-    {
-      "author_id": "1801671476359184384",
-      "created_at": "2027-01-02T03:14:55.000Z",
-      "edit_history_tweet_ids": [
-        "2139198726874767458"
-      ],
-      "id": "2139198726874767458",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 507,
-        "like_count": 11,
-        "quote_count": 0,
-        "reply_count": 1,
-        "retweet_count": 9
-      },
-      "text": "BREAKING: Iran Fires Missile Waves at U.S., Israeli and Gulf Targets | Truther Media News https://t.co/WJBQScvEKm",
-      "url": "https://x.com/FreedomFire1776/status/2139198726874767458"
-    },
-    {
-      "author_id": "880087628078612483",
-      "created_at": "2027-01-02T03:51:17.000Z",
-      "edit_history_tweet_ids": [
-        "2139207879689179633"
-      ],
-      "id": "2139207879689179633",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 35,
-        "like_count": 0,
+        "impression_count": 301,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "New York City Breaking News Recap: East Village Explosion, NYPD Razor Attack &amp; LIC Tragedy https://t.co/qkd2chtixB",
-      "url": "https://x.com/BobTheLynx/status/2139207879689179633"
+      "text": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 02-01-2027 | Mid Day News https://t.co/VkU358q3go",
+      "url": "https://x.com/DDNewsGujarati/status/2139262899407470636"
+    },
+    {
+      "author_id": "1801671476359184384",
+      "created_at": "2027-01-02T07:45:57.000Z",
+      "edit_history_tweet_ids": [
+        "2139266935673987256"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: IDF Jets Hit Iran's Missile Launch Sites; Man Wounded in Jerusalem | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 121,
+            "expanded_url": "https://x.com/i/broadcasts/2rJdYMOalrMZWV",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139266978120425472/l0i2liom?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139266978120425472/l0i2liom?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 98,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2rJdYMOalrMZWV",
+            "url": "https://t.co/o5bdJGLoqG"
+          }
+        ]
+      },
+      "id": "2139266935673987256",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 73,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 3
+      },
+      "text": "BREAKING: IDF Jets Hit Iran's Missile Launch Sites; Man Wounded in Jerusalem | Truther Media News https://t.co/o5bdJGLoqG",
+      "url": "https://x.com/FreedomFire1776/status/2139266935673987256"
+    },
+    {
+      "author_id": "1801671476359184384",
+      "created_at": "2027-01-02T07:18:00.000Z",
+      "edit_history_tweet_ids": [
+        "2139259900928589891"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Iran Fires Another Missile Wave at Israel; Interceptions Over Tel Aviv | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 125,
+            "expanded_url": "https://x.com/i/broadcasts/2kEoAmQgvlVayY",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139259943375040512/K7vj15xe?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139259943375040512/K7vj15xe?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 102,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2kEoAmQgvlVayY",
+            "url": "https://t.co/QGh7ZGriLr"
+          }
+        ]
+      },
+      "id": "2139259900928589891",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 264,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "BREAKING: Iran Fires Another Missile Wave at Israel; Interceptions Over Tel Aviv | Truther Media News https://t.co/QGh7ZGriLr",
+      "url": "https://x.com/FreedomFire1776/status/2139259900928589891"
     },
     {
       "author_id": "1801671476359184384",
@@ -210,11 +406,38 @@
       "edit_history_tweet_ids": [
         "2139227815018946576"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: IDF: Hundreds of Iranian Military Targets Hit in New Israeli Strikes | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2YRBZNVOaQOpjn",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139227857570213888/-PCVk77-?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139227857570213888/-PCVk77-?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2YRBZNVOaQOpjn",
+            "url": "https://t.co/cmgtiFjKlc"
+          }
+        ]
+      },
       "id": "2139227815018946576",
       "public_metrics": {
         "bookmark_count": 1,
-        "impression_count": 238,
-        "like_count": 7,
+        "impression_count": 341,
+        "like_count": 9,
         "quote_count": 1,
         "reply_count": 0,
         "retweet_count": 3
@@ -224,39 +447,93 @@
     },
     {
       "author_id": "1801671476359184384",
-      "created_at": "2027-01-02T03:33:42.000Z",
-      "edit_history_tweet_ids": [
-        "2139203454539063789"
-      ],
-      "id": "2139203454539063789",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 739,
-        "like_count": 11,
-        "quote_count": 1,
-        "reply_count": 0,
-        "retweet_count": 6
-      },
-      "text": "BREAKING: Strikes on Iran-Backed Militia in Iraq Kill at Least 5 | Truther Media News https://t.co/GWjsAPBKHx",
-      "url": "https://x.com/FreedomFire1776/status/2139203454539063789"
-    },
-    {
-      "author_id": "1801671476359184384",
       "created_at": "2027-01-02T05:56:24.000Z",
       "edit_history_tweet_ids": [
         "2139239366765507045"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: Iran Fires New Missile Barrage at Israel; Interceptions Over Tel Aviv | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2AMdLJbgdnJjdj",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139239409178279936/CxtLCtcS?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139239409178279936/CxtLCtcS?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 101,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2AMdLJbgdnJjdj",
+            "url": "https://t.co/xOTnvF8aK8"
+          }
+        ]
+      },
       "id": "2139239366765507045",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 152,
-        "like_count": 0,
+        "bookmark_count": 1,
+        "impression_count": 313,
+        "like_count": 1,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 0
+        "retweet_count": 1
       },
       "text": "BREAKING: Iran Fires New Missile Barrage at Israel; Interceptions Over Tel Aviv | Truther Media News https://t.co/xOTnvF8aK8",
       "url": "https://x.com/FreedomFire1776/status/2139239366765507045"
+    },
+    {
+      "author_id": "1801671476359184384",
+      "created_at": "2027-01-02T06:26:49.000Z",
+      "edit_history_tweet_ids": [
+        "2139247019180896608"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: U.S. Intel Chiefs: Iran Racing to Put Chemical Weapons on Missiles | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 121,
+            "expanded_url": "https://x.com/i/broadcasts/2gqoMPBnPNqdjO",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139247020577570816/UCUvnARB?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139247020577570816/UCUvnARB?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 98,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2gqoMPBnPNqdjO",
+            "url": "https://t.co/fItHTc5vWK"
+          }
+        ]
+      },
+      "id": "2139247019180896608",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 454,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 8
+      },
+      "text": "BREAKING: U.S. Intel Chiefs: Iran Racing to Put Chemical Weapons on Missiles | Truther Media News https://t.co/fItHTc5vWK",
+      "url": "https://x.com/FreedomFire1776/status/2139247019180896608"
     },
     {
       "author_id": "973080382991097857",
@@ -264,10 +541,37 @@
       "edit_history_tweet_ids": [
         "2139232700242493626"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "LIVE: Breaking News | PM MODI | Gujarat | Weather | Sports | 02-01-2027 | Samachar at 11:00 AM",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 118,
+            "expanded_url": "https://x.com/i/broadcasts/2KoZeKOOlAJnZo",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139232742575689728/WfTF-V0L?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139232742575689728/WfTF-V0L?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 95,
+            "status": 200,
+            "title": "DD News Gujarati",
+            "unwound_url": "https://x.com/i/broadcasts/2KoZeKOOlAJnZo",
+            "url": "https://t.co/gEh1B47efS"
+          }
+        ]
+      },
       "id": "2139232700242493626",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 269,
+        "impression_count": 313,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
@@ -282,89 +586,89 @@
       "edit_history_tweet_ids": [
         "2139232294141362226"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "BREAKING: IDF Launches New Wave of Strikes on Iran's Missiles and Air Defenses | Truther Media News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 123,
+            "expanded_url": "https://x.com/i/broadcasts/2aWrQldjRQEkeP",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139232336558342144/1PvpuR1x?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139232336558342144/1PvpuR1x?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 100,
+            "status": 200,
+            "title": "FreedomFire1776",
+            "unwound_url": "https://x.com/i/broadcasts/2aWrQldjRQEkeP",
+            "url": "https://t.co/0jY2m85wc3"
+          }
+        ]
+      },
       "id": "2139232294141362226",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 143,
-        "like_count": 3,
+        "impression_count": 326,
+        "like_count": 4,
         "quote_count": 0,
         "reply_count": 0,
-        "retweet_count": 4
+        "retweet_count": 5
       },
       "text": "BREAKING: IDF Launches New Wave of Strikes on Iran's Missiles and Air Defenses | Truther Media News https://t.co/0jY2m85wc3",
       "url": "https://x.com/FreedomFire1776/status/2139232294141362226"
     },
     {
-      "author_id": "2076705506291249152",
-      "created_at": "2027-01-02T03:43:59.000Z",
+      "author_id": "1866816245456162816",
+      "created_at": "2027-01-02T08:01:12.000Z",
       "edit_history_tweet_ids": [
-        "2139206039698301089"
+        "2139270771440558539"
       ],
-      "id": "2139206039698301089",
+      "entities": {
+        "urls": [
+          {
+            "description": "Tiwa Savage designated a United Nations Global Advocate for Spotlight Initiative",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 166,
+            "expanded_url": "https://x.com/i/broadcasts/2LPZoZrEjPEeob",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2139270814222467072/VhexKW18?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139270814222467072/VhexKW18?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 143,
+            "status": 200,
+            "title": "Pulse of Africa - English",
+            "unwound_url": "https://x.com/i/broadcasts/2LPZoZrEjPEeob",
+            "url": "https://t.co/8AkmqLCfbF"
+          }
+        ]
+      },
+      "id": "2139270771440558539",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 38,
+        "impression_count": 15,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "BREAKING: Reuters reports U.S. and Israeli strikes have raised doubts over Iran's new leader.\n\nReceipts: OPEN · Sources: The New York Times, Fox News, Al Jazeera, The Japan Times\n\nLive now on ENN 👉 https://t.co/ME3JMs5Zqd https://t.co/SUFxbEToZK",
-      "url": "https://x.com/ENN247/status/2139206039698301089"
-    },
-    {
-      "author_id": "949080654733565952",
-      "created_at": "2027-01-02T04:45:44.000Z",
-      "edit_history_tweet_ids": [
-        "2139221579414343983"
-      ],
-      "id": "2139221579414343983",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 542,
-        "like_count": 6,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "BREAKING LIVE: Trump STRIKES Iran! Cuba Update &amp; Democrats Prepare to Fight Back https://t.co/PxmYxlYCtr",
-      "url": "https://x.com/LFRFamily/status/2139221579414343983"
-    },
-    {
-      "author_id": "21910130",
-      "created_at": "2027-01-02T05:00:19.000Z",
-      "edit_history_tweet_ids": [
-        "2139225251321929835"
-      ],
-      "id": "2139225251321929835",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 84,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "LIVESTREAM | U.S. and Israel Strike Iran Again. Could Congress Have Stopped It? (Part 2) https://t.co/ulTFIKkfoS",
-      "url": "https://x.com/xplisset/status/2139225251321929835"
-    },
-    {
-      "author_id": "191910024",
-      "created_at": "2027-01-02T04:22:27.000Z",
-      "edit_history_tweet_ids": [
-        "2139215722756583512"
-      ],
-      "id": "2139215722756583512",
-      "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 2,
-        "like_count": 0,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0
-      },
-      "text": "MurTech - Daily News Wrap Up - 01/02/2027 https://t.co/d810bwVfFy",
-      "url": "https://x.com/Mur_Tech/status/2139215722756583512"
+      "text": "News Briefing: Africa First. World Insights. Your News Briefing highlighting the major developments across Africa and critical global stories. https://t.co/8AkmqLCfbF",
+      "url": "https://x.com/poaenglish/status/2139270771440558539"
     },
     {
       "author_id": "2137951335853314048",
@@ -372,13 +676,40 @@
       "edit_history_tweet_ids": [
         "2139235639325556979"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Trench News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 35,
+            "expanded_url": "https://x.com/i/broadcasts/2YRBZRgjPaovrb",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139235681977401344/0q-U9RF7?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139235681977401344/0q-U9RF7?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 12,
+            "status": 200,
+            "title": "Trench News",
+            "unwound_url": "https://x.com/i/broadcasts/2YRBZRgjPaovrb",
+            "url": "https://t.co/3JbNctqADO"
+          }
+        ]
+      },
       "id": "2139235639325556979",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 25,
-        "like_count": 2,
+        "impression_count": 114,
+        "like_count": 6,
         "quote_count": 1,
-        "reply_count": 1,
+        "reply_count": 7,
         "retweet_count": 0
       },
       "text": "Trench News https://t.co/3JbNctqADO",
@@ -390,89 +721,465 @@
       "edit_history_tweet_ids": [
         "2139240249381577203"
       ],
+      "entities": {
+        "urls": [
+          {
+            "description": "GB News",
+            "display_url": "x.com/i/broadcasts/1…",
+            "end": 31,
+            "expanded_url": "https://x.com/i/broadcasts/1YpKkkNRNYrKj",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2139240291840450560/rtoRfi_5?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139240291840450560/rtoRfi_5?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 8,
+            "status": 200,
+            "title": "GB News",
+            "unwound_url": "https://x.com/i/broadcasts/1YpKkkNRNYrKj",
+            "url": "https://t.co/CEBoZdPO3G"
+          }
+        ]
+      },
       "id": "2139240249381577203",
       "public_metrics": {
-        "bookmark_count": 0,
-        "impression_count": 1031,
-        "like_count": 3,
+        "bookmark_count": 1,
+        "impression_count": 5814,
+        "like_count": 18,
         "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 1
+        "reply_count": 21,
+        "retweet_count": 9
       },
       "text": "GB News https://t.co/CEBoZdPO3G",
       "url": "https://x.com/GBNEWS/status/2139240249381577203"
     },
     {
-      "author_id": "1438604288025153542",
-      "created_at": "2027-01-02T04:00:01.000Z",
+      "author_id": "725382535396610048",
+      "created_at": "2027-01-02T06:02:15.000Z",
       "edit_history_tweet_ids": [
-        "2139210074589626752"
+        "2139240836860629057"
       ],
-      "id": "2139210074589626752",
-      "public_metrics": {
-        "bookmark_count": 1,
-        "impression_count": 824,
-        "like_count": 15,
-        "quote_count": 2,
-        "reply_count": 0,
-        "retweet_count": 6
+      "entities": {
+        "urls": [
+          {
+            "description": "Akan News @ 6am On Peace 104.3 FM (02/01/2027)",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 70,
+            "expanded_url": "https://x.com/i/broadcasts/2YRBZvdboYqeyK",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139240879252549632/CP5FbXWK?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139240879252549632/CP5FbXWK?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 47,
+            "status": 200,
+            "title": "PEACE 104.3 FM",
+            "unwound_url": "https://x.com/i/broadcasts/2YRBZvdboYqeyK",
+            "url": "https://t.co/h7SG0szSWP"
+          }
+        ]
       },
-      "text": "LIVE NOW~\nRapid Fire News #1274 ~FAFO 2Q27 FRIDAY~\nhttps://t.co/rmCHb8WCC0",
-      "url": "https://x.com/AJPArmy/status/2139210074589626752"
-    },
-    {
-      "author_id": "1438604288025153542",
-      "created_at": "2027-01-02T03:59:46.000Z",
-      "edit_history_tweet_ids": [
-        "2139210013050573306"
-      ],
-      "id": "2139210013050573306",
-      "public_metrics": {
-        "bookmark_count": 3,
-        "impression_count": 643,
-        "like_count": 24,
-        "quote_count": 0,
-        "reply_count": 0,
-        "retweet_count": 16
-      },
-      "text": "Rapid Fire News #1274 ~FAFO 2Q27 FRIDAY~ https://t.co/rmCHb8W4Ms",
-      "url": "https://x.com/AJPArmy/status/2139210013050573306"
-    },
-    {
-      "author_id": "2138652891221041152",
-      "created_at": "2027-01-02T04:23:38.000Z",
-      "edit_history_tweet_ids": [
-        "2139216021143552066"
-      ],
-      "id": "2139216021143552066",
+      "id": "2139240836860629057",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 7,
+        "impression_count": 194,
         "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "hype queen 24/7 Live News Stream 🎤 $HQNEWS #pumpfun #solana #memecoin https://t.co/HoqeAZk3hL",
-      "url": "https://x.com/HypeQueen321/status/2139216021143552066"
+      "text": "Akan News @ 6am On Peace 104.3 FM (02/01/2027) https://t.co/h7SG0szSWP",
+      "url": "https://x.com/Peace1043fm/status/2139240836860629057"
     },
     {
-      "author_id": "14167331",
-      "created_at": "2027-01-02T03:16:54.000Z",
+      "author_id": "19897138",
+      "created_at": "2027-01-02T07:27:28.000Z",
       "edit_history_tweet_ids": [
-        "2139199224768254333"
+        "2139262281406152832"
       ],
-      "id": "2139199224768254333",
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 114,
+            "start": 101,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 98,
+            "id": "48940193",
+            "start": 86,
+            "username": "maryashakil"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE || West Asia War reignites | Watch this and more news updates at this hour with @maryashakil | #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 138,
+            "expanded_url": "https://x.com/i/broadcasts/2aWrRMalLegLMO",
+            "start": 115,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2aWrRMalLegLMO",
+            "url": "https://t.co/1uykO6XmWD"
+          }
+        ]
+      },
+      "id": "2139262281406152832",
       "public_metrics": {
         "bookmark_count": 0,
-        "impression_count": 115,
-        "like_count": 1,
+        "impression_count": 2324,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "#LIVE || West Asia War reignites | Watch this and more news updates at this hour with @maryashakil | #ITLivestream https://t.co/1uykO6XmWD",
+      "url": "https://x.com/IndiaToday/status/2139262281406152832"
+    },
+    {
+      "author_id": "19897138",
+      "created_at": "2027-01-02T06:27:54.000Z",
+      "edit_history_tweet_ids": [
+        "2139247291290792349"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 5,
+            "start": 0,
+            "tag": "LIVE"
+          },
+          {
+            "end": 113,
+            "start": 100,
+            "tag": "ITLivestream"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 97,
+            "id": "48940193",
+            "start": 85,
+            "username": "maryashakil"
+          }
+        ],
+        "urls": [
+          {
+            "description": "#LIVE | West Asia War reignites | Watch this and more news updates at this hour with @maryashakil | #ITLivestream",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 137,
+            "expanded_url": "https://x.com/i/broadcasts/2XyRXvLWOoKMnJ",
+            "images": [
+              {
+                "height": 1080,
+                "url": "https://pbs.twimg.com/news_img/2139247333699399680/8H9dhHyt?format=jpg&name=orig",
+                "width": 1920
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139247333699399680/8H9dhHyt?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 114,
+            "status": 200,
+            "title": "IndiaToday",
+            "unwound_url": "https://x.com/i/broadcasts/2XyRXvLWOoKMnJ",
+            "url": "https://t.co/oztYJxYOVd"
+          }
+        ]
+      },
+      "id": "2139247291290792349",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2422,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "#LIVE | West Asia War reignites | Watch this and more news updates at this hour with @maryashakil | #ITLivestream https://t.co/oztYJxYOVd",
+      "url": "https://x.com/IndiaToday/status/2139247291290792349"
+    },
+    {
+      "author_id": "974995792380473345",
+      "created_at": "2027-01-02T07:06:39.000Z",
+      "edit_history_tweet_ids": [
+        "2139257044104339637"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Channel One TV LIVE! Breakfast Daily Weekend | Latest News Updates from Ghana | 2nd January, 2027",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 121,
+            "expanded_url": "https://x.com/i/broadcasts/2ReQkPgJpoqAQv",
+            "images": [
+              {
+                "height": 720,
+                "url": "https://pbs.twimg.com/news_img/2139257086525542400/FjAQ6STF?format=jpg&name=orig",
+                "width": 1280
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139257086525542400/FjAQ6STF?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 98,
+            "status": 200,
+            "title": "ChannelOne TV",
+            "unwound_url": "https://x.com/i/broadcasts/2ReQkPgJpoqAQv",
+            "url": "https://t.co/ybslPodcvR"
+          }
+        ]
+      },
+      "id": "2139257044104339637",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 587,
+        "like_count": 0,
         "quote_count": 0,
         "reply_count": 0,
         "retweet_count": 0
       },
-      "text": "bahaha @ainn_tv is already so much better than any cable \"news\" channel\n\nhttps://t.co/3YZ5h7r3Fh",
-      "url": "https://x.com/knofun/status/2139199224768254333"
+      "text": "Channel One TV LIVE! Breakfast Daily Weekend | Latest News Updates from Ghana | 2nd January, 2027 https://t.co/ybslPodcvR",
+      "url": "https://x.com/Channel1TVGHA/status/2139257044104339637"
+    },
+    {
+      "author_id": "1996201346211663872",
+      "created_at": "2027-01-02T07:07:41.000Z",
+      "edit_history_tweet_ids": [
+        "2139257304654700561"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "🔴 LIVE |Chief of the Naval Staff Admiral Naveed Ashraf, the chief guest at the ceremony| Choice News",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 124,
+            "expanded_url": "https://x.com/i/broadcasts/2QnZbekVzqNPZA",
+            "start": 101,
+            "status": 200,
+            "title": "Choice News",
+            "unwound_url": "https://x.com/i/broadcasts/2QnZbekVzqNPZA",
+            "url": "https://t.co/GVB3bTTWX0"
+          }
+        ]
+      },
+      "id": "2139257304654700561",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "🔴 LIVE |Chief of the Naval Staff Admiral Naveed Ashraf, the chief guest at the ceremony| Choice News https://t.co/GVB3bTTWX0",
+      "url": "https://x.com/choicenewspk/status/2139257304654700561"
+    },
+    {
+      "author_id": "1895215316054990848",
+      "created_at": "2027-01-02T07:43:43.000Z",
+      "edit_history_tweet_ids": [
+        "2139266371103961177"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "CASE FILE: AMERICA STRIKES IRAN — WAR IS BACK",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 69,
+            "expanded_url": "https://x.com/i/broadcasts/2brmBXPeWpolNl",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2139266414221393920/4PInz_Iz?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139266414221393920/4PInz_Iz?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 46,
+            "status": 200,
+            "title": "XPOSE",
+            "unwound_url": "https://x.com/i/broadcasts/2brmBXPeWpolNl",
+            "url": "https://t.co/9HJn8Xwswv"
+          }
+        ]
+      },
+      "id": "2139266371103961177",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 77,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "CASE FILE: AMERICA STRIKES IRAN — WAR IS BACK https://t.co/9HJn8Xwswv",
+      "url": "https://x.com/Xposedemorcrat/status/2139266371103961177"
+    },
+    {
+      "author_id": "2127159069664575488",
+      "created_at": "2027-01-02T06:51:46.000Z",
+      "edit_history_tweet_ids": [
+        "2139253297404162282"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Assisted suicide will be a blessing for America",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 72,
+            "expanded_url": "https://x.com/i/broadcasts/2AMdjWEgMQgvoV",
+            "images": [
+              {
+                "height": 568,
+                "url": "https://pbs.twimg.com/news_img/2139253339741429760/gyYk3TuF?format=jpg&name=orig",
+                "width": 320
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139253339741429760/gyYk3TuF?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 49,
+            "status": 200,
+            "title": "Chad Reich",
+            "unwound_url": "https://x.com/i/broadcasts/2AMdjWEgMQgvoV",
+            "url": "https://t.co/kQuUMUS8vq"
+          }
+        ]
+      },
+      "id": "2139253297404162282",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 16,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Assisted suicide will be a blessing for America  https://t.co/kQuUMUS8vq",
+      "url": "https://x.com/ChadReich69420/status/2139253297404162282"
+    },
+    {
+      "author_id": "2127159069664575488",
+      "created_at": "2027-01-02T05:55:03.000Z",
+      "edit_history_tweet_ids": [
+        "2139239025764659514"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Hopefully America gets assisted suicide soon",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 69,
+            "expanded_url": "https://x.com/i/broadcasts/2zkbZEqWPaddOM",
+            "images": [
+              {
+                "height": 848,
+                "url": "https://pbs.twimg.com/news_img/2139239068089339904/B1wneThC?format=jpg&name=orig",
+                "width": 480
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139239068089339904/B1wneThC?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 46,
+            "status": 200,
+            "title": "Chad Reich",
+            "unwound_url": "https://x.com/i/broadcasts/2zkbZEqWPaddOM",
+            "url": "https://t.co/Q2VMa85sRF"
+          }
+        ]
+      },
+      "id": "2139239025764659514",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 19,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "Hopefully America gets assisted suicide soon  https://t.co/Q2VMa85sRF",
+      "url": "https://x.com/ChadReich69420/status/2139239025764659514"
+    },
+    {
+      "author_id": "1895215316054990848",
+      "created_at": "2027-01-02T07:38:27.000Z",
+      "edit_history_tweet_ids": [
+        "2139265048438608341"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "CASE FILE: AMERICA STRIKES IRAN — WAR IS BACK",
+            "display_url": "x.com/i/broadcasts/2…",
+            "end": 69,
+            "expanded_url": "https://x.com/i/broadcasts/2vyXYJVXzrvYlB",
+            "images": [
+              {
+                "height": 1920,
+                "url": "https://pbs.twimg.com/news_img/2139265090931101696/pU5z2aTw?format=jpg&name=orig",
+                "width": 1080
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2139265090931101696/pU5z2aTw?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 46,
+            "status": 200,
+            "title": "XPOSE",
+            "unwound_url": "https://x.com/i/broadcasts/2vyXYJVXzrvYlB",
+            "url": "https://t.co/pl5eOvwpWg"
+          }
+        ]
+      },
+      "id": "2139265048438608341",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 71,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "CASE FILE: AMERICA STRIKES IRAN — WAR IS BACK https://t.co/pl5eOvwpWg",
+      "url": "https://x.com/Xposedemorcrat/status/2139265048438608341"
     }
   ],
   "users": [
@@ -480,89 +1187,59 @@
       "id": "1801671476359184384",
       "name": "FreedomFire1776",
       "public_metrics": {
-        "followers_count": 6129,
+        "followers_count": 6151,
         "following_count": 1136,
         "like_count": 30603,
         "listed_count": 8,
         "media_count": 693,
-        "tweet_count": 10960
+        "tweet_count": 10965
       },
       "username": "FreedomFire1776",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2137767102551613440",
-      "name": "SquawkBot",
+      "id": "711694309",
+      "name": "AAP",
       "public_metrics": {
-        "followers_count": 1,
-        "following_count": 7,
-        "like_count": 0,
-        "listed_count": 0,
-        "media_count": 4,
-        "tweet_count": 23
+        "followers_count": 6101168,
+        "following_count": 190,
+        "like_count": 3159,
+        "listed_count": 2301,
+        "media_count": 80999,
+        "tweet_count": 184941
       },
-      "username": "SquawkBotlive",
+      "username": "AamAadmiParty",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "21910130",
-      "name": "X Plisset",
+      "id": "355989081",
+      "name": "ANI",
       "public_metrics": {
-        "followers_count": 267,
-        "following_count": 496,
-        "like_count": 10,
-        "listed_count": 5,
-        "media_count": 10,
-        "tweet_count": 67
-      },
-      "username": "xplisset",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "2076705506291249152",
-      "name": "ENN247",
-      "public_metrics": {
-        "followers_count": 13,
+        "followers_count": 9496620,
         "following_count": 0,
-        "like_count": 0,
-        "listed_count": 0,
-        "media_count": 34,
-        "tweet_count": 45
+        "like_count": 70,
+        "listed_count": 7908,
+        "media_count": 783493,
+        "tweet_count": 1223609
       },
-      "username": "ENN247",
+      "username": "ANI",
       "verified": true,
-      "verified_type": "blue"
+      "verified_type": "business"
     },
     {
       "id": "1958774156474163202",
       "name": "Unfiltered with Teri Ann",
       "public_metrics": {
-        "followers_count": 1832,
+        "followers_count": 1831,
         "following_count": 510,
         "like_count": 3474,
         "listed_count": 4,
-        "media_count": 2445,
-        "tweet_count": 6004
+        "media_count": 2447,
+        "tweet_count": 6006
       },
       "username": "teriannhourihan",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "880087628078612483",
-      "name": "BobTheLynx_RRBB",
-      "public_metrics": {
-        "followers_count": 261,
-        "following_count": 692,
-        "like_count": 2567,
-        "listed_count": 0,
-        "media_count": 385,
-        "tweet_count": 2013
-      },
-      "username": "BobTheLynx",
       "verified": true,
       "verified_type": "blue"
     },
@@ -570,52 +1247,37 @@
       "id": "973080382991097857",
       "name": "DD News Gujarati",
       "public_metrics": {
-        "followers_count": 203526,
+        "followers_count": 203527,
         "following_count": 341,
         "like_count": 5087,
         "listed_count": 155,
-        "media_count": 183561,
-        "tweet_count": 224117
+        "media_count": 183572,
+        "tweet_count": 224133
       },
       "username": "DDNewsGujarati",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "949080654733565952",
-      "name": "LFR Family",
+      "id": "1866816245456162816",
+      "name": "Pulse of Africa - English",
       "public_metrics": {
-        "followers_count": 47378,
-        "following_count": 463,
-        "like_count": 14301,
-        "listed_count": 115,
-        "media_count": 1573,
-        "tweet_count": 12201
+        "followers_count": 2993,
+        "following_count": 0,
+        "like_count": 18,
+        "listed_count": 4,
+        "media_count": 5567,
+        "tweet_count": 6142
       },
-      "username": "LFRFamily",
-      "verified": true,
-      "verified_type": "blue"
-    },
-    {
-      "id": "191910024",
-      "name": "John R. Murphy",
-      "public_metrics": {
-        "followers_count": 187,
-        "following_count": 155,
-        "like_count": 3071,
-        "listed_count": 0,
-        "media_count": 773,
-        "tweet_count": 8961
-      },
-      "username": "Mur_Tech",
-      "verified": true,
-      "verified_type": "blue"
+      "username": "poaenglish",
+      "verified": false,
+      "verified_type": "none"
     },
     {
       "id": "2137951335853314048",
       "name": "Trench News",
       "public_metrics": {
-        "followers_count": 4,
+        "followers_count": 7,
         "following_count": 0,
         "like_count": 2,
         "listed_count": 0,
@@ -630,59 +1292,104 @@
       "id": "1339166129110065152",
       "name": "GB News",
       "public_metrics": {
-        "followers_count": 998566,
+        "followers_count": 998710,
         "following_count": 50,
         "like_count": 0,
-        "listed_count": 2737,
+        "listed_count": 2739,
         "media_count": 173861,
-        "tweet_count": 337129
+        "tweet_count": 337131
       },
       "username": "GBNEWS",
       "verified": true,
       "verified_type": "business"
     },
     {
-      "id": "1438604288025153542",
-      "name": "Average Joe Patriot 1776",
+      "id": "725382535396610048",
+      "name": "PEACE 104.3 FM",
       "public_metrics": {
-        "followers_count": 11942,
-        "following_count": 4776,
-        "like_count": 103499,
-        "listed_count": 14,
-        "media_count": 4942,
-        "tweet_count": 60840
+        "followers_count": 127990,
+        "following_count": 18,
+        "like_count": 246,
+        "listed_count": 82,
+        "media_count": 18243,
+        "tweet_count": 36818
       },
-      "username": "AJPArmy",
+      "username": "Peace1043fm",
+      "verified": false,
+      "verified_type": "none"
+    },
+    {
+      "id": "19897138",
+      "name": "IndiaToday",
+      "public_metrics": {
+        "followers_count": 6289554,
+        "following_count": 77,
+        "like_count": 4431,
+        "listed_count": 7348,
+        "media_count": 599640,
+        "tweet_count": 1564060
+      },
+      "username": "IndiaToday",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "2138652891221041152",
-      "name": "HypeQueen",
+      "id": "974995792380473345",
+      "name": "ChannelOne TV",
       "public_metrics": {
-        "followers_count": 44,
-        "following_count": 1,
-        "like_count": 7,
-        "listed_count": 0,
-        "media_count": 6,
-        "tweet_count": 21
+        "followers_count": 438767,
+        "following_count": 70,
+        "like_count": 1861,
+        "listed_count": 212,
+        "media_count": 63555,
+        "tweet_count": 159255
       },
-      "username": "HypeQueen321",
+      "username": "Channel1TVGHA",
       "verified": true,
       "verified_type": "blue"
     },
     {
-      "id": "14167331",
-      "name": "chris",
+      "id": "1996201346211663872",
+      "name": "Choice News",
       "public_metrics": {
-        "followers_count": 2359,
+        "followers_count": 279,
         "following_count": 0,
-        "like_count": 17420,
-        "listed_count": 53,
-        "media_count": 1299,
-        "tweet_count": 15516
+        "like_count": 0,
+        "listed_count": 0,
+        "media_count": 4717,
+        "tweet_count": 5278
       },
-      "username": "knofun",
+      "username": "choicenewspk",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "1895215316054990848",
+      "name": "XPOSE",
+      "public_metrics": {
+        "followers_count": 146,
+        "following_count": 25,
+        "like_count": 434,
+        "listed_count": 3,
+        "media_count": 268,
+        "tweet_count": 4332
+      },
+      "username": "Xposedemorcrat",
+      "verified": true,
+      "verified_type": "blue"
+    },
+    {
+      "id": "2127159069664575488",
+      "name": "Chad Reich",
+      "public_metrics": {
+        "followers_count": 126,
+        "following_count": 120,
+        "like_count": 1895,
+        "listed_count": 3,
+        "media_count": 83,
+        "tweet_count": 3153
+      },
+      "username": "ChadReich69420",
       "verified": true,
       "verified_type": "blue"
     }
