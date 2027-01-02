@@ -1,31 +1,29 @@
 {
- "x_failures": 0,
+ "x_failures": 1,
  "push_failures": 0,
- "last_error": null,
- "updated_at": "2027-01-02T10:00:33Z",
+ "last_error": "trending: Grok Bot's shared X access is temporarily rate-limited by outbound pacing, so this call returned no data and used no X read. This is not the user's X read limit. Do not call X tools before 2027-01-02T12:08:20.232Z. If WebSearch is available, call it right away (for example, site:x.com or public web sources) to answer the user's question instead of asking the user to wait. If web search is unavailable or cannot verify the exact post or account, briefly mention that X reads resume at 2027-01-02T12:08:20.232Z.",
+ "updated_at": "2027-01-02T12:05:21Z",
  "last_x_check": {
-  "at": "2027-01-02T10:00:33Z",
+  "at": "2027-01-02T12:05:21Z",
   "new_posts": 0,
   "new_post_ids": [],
   "newest_id": "2138878172217397541",
-  "published": true,
+  "published": false,
   "refreshed": [
-   "trending",
-   "xlive"
+   "xlive",
+   "tv"
   ],
   "skipped": {
-   "following": "featured_accounts empty",
-   "tv": "less than 3 hours old"
+   "following": "featured_accounts empty"
   },
   "notes": {
    "posts": "0 new post(s)",
-   "trending": "ok",
+   "tv": "ok",
    "xlive": "ok",
-   "update": "ok",
-   "publish": "pushed 1d0b283; pages=built http=200"
+   "update": "ok"
   }
  },
  "last_publish": "2027-01-02T10:00:33Z",
- "note": "pushed 1d0b283; pages=built http=200",
+ "note": "commit pending",
  "failure_streak": 0
 }
